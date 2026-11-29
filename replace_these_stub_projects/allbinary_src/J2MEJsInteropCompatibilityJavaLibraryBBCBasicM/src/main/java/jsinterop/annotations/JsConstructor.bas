@@ -1,0 +1,2 @@
+REM jpackage jsinterop.annotations
+
