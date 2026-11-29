@@ -1,0 +1,21 @@
+REM jpackage org.allbinary.game.layer
+REM jinterface VehicleLayerInterface extends LayerInterface VehiclePropertiesCompositeInterface
+REM jabstract VehicleLayerInterface getGameKeyEventList_0
+REM jabstract VehicleLayerInterface getSpeedBasicDecimal_0
+REM jabstract VehicleLayerInterface isReadyForExplosion_0
+REM jabstract VehicleLayerInterface getRotationAnimationInterface_0
+REM jabstract VehicleLayerInterface setRotationAnimationInterface_1
+REM jabstract VehicleLayerInterface isDestroyed_0
+REM jabstract VehicleLayerInterface isFinish_0
+REM jabstract VehicleLayerInterface getFinalPosition_0
+REM jabstract VehicleLayerInterface handleFinish_0
+REM jabstract VehicleLayerInterface getGeographicMapCellPositionTracking_0
+REM jabstract VehicleLayerInterface getGeographicMapCellHistoryArray_0
+REM jabstract VehicleLayerInterface setGeographicMapCellHistoryArray_1
+REM jglobal o_VehicleLayerInterface__sinit%% 0
+DEF FNVehicleLayerInterface__clinit
+  IF (o_VehicleLayerInterface__sinit%% <> 0) THEN = 0
+  o_VehicleLayerInterface__sinit%% = 1
+  = 0
+= 0
+

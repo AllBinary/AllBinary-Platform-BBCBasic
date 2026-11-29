@@ -1,0 +1,10 @@
+REM jpackage org.allbinary.animation.resource
+REM jinterface FeatureResourceAnimationInterfaceFactoryInterface extends ResourceAnimationInterfaceFactoryInterface RectangleResourceFactoryInterface GameFeatureControlledInterface
+REM jabstract FeatureResourceAnimationInterfaceFactoryInterface getHashtable_0
+REM jglobal o_FeatureResourceAnimationInterfaceFactoryInterface__sinit%% 0
+DEF FNFeatureResourceAnimationInterfaceFactoryInterface__clinit
+  IF (o_FeatureResourceAnimationInterfaceFactoryInterface__sinit%% <> 0) THEN = 0
+  o_FeatureResourceAnimationInterfaceFactoryInterface__sinit%% = 1
+  = 0
+= 0
+

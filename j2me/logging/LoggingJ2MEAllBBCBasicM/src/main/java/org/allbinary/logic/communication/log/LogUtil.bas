@@ -71,7 +71,7 @@ DEF FNLogUtil__m_putF_3__pSOS(this%%, p_specialMessage%%, p_anyType%%, p_functio
     jt_0%% = FNjm_append_1__hS(FNjm_append_1__hS(FNStringMaker__new_0, FNjr_classNameOf(l_anyType%%)), FNjgetf_COLON(FNCommonSeps__s_getInstance_0))
     jt_2%% = jt_0%%
     jt_1%% = FNInteger__s_toHexString_1__hI(FNjm_hashCode_1__hO(FNTsUtil__s_getInstance_0, l_anyType%%))
-    l_className%% = FNjr_newString1(FNjm_toString_0(FNjm_append_1__hU(jt_2%%, jt_1%%)))
+    l_className%% = FNjr_newString1(FNjm_toString_0(FNjm_append_1__hS(jt_2%%, jt_1%%)))
     IF (jexc%% <> 0) THEN = 0
   ENDIF
   l_message%% = FNjm_getS_3__hSSS(FNLogUtil__uget_logFormatUtil(this%%), l_className%%, l_functionName%%, l_specialMessage%%)

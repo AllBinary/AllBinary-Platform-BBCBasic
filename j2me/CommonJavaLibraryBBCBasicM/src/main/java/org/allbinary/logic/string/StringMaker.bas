@@ -54,19 +54,19 @@ DEF FNStringMaker__m_appendchar_1__pC(this%%, p_c%%)
   = 0
 = 0
 DEF FNStringMaker__m_appendCharArray_3__pAII(this%%, p_charArray%%, p_start%%, p_end%%)
-  LOCAL l_charArray%%, l_start%%, l_end%%, l_index%%, jfirst_N66354%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%
+  LOCAL l_charArray%%, l_start%%, l_end%%, l_index%%, jfirst_N67312%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%
   l_charArray%% = p_charArray%%
   l_start%% = p_start%%
   l_end%% = p_end%%
   jv%% = FNjm_ensureCapacity_1__hI(this%%, FNji((FNStringMaker__uget_currentLength(this%%) + FNji((l_end%% - l_start%%)))))
   IF (jexc%% <> 0) THEN = 0
   l_index%% = l_start%%
-  jfirst_N66354%% = TRUE
+  jfirst_N67312%% = TRUE
   REPEAT
-    IF (NOT jfirst_N66354%%) THEN
+    IF (NOT jfirst_N67312%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N66354%% = FALSE
+    jfirst_N67312%% = FALSE
     IF (NOT (l_index%% < l_end%%)) THEN EXIT REPEAT
     jt_0%% = FNStringMaker__uget_charArray(this%%)
     jt_3%% = jt_0%%

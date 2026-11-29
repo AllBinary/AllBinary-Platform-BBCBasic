@@ -1,0 +1,15 @@
+REM jpackage org.allbinary.media.image.comparison
+REM jinterface ImageComparatorConstraintsInterface
+REM jabstract ImageComparatorConstraintsInterface getMaxNonMatchingPixelDeltas_0
+REM jabstract ImageComparatorConstraintsInterface isCollisionWithAvoidRectangles_1
+REM jabstract ImageComparatorConstraintsInterface isCollisionWithAvoidRectangles_1
+REM jabstract ImageComparatorConstraintsInterface isColorAllowed_3
+REM jabstract ImageComparatorConstraintsInterface isImageValid_1
+REM jabstract ImageComparatorConstraintsInterface isFrameAllowed_1
+REM jglobal o_ImageComparatorConstraintsInterface__sinit%% 0
+DEF FNImageComparatorConstraintsInterface__clinit
+  IF (o_ImageComparatorConstraintsInterface__sinit%% <> 0) THEN = 0
+  o_ImageComparatorConstraintsInterface__sinit%% = 1
+  = 0
+= 0
+

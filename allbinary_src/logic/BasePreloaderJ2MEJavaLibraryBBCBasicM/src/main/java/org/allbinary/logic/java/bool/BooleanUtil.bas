@@ -81,18 +81,18 @@ DEF FNBooleanUtil__m_isStringBoolean_1__pS(this%%, p_booleanString%%)
   = 0
 = 0
 DEF FNBooleanUtil__m_toStringFromBooleanArray_1__pA(this%%, p_booleanArray%%)
-  LOCAL l_booleanArray%%, l_stringMaker%%, l_size%%, l_index%%, jfirst_N67139%%
+  LOCAL l_booleanArray%%, l_stringMaker%%, l_size%%, l_index%%, jfirst_N67537%%
   l_booleanArray%% = p_booleanArray%%
   l_stringMaker%% = FNStringMaker__new_0
   IF (jexc%% <> 0) THEN = 0
   l_size%% = FNjr_alen(l_booleanArray%%)
   l_index%% = 0
-  jfirst_N67139%% = TRUE
+  jfirst_N67537%% = TRUE
   REPEAT
-    IF (NOT jfirst_N67139%%) THEN
+    IF (NOT jfirst_N67537%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N67139%% = FALSE
+    jfirst_N67537%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     jv%% = FNjm_appendboolean_1__hZ(l_stringMaker%%, FNjr_aget(l_booleanArray%%, l_index%%))
     IF (jexc%% <> 0) THEN EXIT REPEAT

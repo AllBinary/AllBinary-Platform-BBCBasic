@@ -1,0 +1,40 @@
+REM jpackage org.allbinary.graphics.j2me.workarea.tools
+REM jinterface GraphicItemInterface
+REM jabstract GraphicItemInterface getName_0
+REM jabstract GraphicItemInterface setColor_1
+REM jabstract GraphicItemInterface getTreeNode_0
+REM jabstract GraphicItemInterface getPointsInterface_0
+REM jabstract GraphicItemInterface setPointsInterface_1
+REM jabstract GraphicItemInterface isValid_0
+REM jabstract GraphicItemInterface isActive_0
+REM jabstract GraphicItemInterface deactivate_0
+REM jabstract GraphicItemInterface activate_0
+REM jabstract GraphicItemInterface setFulcrumPoint_1
+REM jabstract GraphicItemInterface translate_2
+REM jabstract GraphicItemInterface setRotate_1
+REM jabstract GraphicItemInterface addRotate_1
+REM jabstract GraphicItemInterface setAngle_1
+REM jabstract GraphicItemInterface addAngle_1
+REM jabstract GraphicItemInterface getAngle_0
+REM jabstract GraphicItemInterface paint_5
+REM jabstract GraphicItemInterface toDom_1
+REM jabstract GraphicItemInterface removePoint_0
+REM jabstract GraphicItemInterface addPoint_1
+REM jabstract GraphicItemInterface mouseClicked_3
+REM jabstract GraphicItemInterface mouseEntered_1
+REM jabstract GraphicItemInterface mouseExited_1
+REM jabstract GraphicItemInterface mousePressed_3
+REM jabstract GraphicItemInterface mouseReleased_3
+REM jabstract GraphicItemInterface mouseDragged_3
+REM jabstract GraphicItemInterface mouseMoved_3
+REM jabstract GraphicItemInterface keyPressed_1
+REM jabstract GraphicItemInterface keyReleased_1
+REM jabstract GraphicItemInterface keyTyped_1
+REM jabstract GraphicItemInterface duplicate_0
+REM jglobal o_GraphicItemInterface__sinit%% 0
+DEF FNGraphicItemInterface__clinit
+  IF (o_GraphicItemInterface__sinit%% <> 0) THEN = 0
+  o_GraphicItemInterface__sinit%% = 1
+  = 0
+= 0
+

@@ -1,0 +1,11 @@
+REM jpackage org.allbinary.game.layer
+REM jinterface GameLayerPlacementInterfaceBasicArrayListFactoryInterfaceFactory
+REM jabstract GameLayerPlacementInterfaceBasicArrayListFactoryInterfaceFactory getInstance_1
+REM jabstract GameLayerPlacementInterfaceBasicArrayListFactoryInterfaceFactory size_0
+REM jglobal o_GameLayerPlacementInterfaceBasicArrayListFactoryInterfaceFactory__sinit%% 0
+DEF FNGameLayerPlacementInterfaceBasicArrayListFactoryInterfaceFactory__clinit
+  IF (o_GameLayerPlacementInterfaceBasicArrayListFactoryInterfaceFactory__sinit%% <> 0) THEN = 0
+  o_GameLayerPlacementInterfaceBasicArrayListFactoryInterfaceFactory__sinit%% = 1
+  = 0
+= 0
+

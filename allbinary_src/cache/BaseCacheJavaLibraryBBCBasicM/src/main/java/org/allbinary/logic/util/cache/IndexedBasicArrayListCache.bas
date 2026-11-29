@@ -43,18 +43,18 @@ DEF FNIndexedBasicArrayListCache__new_0
   = this%%
 = 0
 DEF FNIndexedBasicArrayListCache__m_init_1__pI(this%%, p_size%%)
-  LOCAL l_size%%, l_index%%, jfirst_N66691%%
+  LOCAL l_size%%, l_index%%, jfirst_N67157%%
   l_size%% = p_size%%
   IF (FNIndexedBasicArrayListCache__uget_size(this%%) < l_size%%) THEN
     jv%% = FNjm_ensureCapacity_1__hI(FNIndexedBasicArrayListCache__uget_list(this%%), l_size%%)
     IF (jexc%% <> 0) THEN = 0
     l_index%% = FNji((l_size%% - 1))
-    jfirst_N66691%% = TRUE
+    jfirst_N67157%% = TRUE
     REPEAT
-      IF (NOT jfirst_N66691%%) THEN
+      IF (NOT jfirst_N67157%%) THEN
         l_index%% = FNji((l_index%% - 1))
       ENDIF
-      jfirst_N66691%% = FALSE
+      jfirst_N67157%% = FALSE
       IF (NOT (l_index%% >= FNIndexedBasicArrayListCache__uget_size(this%%))) THEN EXIT REPEAT
       jv%% = FNjm_addDefault_0(this%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT

@@ -1,0 +1,23 @@
+REM jpackage org.allbinary.logic.system.security.licensing
+REM jinterface AbeClientInformationInterface
+REM jabstract AbeClientInformationInterface init_0
+REM jabstract AbeClientInformationInterface getOperatingSystemInterface_0
+REM jabstract AbeClientInformationInterface getName_0
+REM jabstract AbeClientInformationInterface getSpecialName_0
+REM jabstract AbeClientInformationInterface getVersion_0
+REM jabstract AbeClientInformationInterface getLicenseId_0
+REM jabstract AbeClientInformationInterface getLicenseServers_0
+REM jabstract AbeClientInformationInterface getLicenseServer_1
+REM jabstract AbeClientInformationInterface getNumberOfLicenseServers_0
+REM jabstract AbeClientInformationInterface toHashtable_0
+REM jabstract AbeClientInformationInterface isSameId_1
+REM jabstract AbeClientInformationInterface isLargerOrDifferentServerList_1
+REM jabstract AbeClientInformationInterface isHardSale_0
+REM jabstract AbeClientInformationInterface toShortString_0
+REM jglobal o_AbeClientInformationInterface__sinit%% 0
+DEF FNAbeClientInformationInterface__clinit
+  IF (o_AbeClientInformationInterface__sinit%% <> 0) THEN = 0
+  o_AbeClientInformationInterface__sinit%% = 1
+  = 0
+= 0
+

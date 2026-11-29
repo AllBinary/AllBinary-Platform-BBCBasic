@@ -1,0 +1,33 @@
+REM jpackage org.allbinary.logic.visual.transform.info
+REM jinterface TransformInfoInterface extends TableMappingInterface
+REM jabstract TransformInfoInterface log_0
+REM jabstract TransformInfoInterface override_1
+REM jabstract TransformInfoInterface getName_0
+REM jabstract TransformInfoInterface setStoreName_1
+REM jabstract TransformInfoInterface getStoreName_0
+REM jabstract TransformInfoInterface getObjectFile_0
+REM jabstract TransformInfoInterface getObject_0
+REM jabstract TransformInfoInterface getTemplateFilePath_0
+REM jabstract TransformInfoInterface getTemplateFile_0
+REM jabstract TransformInfoInterface getTemplate_0
+REM jabstract TransformInfoInterface getDataFilePath_0
+REM jabstract TransformInfoInterface getDataFile_0
+REM jabstract TransformInfoInterface getDataDocument_0
+REM jabstract TransformInfoInterface setName_1
+REM jabstract TransformInfoInterface setObjectFile_1
+REM jabstract TransformInfoInterface setObject_1
+REM jabstract TransformInfoInterface setObjectConfigInterface_1
+REM jabstract TransformInfoInterface getObjectConfigInterface_0
+REM jabstract TransformInfoInterface setTemplateFile_1
+REM jabstract TransformInfoInterface setTemplate_1
+REM jabstract TransformInfoInterface setDataFile_1
+REM jabstract TransformInfoInterface setData_1
+REM jabstract TransformInfoInterface setChild_0
+REM jabstract TransformInfoInterface isChild_0
+REM jglobal o_TransformInfoInterface__sinit%% 0
+DEF FNTransformInfoInterface__clinit
+  IF (o_TransformInfoInterface__sinit%% <> 0) THEN = 0
+  o_TransformInfoInterface__sinit%% = 1
+  = 0
+= 0
+

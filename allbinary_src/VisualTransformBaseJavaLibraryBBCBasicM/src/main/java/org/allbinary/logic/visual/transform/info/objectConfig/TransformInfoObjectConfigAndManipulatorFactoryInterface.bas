@@ -1,0 +1,12 @@
+REM jpackage org.allbinary.logic.visual.transform.info.objectConfig
+REM jinterface TransformInfoObjectConfigAndManipulatorFactoryInterface
+REM jabstract TransformInfoObjectConfigAndManipulatorFactoryInterface getInstance_3
+REM jabstract TransformInfoObjectConfigAndManipulatorFactoryInterface getInstance_2
+REM jabstract TransformInfoObjectConfigAndManipulatorFactoryInterface getInstance_3
+REM jglobal o_TransformInfoObjectConfigAndManipulatorFactoryInterface__sinit%% 0
+DEF FNTransformInfoObjectConfigAndManipulatorFactoryInterface__clinit
+  IF (o_TransformInfoObjectConfigAndManipulatorFactoryInterface__sinit%% <> 0) THEN = 0
+  o_TransformInfoObjectConfigAndManipulatorFactoryInterface__sinit%% = 1
+  = 0
+= 0
+

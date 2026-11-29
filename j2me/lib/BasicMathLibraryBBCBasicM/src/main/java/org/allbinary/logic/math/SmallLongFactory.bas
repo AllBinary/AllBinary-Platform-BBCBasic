@@ -47,16 +47,16 @@ DEF FNSmallLongFactory__s_getInstance_0
   = 0
 = 0
 DEF FNSmallLongFactory__m_initWithRange_2__pII(this%%, p_value%%, p_negativeValue%%)
-  LOCAL l_value%%, l_negativeValue%%, l_index%%, jfirst_N66110%%, jt_0%%, jt_1%%, jt_2%%, jfirst_N66271%%
+  LOCAL l_value%%, l_negativeValue%%, l_index%%, jfirst_N66454%%, jt_0%%, jt_1%%, jt_2%%, jfirst_N66615%%
   l_value%% = p_value%%
   l_negativeValue%% = p_negativeValue%%
   l_index%% = FNji((l_value%% - 1))
-  jfirst_N66110%% = TRUE
+  jfirst_N66454%% = TRUE
   REPEAT
-    IF (NOT jfirst_N66110%%) THEN
+    IF (NOT jfirst_N66454%%) THEN
       l_index%% = FNji((l_index%% - 1))
     ENDIF
-    jfirst_N66110%% = FALSE
+    jfirst_N66454%% = FALSE
     IF (NOT (l_index%% >= FNSmallLongFactory__uget_lastMin(this%%))) THEN EXIT REPEAT
     jt_0%% = FNSmallLongFactory__uget_INTEGER_ARRAY(this%%)
     jt_2%% = jt_0%%
@@ -66,12 +66,12 @@ DEF FNSmallLongFactory__m_initWithRange_2__pII(this%%, p_value%%, p_negativeValu
   UNTIL FALSE
   IF (jexc%% <> 0) THEN = 0
   l_index%% = FNji((l_negativeValue%% - 1))
-  jfirst_N66271%% = TRUE
+  jfirst_N66615%% = TRUE
   REPEAT
-    IF (NOT jfirst_N66271%%) THEN
+    IF (NOT jfirst_N66615%%) THEN
       l_index%% = FNji((l_index%% - 1))
     ENDIF
-    jfirst_N66271%% = FALSE
+    jfirst_N66615%% = FALSE
     IF (NOT (l_index%% >= FNSmallLongFactory__uget_lastNegativeMin(this%%))) THEN EXIT REPEAT
     jv%% = FNjr_aset(FNSmallLongFactory__uget_INTEGER_ARRAY(this%%), l_index%%, FNLong__new_1(FNji((0 - l_index%%))))
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -87,7 +87,7 @@ DEF FNSmallLongFactory__m_initWithRange_2__pII(this%%, p_value%%, p_negativeValu
   = 0
 = 0
 DEF FNSmallLongFactory__m_init_0(this%%)
-  LOCAL jt_0%%, l_index%%, jfirst_N66731%%, jt_1%%, jt_2%%, jt_3%%, jfirst_N66895%%
+  LOCAL jt_0%%, l_index%%, jfirst_N67075%%, jt_1%%, jt_2%%, jt_3%%, jfirst_N67239%%
   IF (FNjr_aget(FNSmallLongFactory__uget_INTEGER_ARRAY(this%%), 0) = 0) THEN
     jt_0%% = (FNSmallLongFactory__uget_lastMin(this%%) < FNSmallLongFactory__uget_POSITIVE_MAX(this%%))
     IF NOT jt_0%% THEN
@@ -95,12 +95,12 @@ DEF FNSmallLongFactory__m_init_0(this%%)
     ENDIF
     IF jt_0%% THEN
       l_index%% = FNji((FNSmallLongFactory__uget_POSITIVE_MAX(this%%) - 1))
-      jfirst_N66731%% = TRUE
+      jfirst_N67075%% = TRUE
       REPEAT
-        IF (NOT jfirst_N66731%%) THEN
+        IF (NOT jfirst_N67075%%) THEN
           l_index%% = FNji((l_index%% - 1))
         ENDIF
-        jfirst_N66731%% = FALSE
+        jfirst_N67075%% = FALSE
         IF (NOT (l_index%% >= FNSmallLongFactory__uget_lastMin(this%%))) THEN EXIT REPEAT
         jt_1%% = FNSmallLongFactory__uget_INTEGER_ARRAY(this%%)
         jt_3%% = jt_1%%
@@ -110,12 +110,12 @@ DEF FNSmallLongFactory__m_init_0(this%%)
       UNTIL FALSE
       IF (jexc%% <> 0) THEN = 0
       l_index%% = FNji((FNSmallLongFactory__uget_NEGATIVE_MAX(this%%) - 1))
-      jfirst_N66895%% = TRUE
+      jfirst_N67239%% = TRUE
       REPEAT
-        IF (NOT jfirst_N66895%%) THEN
+        IF (NOT jfirst_N67239%%) THEN
           l_index%% = FNji((l_index%% - 1))
         ENDIF
-        jfirst_N66895%% = FALSE
+        jfirst_N67239%% = FALSE
         IF (NOT (l_index%% >= FNSmallLongFactory__uget_lastNegativeMin(this%%))) THEN EXIT REPEAT
         jv%% = FNjr_aset(FNSmallLongFactory__uget_INTEGER_ARRAY(this%%), l_index%%, FNLong__new_1(FNji((0 - l_index%%))))
         IF (jexc%% <> 0) THEN EXIT REPEAT

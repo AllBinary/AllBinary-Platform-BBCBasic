@@ -1,0 +1,17 @@
+REM jpackage org.allbinary.media.image.comparison.motion
+REM jinterface MotionRectangleConstraintsInterface
+REM jabstract MotionRectangleConstraintsInterface getMaxMotionRectangles_0
+REM jabstract MotionRectangleConstraintsInterface getMinDimension_0
+REM jabstract MotionRectangleConstraintsInterface getMinArea_0
+REM jabstract MotionRectangleConstraintsInterface getMaxDimension_0
+REM jabstract MotionRectangleConstraintsInterface isTooSmall_1
+REM jabstract MotionRectangleConstraintsInterface isAreaTooSmall_1
+REM jabstract MotionRectangleConstraintsInterface isTooBig_1
+REM jabstract MotionRectangleConstraintsInterface isValid_3
+REM jglobal o_MotionRectangleConstraintsInterface__sinit%% 0
+DEF FNMotionRectangleConstraintsInterface__clinit
+  IF (o_MotionRectangleConstraintsInterface__sinit%% <> 0) THEN = 0
+  o_MotionRectangleConstraintsInterface__sinit%% = 1
+  = 0
+= 0
+

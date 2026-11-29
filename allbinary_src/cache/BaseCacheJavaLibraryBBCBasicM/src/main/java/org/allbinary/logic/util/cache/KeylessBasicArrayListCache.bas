@@ -62,17 +62,17 @@ DEF FNKeylessBasicArrayListCache__m_get_0(this%%)
   = 0
 = 0
 DEF FNKeylessBasicArrayListCache__m_clear_0(this%%)
-  LOCAL l_basicArrayList%%, l_index%%, jfirst_N67358%%
+  LOCAL l_basicArrayList%%, l_index%%, jfirst_N68422%%
   jv%% = FNIndexedBasicArrayListCache__m_clear_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   l_basicArrayList%% = 0
   l_index%% = FNji((FNjm_size_0(FNKeylessBasicArrayListCache__uget_list(this%%)) - 1))
-  jfirst_N67358%% = TRUE
+  jfirst_N68422%% = TRUE
   REPEAT
-    IF (NOT jfirst_N67358%%) THEN
+    IF (NOT jfirst_N68422%%) THEN
       l_index%% = FNji((l_index%% - 1))
     ENDIF
-    jfirst_N67358%% = FALSE
+    jfirst_N68422%% = FALSE
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
     l_basicArrayList%% = FNjr_aget(FNjgetf_objectArray(FNKeylessBasicArrayListCache__uget_list(this%%)), l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -83,7 +83,7 @@ DEF FNKeylessBasicArrayListCache__m_clear_0(this%%)
   = 0
 = 0
 DEF FNKeylessBasicArrayListCache__m_log_0(this%%)
-  LOCAL l_stringBuffer%%, l_S_LABEL%%, l_basicArrayList%%, l_index%%, jfirst_N67752%%
+  LOCAL l_stringBuffer%%, l_S_LABEL%%, l_basicArrayList%%, l_index%%, jfirst_N68816%%
   l_stringBuffer%% = FNStringMaker__new_0
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_append_1__hS(l_stringBuffer%%, FNjr_str(jls_2213f3abd15db4ef%%))
@@ -93,12 +93,12 @@ DEF FNKeylessBasicArrayListCache__m_log_0(this%%)
   l_S_LABEL%% = FNjr_str(jls_4c456cc99bc5edac%%)
   l_basicArrayList%% = 0
   l_index%% = FNji((FNjm_size_0(FNKeylessBasicArrayListCache__uget_list(this%%)) - 1))
-  jfirst_N67752%% = TRUE
+  jfirst_N68816%% = TRUE
   REPEAT
-    IF (NOT jfirst_N67752%%) THEN
+    IF (NOT jfirst_N68816%%) THEN
       l_index%% = FNji((l_index%% - 1))
     ENDIF
-    jfirst_N67752%% = FALSE
+    jfirst_N68816%% = FALSE
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
     jv%% = FNjm_append_1__hS(l_stringBuffer%%, l_S_LABEL%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT

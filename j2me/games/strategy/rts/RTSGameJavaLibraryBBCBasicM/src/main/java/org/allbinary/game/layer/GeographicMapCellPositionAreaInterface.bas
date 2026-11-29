@@ -1,0 +1,13 @@
+REM jpackage org.allbinary.game.layer
+REM jinterface GeographicMapCellPositionAreaInterface
+REM jabstract GeographicMapCellPositionAreaInterface getNextSurroundingGeographicMapCellPosition_0
+REM jabstract GeographicMapCellPositionAreaInterface getOccupyingGeographicMapCellPositionList_0
+REM jabstract GeographicMapCellPositionAreaInterface getSurroundingGeographicMapCellPositionList_0
+REM jabstract GeographicMapCellPositionAreaInterface update_1
+REM jglobal o_GeographicMapCellPositionAreaInterface__sinit%% 0
+DEF FNGeographicMapCellPositionAreaInterface__clinit
+  IF (o_GeographicMapCellPositionAreaInterface__sinit%% <> 0) THEN = 0
+  o_GeographicMapCellPositionAreaInterface__sinit%% = 1
+  = 0
+= 0
+

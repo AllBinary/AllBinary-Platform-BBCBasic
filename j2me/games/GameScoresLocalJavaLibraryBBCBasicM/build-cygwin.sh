@@ -1,0 +1,138 @@
+#!/usr/bin/env bash
+
+# Checks the BBC BASIC files the BBC BASIC converter generated. The BBC BASIC files are the Goose converter's output
+# translated to BBC BASIC, so a project is one program like Goose: the hand written runtime, the BBC BASIC sources of the
+# dependencies (META-INF/bbcbasic/src of their jars) and this project are copied to one tree and BBCBasicProgramGenerator
+# writes jprogram.bas (the main program, class ids, globals, the runtime, every file, method dispatchers, field accessors,
+# String literals, and stubs for classes of dependencies Maven does not add, which are reported).
+# BBC BASIC reports nothing before a line runs, so the generator checks the whole program (syntax and blocks of every
+# generated line, every FN called is defined with its argument count, every variable is a parameter, LOCAL or global,
+# missing classes, unresolved members, line lengths); any finding fails the module. Then the BBC BASIC console edition
+# LOADs the program (text, lines numbered 1, 2, ...) and RUNs it: the runtime heap and the String literals are set up, the
+# last line is checked to be loaded, and the static initializer of every class runs (a BBC BASIC error such as No such
+# variable, No such FN/PROC or Incorrect arguments quits with 1; the program must print "BBC BASIC program initialized" and
+# quit with 0). stdin of the interpreter is the LOAD/RUN/QUIT text only and the run has a timeout (the flags: seconds).
+# This project's sources are written to <output>/src.
+# Arguments: source_dir output_dir object_dir dependency_dir runtime_dir compiler "flags" artifactId fail_on_error
+
+set -uo pipefail
+
+export PATH="/usr/local/bin:/usr/bin:/bin:$PATH"
+export LC_ALL=C
+
+source_dir="$(cygpath -u "$1")"
+output_dir="$(cygpath -u "$2")"
+object_dir="$(cygpath -u "$3")"
+dependency_dir="$(cygpath -u "$4")"
+runtime_dir="$(cygpath -u "$5")"
+compiler="$(cygpath -u "$6")"
+read -r -a compiler_flags <<< "$7"
+artifact="$8"
+fail_on_error="${9:-true}"
+generator="G:/mnt/bc/mydev/work/allbinary_src/JavaAsXmlToLanguageLibraryM/src/main/java/org/allbinary/converter/bbcbasic/BBCBasicProgramGenerator.java"
+run_seconds="${compiler_flags[0]:-120}"
+
+if [ ! -d "$source_dir" ]; then
+    echo "No BBC BASIC sources: $source_dir"
+    exit 0
+fi
+
+rm -rf "$output_dir" "$object_dir"
+tree="$object_dir/tree"
+mkdir -p "$output_dir/src" "$output_dir/modules/$artifact" "$tree"
+cp -R "$source_dir/." "$output_dir/src/"
+# The sources again under modules/<artifactId>: all dependency jars are unpacked into one folder, so a class two modules
+# have (a platform variant and its No*/Null*/None* stub) is only told apart there
+cp -R "$source_dir/." "$output_dir/modules/$artifact/"
+cp -R "$runtime_dir/." "$tree/"
+if [ -d "$dependency_dir/src" ]; then
+    cp -R "$dependency_dir/src/." "$tree/"
+fi
+# A file more dependency modules have: the one of a module that is not a No*/Null*/None* stub, else the one with more
+# functions (a superset satisfies code written against the smaller one), as for Goose
+if [ -d "$dependency_dir/modules" ]; then
+    perl -e '
+        use strict;
+        my ($modules, $target) = @ARGV;
+        my %candidates;
+        opendir(my $dir, $modules) or exit 0;
+        my @names = sort grep { !/^\./ && -d "$modules/$_" } readdir($dir);
+        closedir($dir);
+        for my $module (@names) {
+            my @stack = ("");
+            while (@stack) {
+                my $relative = shift @stack;
+                my $path = $relative eq "" ? "$modules/$module" : "$modules/$module/$relative";
+                if (-d $path) {
+                    opendir(my $sub, $path) or next;
+                    push @stack, map { $relative eq "" ? $_ : "$relative/$_" } grep { !/^\./ } readdir($sub);
+                    closedir($sub);
+                } elsif ($relative =~ /\.bas$/) {
+                    push @{$candidates{$relative}}, $module;
+                }
+            }
+        }
+        sub stub { return $_[0] =~ /^(No|Null|None)[A-Z]/ ? 1 : 0; }
+        sub members {
+            my ($file) = @_;
+            open(my $in, "<", $file) or return 0;
+            my $count = 0;
+            while (my $line = <$in>) { $count++ if $line =~ /^DEF FN/; }
+            close($in);
+            return $count;
+        }
+        for my $relative (sort keys %candidates) {
+            my @list = @{$candidates{$relative}};
+            next if @list < 2;
+            my $best = $list[0];
+            for my $module (@list[1..$#list]) {
+                my ($a, $b) = (stub($best), stub($module));
+                if ($a != $b) {
+                    $best = $module if $a;
+                } elsif (members("$modules/$module/$relative") > members("$modules/$best/$relative")) {
+                    $best = $module;
+                }
+            }
+            print "BBC BASIC duplicate file $relative: using $best (of @list)\n";
+            system("cp", "$modules/$best/$relative", "$target/$relative");
+        }
+    ' "$dependency_dir/modules" "$tree"
+fi
+cp -R "$source_dir/." "$tree/"
+echo "BBC BASIC files: $(find "$source_dir" -type f -name '*.bas' | wc -l)"
+
+# A deep project folder plus a deep package can pass the Windows 260 character path limit, so the program is made in a
+# short temporary copy of the tree
+short_tree="$(mktemp -d /tmp/bbcXXXXXX)"
+trap 'rm -rf "$short_tree"' EXIT
+cp -R "$tree/." "$short_tree/"
+cd "$short_tree" || exit 1
+generated="$(java "$generator" . jprogram.bas)" || { echo "$generated"; exit 1; }
+echo "$generated"
+# The classes the program has, so an optional dependency adder adds only classes no file defines
+grep -h -o -E "^REM j(class|interface) [A-Za-z0-9_]+" -r --include='*.bas' . | sed 's/^.* //' | sort -u > "$object_dir/defined.txt"
+cp jprogram.bas "$object_dir/"
+
+errors=0
+# A class no file of the program defines (an optional dependency of a dependency or a Java library class the runtime
+# does not have), a member or virtual method no class of the program has, an FN no line defines or called with another
+# argument count, an undeclared variable, a syntax error or a too long line: the module fails
+findings="$(echo "$generated" | grep -c -E '^BBC BASIC (missing class|unresolved|undefined|arity|undeclared|syntax|line|duplicate|findings):')"
+errors=$((errors + findings))
+# The run: LOAD, RUN (main program: runtime, literals, every static initializer), QUIT 2 if it returns to the prompt
+output="$(printf 'LOAD "jprogram.bas"\r\nRUN\r\nQUIT 2\r\n' | timeout "$run_seconds" "$compiler" 2>&1)"
+status=$?
+echo "$output" | tr -d '\r' | grep -v -E '^>(LOAD .*|RUN|QUIT 2)?$|^BBC BASIC for |^\(C\) Copyright' | head -50
+if [ "$status" != "0" ] || ! echo "$output" | grep -q "BBC BASIC program initialized"; then
+    errors=$((errors + 1))
+fi
+if [ "$errors" = "0" ]; then
+    echo "BBC BASIC checked: $artifact"
+    exit 0
+fi
+echo "BBC BASIC errors: $errors (generator findings $findings, bbcbasic exit $status)"
+echo "BBC BASIC build failed: $artifact" >&2
+if [ "$fail_on_error" = "true" ]; then
+    exit 1
+fi
+exit 0

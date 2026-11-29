@@ -1,0 +1,11 @@
+REM jpackage org.allbinary.media.graphics.geography.map.event
+REM jinterface GeographicMapCellPositionEventListenerInterface extends EventListenerInterface
+REM jabstract GeographicMapCellPositionEventListenerInterface onGeographicMapCellPositionEvent_1
+REM jabstract GeographicMapCellPositionEventListenerInterface onRemoveGeographicMapCellPositionEvent_1
+REM jglobal o_GeographicMapCellPositionEventListenerInterface__sinit%% 0
+DEF FNGeographicMapCellPositionEventListenerInterface__clinit
+  IF (o_GeographicMapCellPositionEventListenerInterface__sinit%% <> 0) THEN = 0
+  o_GeographicMapCellPositionEventListenerInterface__sinit%% = 1
+  = 0
+= 0
+

@@ -39,18 +39,18 @@ DEF FNBasicEventHandler__m_removeAllListeners_0(this%%)
   = 0
 = 0
 DEF FNBasicEventHandler__m_addListeners_1__pO(this%%, p_vector%%)
-  LOCAL l_vector%%, l_eventListenerInterface%%, l_size%%, l_index%%, jfirst_N67446%%
+  LOCAL l_vector%%, l_eventListenerInterface%%, l_size%%, l_index%%, jfirst_N68515%%
   l_vector%% = p_vector%%
   l_eventListenerInterface%% = 0
   l_size%% = FNjm_size_0(l_vector%%)
   IF (jexc%% <> 0) THEN = 0
   l_index%% = 0
-  jfirst_N67446%% = TRUE
+  jfirst_N68515%% = TRUE
   REPEAT
-    IF (NOT jfirst_N67446%%) THEN
+    IF (NOT jfirst_N68515%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N67446%% = FALSE
+    jfirst_N68515%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     l_eventListenerInterface%% = FNjm_get_1__hI(l_vector%%, l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -61,18 +61,18 @@ DEF FNBasicEventHandler__m_addListeners_1__pO(this%%, p_vector%%)
   = 0
 = 0
 DEF FNBasicEventHandler__m_removeListeners_1__pO(this%%, p_vector%%)
-  LOCAL l_vector%%, l_eventListenerInterface%%, l_size%%, l_index%%, jfirst_N67746%%
+  LOCAL l_vector%%, l_eventListenerInterface%%, l_size%%, l_index%%, jfirst_N68815%%
   l_vector%% = p_vector%%
   l_eventListenerInterface%% = 0
   l_size%% = FNjm_size_0(l_vector%%)
   IF (jexc%% <> 0) THEN = 0
   l_index%% = 0
-  jfirst_N67746%% = TRUE
+  jfirst_N68815%% = TRUE
   REPEAT
-    IF (NOT jfirst_N67746%%) THEN
+    IF (NOT jfirst_N68815%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N67746%% = FALSE
+    jfirst_N68815%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     l_eventListenerInterface%% = FNjm_get_1__hI(l_vector%%, l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT

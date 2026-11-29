@@ -31,19 +31,19 @@ DEF FNAllBinaryEventCircularPool__new_1(p_max%%)
   = this%%
 = 0
 DEF FNAllBinaryEventCircularPool__m_initAllBinaryEventCircularPool_1__pO(this%%, p_allBinaryEventObjectFactoryInterface%%)
-  LOCAL l_allBinaryEventObjectFactoryInterface%%, l_size%%, l_index%%, jfirst_N66057%%
+  LOCAL l_allBinaryEventObjectFactoryInterface%%, l_size%%, l_index%%, jfirst_N66453%%
   l_allBinaryEventObjectFactoryInterface%% = p_allBinaryEventObjectFactoryInterface%%
   jv%% = FNjm_setIndex_1__hI(FNAllBinaryEventCircularPool__uget_circularIndexUtil(this%%), 0)
   IF (jexc%% <> 0) THEN = 0
   l_size%% = FNjm_getSize_0(FNAllBinaryEventCircularPool__uget_circularIndexUtil(this%%))
   IF (jexc%% <> 0) THEN = 0
   l_index%% = 0
-  jfirst_N66057%% = TRUE
+  jfirst_N66453%% = TRUE
   REPEAT
-    IF (NOT jfirst_N66057%%) THEN
+    IF (NOT jfirst_N66453%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N66057%% = FALSE
+    jfirst_N66453%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     jv%% = FNjr_aset(FNAllBinaryEventCircularPool__uget_OBJECT_ARRAY(this%%), l_index%%, FNjm_getInstance_0(l_allBinaryEventObjectFactoryInterface%%))
     IF (jexc%% <> 0) THEN EXIT REPEAT

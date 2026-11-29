@@ -1,0 +1,41 @@
+REM jpackage org.allbinary.business.context.modules.storefronts
+REM jinterface BasicStoreFrontInterface
+REM jabstract BasicStoreFrontInterface getTestHtmlPath_0
+REM jabstract BasicStoreFrontInterface getCurrentHostName_0
+REM jabstract BasicStoreFrontInterface getCurrentHostNamePath_0
+REM jabstract BasicStoreFrontInterface getCurrentHomeHostName_0
+REM jabstract BasicStoreFrontInterface getCurrentHomeHostNamePath_0
+REM jabstract BasicStoreFrontInterface getName_0
+REM jabstract BasicStoreFrontInterface getUserName_0
+REM jabstract BasicStoreFrontInterface getBasketName_0
+REM jabstract BasicStoreFrontInterface getHomeHostName_0
+REM jabstract BasicStoreFrontInterface getHomeHostNamePath_0
+REM jabstract BasicStoreFrontInterface getHostName_0
+REM jabstract BasicStoreFrontInterface getHostNamePath_0
+REM jabstract BasicStoreFrontInterface getTestHomeHostName_0
+REM jabstract BasicStoreFrontInterface getTestHomeHostNamePath_0
+REM jabstract BasicStoreFrontInterface getTestHostName_0
+REM jabstract BasicStoreFrontInterface getTestHostNamePath_0
+REM jabstract BasicStoreFrontInterface getStaticPath_0
+REM jabstract BasicStoreFrontInterface getCategoryPath_0
+REM jabstract BasicStoreFrontInterface getSubStores_0
+REM jabstract BasicStoreFrontInterface getTagLocation_0
+REM jabstract BasicStoreFrontInterface getPackageLocation_0
+REM jabstract BasicStoreFrontInterface getInventoryControl_0
+REM jabstract BasicStoreFrontInterface getFtp_0
+REM jabstract BasicStoreFrontInterface getFtpPath_0
+REM jabstract BasicStoreFrontInterface getFtpUserName_0
+REM jabstract BasicStoreFrontInterface getFtpPassword_0
+REM jabstract BasicStoreFrontInterface getTestFtp_0
+REM jabstract BasicStoreFrontInterface getTestFtpPath_0
+REM jabstract BasicStoreFrontInterface getTestFtpUserName_0
+REM jabstract BasicStoreFrontInterface getTestFtpPassword_0
+REM jabstract BasicStoreFrontInterface getTimeCreated_0
+REM jabstract BasicStoreFrontInterface getLastModified_0
+REM jglobal o_BasicStoreFrontInterface__sinit%% 0
+DEF FNBasicStoreFrontInterface__clinit
+  IF (o_BasicStoreFrontInterface__sinit%% <> 0) THEN = 0
+  o_BasicStoreFrontInterface__sinit%% = 1
+  = 0
+= 0
+

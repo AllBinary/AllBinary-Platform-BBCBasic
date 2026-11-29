@@ -1,0 +1,22 @@
+REM jpackage org.allbinary.business.advertisement.search
+REM jinterface AdvertisementSearchInterface
+REM jabstract AdvertisementSearchInterface getWebSite_0
+REM jabstract AdvertisementSearchInterface getCategory_0
+REM jabstract AdvertisementSearchInterface getSizeConstraints_0
+REM jabstract AdvertisementSearchInterface getPricingConstraints_0
+REM jabstract AdvertisementSearchInterface getPageNumber_0
+REM jabstract AdvertisementSearchInterface getProductsPerPage_0
+REM jabstract AdvertisementSearchInterface getSearchParams_0
+REM jabstract AdvertisementSearchInterface setCategory_1
+REM jabstract AdvertisementSearchInterface setSizeConstraints_1
+REM jabstract AdvertisementSearchInterface setPricingConstraints_1
+REM jabstract AdvertisementSearchInterface setPageNumber_1
+REM jabstract AdvertisementSearchInterface setProductsPerPage_1
+REM jabstract AdvertisementSearchInterface setSearchParams_1
+REM jglobal o_AdvertisementSearchInterface__sinit%% 0
+DEF FNAdvertisementSearchInterface__clinit
+  IF (o_AdvertisementSearchInterface__sinit%% <> 0) THEN = 0
+  o_AdvertisementSearchInterface__sinit%% = 1
+  = 0
+= 0
+

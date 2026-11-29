@@ -1,0 +1,12 @@
+REM jpackage org.allbinary.media.graphics.geography.map.racetrack
+REM jinterface MultiLevelRaceTrackGeographicMapInterfaceFactoryInterface extends RaceTrackGeographicMapInterfaceFactoryInterface
+REM jabstract MultiLevelRaceTrackGeographicMapInterfaceFactoryInterface getFirstWaveWithTrack_1
+REM jabstract MultiLevelRaceTrackGeographicMapInterfaceFactoryInterface getTotalTracks_0
+REM jabstract MultiLevelRaceTrackGeographicMapInterfaceFactoryInterface getTotalLevels_0
+REM jglobal o_MultiLevelRaceTrackGeographicMapInterfaceFactoryInterface__sinit%% 0
+DEF FNMultiLevelRaceTrackGeographicMapInterfaceFactoryInterface__clinit
+  IF (o_MultiLevelRaceTrackGeographicMapInterfaceFactoryInterface__sinit%% <> 0) THEN = 0
+  o_MultiLevelRaceTrackGeographicMapInterfaceFactoryInterface__sinit%% = 1
+  = 0
+= 0
+

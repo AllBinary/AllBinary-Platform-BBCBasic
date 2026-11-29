@@ -1,0 +1,45 @@
+REM jpackage org.allbinary.logic.communication.log
+REM jclass LogFactory extends Object
+REM jglobal o_LogFactory__sinit%% 0
+DEF FNLogFactory__clinit
+  IF (o_LogFactory__sinit%% <> 0) THEN = 0
+  o_LogFactory__sinit%% = 1
+  jv%% = FNObject__clinit
+  = 0
+= 0
+DEF FNLogFactory__initFields(this%%)
+  = 0
+= 0
+DEF FNLogFactory__init_0(this%%)
+  jv%% = FNObject__init_0(this%%)
+  IF (jexc%% <> 0) THEN = 0
+  = FNLogFactory__initFields(this%%)
+= 0
+DEF FNLogFactory__new_0
+  LOCAL this%%
+  jv%% = FNLogFactory__clinit
+  this%% = FNjnew(jcid_LogFactory%%, jsize_LogFactory%%)
+  jv%% = FNLogFactory__init_0(this%%)
+  IF (jexc%% <> 0) THEN = 0
+  = this%%
+= 0
+DEF FNLogFactory__s_getInstance_4__pSOSO(p_specialMessage%%, p_anyType%%, p_functionName%%, p_exception%%)
+  LOCAL l_specialMessage%%, l_anyType%%, l_functionName%%, l_exception%%
+  jv%% = FNLogFactory__clinit
+  l_specialMessage%% = p_specialMessage%%
+  l_anyType%% = p_anyType%%
+  l_functionName%% = p_functionName%%
+  l_exception%% = p_exception%%
+  = FNLog__new_4(l_specialMessage%%, l_anyType%%, l_functionName%%, l_exception%%)
+  = 0
+= 0
+DEF FNLogFactory__s_getInstanceF_3__pSOS(p_specialMessage%%, p_anyType%%, p_functionName%%)
+  LOCAL l_specialMessage%%, l_anyType%%, l_functionName%%
+  jv%% = FNLogFactory__clinit
+  l_specialMessage%% = p_specialMessage%%
+  l_anyType%% = p_anyType%%
+  l_functionName%% = p_functionName%%
+  = 0
+  = 0
+= 0
+

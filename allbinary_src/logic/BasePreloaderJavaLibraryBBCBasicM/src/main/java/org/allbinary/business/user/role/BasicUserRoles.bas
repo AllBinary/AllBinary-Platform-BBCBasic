@@ -43,19 +43,19 @@ DEF FNBasicUserRoles__s_getInstance_0
   = 0
 = 0
 DEF FNBasicUserRoles__m_getRole_1__pS(this%%, p_role%%)
-  LOCAL l_role%%, l_roleVector%%, l_size%%, l_index%%, jfirst_N66306%%, l_userRole%%
+  LOCAL l_role%%, l_roleVector%%, l_size%%, l_index%%, jfirst_N66691%%, l_userRole%%
   l_role%% = p_role%%
   l_roleVector%% = FNjm_getAll_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   l_size%% = FNjm_size_0(l_roleVector%%)
   IF (jexc%% <> 0) THEN = 0
   l_index%% = 0
-  jfirst_N66306%% = TRUE
+  jfirst_N66691%% = TRUE
   REPEAT
-    IF (NOT jfirst_N66306%%) THEN
+    IF (NOT jfirst_N66691%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N66306%% = FALSE
+    jfirst_N66691%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     l_userRole%% = FNjm_get_1__hI(l_roleVector%%, l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT

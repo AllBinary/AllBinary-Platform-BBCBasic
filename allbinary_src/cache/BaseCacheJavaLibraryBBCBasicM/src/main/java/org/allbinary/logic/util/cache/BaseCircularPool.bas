@@ -38,19 +38,19 @@ DEF FNBaseCircularPool__m_getNextInstance_0(this%%)
   = 0
 = 0
 DEF FNBaseCircularPool__m_init_1__pO(this%%, p_allBinaryObjectFactoryInterface%%)
-  LOCAL l_allBinaryObjectFactoryInterface%%, l_size%%, l_index%%, jfirst_N66262%%
+  LOCAL l_allBinaryObjectFactoryInterface%%, l_size%%, l_index%%, jfirst_N66710%%
   l_allBinaryObjectFactoryInterface%% = p_allBinaryObjectFactoryInterface%%
   jv%% = FNjm_setIndex_1__hI(FNBaseCircularPool__uget_circularIndexUtil(this%%), 0)
   IF (jexc%% <> 0) THEN = 0
   l_size%% = FNjm_getSize_0(FNBaseCircularPool__uget_circularIndexUtil(this%%))
   IF (jexc%% <> 0) THEN = 0
   l_index%% = 0
-  jfirst_N66262%% = TRUE
+  jfirst_N66710%% = TRUE
   REPEAT
-    IF (NOT jfirst_N66262%%) THEN
+    IF (NOT jfirst_N66710%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N66262%% = FALSE
+    jfirst_N66710%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     jv%% = FNjr_aset(FNBaseCircularPool__uget_OBJECT_ARRAY(this%%), l_index%%, FNjm_getInstance_0(l_allBinaryObjectFactoryInterface%%))
     IF (jexc%% <> 0) THEN EXIT REPEAT

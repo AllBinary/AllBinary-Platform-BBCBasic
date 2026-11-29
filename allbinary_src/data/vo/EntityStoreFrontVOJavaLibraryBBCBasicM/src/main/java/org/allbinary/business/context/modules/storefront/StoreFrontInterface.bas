@@ -1,0 +1,72 @@
+REM jpackage org.allbinary.business.context.modules.storefront
+REM jinterface StoreFrontInterface extends TableMappingInterface
+REM jabstract StoreFrontInterface isNameValid_0
+REM jabstract StoreFrontInterface isValid_0
+REM jabstract StoreFrontInterface nameValidationInfo_0
+REM jabstract StoreFrontInterface validationInfo_0
+REM jabstract StoreFrontInterface getTestHtmlPath_0
+REM jabstract StoreFrontInterface getCurrentHostName_0
+REM jabstract StoreFrontInterface getCurrentHostNamePath_0
+REM jabstract StoreFrontInterface getCurrentHomeHostName_0
+REM jabstract StoreFrontInterface getCurrentHomeHostNamePath_0
+REM jabstract StoreFrontInterface getName_0
+REM jabstract StoreFrontInterface getBasketName_0
+REM jabstract StoreFrontInterface getHomeHostName_0
+REM jabstract StoreFrontInterface getHomeHostNamePath_0
+REM jabstract StoreFrontInterface getHostName_0
+REM jabstract StoreFrontInterface getHostNamePath_0
+REM jabstract StoreFrontInterface getTestHomeHostName_0
+REM jabstract StoreFrontInterface getTestHomeHostNamePath_0
+REM jabstract StoreFrontInterface getTestHostName_0
+REM jabstract StoreFrontInterface getTestHostNamePath_0
+REM jabstract StoreFrontInterface getStaticPath_0
+REM jabstract StoreFrontInterface getCategoryPath_0
+REM jabstract StoreFrontInterface getSubStores_0
+REM jabstract StoreFrontInterface getTagLocation_0
+REM jabstract StoreFrontInterface getPackageLocation_0
+REM jabstract StoreFrontInterface getInventoryControl_0
+REM jabstract StoreFrontInterface getContextConfigurationInterface_0
+REM jabstract StoreFrontInterface setContextConfigurationInterface_1
+REM jabstract StoreFrontInterface getFtp_0
+REM jabstract StoreFrontInterface getFtpPath_0
+REM jabstract StoreFrontInterface getFtpUserName_0
+REM jabstract StoreFrontInterface getFtpPassword_0
+REM jabstract StoreFrontInterface getTestFtp_0
+REM jabstract StoreFrontInterface getTestFtpPath_0
+REM jabstract StoreFrontInterface getTestFtpUserName_0
+REM jabstract StoreFrontInterface getTestFtpPassword_0
+REM jabstract StoreFrontInterface getTimeCreated_0
+REM jabstract StoreFrontInterface getLastModified_0
+REM jabstract StoreFrontInterface setName_1
+REM jabstract StoreFrontInterface setBasketName_1
+REM jabstract StoreFrontInterface setHomeHostName_1
+REM jabstract StoreFrontInterface setHomeHostNamePath_1
+REM jabstract StoreFrontInterface setHostName_1
+REM jabstract StoreFrontInterface setHostNamePath_1
+REM jabstract StoreFrontInterface setTestHomeHostName_1
+REM jabstract StoreFrontInterface setTestHomeHostNamePath_1
+REM jabstract StoreFrontInterface setTestHostName_1
+REM jabstract StoreFrontInterface setTestHostNamePath_1
+REM jabstract StoreFrontInterface setImagePath_1
+REM jabstract StoreFrontInterface setStaticPath_1
+REM jabstract StoreFrontInterface setCategoryPath_1
+REM jabstract StoreFrontInterface setPackageLocation_1
+REM jabstract StoreFrontInterface setInventoryControl_1
+REM jabstract StoreFrontInterface setFtp_1
+REM jabstract StoreFrontInterface setFtpPath_1
+REM jabstract StoreFrontInterface setFtpUserName_1
+REM jabstract StoreFrontInterface setFtpPassword_1
+REM jabstract StoreFrontInterface setTestFtp_1
+REM jabstract StoreFrontInterface setTestFtpPath_1
+REM jabstract StoreFrontInterface setTestFtpUserName_1
+REM jabstract StoreFrontInterface setTestFtpPassword_1
+REM jabstract StoreFrontInterface setTimeCreated_1
+REM jabstract StoreFrontInterface setLastModified_1
+REM jabstract StoreFrontInterface install_2
+REM jglobal o_StoreFrontInterface__sinit%% 0
+DEF FNStoreFrontInterface__clinit
+  IF (o_StoreFrontInterface__sinit%% <> 0) THEN = 0
+  o_StoreFrontInterface__sinit%% = 1
+  = 0
+= 0
+

@@ -53,16 +53,16 @@ DEF FNStringValidationUtil__m_containsSpaces_1__pS(this%%, p_value%%)
   = 0
 = 0
 DEF FNStringValidationUtil__m_isNumber_1__pS(this%%, p_value%%)
-  LOCAL l_value%%, l_numberOfDecimalPoints%%, l_index%%, jfirst_N66225%%, l_digit%%
+  LOCAL l_value%%, l_numberOfDecimalPoints%%, l_index%%, jfirst_N66526%%, l_digit%%
   l_value%% = p_value%%
   l_numberOfDecimalPoints%% = 0
   l_index%% = 0
-  jfirst_N66225%% = TRUE
+  jfirst_N66526%% = TRUE
   REPEAT
-    IF (NOT jfirst_N66225%%) THEN
+    IF (NOT jfirst_N66526%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N66225%% = FALSE
+    jfirst_N66526%% = FALSE
     IF (NOT (l_index%% < FNjm_length_0(l_value%%))) THEN EXIT REPEAT
     l_digit%% = FNjm_charAt_1__hI(l_value%%, l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT

@@ -96,16 +96,16 @@ DEF FNPrimitiveLongSingleton__s_getInstance_0
   = 0
 = 0
 DEF FNPrimitiveLongSingleton__m_getNumberFromChar_1__pC(this%%, p_numberAsChar%%)
-  LOCAL l_numberAsChar%%, l_size%%, l_index%%, jfirst_N66384%%, jt_0%%
+  LOCAL l_numberAsChar%%, l_size%%, l_index%%, jfirst_N66717%%, jt_0%%
   l_numberAsChar%% = p_numberAsChar%%
   l_size%% = FNjr_alen(FNPrimitiveLongSingleton__uget_NUMBER_CHAR_ARRAY(this%%))
   l_index%% = 0
-  jfirst_N66384%% = TRUE
+  jfirst_N66717%% = TRUE
   REPEAT
-    IF (NOT jfirst_N66384%%) THEN
+    IF (NOT jfirst_N66717%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N66384%% = FALSE
+    jfirst_N66717%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     IF (FNjr_aget(FNPrimitiveLongSingleton__uget_NUMBER_CHAR_ARRAY(this%%), l_index%%) = l_numberAsChar%%) THEN = FNjr_aget(FNPrimitiveLongSingleton__uget_NUMBER_ARRAY(this%%), l_index%%)
   UNTIL FALSE

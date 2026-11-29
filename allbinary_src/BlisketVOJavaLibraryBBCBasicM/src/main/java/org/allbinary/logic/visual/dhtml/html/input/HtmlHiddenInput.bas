@@ -1,0 +1,27 @@
+REM jpackage org.allbinary.logic.visual.dhtml.html.input
+REM jclass HtmlHiddenInput extends Object
+REM jglobal o_HtmlHiddenInput__sinit%% 0
+DEF FNHtmlHiddenInput__clinit
+  IF (o_HtmlHiddenInput__sinit%% <> 0) THEN = 0
+  o_HtmlHiddenInput__sinit%% = 1
+  jv%% = FNObject__clinit
+  = 0
+= 0
+DEF FNHtmlHiddenInput__initFields(this%%)
+  = 0
+= 0
+DEF FNHtmlHiddenInput__init_0(this%%)
+  jv%% = FNObject__init_0(this%%)
+  IF (jexc%% <> 0) THEN = 0
+  jv%% = FNHtmlHiddenInput__initFields(this%%)
+  = 0
+= 0
+DEF FNHtmlHiddenInput__new_0
+  LOCAL this%%
+  jv%% = FNHtmlHiddenInput__clinit
+  this%% = FNjnew(jcid_HtmlHiddenInput%%, jsize_HtmlHiddenInput%%)
+  jv%% = FNHtmlHiddenInput__init_0(this%%)
+  IF (jexc%% <> 0) THEN = 0
+  = this%%
+= 0
+

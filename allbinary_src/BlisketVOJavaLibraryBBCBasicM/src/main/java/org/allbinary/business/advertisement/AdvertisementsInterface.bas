@@ -1,0 +1,26 @@
+REM jpackage org.allbinary.business.advertisement
+REM jinterface AdvertisementsInterface
+REM jabstract AdvertisementsInterface add_1
+REM jabstract AdvertisementsInterface get_1
+REM jabstract AdvertisementsInterface getCurrentPageNum_0
+REM jabstract AdvertisementsInterface getErrorDescription_0
+REM jabstract AdvertisementsInterface getErrorNum_0
+REM jabstract AdvertisementsInterface getNumberOfPosters_0
+REM jabstract AdvertisementsInterface getNumberOfProductsInPage_0
+REM jabstract AdvertisementsInterface getStatusCode_0
+REM jabstract AdvertisementsInterface getTotalNumberOfProducts_0
+REM jabstract AdvertisementsInterface isSearchValid_0
+REM jabstract AdvertisementsInterface setCurrentPageNum_1
+REM jabstract AdvertisementsInterface setErrorDescription_1
+REM jabstract AdvertisementsInterface setErrorNum_1
+REM jabstract AdvertisementsInterface setNumberOfProductsInPage_1
+REM jabstract AdvertisementsInterface setStatusCode_1
+REM jabstract AdvertisementsInterface setTotalNumberOfProducts_1
+REM jabstract AdvertisementsInterface toString_0
+REM jglobal o_AdvertisementsInterface__sinit%% 0
+DEF FNAdvertisementsInterface__clinit
+  IF (o_AdvertisementsInterface__sinit%% <> 0) THEN = 0
+  o_AdvertisementsInterface__sinit%% = 1
+  = 0
+= 0
+

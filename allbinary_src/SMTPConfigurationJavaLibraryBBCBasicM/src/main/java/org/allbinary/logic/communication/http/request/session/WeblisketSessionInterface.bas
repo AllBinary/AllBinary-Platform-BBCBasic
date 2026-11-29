@@ -1,0 +1,33 @@
+REM jpackage org.allbinary.logic.communication.http.request.session
+REM jinterface WeblisketSessionInterface
+REM jabstract WeblisketSessionInterface clear_0
+REM jabstract WeblisketSessionInterface getAttempts_0
+REM jabstract WeblisketSessionInterface getAuthentication_0
+REM jabstract WeblisketSessionInterface getCreationTime_0
+REM jabstract WeblisketSessionInterface getId_0
+REM jabstract WeblisketSessionInterface getLastAccessedTime_0
+REM jabstract WeblisketSessionInterface getOrder_0
+REM jabstract WeblisketSessionInterface getPassword_0
+REM jabstract WeblisketSessionInterface getPaymentMethod_0
+REM jabstract WeblisketSessionInterface getRole_0
+REM jabstract WeblisketSessionInterface getStoreName_0
+REM jabstract WeblisketSessionInterface getTimeout_0
+REM jabstract WeblisketSessionInterface getUserName_0
+REM jabstract WeblisketSessionInterface getWebAppPath_0
+REM jabstract WeblisketSessionInterface removeBasket_0
+REM jabstract WeblisketSessionInterface setAttempts_1
+REM jabstract WeblisketSessionInterface setAuthenticated_0
+REM jabstract WeblisketSessionInterface setAuthenticated_1
+REM jabstract WeblisketSessionInterface setPassword_1
+REM jabstract WeblisketSessionInterface setPaymentMethod_1
+REM jabstract WeblisketSessionInterface setRole_1
+REM jabstract WeblisketSessionInterface setStoreName_1
+REM jabstract WeblisketSessionInterface setTimeout_1
+REM jabstract WeblisketSessionInterface setUserName_1
+REM jglobal o_WeblisketSessionInterface__sinit%% 0
+DEF FNWeblisketSessionInterface__clinit
+  IF (o_WeblisketSessionInterface__sinit%% <> 0) THEN = 0
+  o_WeblisketSessionInterface__sinit%% = 1
+  = 0
+= 0
+

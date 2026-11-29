@@ -1,0 +1,23 @@
+REM jpackage org.allbinary.game.displayable.canvas
+REM jinterface GameCanvasRunnableInterface extends RunnableInterface PaintableInterface ItemStateListener GameStateCompositeInterface
+REM jabstract GameCanvasRunnableInterface getTitle_0
+REM jabstract GameCanvasRunnableInterface isInitialized_0
+REM jabstract GameCanvasRunnableInterface isPaused_0
+REM jabstract GameCanvasRunnableInterface unPause_0
+REM jabstract GameCanvasRunnableInterface pause_0
+REM jabstract GameCanvasRunnableInterface isHighScoreSubmitted_0
+REM jabstract GameCanvasRunnableInterface setHighScoreSubmitted_1
+REM jabstract GameCanvasRunnableInterface processGameOver_0
+REM jabstract GameCanvasRunnableInterface isGameOver_0
+REM jabstract GameCanvasRunnableInterface initCommands_1
+REM jabstract GameCanvasRunnableInterface getCurrentStateHashtable_0
+REM jabstract GameCanvasRunnableInterface getLoadStateHashtable_0
+REM jabstract GameCanvasRunnableInterface setLoadStateHashtable_1
+REM jabstract GameCanvasRunnableInterface getType_0
+REM jglobal o_GameCanvasRunnableInterface__sinit%% 0
+DEF FNGameCanvasRunnableInterface__clinit
+  IF (o_GameCanvasRunnableInterface__sinit%% <> 0) THEN = 0
+  o_GameCanvasRunnableInterface__sinit%% = 1
+  = 0
+= 0
+

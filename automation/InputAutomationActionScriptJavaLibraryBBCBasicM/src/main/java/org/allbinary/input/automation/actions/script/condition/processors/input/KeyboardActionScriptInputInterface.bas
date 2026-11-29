@@ -1,0 +1,20 @@
+REM jpackage org.allbinary.input.automation.actions.script.condition.processors.input
+REM jinterface KeyboardActionScriptInputInterface extends ProfileActionScriptInputInterface
+REM jabstract KeyboardActionScriptInputInterface getDelayBetweenKeys_0
+REM jabstract KeyboardActionScriptInputInterface getKeyArray_0
+REM jabstract KeyboardActionScriptInputInterface isPress_0
+REM jabstract KeyboardActionScriptInputInterface isRelease_0
+REM jabstract KeyboardActionScriptInputInterface isNormal_0
+REM jabstract KeyboardActionScriptInputInterface setPress_1
+REM jabstract KeyboardActionScriptInputInterface setRelease_1
+REM jabstract KeyboardActionScriptInputInterface setNormal_0
+REM jabstract KeyboardActionScriptInputInterface getText_0
+REM jabstract KeyboardActionScriptInputInterface setText_1
+REM jabstract KeyboardActionScriptInputInterface log_0
+REM jglobal o_KeyboardActionScriptInputInterface__sinit%% 0
+DEF FNKeyboardActionScriptInputInterface__clinit
+  IF (o_KeyboardActionScriptInputInterface__sinit%% <> 0) THEN = 0
+  o_KeyboardActionScriptInputInterface__sinit%% = 1
+  = 0
+= 0
+

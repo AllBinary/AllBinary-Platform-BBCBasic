@@ -69,19 +69,19 @@ DEF FNThreadPool__new_3(p_poolName%%, p_numThreads%%, p_priority%%)
   = this%%
 = 0
 DEF FNThreadPool__m_init_0(this%%)
-  LOCAL l_pooledThread%%, l_i%%, jfirst_N67971%%
+  LOCAL l_pooledThread%%, l_i%%, jfirst_N70721%%
   IF ((((FNThreadPool__uget_isAlive(this%%) <> 0) = 0) AND 1) <> 0) THEN
     jv%% = FNThreadPool__uset_isAlive(this%%, 1)
     jv%% = FNThreadPool__uset_taskQueue(this%%, FNBasicArrayListD__new_0)
     IF (jexc%% <> 0) THEN = 0
     l_pooledThread%% = 0
     l_i%% = 0
-    jfirst_N67971%% = TRUE
+    jfirst_N70721%% = TRUE
     REPEAT
-      IF (NOT jfirst_N67971%%) THEN
+      IF (NOT jfirst_N70721%%) THEN
         l_i%% = FNji((l_i%% + 1))
       ENDIF
-      jfirst_N67971%% = FALSE
+      jfirst_N70721%% = FALSE
       IF (NOT (l_i%% < FNThreadPool__uget_numThreads(this%%))) THEN EXIT REPEAT
       l_pooledThread%% = FNPooledThread__new_1(this%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -100,7 +100,7 @@ DEF FNThreadPool__m_runAPriorityTask_0(this%%)
   = 0
 = 0
 DEF FNThreadPool__m_runTaskWithPriority_1__pO(this%%, p_task%%)
-  LOCAL l_task%%, l_size%%, l_runnable%%, l_lowerPriorityRunnable%%, l_index%%, jfirst_N68417%%
+  LOCAL l_task%%, l_size%%, l_runnable%%, l_lowerPriorityRunnable%%, l_index%%, jfirst_N71167%%
   l_task%% = p_task%%
   IF ((((FNThreadPool__uget_isAlive(this%%) <> 0) = 0) AND 1) <> 0) THEN
     jv%% = FNjm_init_0(this%%)
@@ -112,12 +112,12 @@ DEF FNThreadPool__m_runTaskWithPriority_1__pO(this%%, p_task%%)
     l_runnable%% = 0
     l_lowerPriorityRunnable%% = FNjgetf_NULL_PRIORITY_RUNNABLE(FNThreadPool__uget_threadObjectUtil(this%%))
     l_index%% = 0
-    jfirst_N68417%% = TRUE
+    jfirst_N71167%% = TRUE
     REPEAT
-      IF (NOT jfirst_N68417%%) THEN
+      IF (NOT jfirst_N71167%%) THEN
         l_index%% = FNji((l_index%% + 1))
       ENDIF
-      jfirst_N68417%% = FALSE
+      jfirst_N71167%% = FALSE
       IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
       l_runnable%% = FNjm_get_1__hI(FNThreadPool__uget_taskQueue(this%%), l_index%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT

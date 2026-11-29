@@ -127,17 +127,17 @@ DEF FNBasicArrayList__m_removeAt_1__pI(this%%, p_index%%)
   = 0
 = 0
 DEF FNBasicArrayList__m_remove_1__pO(this%%, p_anyType%%)
-  LOCAL l_anyType%%, l_index%%, jfirst_N68471%%, l_numMoved%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jfirst_N68069%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%
+  LOCAL l_anyType%%, l_index%%, jfirst_N69308%%, l_numMoved%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jfirst_N68906%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%
   LOCAL jt_12%%, jt_13%%, jt_14%%
   l_anyType%% = p_anyType%%
   IF (l_anyType%% = 0) THEN
     l_index%% = 0
-    jfirst_N68471%% = TRUE
+    jfirst_N69308%% = TRUE
     REPEAT
-      IF (NOT jfirst_N68471%%) THEN
+      IF (NOT jfirst_N69308%%) THEN
         l_index%% = FNji((l_index%% + 1))
       ENDIF
-      jfirst_N68471%% = FALSE
+      jfirst_N69308%% = FALSE
       IF (NOT (l_index%% < FNBasicArrayList__uget_currentIndex(this%%))) THEN EXIT REPEAT
       IF (FNjr_aget(FNBasicArrayList__uget_objectArray(this%%), l_index%%) = 0) THEN
         l_numMoved%% = FNji((FNji((FNBasicArrayList__uget_currentIndex(this%%) - l_index%%)) - 1))
@@ -160,12 +160,12 @@ DEF FNBasicArrayList__m_remove_1__pO(this%%, p_anyType%%)
     IF (jexc%% <> 0) THEN = 0
   ELSE
     l_index%% = 0
-    jfirst_N68069%% = TRUE
+    jfirst_N68906%% = TRUE
     REPEAT
-      IF (NOT jfirst_N68069%%) THEN
+      IF (NOT jfirst_N68906%%) THEN
         l_index%% = FNji((l_index%% + 1))
       ENDIF
-      jfirst_N68069%% = FALSE
+      jfirst_N68906%% = FALSE
       IF (NOT (l_index%% < FNBasicArrayList__uget_currentIndex(this%%))) THEN EXIT REPEAT
       jt_7%% = (l_anyType%% = FNjr_aget(FNBasicArrayList__uget_objectArray(this%%), l_index%%))
       IF NOT jt_7%% THEN
@@ -195,18 +195,18 @@ DEF FNBasicArrayList__m_remove_1__pO(this%%, p_anyType%%)
   = 0
 = 0
 DEF FNBasicArrayList__m_removeAll2_1__pO(this%%, p_list%%)
-  LOCAL l_list%%, l_result%%, l_size%%, l_index%%, jfirst_N68958%%
+  LOCAL l_list%%, l_result%%, l_size%%, l_index%%, jfirst_N69795%%
   l_list%% = p_list%%
   l_result%% = 1
   l_size%% = FNjm_size_0(l_list%%)
   IF (jexc%% <> 0) THEN = 0
   l_index%% = 0
-  jfirst_N68958%% = TRUE
+  jfirst_N69795%% = TRUE
   REPEAT
-    IF (NOT jfirst_N68958%%) THEN
+    IF (NOT jfirst_N69795%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N68958%% = FALSE
+    jfirst_N69795%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     IF (FNjm_remove_1__hO(this%%, FNjm_get_1__hI(l_list%%, l_index%%)) <> 0) THEN
     ELSE
@@ -218,18 +218,18 @@ DEF FNBasicArrayList__m_removeAll2_1__pO(this%%, p_list%%)
   = 0
 = 0
 DEF FNBasicArrayList__m_addAll2_1__pO(this%%, p_list%%)
-  LOCAL l_list%%, l_listSize%%, l_index%%, jfirst_N69273%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%
+  LOCAL l_list%%, l_listSize%%, l_index%%, jfirst_N70110%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%
   l_list%% = p_list%%
   jv%% = FNjm_ensureCapacity_1__hU(this%%, FNji((FNBasicArrayList__uget_currentIndex(this%%) + FNjgetf_currentIndex(l_list%%))))
   IF (jexc%% <> 0) THEN = 0
   l_listSize%% = FNjgetf_currentIndex(l_list%%)
   l_index%% = 0
-  jfirst_N69273%% = TRUE
+  jfirst_N70110%% = TRUE
   REPEAT
-    IF (NOT jfirst_N69273%%) THEN
+    IF (NOT jfirst_N70110%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N69273%% = FALSE
+    jfirst_N70110%% = FALSE
     IF (NOT (l_index%% < l_listSize%%)) THEN EXIT REPEAT
     jt_0%% = FNBasicArrayList__uget_objectArray(this%%)
     jt_3%% = jt_0%%
@@ -295,28 +295,28 @@ DEF FNBasicArrayList__m_trimToSize_0(this%%)
   = 0
 = 0
 DEF FNBasicArrayList__m_indexOf_1__pO(this%%, p_anyType%%)
-  LOCAL l_anyType%%, l_i%%, jfirst_N70584%%, jfirst_N70435%%
+  LOCAL l_anyType%%, l_i%%, jfirst_N71421%%, jfirst_N71272%%
   l_anyType%% = p_anyType%%
   IF (l_anyType%% = 0) THEN
     l_i%% = 0
-    jfirst_N70584%% = TRUE
+    jfirst_N71421%% = TRUE
     REPEAT
-      IF (NOT jfirst_N70584%%) THEN
+      IF (NOT jfirst_N71421%%) THEN
         l_i%% = FNji((l_i%% + 1))
       ENDIF
-      jfirst_N70584%% = FALSE
+      jfirst_N71421%% = FALSE
       IF (NOT (l_i%% < FNBasicArrayList__uget_currentIndex(this%%))) THEN EXIT REPEAT
       IF (FNjr_aget(FNBasicArrayList__uget_objectArray(this%%), l_i%%) = 0) THEN = l_i%%
     UNTIL FALSE
     IF (jexc%% <> 0) THEN = 0
   ELSE
     l_i%% = 0
-    jfirst_N70435%% = TRUE
+    jfirst_N71272%% = TRUE
     REPEAT
-      IF (NOT jfirst_N70435%%) THEN
+      IF (NOT jfirst_N71272%%) THEN
         l_i%% = FNji((l_i%% + 1))
       ENDIF
-      jfirst_N70435%% = FALSE
+      jfirst_N71272%% = FALSE
       IF (NOT (l_i%% < FNBasicArrayList__uget_currentIndex(this%%))) THEN EXIT REPEAT
       IF (FNjm_equals_1__hO(l_anyType%%, FNjr_aget(FNBasicArrayList__uget_objectArray(this%%), l_i%%)) <> 0) THEN = l_i%%
     UNTIL FALSE
@@ -326,28 +326,28 @@ DEF FNBasicArrayList__m_indexOf_1__pO(this%%, p_anyType%%)
   = 0
 = 0
 DEF FNBasicArrayList__m_lastIndexOf_1__pO(this%%, p_anyType%%)
-  LOCAL l_anyType%%, l_i%%, jfirst_N70977%%, jfirst_N70819%%
+  LOCAL l_anyType%%, l_i%%, jfirst_N71814%%, jfirst_N71656%%
   l_anyType%% = p_anyType%%
   IF (l_anyType%% = 0) THEN
     l_i%% = FNji((FNBasicArrayList__uget_currentIndex(this%%) - 1))
-    jfirst_N70977%% = TRUE
+    jfirst_N71814%% = TRUE
     REPEAT
-      IF (NOT jfirst_N70977%%) THEN
+      IF (NOT jfirst_N71814%%) THEN
         l_i%% = FNji((l_i%% - 1))
       ENDIF
-      jfirst_N70977%% = FALSE
+      jfirst_N71814%% = FALSE
       IF (NOT (l_i%% >= 0)) THEN EXIT REPEAT
       IF (FNjr_aget(FNBasicArrayList__uget_objectArray(this%%), l_i%%) = 0) THEN = l_i%%
     UNTIL FALSE
     IF (jexc%% <> 0) THEN = 0
   ELSE
     l_i%% = FNji((FNBasicArrayList__uget_currentIndex(this%%) - 1))
-    jfirst_N70819%% = TRUE
+    jfirst_N71656%% = TRUE
     REPEAT
-      IF (NOT jfirst_N70819%%) THEN
+      IF (NOT jfirst_N71656%%) THEN
         l_i%% = FNji((l_i%% - 1))
       ENDIF
-      jfirst_N70819%% = FALSE
+      jfirst_N71656%% = FALSE
       IF (NOT (l_i%% >= 0)) THEN EXIT REPEAT
       IF (FNjm_equals_1__hO(l_anyType%%, FNjr_aget(FNBasicArrayList__uget_objectArray(this%%), l_i%%)) <> 0) THEN = l_i%%
     UNTIL FALSE
@@ -402,14 +402,14 @@ DEF FNBasicArrayList__m_set_2__pIO(this%%, p_index%%, p_element%%)
   = 0
 = 0
 DEF FNBasicArrayList__m_clear_0(this%%)
-  LOCAL l_i%%, jfirst_N72019%%
+  LOCAL l_i%%, jfirst_N72856%%
   l_i%% = 0
-  jfirst_N72019%% = TRUE
+  jfirst_N72856%% = TRUE
   REPEAT
-    IF (NOT jfirst_N72019%%) THEN
+    IF (NOT jfirst_N72856%%) THEN
       l_i%% = FNji((l_i%% + 1))
     ENDIF
-    jfirst_N72019%% = FALSE
+    jfirst_N72856%% = FALSE
     IF (NOT (l_i%% < FNBasicArrayList__uget_currentIndex(this%%))) THEN EXIT REPEAT
     jv%% = FNjr_aset(FNBasicArrayList__uget_objectArray(this%%), l_i%%, 0)
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -465,19 +465,19 @@ DEF FNBasicArrayList__m_toArrayType_1__pA(this%%, p_objectArray%%)
   = 0
 = 0
 DEF FNBasicArrayList__m_clone_0(this%%)
-  LOCAL l_size%%, l_list%%, l_anyType%%, l_index%%, jfirst_N72958%%
+  LOCAL l_size%%, l_list%%, l_anyType%%, l_index%%, jfirst_N73795%%
   l_size%% = FNjm_size_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   l_list%% = FNBasicArrayListS__new_1(l_size%%)
   IF (jexc%% <> 0) THEN = 0
   l_anyType%% = 0
   l_index%% = 0
-  jfirst_N72958%% = TRUE
+  jfirst_N73795%% = TRUE
   REPEAT
-    IF (NOT jfirst_N72958%%) THEN
+    IF (NOT jfirst_N73795%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N72958%% = FALSE
+    jfirst_N73795%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     l_anyType%% = FNjr_aget(FNBasicArrayList__uget_objectArray(this%%), l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -489,18 +489,18 @@ DEF FNBasicArrayList__m_clone_0(this%%)
   = 0
 = 0
 DEF FNBasicArrayList__m_toString_0(this%%)
-  LOCAL l_COMMA_SEP%%, l_stringBuffer%%, l_index%%, jfirst_N73260%%
+  LOCAL l_COMMA_SEP%%, l_stringBuffer%%, l_index%%, jfirst_N74097%%
   l_COMMA_SEP%% = FNjgetf_COMMA_SEP(FNCommonSeps__s_getInstance_0)
   IF (jexc%% <> 0) THEN = 0
   l_stringBuffer%% = FNStringMaker__new_0
   IF (jexc%% <> 0) THEN = 0
   l_index%% = 0
-  jfirst_N73260%% = TRUE
+  jfirst_N74097%% = TRUE
   REPEAT
-    IF (NOT jfirst_N73260%%) THEN
+    IF (NOT jfirst_N74097%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N73260%% = FALSE
+    jfirst_N74097%% = FALSE
     IF (NOT (l_index%% < FNBasicArrayList__uget_currentIndex(this%%))) THEN EXIT REPEAT
     jv%% = FNjm_append_1__hS(l_stringBuffer%%, FNjm_toString_0(FNjr_aget(FNBasicArrayList__uget_objectArray(this%%), l_index%%)))
     IF (jexc%% <> 0) THEN EXIT REPEAT

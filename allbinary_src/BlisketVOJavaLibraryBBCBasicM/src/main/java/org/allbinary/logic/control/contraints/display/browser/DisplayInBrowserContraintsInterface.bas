@@ -1,0 +1,17 @@
+REM jpackage org.allbinary.logic.control.contraints.display.browser
+REM jinterface DisplayInBrowserContraintsInterface
+REM jabstract DisplayInBrowserContraintsInterface isMountable_0
+REM jabstract DisplayInBrowserContraintsInterface isFrameable_0
+REM jabstract DisplayInBrowserContraintsInterface isQuickFrameable_0
+REM jabstract DisplayInBrowserContraintsInterface setMountable_1
+REM jabstract DisplayInBrowserContraintsInterface setFrameable_1
+REM jabstract DisplayInBrowserContraintsInterface setQuickFrameable_1
+REM jabstract DisplayInBrowserContraintsInterface setMountedLink_1
+REM jabstract DisplayInBrowserContraintsInterface getMountedLink_0
+REM jglobal o_DisplayInBrowserContraintsInterface__sinit%% 0
+DEF FNDisplayInBrowserContraintsInterface__clinit
+  IF (o_DisplayInBrowserContraintsInterface__sinit%% <> 0) THEN = 0
+  o_DisplayInBrowserContraintsInterface__sinit%% = 1
+  = 0
+= 0
+

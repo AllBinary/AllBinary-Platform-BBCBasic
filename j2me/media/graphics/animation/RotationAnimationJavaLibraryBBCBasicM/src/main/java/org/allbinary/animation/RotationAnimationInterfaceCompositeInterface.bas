@@ -1,0 +1,11 @@
+REM jpackage org.allbinary.animation
+REM jinterface RotationAnimationInterfaceCompositeInterface extends IndexedAnimationInterfaceCompositeInterface
+REM jabstract RotationAnimationInterfaceCompositeInterface getRotationAnimationInterface_0
+REM jabstract RotationAnimationInterfaceCompositeInterface setFrame_1
+REM jglobal o_RotationAnimationInterfaceCompositeInterface__sinit%% 0
+DEF FNRotationAnimationInterfaceCompositeInterface__clinit
+  IF (o_RotationAnimationInterfaceCompositeInterface__sinit%% <> 0) THEN = 0
+  o_RotationAnimationInterfaceCompositeInterface__sinit%% = 1
+  = 0
+= 0
+
