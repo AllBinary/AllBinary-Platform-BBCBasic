@@ -1,4 +1,4 @@
-                             AllBinary Platform BBC Basic
+                             AllBinary Platform BBC BASIC (Beginner's All-Purpose Symbolic Instruction Code)
 
 What is it?
 
