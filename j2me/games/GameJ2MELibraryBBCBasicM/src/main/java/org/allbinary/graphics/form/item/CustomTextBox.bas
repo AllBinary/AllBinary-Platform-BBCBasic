@@ -119,7 +119,7 @@ DEF FNCustomTextBox__m_keyPressedByDevice_2__pII(this%%, p_keyCode%%, p_deviceId
   REPEAT
     jt_0%% = FNCustomTextBox__uget_logUtil(this%%)
     jt_3%% = jt_0%%
-    jt_1%% = FNjm_toString_0(FNjm_appendint_1__hI(FNjm_append_1__hU(FNStringMaker__new_0, FNjgetf_SPACE(FNCommonSeps__s_getInstance_0)), l_keyCode%%))
+    jt_1%% = FNjm_toString_0(FNjm_appendint_1__hI(FNjm_append_1__hS(FNStringMaker__new_0, FNjgetf_SPACE(FNCommonSeps__s_getInstance_0)), l_keyCode%%))
     jt_4%% = jt_1%%
     jt_5%% = this%%
     jt_2%% = FNjgetf_KEY_PRESSED(FNCustomTextBox__uget_gameInputStrings(this%%))

@@ -24,7 +24,7 @@ DEF FNOrderHelper__init_2(this%%, p_propertiesHashMap%%, p_pageContext%%)
   jv%% = FNOrderHelper__uset_pageContext(this%%, l_pageContext%%)
   jv%% = FNOrderHelper__uset_request(this%%, FNjm_getRequest_0(l_pageContext%%))
   IF (jexc%% <> 0) THEN = 0
-  l_storeName%% = FNjm_get_1__hU(l_propertiesHashMap%%, FNjgetf_NAME(FNStoreFrontData__s_getInstance_0))
+  l_storeName%% = FNjm_get_1__hS(l_propertiesHashMap%%, FNjgetf_NAME(FNStoreFrontData__s_getInstance_0))
   IF (jexc%% <> 0) THEN = 0
   IF ((((FNjm_isEmpty_1__hS(FNStringValidationUtil__s_getInstance_0, l_storeName%%) <> 0) = 0) AND 1) <> 0) THEN
     jv%% = FNOrderHelper__uset_storeFrontInterface(this%%, FNStoreFrontFactory__s_getInstance_1__hS(l_storeName%%))

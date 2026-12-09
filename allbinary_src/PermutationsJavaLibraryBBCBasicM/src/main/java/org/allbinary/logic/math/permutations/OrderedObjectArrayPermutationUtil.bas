@@ -92,17 +92,17 @@ DEF FNOrderedObjectArrayPermutationUtil__m_swap_3__pAII(this%%, p_data%%, p_a%%,
   = 0
 = 0
 DEF FNOrderedObjectArrayPermutationUtil__m_factorial_1__pI(this%%, p_dataLength%%)
-  LOCAL l_dataLength%%, l_temp%%, l_i%%, jfirst_N68028%%
+  LOCAL l_dataLength%%, l_temp%%, l_i%%, jfirst_N68042%%
   l_dataLength%% = p_dataLength%%
   l_temp%% = 1
   IF (l_dataLength%% > 1) THEN
     l_i%% = 1
-    jfirst_N68028%% = TRUE
+    jfirst_N68042%% = TRUE
     REPEAT
-      IF (NOT jfirst_N68028%%) THEN
+      IF (NOT jfirst_N68042%%) THEN
         l_i%% = FNji((l_i%% + 1))
       ENDIF
-      jfirst_N68028%% = FALSE
+      jfirst_N68042%% = FALSE
       IF (NOT (l_i%% <= l_dataLength%%)) THEN EXIT REPEAT
       l_temp%% = FNjlmul(l_temp%%, l_i%%)
     UNTIL FALSE
@@ -111,7 +111,7 @@ DEF FNOrderedObjectArrayPermutationUtil__m_factorial_1__pI(this%%, p_dataLength%
   = 0
 = 0
 DEF FNOrderedObjectArrayPermutationUtil__m_generate_2__pAO(this%%, p_data%%, p_visitor%%)
-  LOCAL l_data%%, l_visitor%%, l_iterations%%, l_count%%, jfirst_N68318%%
+  LOCAL l_data%%, l_visitor%%, l_iterations%%, l_count%%, jfirst_N68332%%
   l_data%% = p_data%%
   l_visitor%% = p_visitor%%
   l_iterations%% = FNjm_factorial_1__hI(this%%, FNjr_alen(l_data%%))
@@ -121,12 +121,12 @@ DEF FNOrderedObjectArrayPermutationUtil__m_generate_2__pAO(this%%, p_data%%, p_v
   jv%% = FNjr_println(FNjr_strOfLong(l_iterations%%))
   IF (jexc%% <> 0) THEN = 0
   l_count%% = 0
-  jfirst_N68318%% = TRUE
+  jfirst_N68332%% = TRUE
   REPEAT
-    IF (NOT jfirst_N68318%%) THEN
+    IF (NOT jfirst_N68332%%) THEN
       l_count%% = FNjladd(l_count%%, 1)
     ENDIF
-    jfirst_N68318%% = FALSE
+    jfirst_N68332%% = FALSE
     IF (NOT (l_count%% < FNjlsub(l_iterations%%, 1))) THEN EXIT REPEAT
     jv%% = FNjm_getNext_1__hA(this%%, l_data%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -139,19 +139,19 @@ DEF FNOrderedObjectArrayPermutationUtil__m_generate_2__pAO(this%%, p_data%%, p_v
   = 0
 = 0
 DEF FNOrderedObjectArrayPermutationUtil__s_main_1__pA(p_args%%)
-  LOCAL l_args%%, l_TOTAL%%, l_data%%, l_i%%, jfirst_N68670%%, l_permutationVisitor%%, l_ORIGINAL_DATA_LABEL%%
+  LOCAL l_args%%, l_TOTAL%%, l_data%%, l_i%%, jfirst_N68684%%, l_permutationVisitor%%, l_ORIGINAL_DATA_LABEL%%
   jv%% = FNOrderedObjectArrayPermutationUtil__clinit
   l_args%% = p_args%%
   l_TOTAL%% = 7
   l_data%% = FNjr_newArray(l_TOTAL%%)
   IF (jexc%% <> 0) THEN = 0
   l_i%% = 0
-  jfirst_N68670%% = TRUE
+  jfirst_N68684%% = TRUE
   REPEAT
-    IF (NOT jfirst_N68670%%) THEN
+    IF (NOT jfirst_N68684%%) THEN
       l_i%% = FNji((l_i%% + 1))
     ENDIF
-    jfirst_N68670%% = FALSE
+    jfirst_N68684%% = FALSE
     IF (NOT (l_i%% < l_TOTAL%%)) THEN EXIT REPEAT
     jv%% = FNjr_aset(l_data%%, l_i%%, FNComparableObject__new_0)
     IF (jexc%% <> 0) THEN EXIT REPEAT

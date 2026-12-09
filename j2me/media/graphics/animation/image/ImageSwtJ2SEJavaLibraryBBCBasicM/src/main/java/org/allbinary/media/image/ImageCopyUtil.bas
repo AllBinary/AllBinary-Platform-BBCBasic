@@ -345,8 +345,8 @@ DEF FNImageCopyUtil__m_createImage2_4__pOIIZ(this%%, p_originalImage%%, p_width%
 = 0
 DEF FNImageCopyUtil__m_createImageScale_3__pODZ(this%%, p_originalImage%%, p_canvasScale%%, p_resize%%)
   LOCAL l_originalImage%%, l_canvasScale%%, l_resize%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%, l_newWidth%%, l_newHeight%%, l_image%%, l_originalImageData%%
-  LOCAL l_mutableImage2%%, l_halfWidthDelta%%, l_halfHeightDelta%%, l_originalPixelArray%%, l_newPixelArray%%, l_width%%, l_height%%, l_i%%, jfirst_N91542%%, l_index%%, jfirst_N91692%%
-  LOCAL l_index2%%, jfirst_N91700%%, jt_9%%, jt_10%%, jt_11%%, jt_12%%, l_originalImmutableImage%%, jfirst_N90388%%, jfirst_N90538%%, jfirst_N90546%%, jt_13%%, jt_14%%, jt_15%%
+  LOCAL l_mutableImage2%%, l_halfWidthDelta%%, l_halfHeightDelta%%, l_originalPixelArray%%, l_newPixelArray%%, l_width%%, l_height%%, l_i%%, jfirst_N91548%%, l_index%%, jfirst_N91698%%
+  LOCAL l_index2%%, jfirst_N91706%%, jt_9%%, jt_10%%, jt_11%%, jt_12%%, l_originalImmutableImage%%, jfirst_N90394%%, jfirst_N90544%%, jfirst_N90552%%, jt_13%%, jt_14%%, jt_15%%
   LOCAL jt_16%%
   l_originalImage%% = p_originalImage%%
   l_canvasScale%% = p_canvasScale%%
@@ -396,32 +396,32 @@ DEF FNImageCopyUtil__m_createImageScale_3__pODZ(this%%, p_originalImage%%, p_can
     l_height%% = FNjm_getHeight_0(l_originalImage%%)
     IF (jexc%% <> 0) THEN = 0
     l_i%% = 0
-    jfirst_N91542%% = TRUE
+    jfirst_N91548%% = TRUE
     REPEAT
-      IF (NOT jfirst_N91542%%) THEN
+      IF (NOT jfirst_N91548%%) THEN
         l_i%% = FNji((l_i%% + 1))
       ENDIF
-      jfirst_N91542%% = FALSE
+      jfirst_N91548%% = FALSE
       IF (NOT (l_i%% < l_height%%)) THEN EXIT REPEAT
       jv%% = FNjm_getPixels_5__hIIIAI(l_originalImageData%%, 0, l_i%%, l_width%%, l_originalPixelArray%%, FNji((l_i%% * l_width%%)))
       IF (jexc%% <> 0) THEN EXIT REPEAT
     UNTIL FALSE
     IF (jexc%% <> 0) THEN = 0
     l_index%% = l_halfWidthDelta%%
-    jfirst_N91692%% = TRUE
+    jfirst_N91698%% = TRUE
     REPEAT
-      IF (NOT jfirst_N91692%%) THEN
+      IF (NOT jfirst_N91698%%) THEN
         l_index%% = FNji((l_index%% + 1))
       ENDIF
-      jfirst_N91692%% = FALSE
+      jfirst_N91698%% = FALSE
       IF (NOT (l_index%% < l_width%%)) THEN EXIT REPEAT
       l_index2%% = l_halfHeightDelta%%
-      jfirst_N91700%% = TRUE
+      jfirst_N91706%% = TRUE
       REPEAT
-        IF (NOT jfirst_N91700%%) THEN
+        IF (NOT jfirst_N91706%%) THEN
           l_index2%% = FNji((l_index2%% + 1))
         ENDIF
-        jfirst_N91700%% = FALSE
+        jfirst_N91706%% = FALSE
         IF (NOT (l_index2%% < l_height%%)) THEN EXIT REPEAT
         jt_11%% = l_newPixelArray%%
         jt_9%% = FNji((l_index%% + FNji((l_index2%% * l_width%%))))
@@ -453,32 +453,32 @@ DEF FNImageCopyUtil__m_createImageScale_3__pODZ(this%%, p_originalImage%%, p_can
     l_height%% = FNjm_getHeight_0(l_originalImage%%)
     IF (jexc%% <> 0) THEN = 0
     l_i%% = 0
-    jfirst_N90388%% = TRUE
+    jfirst_N90394%% = TRUE
     REPEAT
-      IF (NOT jfirst_N90388%%) THEN
+      IF (NOT jfirst_N90394%%) THEN
         l_i%% = FNji((l_i%% + 1))
       ENDIF
-      jfirst_N90388%% = FALSE
+      jfirst_N90394%% = FALSE
       IF (NOT (l_i%% < l_height%%)) THEN EXIT REPEAT
       jv%% = FNjm_getPixels_5__hIIIAI(l_originalImageData%%, 0, l_i%%, l_width%%, l_originalPixelArray%%, FNji((l_i%% * l_width%%)))
       IF (jexc%% <> 0) THEN EXIT REPEAT
     UNTIL FALSE
     IF (jexc%% <> 0) THEN = 0
     l_index%% = l_halfWidthDelta%%
-    jfirst_N90538%% = TRUE
+    jfirst_N90544%% = TRUE
     REPEAT
-      IF (NOT jfirst_N90538%%) THEN
+      IF (NOT jfirst_N90544%%) THEN
         l_index%% = FNji((l_index%% + 1))
       ENDIF
-      jfirst_N90538%% = FALSE
+      jfirst_N90544%% = FALSE
       IF (NOT (l_index%% < l_width%%)) THEN EXIT REPEAT
       l_index2%% = l_halfHeightDelta%%
-      jfirst_N90546%% = TRUE
+      jfirst_N90552%% = TRUE
       REPEAT
-        IF (NOT jfirst_N90546%%) THEN
+        IF (NOT jfirst_N90552%%) THEN
           l_index2%% = FNji((l_index2%% + 1))
         ENDIF
-        jfirst_N90546%% = FALSE
+        jfirst_N90552%% = FALSE
         IF (NOT (l_index2%% < l_height%%)) THEN EXIT REPEAT
         jt_15%% = l_newPixelArray%%
         jt_13%% = FNji((l_index%% + FNji((l_index2%% * l_width%%))))

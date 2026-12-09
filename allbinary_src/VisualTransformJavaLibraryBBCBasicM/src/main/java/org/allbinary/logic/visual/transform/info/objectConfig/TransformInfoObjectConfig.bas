@@ -449,7 +449,7 @@ DEF FNTransformInfoObjectConfig__m_getInputOutputTypeName_0(this%%)
 = 0
 DEF FNTransformInfoObjectConfig__m_getInputOutputTypeFile_0(this%%)
   LOCAL l_node%%
-  l_node%% = FNDomSearchHelper__s_getNode_2__hUU(FNjgetf_FILE(FNInputOutputTypeData__s_getInstance_0), FNjm_getChildNodes_0(FNjm_getRootNode_0(this%%)))
+  l_node%% = FNDomSearchHelper__s_getNode_2__hSU(FNjgetf_FILE(FNInputOutputTypeData__s_getInstance_0), FNjm_getChildNodes_0(FNjm_getRootNode_0(this%%)))
   IF (jexc%% <> 0) THEN = 0
   = FNDomNodeHelper__s_getTextNodeValue_1__hO(l_node%%)
   = 0

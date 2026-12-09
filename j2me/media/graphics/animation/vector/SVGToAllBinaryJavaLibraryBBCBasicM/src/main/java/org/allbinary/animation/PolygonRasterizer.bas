@@ -40,7 +40,7 @@ DEF FNPolygonRasterizer__s_getInstance_0
   = 0
 = 0
 DEF FNPolygonRasterizer__m_getPixelBuffer_6__pSAAAII(this%%, p_svgPath%%, p_pathX%%, p_pathY%%, p_pixelBuffer%%, p_width%%, p_height%%)
-  LOCAL l_svgPath%%, l_pathX%%, l_pathY%%, l_pixelBuffer%%, l_width%%, l_height%%, l_pointCount%%, l_i%%, jfirst_N66157%%, jt_0%%
+  LOCAL l_svgPath%%, l_pathX%%, l_pathY%%, l_pixelBuffer%%, l_width%%, l_height%%, l_pointCount%%, l_i%%, jfirst_N66171%%, jt_0%%
   l_svgPath%% = p_svgPath%%
   l_pathX%% = p_pathX%%
   l_pathY%% = p_pathY%%
@@ -50,12 +50,12 @@ DEF FNPolygonRasterizer__m_getPixelBuffer_6__pSAAAII(this%%, p_svgPath%%, p_path
   l_pointCount%% = FNPathParser__s_parsePath_4__hSAAI(l_svgPath%%, l_pathX%%, l_pathY%%, FNjr_alen(l_pathX%%))
   IF (jexc%% <> 0) THEN = 0
   l_i%% = 0
-  jfirst_N66157%% = TRUE
+  jfirst_N66171%% = TRUE
   REPEAT
-    IF (NOT jfirst_N66157%%) THEN
+    IF (NOT jfirst_N66171%%) THEN
       l_i%% = FNji((l_i%% + 1))
     ENDIF
-    jfirst_N66157%% = FALSE
+    jfirst_N66171%% = FALSE
     IF (NOT (l_i%% < FNjr_alen(l_pixelBuffer%%))) THEN EXIT REPEAT
     jv%% = FNjr_aset(l_pixelBuffer%%, l_i%%, (-1))
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -68,9 +68,9 @@ DEF FNPolygonRasterizer__m_getPixelBuffer_6__pSAAAII(this%%, p_svgPath%%, p_path
   = 0
 = 0
 DEF FNPolygonRasterizer__m_fillPolygon_7__pAAIAIII(this%%, p_polyX%%, p_polyY%%, p_numPoints%%, p_buffer%%, p_width%%, p_height%%, p_colorRGB%%)
-  LOCAL l_polyX%%, l_polyY%%, l_numPoints%%, l_buffer%%, l_width%%, l_height%%, l_colorRGB%%, l_fixedPoint%%, l_x%%, l_y%%, l_minY%%, l_maxY%%, l_i%%, jfirst_N66767%%, l_scanlineX%%
-  LOCAL l_scanY%%, jfirst_N67285%%, l_intersectCount%%, jfirst_N67320%%, l_next%%, l_x1%%, l_y1%%, l_x2%%, l_y2%%, l_interX%%, jt_0%%, jt_1%%, jfirst_N67922%%, l_j%%, jfirst_N67930%%
-  LOCAL l_temp%%, jfirst_N68281%%, l_startX%%, l_endX%%, l_rowOffset%%, l_pixelX%%, jfirst_N68566%%
+  LOCAL l_polyX%%, l_polyY%%, l_numPoints%%, l_buffer%%, l_width%%, l_height%%, l_colorRGB%%, l_fixedPoint%%, l_x%%, l_y%%, l_minY%%, l_maxY%%, l_i%%, jfirst_N66781%%, l_scanlineX%%
+  LOCAL l_scanY%%, jfirst_N67299%%, l_intersectCount%%, jfirst_N67334%%, l_next%%, l_x1%%, l_y1%%, l_x2%%, l_y2%%, l_interX%%, jt_0%%, jt_1%%, jfirst_N67936%%, l_j%%, jfirst_N67944%%
+  LOCAL l_temp%%, jfirst_N68295%%, l_startX%%, l_endX%%, l_rowOffset%%, l_pixelX%%, jfirst_N68580%%
   l_polyX%% = p_polyX%%
   l_polyY%% = p_polyY%%
   l_numPoints%% = p_numPoints%%
@@ -88,12 +88,12 @@ DEF FNPolygonRasterizer__m_fillPolygon_7__pAAIAIII(this%%, p_polyX%%, p_polyY%%,
   l_minY%% = l_height%%
   l_maxY%% = 0
   l_i%% = 0
-  jfirst_N66767%% = TRUE
+  jfirst_N66781%% = TRUE
   REPEAT
-    IF (NOT jfirst_N66767%%) THEN
+    IF (NOT jfirst_N66781%%) THEN
       l_i%% = FNji((l_i%% + 1))
     ENDIF
-    jfirst_N66767%% = FALSE
+    jfirst_N66781%% = FALSE
     IF (NOT (l_i%% < l_numPoints%%)) THEN EXIT REPEAT
     jv%% = FNjr_aset(l_x%%, l_i%%, FNjm_toInt_1__hI(l_fixedPoint%%, FNjr_aget(l_polyX%%, l_i%%)))
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -118,21 +118,21 @@ DEF FNPolygonRasterizer__m_fillPolygon_7__pAAIAIII(this%%, p_polyX%%, p_polyY%%,
   l_scanlineX%% = FNjr_newArray(l_numPoints%%)
   IF (jexc%% <> 0) THEN = 0
   l_scanY%% = l_minY%%
-  jfirst_N67285%% = TRUE
+  jfirst_N67299%% = TRUE
   REPEAT
-    IF (NOT jfirst_N67285%%) THEN
+    IF (NOT jfirst_N67299%%) THEN
       l_scanY%% = FNji((l_scanY%% + 1))
     ENDIF
-    jfirst_N67285%% = FALSE
+    jfirst_N67299%% = FALSE
     IF (NOT (l_scanY%% <= l_maxY%%)) THEN EXIT REPEAT
     l_intersectCount%% = 0
     l_i%% = 0
-    jfirst_N67320%% = TRUE
+    jfirst_N67334%% = TRUE
     REPEAT
-      IF (NOT jfirst_N67320%%) THEN
+      IF (NOT jfirst_N67334%%) THEN
         l_i%% = FNji((l_i%% + 1))
       ENDIF
-      jfirst_N67320%% = FALSE
+      jfirst_N67334%% = FALSE
       IF (NOT (l_i%% < l_numPoints%%)) THEN EXIT REPEAT
       l_next%% = FNjirem(FNji((l_i%% + 1)), l_numPoints%%)
       l_x1%% = FNjr_aget(l_x%%, l_i%%)
@@ -154,20 +154,20 @@ DEF FNPolygonRasterizer__m_fillPolygon_7__pAAIAIII(this%%, p_polyX%%, p_polyY%%,
     UNTIL FALSE
     IF (jexc%% <> 0) THEN EXIT REPEAT
     l_i%% = 0
-    jfirst_N67922%% = TRUE
+    jfirst_N67936%% = TRUE
     REPEAT
-      IF (NOT jfirst_N67922%%) THEN
+      IF (NOT jfirst_N67936%%) THEN
         l_i%% = FNji((l_i%% + 1))
       ENDIF
-      jfirst_N67922%% = FALSE
+      jfirst_N67936%% = FALSE
       IF (NOT (l_i%% < FNji((l_intersectCount%% - 1)))) THEN EXIT REPEAT
       l_j%% = FNji((l_i%% + 1))
-      jfirst_N67930%% = TRUE
+      jfirst_N67944%% = TRUE
       REPEAT
-        IF (NOT jfirst_N67930%%) THEN
+        IF (NOT jfirst_N67944%%) THEN
           l_j%% = FNji((l_j%% + 1))
         ENDIF
-        jfirst_N67930%% = FALSE
+        jfirst_N67944%% = FALSE
         IF (NOT (l_j%% < l_intersectCount%%)) THEN EXIT REPEAT
         IF (FNjr_aget(l_scanlineX%%, l_i%%) > FNjr_aget(l_scanlineX%%, l_j%%)) THEN
           l_temp%% = FNjr_aget(l_scanlineX%%, l_i%%)
@@ -182,12 +182,12 @@ DEF FNPolygonRasterizer__m_fillPolygon_7__pAAIAIII(this%%, p_polyX%%, p_polyY%%,
     UNTIL FALSE
     IF (jexc%% <> 0) THEN EXIT REPEAT
     l_i%% = 0
-    jfirst_N68281%% = TRUE
+    jfirst_N68295%% = TRUE
     REPEAT
-      IF (NOT jfirst_N68281%%) THEN
+      IF (NOT jfirst_N68295%%) THEN
         l_i%% = FNji((l_i%% + 2))
       ENDIF
-      jfirst_N68281%% = FALSE
+      jfirst_N68295%% = FALSE
       IF (NOT (l_i%% < l_intersectCount%%)) THEN EXIT REPEAT
       IF (FNji((l_i%% + 1)) >= l_intersectCount%%) THEN EXIT REPEAT
       l_startX%% = FNjr_aget(l_scanlineX%%, l_i%%)
@@ -202,12 +202,12 @@ DEF FNPolygonRasterizer__m_fillPolygon_7__pAAIAIII(this%%, p_polyX%%, p_polyY%%,
       ENDIF
       l_rowOffset%% = FNji((l_scanY%% * l_width%%))
       l_pixelX%% = l_startX%%
-      jfirst_N68566%% = TRUE
+      jfirst_N68580%% = TRUE
       REPEAT
-        IF (NOT jfirst_N68566%%) THEN
+        IF (NOT jfirst_N68580%%) THEN
           l_pixelX%% = FNji((l_pixelX%% + 1))
         ENDIF
-        jfirst_N68566%% = FALSE
+        jfirst_N68580%% = FALSE
         IF (NOT (l_pixelX%% <= l_endX%%)) THEN EXIT REPEAT
         jv%% = FNjr_aset(l_buffer%%, FNji((l_rowOffset%% + l_pixelX%%)), l_colorRGB%%)
         IF (jexc%% <> 0) THEN EXIT REPEAT

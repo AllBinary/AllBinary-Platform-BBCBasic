@@ -1059,7 +1059,7 @@ DEF FNUnitLayer__m_fireOrMove_0(this%%)
     jt_6%% = FNjgetf_FIRE(FNCommonPhoneStrings__s_getInstance_0)
     jt_9%% = jt_6%%
     jt_7%% = FNjgetf_RED(FNUnitLayer__uget_basicColorFactory(this%%))
-    jv%% = FNjm_update_2__hUU(jt_8%%, jt_9%%, jt_7%%)
+    jv%% = FNjm_update_2__hSU(jt_8%%, jt_9%%, jt_7%%)
     IF (jexc%% <> 0) THEN = 0
     jv%% = FNjm_steeringFireOrStop_1__hO(FNUnitLayer__uget_rtsLayer2LogHelper(this%%), this%%)
     IF (jexc%% <> 0) THEN = 0

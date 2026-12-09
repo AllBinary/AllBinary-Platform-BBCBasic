@@ -51,7 +51,7 @@ DEF FNFormInputProcessor__m_keyPressedByDevice_2__pII(this%%, p_keyCode%%, p_dev
     jt_0%% = FNjm_appendint_1__hI(FNjm_append_1__hS(FNStringMaker__new_0, FNjgetf_KEY_CODE_LABEL(FNFormInputProcessor__uget_inputFactory(this%%))), l_keyCode%%)
     jt_2%% = jt_0%%
     jt_1%% = FNjgetf_SPACE(FNCommonSeps__s_getInstance_0)
-    jt_3%% = FNjm_append_1__hS(FNjm_append_1__hU(jt_2%%, jt_1%%), FNjgetf_DEVICE_ID_LABEL(FNFormInputProcessor__uget_inputFactory(this%%)))
+    jt_3%% = FNjm_append_1__hS(FNjm_append_1__hS(jt_2%%, jt_1%%), FNjgetf_DEVICE_ID_LABEL(FNFormInputProcessor__uget_inputFactory(this%%)))
     jt_4%% = FNjm_toString_0(FNjm_appendint_1__hI(jt_3%%, l_deviceId%%))
     jt_6%% = jt_4%%
     jt_7%% = this%%
@@ -101,7 +101,7 @@ DEF FNFormInputProcessor__m_keyReleasedByDevice_3__pOII(this%%, p_canvas%%, p_ke
       jt_0%% = FNjm_appendint_1__hI(FNjm_append_1__hS(FNStringMaker__new_0, FNjgetf_KEY_CODE_LABEL(FNFormInputProcessor__uget_inputFactory(this%%))), l_keyCode%%)
       jt_2%% = jt_0%%
       jt_1%% = FNjgetf_SPACE(FNCommonSeps__s_getInstance_0)
-      jt_3%% = FNjm_append_1__hS(FNjm_append_1__hU(jt_2%%, jt_1%%), FNjgetf_DEVICE_ID_LABEL(FNFormInputProcessor__uget_inputFactory(this%%)))
+      jt_3%% = FNjm_append_1__hS(FNjm_append_1__hS(jt_2%%, jt_1%%), FNjgetf_DEVICE_ID_LABEL(FNFormInputProcessor__uget_inputFactory(this%%)))
       jt_4%% = FNjm_toString_0(FNjm_appendint_1__hI(jt_3%%, l_deviceId%%))
       jt_6%% = jt_4%%
       jt_7%% = this%%

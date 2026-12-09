@@ -25,7 +25,7 @@ DEF FNSetLicenseInitInfo__initFields(this%%)
   = 0
 = 0
 DEF FNSetLicenseInitInfo__init_1(this%%, p_options%%)
-  LOCAL l_options%%, jt_0%%, jt_1%%, jt_2%%, l_index%%, jfirst_N68790%%
+  LOCAL l_options%%, jt_0%%, jt_1%%, jt_2%%, l_index%%, jfirst_N68804%%
   l_options%% = p_options%%
   jv%% = FNObject__init_0(this%%)
   IF (jexc%% <> 0) THEN = 0
@@ -36,12 +36,12 @@ DEF FNSetLicenseInitInfo__init_1(this%%, p_options%%)
   jv%% = FNjm_setFilePath_1__hS(jt_2%%, jt_1%%)
   IF (jexc%% <> 0) THEN = 0
   l_index%% = 1
-  jfirst_N68790%% = TRUE
+  jfirst_N68804%% = TRUE
   REPEAT
-    IF (NOT jfirst_N68790%%) THEN
+    IF (NOT jfirst_N68804%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N68790%% = FALSE
+    jfirst_N68804%% = FALSE
     IF (NOT (l_index%% < FNjr_alen(l_options%%))) THEN EXIT REPEAT
     jv%% = FNjm_add_1__hS(FNSetLicenseInitInfo__uget_vector(this%%), FNjr_aget(l_options%%, l_index%%))
     IF (jexc%% <> 0) THEN EXIT REPEAT

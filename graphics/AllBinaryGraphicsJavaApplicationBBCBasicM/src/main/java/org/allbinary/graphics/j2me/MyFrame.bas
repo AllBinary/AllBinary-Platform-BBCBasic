@@ -676,7 +676,7 @@ DEF FNMyFrame__m_jMenuItem1ActionPerformed_1__pO(this%%, p_evt%%)
   = 0
 = 0
 DEF FNMyFrame__m_onFiles_1__pA(this%%, p_files%%)
-  LOCAL l_files%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, l_index%%, jfirst_N92139%%, l_document%%, l_workAreaJPanel%%, jt_6%%, l_e%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%
+  LOCAL l_files%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, l_index%%, jfirst_N92153%%, l_document%%, l_workAreaJPanel%%, jt_6%%, l_e%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%
   LOCAL jt_11%%, jt_12%%
   l_files%% = p_files%%
   REPEAT
@@ -689,12 +689,12 @@ DEF FNMyFrame__m_onFiles_1__pA(this%%, p_files%%)
     jv%% = FNjm_putF_3__hSOS(jt_3%%, jt_4%%, jt_5%%, jt_2%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     l_index%% = 0
-    jfirst_N92139%% = TRUE
+    jfirst_N92153%% = TRUE
     REPEAT
-      IF (NOT jfirst_N92139%%) THEN
+      IF (NOT jfirst_N92153%%) THEN
         l_index%% = FNji((l_index%% + 1))
       ENDIF
-      jfirst_N92139%% = FALSE
+      jfirst_N92153%% = FALSE
       IF (NOT (l_index%% < FNjr_alen(l_files%%))) THEN EXIT REPEAT
       l_document%% = FNjm_createDocument_1__hO(FNDomHelper__s_getInstance_0, FNjr_aget(l_files%%, l_index%%))
       IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -890,16 +890,16 @@ DEF FNMyFrame__m_getSelectedWorkArea_0(this%%)
   = 0
 = 0
 DEF FNMyFrame__m_updateSelectedWorkArea_0(this%%)
-  LOCAL l_numberOfTabs%%, l_index%%, jfirst_N94482%%, l_workAreaJPanel%%
+  LOCAL l_numberOfTabs%%, l_index%%, jfirst_N94496%%, l_workAreaJPanel%%
   l_numberOfTabs%% = FNjm_getTabCount_0(FNMyFrame__uget_jTabbedPane(this%%))
   IF (jexc%% <> 0) THEN = 0
   l_index%% = 0
-  jfirst_N94482%% = TRUE
+  jfirst_N94496%% = TRUE
   REPEAT
-    IF (NOT jfirst_N94482%%) THEN
+    IF (NOT jfirst_N94496%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N94482%% = FALSE
+    jfirst_N94496%% = FALSE
     IF (NOT (l_index%% < l_numberOfTabs%%)) THEN EXIT REPEAT
     l_workAreaJPanel%% = FNjm_getComponentAt_1__hI(FNMyFrame__uget_jTabbedPane(this%%), l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT

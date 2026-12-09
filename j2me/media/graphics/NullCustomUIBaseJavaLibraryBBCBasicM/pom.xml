@@ -230,6 +230,60 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
+        <!-- BBCBasic (as GNU Awk): MIDPUtil of J2MEOnlyJavaLibraryBBCBasic is used by a dependency (an optional dependency of a dependency is not transitive, and the BBCBasic check of a module requires every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>J2MEOnlyJavaLibraryBBCBasic</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- BBCBasic (as GNU Awk): ImageCache of ImageCacheJ2MEJavaLibraryBBCBasic is used by a dependency (an optional dependency of a dependency is not transitive, and the BBCBasic check of a module requires every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>ImageCacheJ2MEJavaLibraryBBCBasic</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- BBCBasic (as GNU Awk): OpenGLFeatureUtil of OpenGLNoneOtherJavaLibraryBBCBasic is used by a dependency (an optional dependency of a dependency is not transitive, and the BBCBasic check of a module requires every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>OpenGLNoneOtherJavaLibraryBBCBasic</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- BBCBasic (as GNU Awk): PlayerGameInputCompositeInterface of GameInputLibraryBBCBasic is used by FormPlayerGameInputProcessor (getPlayerGameInput is called on it; without the interface the strict program generator reports jm_getPlayerGameInput_0 unresolved) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>GameInputLibraryBBCBasic</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- BBCBasic (as GNU Awk): ResourceUtil of PCResourceLibraryBBCBasic is used by a dependency (an optional dependency of a dependency is not transitive, and the BBCBasic check of a module requires every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>PCResourceLibraryBBCBasic</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- BBCBasic (as GNU Awk): GDResources of GameResourceNoneJavaLibraryBBCBasic is used by a dependency (an optional dependency of a dependency is not transitive, and the BBCBasic check of a module requires every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary.game</groupId>
+            <artifactId>GameResourceNoneJavaLibraryBBCBasic</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
     </dependencies>
 
     <!-- Planned language build: PlannedLanguagePomBuildUpdater -->

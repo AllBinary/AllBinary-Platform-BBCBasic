@@ -35,7 +35,7 @@ DEF FNStoreFileGenerator__init_1(this%%, p_transformInfoInterface%%)
   IF (jexc%% <> 0) THEN = 0
   l_abPath%% = FNAbPath__new_2(FNjm_toString_0(l_stringBuffer%%), FNjgetf_EMPTY_STRING(FNStringUtil__s_getInstance_0))
   IF (jexc%% <> 0) THEN = 0
-  l_fileName%% = FNjm_get_1__hU(FNjm_getPropertiesHashMap_0(l_httpTransformInfoInterface%%), FNjgetf_FILE(FNInputOutputTypeData__s_getInstance_0))
+  l_fileName%% = FNjm_get_1__hS(FNjm_getPropertiesHashMap_0(l_httpTransformInfoInterface%%), FNjgetf_FILE(FNInputOutputTypeData__s_getInstance_0))
   IF (jexc%% <> 0) THEN = 0
   l_stringValidationUtil%% = FNStringValidationUtil__s_getInstance_0
   IF (jexc%% <> 0) THEN = 0

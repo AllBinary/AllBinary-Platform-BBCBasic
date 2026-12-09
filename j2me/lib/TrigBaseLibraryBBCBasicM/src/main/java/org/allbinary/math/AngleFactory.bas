@@ -45,7 +45,7 @@ DEF FNAngleFactory__s_getInstance_0
   = 0
 = 0
 DEF FNAngleFactory__init_0(this%%)
-  LOCAL l_commonPhoneStrings%%, l_total%%, l_index%%, jfirst_N68529%%, jfirst_N68764%%, jfirst_N68999%%, jfirst_N69234%%
+  LOCAL l_commonPhoneStrings%%, l_total%%, l_index%%, jfirst_N68543%%, jfirst_N68778%%, jfirst_N69013%%, jfirst_N69248%%
   jv%% = FNObject__init_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNAngleFactory__initFields(this%%)
@@ -57,12 +57,12 @@ DEF FNAngleFactory__init_0(this%%)
   jv%% = FNjr_aset(FNAngleFactory__uget_angleArray(this%%), 0, FNAngleFactory__uget_UP(this%%))
   IF (jexc%% <> 0) THEN = 0
   l_index%% = 1
-  jfirst_N68529%% = TRUE
+  jfirst_N68543%% = TRUE
   REPEAT
-    IF (NOT jfirst_N68529%%) THEN
+    IF (NOT jfirst_N68543%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N68529%% = FALSE
+    jfirst_N68543%% = FALSE
     IF (NOT (l_index%% < 90)) THEN EXIT REPEAT
     jv%% = FNjr_aset(FNAngleFactory__uget_angleArray(this%%), l_index%%, FNAngle__new_1(FNjr_i16(l_index%%)))
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -73,12 +73,12 @@ DEF FNAngleFactory__init_0(this%%)
   jv%% = FNjr_aset(FNAngleFactory__uget_angleArray(this%%), 90, FNAngleFactory__uget_RIGHT(this%%))
   IF (jexc%% <> 0) THEN = 0
   l_index%% = 91
-  jfirst_N68764%% = TRUE
+  jfirst_N68778%% = TRUE
   REPEAT
-    IF (NOT jfirst_N68764%%) THEN
+    IF (NOT jfirst_N68778%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N68764%% = FALSE
+    jfirst_N68778%% = FALSE
     IF (NOT (l_index%% < 180)) THEN EXIT REPEAT
     jv%% = FNjr_aset(FNAngleFactory__uget_angleArray(this%%), l_index%%, FNAngle__new_1(FNjr_i16(l_index%%)))
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -89,12 +89,12 @@ DEF FNAngleFactory__init_0(this%%)
   jv%% = FNjr_aset(FNAngleFactory__uget_angleArray(this%%), 180, FNAngleFactory__uget_DOWN(this%%))
   IF (jexc%% <> 0) THEN = 0
   l_index%% = 181
-  jfirst_N68999%% = TRUE
+  jfirst_N69013%% = TRUE
   REPEAT
-    IF (NOT jfirst_N68999%%) THEN
+    IF (NOT jfirst_N69013%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N68999%% = FALSE
+    jfirst_N69013%% = FALSE
     IF (NOT (l_index%% < 270)) THEN EXIT REPEAT
     jv%% = FNjr_aset(FNAngleFactory__uget_angleArray(this%%), l_index%%, FNAngle__new_1(FNjr_i16(l_index%%)))
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -105,12 +105,12 @@ DEF FNAngleFactory__init_0(this%%)
   jv%% = FNjr_aset(FNAngleFactory__uget_angleArray(this%%), 270, FNAngleFactory__uget_LEFT(this%%))
   IF (jexc%% <> 0) THEN = 0
   l_index%% = 271
-  jfirst_N69234%% = TRUE
+  jfirst_N69248%% = TRUE
   REPEAT
-    IF (NOT jfirst_N69234%%) THEN
+    IF (NOT jfirst_N69248%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N69234%% = FALSE
+    jfirst_N69248%% = FALSE
     IF (NOT (l_index%% < l_total%%)) THEN EXIT REPEAT
     jv%% = FNjr_aset(FNAngleFactory__uget_angleArray(this%%), l_index%%, FNAngle__new_1(FNjr_i16(l_index%%)))
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -159,7 +159,7 @@ DEF FNAngleFactory__m_getGeneralDirection_0(this%%)
   = 0
 = 0
 DEF FNAngleFactory__s_main_1__pA(p_args%%)
-  LOCAL l_args%%, l_stringMaker%%, l_angleFactory%%, l_index%%, jfirst_N70150%%, jt_0%%, jt_1%%, jt_2%%
+  LOCAL l_args%%, l_stringMaker%%, l_angleFactory%%, l_index%%, jfirst_N70164%%, jt_0%%, jt_1%%, jt_2%%
   jv%% = FNAngleFactory__clinit
   l_args%% = p_args%%
   l_stringMaker%% = FNStringMaker__new_0
@@ -167,12 +167,12 @@ DEF FNAngleFactory__s_main_1__pA(p_args%%)
   l_angleFactory%% = FNAngleFactory__s_getInstance_0
   IF (jexc%% <> 0) THEN = 0
   l_index%% = 0
-  jfirst_N70150%% = TRUE
+  jfirst_N70164%% = TRUE
   REPEAT
-    IF (NOT jfirst_N70150%%) THEN
+    IF (NOT jfirst_N70164%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N70150%% = FALSE
+    jfirst_N70164%% = FALSE
     IF (NOT (l_index%% < 360)) THEN EXIT REPEAT
     jt_0%% = FNjm_append_1__hS(FNjm_appendint_1__hI(l_stringMaker%%, l_index%%), FNjgetf_FORWARD_SLASH(FNCommonSeps__s_getInstance_0))
     jt_2%% = jt_0%%

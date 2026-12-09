@@ -61,7 +61,7 @@ DEF FNBasicArrayListUtil__m_getRandomIndex_1__pO(this%%, p_list%%)
   = 0
 = 0
 DEF FNBasicArrayListUtil__m_reverse_1__pO(this%%, p_list%%)
-  LOCAL l_list%%, l_lastMinusOneIndex%%, l_temp%%, l_size%%, l_secondSwapIndex%%, l_index%%, jfirst_N68114%%
+  LOCAL l_list%%, l_lastMinusOneIndex%%, l_temp%%, l_size%%, l_secondSwapIndex%%, l_index%%, jfirst_N68128%%
   l_list%% = p_list%%
   l_lastMinusOneIndex%% = FNji((FNjm_size_0(l_list%%) - 2))
   IF (jexc%% <> 0) THEN = 0
@@ -69,12 +69,12 @@ DEF FNBasicArrayListUtil__m_reverse_1__pO(this%%, p_list%%)
   l_size%% = FNjidiv(l_lastMinusOneIndex%%, 2)
   l_secondSwapIndex%% = 0
   l_index%% = 0
-  jfirst_N68114%% = TRUE
+  jfirst_N68128%% = TRUE
   REPEAT
-    IF (NOT jfirst_N68114%%) THEN
+    IF (NOT jfirst_N68128%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N68114%% = FALSE
+    jfirst_N68128%% = FALSE
     IF (NOT (l_index%% <= l_size%%)) THEN EXIT REPEAT
     l_secondSwapIndex%% = FNji((l_lastMinusOneIndex%% - l_index%%))
     l_temp%% = FNjm_removeAt_1__hI(l_list%%, l_index%%)
@@ -88,7 +88,7 @@ DEF FNBasicArrayListUtil__m_reverse_1__pO(this%%, p_list%%)
   = 0
 = 0
 DEF FNBasicArrayListUtil__m_log_1__pO(this%%, p_list%%)
-  LOCAL l_list%%, l_S_LABEL%%, l_size%%, l_stringBuffer%%, l_index%%, jfirst_N68640%%, l_usedList%%
+  LOCAL l_list%%, l_S_LABEL%%, l_size%%, l_stringBuffer%%, l_index%%, jfirst_N68654%%, l_usedList%%
   l_list%% = p_list%%
   l_S_LABEL%% = FNjr_str(jls_4c456cc99bc5edac%%)
   l_size%% = FNjm_size_0(l_list%%)
@@ -100,12 +100,12 @@ DEF FNBasicArrayListUtil__m_log_1__pO(this%%, p_list%%)
   jv%% = FNjm_appendint_1__hI(l_stringBuffer%%, l_size%%)
   IF (jexc%% <> 0) THEN = 0
   l_index%% = FNji((l_size%% - 1))
-  jfirst_N68640%% = TRUE
+  jfirst_N68654%% = TRUE
   REPEAT
-    IF (NOT jfirst_N68640%%) THEN
+    IF (NOT jfirst_N68654%%) THEN
       l_index%% = FNji((l_index%% - 1))
     ENDIF
-    jfirst_N68640%% = FALSE
+    jfirst_N68654%% = FALSE
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
     l_usedList%% = FNjr_aget(FNjgetf_objectArray(l_list%%), l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT

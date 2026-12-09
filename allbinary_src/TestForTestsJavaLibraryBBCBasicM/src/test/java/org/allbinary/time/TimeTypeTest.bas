@@ -41,18 +41,18 @@ DEF FNTimeTypeTest__s_millisForHourLocal_1__pI(p_hour%%)
   = 0
 = 0
 DEF FNTimeTypeTest__m_isNight_returnsTrue_for_hours_less_than_6_0(this%%)
-  LOCAL jt_0%%, jiterable_N67050%%, jiterator_N67050%%, jt_1%%, l_h%%, l_util%%
+  LOCAL jt_0%%, jiterable_N67060%%, jiterator_N67060%%, jt_1%%, l_h%%, l_util%%
   jt_0%% = FNjr_newArray(6)
   jv%% = FNjr_afill(jt_0%%, 0, "0,1,2,3,4,5")
-  jiterable_N67050%% = jt_0%%
-  jiterator_N67050%% = FNjm_iterator_0(jiterable_N67050%%)
+  jiterable_N67060%% = jt_0%%
+  jiterator_N67060%% = FNjm_iterator_0(jiterable_N67060%%)
   REPEAT
     jt_1%% = (jexc%% = 0)
     IF jt_1%% THEN
-      jt_1%% = (FNjm_hasNext_0(jiterator_N67050%%) <> 0)
+      jt_1%% = (FNjm_hasNext_0(jiterator_N67060%%) <> 0)
     ENDIF
     IF NOT jt_1%% THEN EXIT REPEAT
-    l_h%% = FNjm_next_0(jiterator_N67050%%)
+    l_h%% = FNjm_next_0(jiterator_N67060%%)
     l_util%% = FNTestableTimeTypeUtil__new_1(l_h%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     jv%% = FNAssertions__s_assertTrue_2__hZS(FNjm_isNight_0(l_util%%), FNjr_concat(FNjr_str(jls_340280aabf376cb4%%), FNjr_strOfLong(l_h%%)))
@@ -62,18 +62,18 @@ DEF FNTimeTypeTest__m_isNight_returnsTrue_for_hours_less_than_6_0(this%%)
   = 0
 = 0
 DEF FNTimeTypeTest__m_isNight_returnsTrue_for_hours_greater_than_18_0(this%%)
-  LOCAL jt_0%%, jiterable_N67272%%, jiterator_N67272%%, jt_1%%, l_h%%, l_util%%
+  LOCAL jt_0%%, jiterable_N67282%%, jiterator_N67282%%, jt_1%%, l_h%%, l_util%%
   jt_0%% = FNjr_newArray(5)
   jv%% = FNjr_afill(jt_0%%, 0, "19,20,21,22,23")
-  jiterable_N67272%% = jt_0%%
-  jiterator_N67272%% = FNjm_iterator_0(jiterable_N67272%%)
+  jiterable_N67282%% = jt_0%%
+  jiterator_N67282%% = FNjm_iterator_0(jiterable_N67282%%)
   REPEAT
     jt_1%% = (jexc%% = 0)
     IF jt_1%% THEN
-      jt_1%% = (FNjm_hasNext_0(jiterator_N67272%%) <> 0)
+      jt_1%% = (FNjm_hasNext_0(jiterator_N67282%%) <> 0)
     ENDIF
     IF NOT jt_1%% THEN EXIT REPEAT
-    l_h%% = FNjm_next_0(jiterator_N67272%%)
+    l_h%% = FNjm_next_0(jiterator_N67282%%)
     l_util%% = FNTestableTimeTypeUtil__new_1(l_h%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     jv%% = FNAssertions__s_assertTrue_2__hZS(FNjm_isNight_0(l_util%%), FNjr_concat(FNjr_str(jls_340280aabf376cb4%%), FNjr_strOfLong(l_h%%)))
@@ -83,18 +83,18 @@ DEF FNTimeTypeTest__m_isNight_returnsTrue_for_hours_greater_than_18_0(this%%)
   = 0
 = 0
 DEF FNTimeTypeTest__m_isNight_returnsFalse_for_boundary_hours_6_and_18_0(this%%)
-  LOCAL jt_0%%, jiterable_N67490%%, jiterator_N67490%%, jt_1%%, l_h%%, l_util%%
+  LOCAL jt_0%%, jiterable_N67500%%, jiterator_N67500%%, jt_1%%, l_h%%, l_util%%
   jt_0%% = FNjr_newArray(2)
   jv%% = FNjr_afill(jt_0%%, 0, "6,18")
-  jiterable_N67490%% = jt_0%%
-  jiterator_N67490%% = FNjm_iterator_0(jiterable_N67490%%)
+  jiterable_N67500%% = jt_0%%
+  jiterator_N67500%% = FNjm_iterator_0(jiterable_N67500%%)
   REPEAT
     jt_1%% = (jexc%% = 0)
     IF jt_1%% THEN
-      jt_1%% = (FNjm_hasNext_0(jiterator_N67490%%) <> 0)
+      jt_1%% = (FNjm_hasNext_0(jiterator_N67500%%) <> 0)
     ENDIF
     IF NOT jt_1%% THEN EXIT REPEAT
-    l_h%% = FNjm_next_0(jiterator_N67490%%)
+    l_h%% = FNjm_next_0(jiterator_N67500%%)
     l_util%% = FNTestableTimeTypeUtil__new_1(l_h%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     jv%% = FNAssertions__s_assertFalse_2__hZS(FNjm_isNight_0(l_util%%), FNjr_concat(FNjr_str(jls_0019cdd69a036afe%%), FNjr_strOfLong(l_h%%)))
@@ -116,20 +116,20 @@ DEF FNTimeTypeTest__m_getNightOrDay_returns_expected_label_0(this%%)
   = 0
 = 0
 DEF FNTimeTypeTest__m_getHourOfDay_long_converts_epoch_to_local_hour_0(this%%)
-  LOCAL l_util%%, jt_0%%, jiterable_N67978%%, jiterator_N67978%%, jt_1%%, l_h%%, l_millis%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%
+  LOCAL l_util%%, jt_0%%, jiterable_N67988%%, jiterator_N67988%%, jt_1%%, l_h%%, l_millis%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%
   l_util%% = FNTimeTypeUtil__new_0
   IF (jexc%% <> 0) THEN = 0
   jt_0%% = FNjr_newArray(5)
   jv%% = FNjr_afill(jt_0%%, 0, "0,6,12,18,23")
-  jiterable_N67978%% = jt_0%%
-  jiterator_N67978%% = FNjm_iterator_0(jiterable_N67978%%)
+  jiterable_N67988%% = jt_0%%
+  jiterator_N67988%% = FNjm_iterator_0(jiterable_N67988%%)
   REPEAT
     jt_1%% = (jexc%% = 0)
     IF jt_1%% THEN
-      jt_1%% = (FNjm_hasNext_0(jiterator_N67978%%) <> 0)
+      jt_1%% = (FNjm_hasNext_0(jiterator_N67988%%) <> 0)
     ENDIF
     IF NOT jt_1%% THEN EXIT REPEAT
-    l_h%% = FNjm_next_0(jiterator_N67978%%)
+    l_h%% = FNjm_next_0(jiterator_N67988%%)
     l_millis%% = FNTimeTypeTest__s_millisForHourLocal_1__hI(l_h%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     jt_4%% = l_h%%
@@ -143,20 +143,20 @@ DEF FNTimeTypeTest__m_getHourOfDay_long_converts_epoch_to_local_hour_0(this%%)
   = 0
 = 0
 DEF FNTimeTypeTest__m_isNight_long_expected_ranges_0(this%%)
-  LOCAL l_util%%, jt_0%%, jiterable_N68254%%, jiterator_N68254%%, jt_1%%, l_h%%, l_millis%%, jt_2%%, jiterable_N68470%%, jiterator_N68470%%, jt_3%%
+  LOCAL l_util%%, jt_0%%, jiterable_N68264%%, jiterator_N68264%%, jt_1%%, l_h%%, l_millis%%, jt_2%%, jiterable_N68480%%, jiterator_N68480%%, jt_3%%
   l_util%% = FNTimeTypeUtil__new_0
   IF (jexc%% <> 0) THEN = 0
   jt_0%% = FNjr_newArray(11)
   jv%% = FNjr_afill(jt_0%%, 0, "0,1,2,3,4,5,19,20,21,22,23")
-  jiterable_N68254%% = jt_0%%
-  jiterator_N68254%% = FNjm_iterator_0(jiterable_N68254%%)
+  jiterable_N68264%% = jt_0%%
+  jiterator_N68264%% = FNjm_iterator_0(jiterable_N68264%%)
   REPEAT
     jt_1%% = (jexc%% = 0)
     IF jt_1%% THEN
-      jt_1%% = (FNjm_hasNext_0(jiterator_N68254%%) <> 0)
+      jt_1%% = (FNjm_hasNext_0(jiterator_N68264%%) <> 0)
     ENDIF
     IF NOT jt_1%% THEN EXIT REPEAT
-    l_h%% = FNjm_next_0(jiterator_N68254%%)
+    l_h%% = FNjm_next_0(jiterator_N68264%%)
     l_millis%% = FNTimeTypeTest__s_millisForHourLocal_1__hI(l_h%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     jv%% = FNAssertions__s_assertTrue_2__hZS(FNjm_isNight_1__hL(l_util%%, l_millis%%), FNjr_concat(FNjr_str(jls_340280aabf376cb4%%), FNjr_strOfLong(l_h%%)))
@@ -165,15 +165,15 @@ DEF FNTimeTypeTest__m_isNight_long_expected_ranges_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   jt_2%% = FNjr_newArray(4)
   jv%% = FNjr_afill(jt_2%%, 0, "6,7,12,18")
-  jiterable_N68470%% = jt_2%%
-  jiterator_N68470%% = FNjm_iterator_0(jiterable_N68470%%)
+  jiterable_N68480%% = jt_2%%
+  jiterator_N68480%% = FNjm_iterator_0(jiterable_N68480%%)
   REPEAT
     jt_3%% = (jexc%% = 0)
     IF jt_3%% THEN
-      jt_3%% = (FNjm_hasNext_0(jiterator_N68470%%) <> 0)
+      jt_3%% = (FNjm_hasNext_0(jiterator_N68480%%) <> 0)
     ENDIF
     IF NOT jt_3%% THEN EXIT REPEAT
-    l_h%% = FNjm_next_0(jiterator_N68470%%)
+    l_h%% = FNjm_next_0(jiterator_N68480%%)
     l_millis%% = FNTimeTypeTest__s_millisForHourLocal_1__hI(l_h%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     jv%% = FNAssertions__s_assertFalse_2__hZS(FNjm_isNight_1__hL(l_util%%, l_millis%%), FNjr_concat(FNjr_str(jls_bad70623580f1837%%), FNjr_strOfLong(l_h%%)))
@@ -197,20 +197,20 @@ DEF FNTimeTypeTest__m_getNightOrDay_long_consistency_0(this%%)
   = 0
 = 0
 DEF FNTimeTypeTest__m_boundaries_day_for_long_based_api_0(this%%)
-  LOCAL l_util%%, jt_0%%, jiterable_N69042%%, jiterator_N69042%%, jt_1%%, l_h%%, l_millis%%
+  LOCAL l_util%%, jt_0%%, jiterable_N69052%%, jiterator_N69052%%, jt_1%%, l_h%%, l_millis%%
   l_util%% = FNTimeTypeUtil__new_0
   IF (jexc%% <> 0) THEN = 0
   jt_0%% = FNjr_newArray(2)
   jv%% = FNjr_afill(jt_0%%, 0, "6,18")
-  jiterable_N69042%% = jt_0%%
-  jiterator_N69042%% = FNjm_iterator_0(jiterable_N69042%%)
+  jiterable_N69052%% = jt_0%%
+  jiterator_N69052%% = FNjm_iterator_0(jiterable_N69052%%)
   REPEAT
     jt_1%% = (jexc%% = 0)
     IF jt_1%% THEN
-      jt_1%% = (FNjm_hasNext_0(jiterator_N69042%%) <> 0)
+      jt_1%% = (FNjm_hasNext_0(jiterator_N69052%%) <> 0)
     ENDIF
     IF NOT jt_1%% THEN EXIT REPEAT
-    l_h%% = FNjm_next_0(jiterator_N69042%%)
+    l_h%% = FNjm_next_0(jiterator_N69052%%)
     l_millis%% = FNTimeTypeTest__s_millisForHourLocal_1__hI(l_h%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     jv%% = FNAssertions__s_assertFalse_1__hZ(FNjm_isNight_1__hL(l_util%%, l_millis%%))

@@ -175,7 +175,7 @@ DEF FNCssPropertyValues__m_toXmlNode_1__pO(this%%, p_document%%)
   jt_7%% = FNjgetf_NAME(FNCssPropertyValueData__s_getInstance_0)
   jt_11%% = jt_7%%
   jt_8%% = FNCssPropertyValues__uget_propertyValueVector(this%%)
-  = FNModDomHelper__s_createNameValueIndexNodes_4__hOUSO(jt_9%%, jt_10%%, jt_11%%, jt_8%%)
+  = FNModDomHelper__s_createNameValueIndexNodes_4__hOSSO(jt_9%%, jt_10%%, jt_11%%, jt_8%%)
   = 0
 = 0
 REM jstr jls_22e5e39834359c16 "toXmlNode()"

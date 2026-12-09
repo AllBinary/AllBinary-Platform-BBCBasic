@@ -40,7 +40,7 @@ DEF FNHtmlLengthInput__m_setMaxLength_1__pO(this%%, p_length%%)
   l_length%% = p_length%%
   jv%% = FNHtmlLengthInput__uset_length(this%%, FNjr_newString1(FNjm_toString_0(l_length%%)))
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNHtmlLengthInput__u_addAttribute_2__hSI(this%%, FNHtmlLengthInput__uget_MAXLENGTH(this%%), FNjr_alen(this%%))
+  jv%% = FNHtmlLengthInput__u_addAttribute_2__hSI(this%%, FNHtmlLengthInput__uget_MAXLENGTH(this%%), FNHtmlLengthInput__uget_length(this%%))
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

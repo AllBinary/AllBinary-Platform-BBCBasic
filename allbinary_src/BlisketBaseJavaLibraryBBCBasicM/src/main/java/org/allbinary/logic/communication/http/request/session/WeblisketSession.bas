@@ -38,7 +38,7 @@ DEF FNWeblisketSession__init_b_2(this%%, p_hashMap%%, p_httpServletRequest%%)
   jv%% = FNWeblisketSession__uset_session(this%%, FNjm_getSession_1__hZ(l_request%%, 1))
   IF (jexc%% <> 0) THEN = 0
   IF (FNjm_getStoreName_0(this%%) = 0) THEN
-    jv%% = FNjm_setStoreName_1__hO(this%%, FNjm_get_1__hU(l_propertiesHashMap%%, FNjgetf_NAME(FNStoreFrontData__s_getInstance_0)))
+    jv%% = FNjm_setStoreName_1__hO(this%%, FNjm_get_1__hS(l_propertiesHashMap%%, FNjgetf_NAME(FNStoreFrontData__s_getInstance_0)))
     IF (jexc%% <> 0) THEN = 0
   ENDIF
   = 0
@@ -111,7 +111,7 @@ DEF FNWeblisketSession__m_setTimeout_1__pS(this%%, p_value%%)
 DEF FNWeblisketSession__m_setStoreName_1__pS(this%%, p_value%%)
   LOCAL l_value%%
   l_value%% = p_value%%
-  jv%% = FNjm_setAttribute_2__hUS(FNWeblisketSession__uget_session(this%%), FNjgetf_NAME(FNStoreFrontData__s_getInstance_0), l_value%%)
+  jv%% = FNjm_setAttribute_2__hSS(FNWeblisketSession__uget_session(this%%), FNjgetf_NAME(FNStoreFrontData__s_getInstance_0), l_value%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
@@ -144,7 +144,7 @@ DEF FNWeblisketSession__m_getTimeout_0(this%%)
   = 0
 = 0
 DEF FNWeblisketSession__m_getStoreName_0(this%%)
-  = FNjm_getAttribute_1__hU(FNWeblisketSession__uget_session(this%%), FNjgetf_NAME(FNStoreFrontData__s_getInstance_0))
+  = FNjm_getAttribute_1__hS(FNWeblisketSession__uget_session(this%%), FNjgetf_NAME(FNStoreFrontData__s_getInstance_0))
   = 0
 = 0
 DEF FNWeblisketSession__m_getRole_0(this%%)

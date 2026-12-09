@@ -141,7 +141,7 @@ DEF FNOrderTag__m_doStartTag_0(this%%)
     IF (FNOrderTag__uget_command(this%%) <> 0) THEN
       jv%% = FNOrderTag__uset_propertiesHashMap(this%%, FNjm_createHashMap_0(FNStdUtil__s_getInstance_0))
       IF (jexc%% <> 0) THEN EXIT REPEAT
-      jv%% = FNjm_put_2__hUS(FNOrderTag__uget_propertiesHashMap(this%%), FNjgetf_NAME(FNStoreFrontData__s_getInstance_0), FNOrderTag__uget_storeName(this%%))
+      jv%% = FNjm_put_2__hSS(FNOrderTag__uget_propertiesHashMap(this%%), FNjgetf_NAME(FNStoreFrontData__s_getInstance_0), FNOrderTag__uget_storeName(this%%))
       IF (jexc%% <> 0) THEN EXIT REPEAT
       IF (FNjm_compareTo_1__hS(FNOrderTag__uget_command(this%%), FNGLOBALS2__sget_PROCESS) = 0) THEN
         jv%% = FNjm_process_0(this%%)

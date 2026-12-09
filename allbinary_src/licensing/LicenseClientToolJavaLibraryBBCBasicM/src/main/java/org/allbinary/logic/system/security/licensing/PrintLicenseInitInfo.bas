@@ -56,7 +56,7 @@ DEF FNPrintLicenseInitInfo__m_getLicenseInitInfo_0(this%%)
   = 0
 = 0
 DEF FNPrintLicenseInitInfo__m_printInitInfo_0(this%%)
-  LOCAL l_licenseInitInfo%%, l_list%%, l_size%%, l_index%%, jfirst_N68497%%, jt_0%%, l_e%%
+  LOCAL l_licenseInitInfo%%, l_list%%, l_size%%, l_index%%, jfirst_N68511%%, jt_0%%, l_e%%
   REPEAT
     l_licenseInitInfo%% = FNjm_getLicenseInitInfo_0(this%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -67,12 +67,12 @@ DEF FNPrintLicenseInitInfo__m_printInitInfo_0(this%%)
     l_size%% = FNjm_size_0(l_list%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     l_index%% = 0
-    jfirst_N68497%% = TRUE
+    jfirst_N68511%% = TRUE
     REPEAT
-      IF (NOT jfirst_N68497%%) THEN
+      IF (NOT jfirst_N68511%%) THEN
         l_index%% = FNji((l_index%% + 1))
       ENDIF
-      jfirst_N68497%% = FALSE
+      jfirst_N68511%% = FALSE
       IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
       jv%% = FNjr_println(FNjr_concat(FNjr_str(jls_b641cae53355e30d%%), FNjr_strOf(FNjm_get_1__hI(l_list%%, l_index%%))))
       IF (jexc%% <> 0) THEN EXIT REPEAT

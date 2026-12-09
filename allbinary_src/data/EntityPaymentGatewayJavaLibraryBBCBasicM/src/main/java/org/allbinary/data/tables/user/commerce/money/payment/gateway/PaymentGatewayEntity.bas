@@ -408,7 +408,7 @@ DEF FNPaymentGatewayEntity__m_createTableStatement_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_append_1__hS(l_stringBuffer%%, FNjgetf_MAX_CHAR_COLUMN_NOT_NULL(FNPaymentGatewayEntity__uget_sqlTypeStrings(this%%)))
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_append_1__hU(l_stringBuffer%%, FNjgetf_NAME(FNStoreFrontData__s_getInstance_0))
+  jv%% = FNjm_append_1__hS(l_stringBuffer%%, FNjgetf_NAME(FNStoreFrontData__s_getInstance_0))
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_append_1__hS(l_stringBuffer%%, FNjgetf_MAX_CHAR_COLUMN_NOT_NULL(FNPaymentGatewayEntity__uget_sqlTypeStrings(this%%)))
   IF (jexc%% <> 0) THEN = 0

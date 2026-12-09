@@ -93,7 +93,7 @@ DEF FNReplace__m_all_1__pS(this%%, p_replace%%)
   = 0
 = 0
 DEF FNReplace__m_upTo_2__pSI(this%%, p_replace%%, p_total%%)
-  LOCAL l_replace%%, l_total%%, l_newStringBuffer%%, l_totalNumberOfReplaces%%, l_keys%%, l_values%%, l_keyArray%%, l_size%%, l_index2%%, jfirst_N70822%%, l_foundTotal%%
+  LOCAL l_replace%%, l_total%%, l_newStringBuffer%%, l_totalNumberOfReplaces%%, l_keys%%, l_values%%, l_keyArray%%, l_size%%, l_index2%%, jfirst_N70836%%, l_foundTotal%%
   LOCAL l_index%%, l_nextKey%%, l_end%%, l_nextSecondKey%%, l_begin2%%, l_begin%%, l_end2%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%
   l_replace%% = p_replace%%
   l_total%% = p_total%%
@@ -106,12 +106,12 @@ DEF FNReplace__m_upTo_2__pSI(this%%, p_replace%%, p_total%%)
   IF (jexc%% <> 0) THEN = 0
   l_size%% = FNjr_alen(l_keyArray%%)
   l_index2%% = 0
-  jfirst_N70822%% = TRUE
+  jfirst_N70836%% = TRUE
   REPEAT
-    IF (NOT jfirst_N70822%%) THEN
+    IF (NOT jfirst_N70836%%) THEN
       l_index2%% = FNji((l_index2%% + 1))
     ENDIF
-    jfirst_N70822%% = FALSE
+    jfirst_N70836%% = FALSE
     IF (NOT (l_index2%% < l_size%%)) THEN EXIT REPEAT
     l_keys%% = FNjr_aget(l_keyArray%%, l_index2%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -195,7 +195,7 @@ DEF FNReplace__m_upTo_2__pSI(this%%, p_replace%%, p_total%%)
   = 0
 = 0
 DEF FNReplace__m_line_1__pS(this%%, p_replace%%)
-  LOCAL l_replace%%, l_newStringBuffer%%, l_totalNumberOfReplaces%%, l_key%%, l_value%%, l_keyArray%%, l_size%%, l_index2%%, jfirst_N72830%%, l_index%%, l_begin%%, l_end%%
+  LOCAL l_replace%%, l_newStringBuffer%%, l_totalNumberOfReplaces%%, l_key%%, l_value%%, l_keyArray%%, l_size%%, l_index2%%, jfirst_N72844%%, l_index%%, l_begin%%, l_end%%
   LOCAL jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%
   l_replace%% = p_replace%%
   l_newStringBuffer%% = FNStringMaker__new_0
@@ -207,12 +207,12 @@ DEF FNReplace__m_line_1__pS(this%%, p_replace%%)
   IF (jexc%% <> 0) THEN = 0
   l_size%% = FNjr_alen(l_keyArray%%)
   l_index2%% = 0
-  jfirst_N72830%% = TRUE
+  jfirst_N72844%% = TRUE
   REPEAT
-    IF (NOT jfirst_N72830%%) THEN
+    IF (NOT jfirst_N72844%%) THEN
       l_index2%% = FNji((l_index2%% + 1))
     ENDIF
-    jfirst_N72830%% = FALSE
+    jfirst_N72844%% = FALSE
     IF (NOT (l_index2%% < l_size%%)) THEN EXIT REPEAT
     l_key%% = FNjr_aget(l_keyArray%%, l_index2%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT

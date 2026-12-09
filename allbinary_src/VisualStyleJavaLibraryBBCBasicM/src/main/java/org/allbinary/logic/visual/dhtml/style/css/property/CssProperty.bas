@@ -52,7 +52,7 @@ DEF FNCssProperty__init_b_1(this%%, p_node%%)
     jv%% = FNjm_putF_3__hSOS(jt_3%%, jt_4%%, jt_5%%, jt_2%%)
     IF (jexc%% <> 0) THEN = 0
   ENDIF
-  l_propertyValuesNode%% = FNDomSearchHelper__s_getNode_2__hUU(FNjgetf_VALUES(FNCssPropertyData__s_getInstance_0), FNjm_getChildNodes_0(l_node%%))
+  l_propertyValuesNode%% = FNDomSearchHelper__s_getNode_2__hSU(FNjgetf_VALUES(FNCssPropertyData__s_getInstance_0), FNjm_getChildNodes_0(l_node%%))
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNCssProperty__uset_cssPropertyValues(this%%, FNCssPropertyValues__new_1(l_propertyValuesNode%%))
   IF (jexc%% <> 0) THEN = 0

@@ -50,7 +50,7 @@ DEF FNGenericViewTag__m_setFile_1__pS(this%%, p_value%%)
   LOCAL l_value%%
   l_value%% = p_value%%
   jv%% = FNGenericViewTag__uset_file(this%%, l_value%%)
-  jv%% = FNjm_put_2__hUS(FNjm_getPropertiesHashMap_0(this%%), FNjgetf_FILE(FNInputOutputTypeData__s_getInstance_0), FNGenericViewTag__uget_file(this%%))
+  jv%% = FNjm_put_2__hSS(FNjm_getPropertiesHashMap_0(this%%), FNjgetf_FILE(FNInputOutputTypeData__s_getInstance_0), FNGenericViewTag__uget_file(this%%))
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

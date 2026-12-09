@@ -1,6 +1,12 @@
 #!/usr/bin/env bash
 
-# Checks the BBC BASIC files the BBC BASIC converter generated. The BBC BASIC files are the Goose converter's output
+# Own converter and runtime (2026-12): the BBC BASIC files now come from the BBC BASIC converter's own XSL (converter/bbcbasic),
+# not from the Goose output translated as said below, and the runtime class files in workbbcbasic J2SEForBBCBasicLibraryBBCBasicM are
+# BBC BASIC source (the Goose route that first made them is retired: planned_language_build/bbcbasic/retired_goose_route).
+# The live runtime is hand owned as it is: it predates the Goose runtime additions of 2026-11-29, so the retired script's
+# output differs in java/lang/String.bas, java/lang/Thread.bas, java/util/Calendar.bas and has java/util/TimeZone.bas,
+# which live lacks (ownconv b32); those additions were ported by hand at Tier 3 (2026-12-08).
+# Checks the BBC BASIC files the BBC BASIC converter generated. The BBC BASIC files were once the Goose converter's output
 # translated to BBC BASIC, so a project is one program like Goose: the hand written runtime, the BBC BASIC sources of the
 # dependencies (META-INF/bbcbasic/src of their jars) and this project are copied to one tree and BBCBasicProgramGenerator
 # writes jprogram.bas (the main program, class ids, globals, the runtime, every file, method dispatchers, field accessors,
@@ -107,7 +113,7 @@ short_tree="$(mktemp -d /tmp/bbcXXXXXX)"
 trap 'rm -rf "$short_tree"' EXIT
 cp -R "$tree/." "$short_tree/"
 cd "$short_tree" || exit 1
-generated="$(java "$generator" . jprogram.bas)" || { echo "$generated"; exit 1; }
+generated="$(java -Xmx2g "$generator" . jprogram.bas -clinits)" || { echo "$generated"; exit 1; }
 echo "$generated"
 # The classes the program has, so an optional dependency adder adds only classes no file defines
 grep -h -o -E "^REM j(class|interface) [A-Za-z0-9_]+" -r --include='*.bas' . | sed 's/^.* //' | sort -u > "$object_dir/defined.txt"
@@ -122,8 +128,14 @@ errors=$((errors + findings))
 # The run: LOAD, RUN (main program: runtime, literals, every static initializer), QUIT 2 if it returns to the prompt
 output="$(printf 'LOAD "jprogram.bas"\r\nRUN\r\nQUIT 2\r\n' | timeout "$run_seconds" "$compiler" 2>&1)"
 status=$?
-echo "$output" | tr -d '\r' | grep -v -E '^>(LOAD .*|RUN|QUIT 2)?$|^BBC BASIC for |^\(C\) Copyright' | head -50
-if [ "$status" != "0" ] || ! echo "$output" | grep -q "BBC BASIC program initialized"; then
+# Tier 3 (2026-12-08): the program (generator -clinits) runs the static initializer of every class: a reset line for each
+# one that leaves an exception, then "BBC BASIC static initializers run: N (K left an exception)" and "BBC BASIC program
+# initialized". The run output is kept in <object>/run.out; the module passes only with exit 0 and both lines.
+echo "$output" | tr -d '\r' | grep -v -E '^>(LOAD .*|RUN|QUIT 2)?$|^BBC BASIC for |^\(C\) Copyright' > "$object_dir/run.out"
+grep -E '^BBC BASIC static initializer .* left exception .* \(reset\)$' "$object_dir/run.out" | head -2000
+grep -v -E '^BBC BASIC static initializer .* left exception .* \(reset\)$' "$object_dir/run.out" | head -50
+if [ "$status" != "0" ] || ! grep -q '^BBC BASIC static initializers run: ' "$object_dir/run.out" || ! grep -q '^BBC BASIC program initialized$' "$object_dir/run.out"; then
+    echo "BBC BASIC static initializer run failed: $artifact (exit $status, $(wc -l < "$object_dir/run.out") output lines; last: $(tail -1 "$object_dir/run.out"))"
     errors=$((errors + 1))
 fi
 if [ "$errors" = "0" ]; then

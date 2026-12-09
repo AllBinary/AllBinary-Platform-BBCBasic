@@ -145,7 +145,7 @@ DEF FNCategoryTag__m_doStartTag_0(this%%)
         jt_2%% = FNCategoryTag__uget_xsl(this%%)
         jv%% = FNjm_put_2__hSS(jt_3%%, jt_4%%, jt_2%%)
         IF (jexc%% <> 0) THEN EXIT REPEAT
-        IF (FNjm_compareTo_1__hU(FNjm_getCommand_0(this%%), FNjgetf_VIEW(FNCategoryData__s_getInstance_0)) = 0) THEN
+        IF (FNjm_compareTo_1__hS(FNjm_getCommand_0(this%%), FNjgetf_VIEW(FNCategoryData__s_getInstance_0)) = 0) THEN
           l_output%% = FNjm_viewCategory_0(this%%)
           IF (jexc%% <> 0) THEN EXIT REPEAT
           IF (FNjm_contains_1__hU(FNLogConfigTypes__sget_LOGGING, FNjgetf_JSPTAGEXTRAOUTPUT(FNLogConfigTypeFactory__s_getInstance_0)) <> 0) THEN
@@ -153,7 +153,7 @@ DEF FNCategoryTag__m_doStartTag_0(this%%)
             IF (jexc%% <> 0) THEN EXIT REPEAT
           ENDIF
         ELSE
-          IF (FNjm_compareTo_1__hU(FNjm_getCommand_0(this%%), FNjgetf_VIEW(FNCategoryData__s_getInstance_0)) = 0) THEN
+          IF (FNjm_compareTo_1__hS(FNjm_getCommand_0(this%%), FNjgetf_VIEW(FNCategoryData__s_getInstance_0)) = 0) THEN
             l_output%% = FNjm_viewCategories_0(this%%)
             IF (jexc%% <> 0) THEN EXIT REPEAT
             IF (FNjm_contains_1__hU(FNLogConfigTypes__sget_LOGGING, FNjgetf_JSPTAGEXTRAOUTPUT(FNLogConfigTypeFactory__s_getInstance_0)) <> 0) THEN

@@ -147,7 +147,7 @@ DEF FNMetasValidation__m_toValidationInfoNode_1__pO(this%%, p_document%%)
 DEF FNMetasValidation__m_toXmlNode_1__pO(this%%, p_document%%)
   LOCAL l_document%%, l_node%%, jt_0%%, jt_1%%, jt_2%%, l_metaArray%%, l_size%%, l_i%%, jfirst_N73285%%, l_metaValidation%%
   l_document%% = p_document%%
-  l_node%% = FNjm_createElement_1__hU(l_document%%, FNjgetf_NAME(FNHtmlMetasData__s_getInstance_0))
+  l_node%% = FNjm_createElement_1__hS(l_document%%, FNjgetf_NAME(FNHtmlMetasData__s_getInstance_0))
   IF (jexc%% <> 0) THEN = 0
   jt_0%% = FNMetasValidation__uget_metaValidationVector(this%%)
   jt_2%% = jt_0%%

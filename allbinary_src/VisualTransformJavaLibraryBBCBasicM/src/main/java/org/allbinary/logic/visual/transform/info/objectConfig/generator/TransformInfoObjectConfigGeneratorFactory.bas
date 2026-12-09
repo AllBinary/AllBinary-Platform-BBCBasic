@@ -71,7 +71,7 @@ DEF FNTransformInfoObjectConfigGeneratorFactory__m_getInstance_1__pO(this%%, p_t
   IF jt_7%% THEN
     = FNBasicGenerator__new_0
   ELSE
-    IF (FNjm_compareTo_1__hU(l_type%%, FNjgetf_FILE(FNInputOutputTypeData__s_getInstance_0)) = 0) THEN
+    IF (FNjm_compareTo_1__hS(l_type%%, FNjgetf_FILE(FNInputOutputTypeData__s_getInstance_0)) = 0) THEN
       = FNStoreFileGenerator__new_1(l_transformInfoInterface%%)
     ELSE
       jv%% = FNjthrow(FNException__new_1(FNjr_str(jls_a871dd9e5341f69d%%)))

@@ -83,7 +83,7 @@ DEF FNAbFileSystem__m_readAsString_1__pS(this%%, p_fileName%%)
   = 0
 = 0
 DEF FNAbFileSystem__m_readAsString_2__pSA(this%%, p_fileName%%, p_bytes%%)
-  LOCAL l_fileName%%, l_bytes%%, l_closeable%%, l_idFile%%, l_size%%, jt_0%%, l_e%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jsave_N70581%%
+  LOCAL l_fileName%%, l_bytes%%, l_closeable%%, l_idFile%%, l_size%%, jt_0%%, l_e%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jsave_N70595%%
   l_fileName%% = p_fileName%%
   l_bytes%% = p_bytes%%
   l_closeable%% = FNjgetf_NULL_OBJECT(FNNullUtil__s_getInstance_0)
@@ -113,12 +113,12 @@ DEF FNAbFileSystem__m_readAsString_2__pSA(this%%, p_fileName%%, p_bytes%%)
     jv%% = FNjm_put_4__hSOSU(jt_4%%, jt_5%%, jt_6%%, jt_3%%, l_e%%)
     IF (jexc%% <> 0) THEN = 0
   ENDIF
-  jsave_N70581%% = jexc%%
+  jsave_N70595%% = jexc%%
   jexc%% = 0
   jv%% = FNjm_close_1__hO(this%%, l_closeable%%)
   IF (jexc%% <> 0) THEN = 0
   IF (jexc%% = 0) THEN
-    jexc%% = jsave_N70581%%
+    jexc%% = jsave_N70595%%
   ENDIF
   IF (jexc%% <> 0) THEN = 0
   = FNjgetf_EMPTY_STRING(FNStringUtil__s_getInstance_0)

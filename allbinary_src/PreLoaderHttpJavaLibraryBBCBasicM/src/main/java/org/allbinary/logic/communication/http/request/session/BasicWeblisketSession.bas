@@ -92,7 +92,7 @@ DEF FNBasicWeblisketSession__m_setTimeout_1__pS(this%%, p_value%%)
 DEF FNBasicWeblisketSession__m_setStoreName_1__pS(this%%, p_value%%)
   LOCAL l_value%%
   l_value%% = p_value%%
-  jv%% = FNjm_setAttribute_2__hUS(FNBasicWeblisketSession__uget_session(this%%), FNjgetf_NAME(FNStoreFrontData__s_getInstance_0), l_value%%)
+  jv%% = FNjm_setAttribute_2__hSS(FNBasicWeblisketSession__uget_session(this%%), FNjgetf_NAME(FNStoreFrontData__s_getInstance_0), l_value%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
@@ -125,7 +125,7 @@ DEF FNBasicWeblisketSession__m_getTimeout_0(this%%)
   = 0
 = 0
 DEF FNBasicWeblisketSession__m_getStoreName_0(this%%)
-  = FNjm_getAttribute_1__hU(FNBasicWeblisketSession__uget_session(this%%), FNjgetf_NAME(FNStoreFrontData__s_getInstance_0))
+  = FNjm_getAttribute_1__hS(FNBasicWeblisketSession__uget_session(this%%), FNjgetf_NAME(FNStoreFrontData__s_getInstance_0))
   = 0
 = 0
 DEF FNBasicWeblisketSession__m_setAuthenticated_1__pZ(this%%, p_value%%)

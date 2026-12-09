@@ -83,7 +83,7 @@ DEF FNMyRandomFactory__m_shuffle_1__pA(this%%, p_intArray%%)
   = 0
 = 0
 DEF FNMyRandomFactory__m_shuffleTotal_2__pAI(this%%, p_intArray%%, p_shuffleTotal%%)
-  LOCAL l_intArray%%, l_shuffleTotal%%, l_size%%, l_randomIndex%%, l_randomIndex2%%, l_value%%, l_index%%, jfirst_N68038%%
+  LOCAL l_intArray%%, l_shuffleTotal%%, l_size%%, l_randomIndex%%, l_randomIndex2%%, l_value%%, l_index%%, jfirst_N68052%%
   l_intArray%% = p_intArray%%
   l_shuffleTotal%% = p_shuffleTotal%%
   l_size%% = FNjr_alen(l_intArray%%)
@@ -91,12 +91,12 @@ DEF FNMyRandomFactory__m_shuffleTotal_2__pAI(this%%, p_intArray%%, p_shuffleTota
   l_randomIndex2%% = 0
   l_value%% = 0
   l_index%% = 0
-  jfirst_N68038%% = TRUE
+  jfirst_N68052%% = TRUE
   REPEAT
-    IF (NOT jfirst_N68038%%) THEN
+    IF (NOT jfirst_N68052%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N68038%% = FALSE
+    jfirst_N68052%% = FALSE
     IF (NOT (l_index%% < l_shuffleTotal%%)) THEN EXIT REPEAT
     l_randomIndex%% = FNjm_getAbsoluteNextIntAllowZero_1__hI(this%%, l_size%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -121,7 +121,7 @@ DEF FNMyRandomFactory__m_shuffle2_2__pAA(this%%, p_intArray%%, p_intArray2%%)
   = 0
 = 0
 DEF FNMyRandomFactory__m_shuffle2Total_3__pAAI(this%%, p_intArray%%, p_intArray2%%, p_shuffleTotal%%)
-  LOCAL l_intArray%%, l_intArray2%%, l_shuffleTotal%%, l_size%%, l_randomIndex%%, l_randomIndex2%%, l_value%%, l_value2%%, l_index%%, jfirst_N68683%%
+  LOCAL l_intArray%%, l_intArray2%%, l_shuffleTotal%%, l_size%%, l_randomIndex%%, l_randomIndex2%%, l_value%%, l_value2%%, l_index%%, jfirst_N68697%%
   l_intArray%% = p_intArray%%
   l_intArray2%% = p_intArray2%%
   l_shuffleTotal%% = p_shuffleTotal%%
@@ -131,12 +131,12 @@ DEF FNMyRandomFactory__m_shuffle2Total_3__pAAI(this%%, p_intArray%%, p_intArray2
   l_value%% = 0
   l_value2%% = 0
   l_index%% = 0
-  jfirst_N68683%% = TRUE
+  jfirst_N68697%% = TRUE
   REPEAT
-    IF (NOT jfirst_N68683%%) THEN
+    IF (NOT jfirst_N68697%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N68683%% = FALSE
+    jfirst_N68697%% = FALSE
     IF (NOT (l_index%% < l_shuffleTotal%%)) THEN EXIT REPEAT
     l_randomIndex%% = FNjm_getAbsoluteNextIntAllowZero_1__hI(this%%, l_size%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -159,8 +159,8 @@ DEF FNMyRandomFactory__m_shuffle2Total_3__pAAI(this%%, p_intArray%%, p_intArray2
   = 0
 = 0
 DEF FNMyRandomFactory__s_main_1__pA(p_args%%)
-  LOCAL l_args%%, l_randomFactory%%, l_stringBuilder%%, l_commonSeps%%, l_size2%%, l_index%%, jfirst_N69370%%, l_intArray%%, l_intArray2%%, l_size%%, jfirst_N69761%%, jfirst_N69948%%
-  LOCAL jfirst_N70182%%, l_found%%, jfirst_N70400%%, l_index2%%, jfirst_N70429%%
+  LOCAL l_args%%, l_randomFactory%%, l_stringBuilder%%, l_commonSeps%%, l_size2%%, l_index%%, jfirst_N69384%%, l_intArray%%, l_intArray2%%, l_size%%, jfirst_N69775%%, jfirst_N69962%%
+  LOCAL jfirst_N70196%%, l_found%%, jfirst_N70414%%, l_index2%%, jfirst_N70443%%
   jv%% = FNMyRandomFactory__clinit
   l_args%% = p_args%%
   l_randomFactory%% = FNMyRandomFactory__s_getInstance_0
@@ -171,12 +171,12 @@ DEF FNMyRandomFactory__s_main_1__pA(p_args%%)
   IF (jexc%% <> 0) THEN = 0
   l_size2%% = 100
   l_index%% = 0
-  jfirst_N69370%% = TRUE
+  jfirst_N69384%% = TRUE
   REPEAT
-    IF (NOT jfirst_N69370%%) THEN
+    IF (NOT jfirst_N69384%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N69370%% = FALSE
+    jfirst_N69384%% = FALSE
     IF (NOT (l_index%% < l_size2%%)) THEN EXIT REPEAT
     jv%% = FNjm_append_1__hS(FNjm_appendint_1__hI(l_stringBuilder%%, FNjm_getAbsoluteNextInt_1__hI(l_randomFactory%%, 3)), FNjgetf_COMMA(l_commonSeps%%))
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -192,12 +192,12 @@ DEF FNMyRandomFactory__s_main_1__pA(p_args%%)
   IF (jexc%% <> 0) THEN = 0
   l_size%% = FNjr_alen(l_intArray%%)
   l_index%% = 0
-  jfirst_N69761%% = TRUE
+  jfirst_N69775%% = TRUE
   REPEAT
-    IF (NOT jfirst_N69761%%) THEN
+    IF (NOT jfirst_N69775%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N69761%% = FALSE
+    jfirst_N69775%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     jv%% = FNjr_aset(l_intArray%%, l_index%%, l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -208,12 +208,12 @@ DEF FNMyRandomFactory__s_main_1__pA(p_args%%)
   jv%% = FNjm_shuffle2_2__hAA(l_randomFactory%%, l_intArray%%, l_intArray2%%)
   IF (jexc%% <> 0) THEN = 0
   l_index%% = 0
-  jfirst_N69948%% = TRUE
+  jfirst_N69962%% = TRUE
   REPEAT
-    IF (NOT jfirst_N69948%%) THEN
+    IF (NOT jfirst_N69962%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N69948%% = FALSE
+    jfirst_N69962%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     jv%% = FNjm_append_1__hS(FNjm_appendint_1__hI(l_stringBuilder%%, FNjr_aget(l_intArray%%, l_index%%)), FNjgetf_COMMA(l_commonSeps%%))
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -224,12 +224,12 @@ DEF FNMyRandomFactory__s_main_1__pA(p_args%%)
   jv%% = FNjm_delete_2__hII(l_stringBuilder%%, 0, FNjm_length_0(l_stringBuilder%%))
   IF (jexc%% <> 0) THEN = 0
   l_index%% = 0
-  jfirst_N70182%% = TRUE
+  jfirst_N70196%% = TRUE
   REPEAT
-    IF (NOT jfirst_N70182%%) THEN
+    IF (NOT jfirst_N70196%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N70182%% = FALSE
+    jfirst_N70196%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     jv%% = FNjm_append_1__hS(FNjm_appendint_1__hI(l_stringBuilder%%, FNjr_aget(l_intArray2%%, l_index%%)), FNjgetf_COMMA(l_commonSeps%%))
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -239,21 +239,21 @@ DEF FNMyRandomFactory__s_main_1__pA(p_args%%)
   IF (jexc%% <> 0) THEN = 0
   l_found%% = 0
   l_index%% = 0
-  jfirst_N70400%% = TRUE
+  jfirst_N70414%% = TRUE
   REPEAT
-    IF (NOT jfirst_N70400%%) THEN
+    IF (NOT jfirst_N70414%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N70400%% = FALSE
+    jfirst_N70414%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     l_found%% = 0
     l_index2%% = 0
-    jfirst_N70429%% = TRUE
+    jfirst_N70443%% = TRUE
     REPEAT
-      IF (NOT jfirst_N70429%%) THEN
+      IF (NOT jfirst_N70443%%) THEN
         l_index2%% = FNji((l_index2%% + 1))
       ENDIF
-      jfirst_N70429%% = FALSE
+      jfirst_N70443%% = FALSE
       IF (NOT (l_index2%% < l_size%%)) THEN EXIT REPEAT
       IF (FNjr_aget(l_intArray%%, l_index2%%) = l_index%%) THEN
         l_found%% = 1

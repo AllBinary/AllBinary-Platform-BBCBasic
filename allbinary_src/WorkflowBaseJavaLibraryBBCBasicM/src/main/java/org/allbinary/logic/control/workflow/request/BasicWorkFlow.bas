@@ -24,7 +24,7 @@ DEF FNBasicWorkFlow__init_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNBasicWorkFlow__uset_workFlowDoc(this%%, FNDomDocumentHelper__s_create_0)
   IF (jexc%% <> 0) THEN = 0
-  l_workFlowNode%% = FNjm_createElement_1__hU(FNBasicWorkFlow__uget_workFlowDoc(this%%), FNjgetf_WORKFLOW(FNWorkFlowData__s_getInstance_0))
+  l_workFlowNode%% = FNjm_createElement_1__hS(FNBasicWorkFlow__uget_workFlowDoc(this%%), FNjgetf_WORKFLOW(FNWorkFlowData__s_getInstance_0))
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_appendChild_1__hO(FNBasicWorkFlow__uget_workFlowDoc(this%%), l_workFlowNode%%)
   IF (jexc%% <> 0) THEN = 0
@@ -156,7 +156,7 @@ DEF FNBasicWorkFlow__m_toXmlNode_1__pO(this%%, p_document%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     l_keySet%% = FNjm_keySet_0(l_hashMap%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
-    l_node%% = FNjm_createElement_1__hU(l_document%%, FNjgetf_WORKFLOW(FNWorkFlowData__s_getInstance_0))
+    l_node%% = FNjm_createElement_1__hS(l_document%%, FNjgetf_WORKFLOW(FNWorkFlowData__s_getInstance_0))
     IF (jexc%% <> 0) THEN EXIT REPEAT
     l_nameArray%% = FNjm_toArray_0(l_keySet%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT

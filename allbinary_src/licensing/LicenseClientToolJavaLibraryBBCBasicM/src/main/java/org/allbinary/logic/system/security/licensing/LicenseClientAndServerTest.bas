@@ -16,7 +16,7 @@ DEF FNLicenseClientAndServerTest__initFields(this%%)
   = 0
 = 0
 DEF FNLicenseClientAndServerTest__init_1(this%%, p_options%%)
-  LOCAL l_options%%, jt_0%%, jt_1%%, jt_2%%, l_index%%, jfirst_N69568%%, l_file%%, l_reader%%, l_lineNumberReader%%
+  LOCAL l_options%%, jt_0%%, jt_1%%, jt_2%%, l_index%%, jfirst_N69582%%, l_file%%, l_reader%%, l_lineNumberReader%%
   l_options%% = p_options%%
   jv%% = FNObject__init_0(this%%)
   IF (jexc%% <> 0) THEN = 0
@@ -27,12 +27,12 @@ DEF FNLicenseClientAndServerTest__init_1(this%%, p_options%%)
   jv%% = FNjm_setFilePath_1__hS(jt_2%%, jt_1%%)
   IF (jexc%% <> 0) THEN = 0
   l_index%% = 1
-  jfirst_N69568%% = TRUE
+  jfirst_N69582%% = TRUE
   REPEAT
-    IF (NOT jfirst_N69568%%) THEN
+    IF (NOT jfirst_N69582%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N69568%% = FALSE
+    jfirst_N69582%% = FALSE
     IF (NOT (l_index%% < FNjr_alen(l_options%%))) THEN EXIT REPEAT
     jv%% = FNjm_add_1__hS(FNLicenseClientAndServerTest__uget_vector(this%%), FNjr_aget(l_options%%, l_index%%))
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -62,7 +62,7 @@ DEF FNLicenseClientAndServerTest__new_1(p_options%%)
   = this%%
 = 0
 DEF FNLicenseClientAndServerTest__m_test_0(this%%)
-  LOCAL l_stringBuffer%%, l_list%%, l_TESTING%%, l_PROCESSING%%, l_END%%, l_RESULT%%, l_size%%, l_index%%, jfirst_N70317%%, l_serverName%%, l_licenseInitInfo%%, l_abeClientInformation%%
+  LOCAL l_stringBuffer%%, l_list%%, l_TESTING%%, l_PROCESSING%%, l_END%%, l_RESULT%%, l_size%%, l_index%%, jfirst_N70331%%, l_serverName%%, l_licenseInitInfo%%, l_abeClientInformation%%
   LOCAL l_xmlRpcAbeLicenseClient%%, l_abeLicenseInterface%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, l_e%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%, jt_12%%
   LOCAL jt_13%%, jt_14%%, jt_15%%, jt_16%%, jt_17%%, jt_18%%, jt_19%%, jt_20%%, jt_21%%, jt_22%%, jt_23%%
   l_stringBuffer%% = FNStringMaker__new_0
@@ -77,12 +77,12 @@ DEF FNLicenseClientAndServerTest__m_test_0(this%%)
     l_size%% = FNjm_size_0(FNLicenseClientAndServerTest__uget_vector(this%%))
     IF (jexc%% <> 0) THEN EXIT REPEAT
     l_index%% = 0
-    jfirst_N70317%% = TRUE
+    jfirst_N70331%% = TRUE
     REPEAT
-      IF (NOT jfirst_N70317%%) THEN
+      IF (NOT jfirst_N70331%%) THEN
         l_index%% = FNji((l_index%% + 1))
       ENDIF
-      jfirst_N70317%% = FALSE
+      jfirst_N70331%% = FALSE
       IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
       jv%% = FNjm_append_1__hS(l_stringBuffer%%, l_TESTING%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
