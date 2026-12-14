@@ -44,7 +44,7 @@ DEF FNCountedLayerInterfaceFactoryPart__init_2(this%%, p_total%%, p_countedPicke
   jv%% = FNCountedLayerInterfaceFactoryPart__initFields(this%%)
   jv%% = FNCountedLayerInterfaceFactoryPart__uset_primitiveLongUtil(this%%, FNPrimitiveLongUtil__s_createPowerOfTen_1__hI(1000))
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_init_2__hIO(this%%, l_total%%, l_countedPickedUpLayerInterfaceFactory%%)
+  jv%% = FNjm_init_2__hIO__xint_CountedPickedUpLayerInterfaceFactory(this%%, l_total%%, l_countedPickedUpLayerInterfaceFactory%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
@@ -76,7 +76,7 @@ DEF FNCountedLayerInterfaceFactoryPart__m_init_2__pIO(this%%, p_total%%, p_count
   LOCAL l_total%%, l_countedPickedUpLayerInterfaceFactory%%
   l_total%% = p_total%%
   l_countedPickedUpLayerInterfaceFactory%% = p_countedPickedUpLayerInterfaceFactory%%
-  jv%% = FNjm_setCountedPickedUpLayerInterfaceFactory_1__hO(this%%, l_countedPickedUpLayerInterfaceFactory%%)
+  jv%% = FNjm_setCountedPickedUpLayerInterfaceFactory_1__hO__xCountedPickedUpLayerInterfaceFactory(this%%, l_countedPickedUpLayerInterfaceFactory%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNCountedLayerInterfaceFactoryPart__uset_total(this%%, l_total%%)
   = 0
@@ -90,7 +90,7 @@ DEF FNCountedLayerInterfaceFactoryPart__m_getInstance_4__pOIII(this%%, p_hashtab
   IF (FNCountedLayerInterfaceFactoryPart__uget_total(this%%) > 0) THEN
     jv%% = FNjm_setTotal_1__hI(this%%, FNji((FNCountedLayerInterfaceFactoryPart__uget_total(this%%) - 1)))
     IF (jexc%% <> 0) THEN = 0
-    = FNjm_getNextInstance_4__hOIII(FNjm_getCountedPickedUpLayerInterfaceFactory_0(this%%), l_hashtable%%, l_x%%, l_y%%, l_z%%)
+    = FNjm_getNextInstance_4__hOIII__xABHashtable_int_int_int(FNjm_getCountedPickedUpLayerInterfaceFactory_0(this%%), l_hashtable%%, l_x%%, l_y%%, l_z%%)
   ELSE
     jv%% = FNjthrow(FNException__new_1(FNjr_str(jls_fd01e41b821a1360%%)))
     IF (jexc%% <> 0) THEN = 0
@@ -115,7 +115,7 @@ DEF FNCountedLayerInterfaceFactoryPart__m_setTotal_1__pI(this%%, p_total%%)
 DEF FNCountedLayerInterfaceFactoryPart__m_paint_1__pO(this%%, p_graphics%%)
   LOCAL l_graphics%%
   l_graphics%% = p_graphics%%
-  jv%% = FNjm_process_1__hO(FNCountedLayerInterfaceFactoryPart__uget_myFontProcessor(this%%), l_graphics%%)
+  jv%% = FNjm_process_1__hO__xGraphics(FNCountedLayerInterfaceFactoryPart__uget_myFontProcessor(this%%), l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

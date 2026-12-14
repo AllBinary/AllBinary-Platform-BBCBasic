@@ -173,17 +173,17 @@ DEF FNImageArrayBaseRotationAnimation__m_paintXY_3__pOII(this%%, p_graphics%%, p
   = 0
 = 0
 DEF FNImageArrayBaseRotationAnimation__m_close_0(this%%)
-  LOCAL l_disposalUtil%%, l_size2%%, l_index%%, jfirst_N75155%%, l_size%%, jfirst_N75324%%
+  LOCAL l_disposalUtil%%, l_size2%%, l_index%%, jfirst_N75182%%, l_size%%, jfirst_N75351%%
   l_disposalUtil%% = FNDisposalUtil__s_getInstance_0
   IF (jexc%% <> 0) THEN = 0
   l_size2%% = FNjr_alen(FNImageArrayBaseRotationAnimation__uget_imageArray(this%%))
   l_index%% = 0
-  jfirst_N75155%% = TRUE
+  jfirst_N75182%% = TRUE
   REPEAT
-    IF (NOT jfirst_N75155%%) THEN
+    IF (NOT jfirst_N75182%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N75155%% = FALSE
+    jfirst_N75182%% = FALSE
     IF (NOT (l_index%% < l_size2%%)) THEN EXIT REPEAT
     jv%% = FNjm_disposeImage_1__hO(l_disposalUtil%%, FNjr_aget(FNImageArrayBaseRotationAnimation__uget_imageArray(this%%), l_index%%))
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -191,12 +191,12 @@ DEF FNImageArrayBaseRotationAnimation__m_close_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   l_size%% = FNjr_alen(FNImageArrayBaseRotationAnimation__uget_originalImageArray(this%%))
   l_index%% = 0
-  jfirst_N75324%% = TRUE
+  jfirst_N75351%% = TRUE
   REPEAT
-    IF (NOT jfirst_N75324%%) THEN
+    IF (NOT jfirst_N75351%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N75324%% = FALSE
+    jfirst_N75351%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     jv%% = FNjm_disposeImage_1__hO(l_disposalUtil%%, FNjr_aget(FNImageArrayBaseRotationAnimation__uget_originalImageArray(this%%), l_index%%))
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -207,17 +207,17 @@ DEF FNImageArrayBaseRotationAnimation__m_close_0(this%%)
   = 0
 = 0
 DEF FNImageArrayBaseRotationAnimation__m_finalize_0(this%%)
-  LOCAL l_disposalUtil%%, l_size2%%, l_index%%, jfirst_N75613%%, l_size%%, jfirst_N75782%%
+  LOCAL l_disposalUtil%%, l_size2%%, l_index%%, jfirst_N75640%%, l_size%%, jfirst_N75809%%
   l_disposalUtil%% = FNDisposalUtil__s_getInstance_0
   IF (jexc%% <> 0) THEN = 0
   l_size2%% = FNjr_alen(FNImageArrayBaseRotationAnimation__uget_imageArray(this%%))
   l_index%% = 0
-  jfirst_N75613%% = TRUE
+  jfirst_N75640%% = TRUE
   REPEAT
-    IF (NOT jfirst_N75613%%) THEN
+    IF (NOT jfirst_N75640%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N75613%% = FALSE
+    jfirst_N75640%% = FALSE
     IF (NOT (l_index%% < l_size2%%)) THEN EXIT REPEAT
     jv%% = FNjm_disposeImage_1__hO(l_disposalUtil%%, FNjr_aget(FNImageArrayBaseRotationAnimation__uget_imageArray(this%%), l_index%%))
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -225,12 +225,12 @@ DEF FNImageArrayBaseRotationAnimation__m_finalize_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   l_size%% = FNjr_alen(FNImageArrayBaseRotationAnimation__uget_originalImageArray(this%%))
   l_index%% = 0
-  jfirst_N75782%% = TRUE
+  jfirst_N75809%% = TRUE
   REPEAT
-    IF (NOT jfirst_N75782%%) THEN
+    IF (NOT jfirst_N75809%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N75782%% = FALSE
+    jfirst_N75809%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     jv%% = FNjm_disposeImage_1__hO(l_disposalUtil%%, FNjr_aget(FNImageArrayBaseRotationAnimation__uget_originalImageArray(this%%), l_index%%))
     IF (jexc%% <> 0) THEN EXIT REPEAT

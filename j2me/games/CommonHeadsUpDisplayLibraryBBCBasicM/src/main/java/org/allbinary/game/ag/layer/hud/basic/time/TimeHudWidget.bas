@@ -58,17 +58,19 @@ DEF FNTimeHudWidget__new_5(p_location%%, p_direction%%, p_bufferZone%%, p_basicC
   = this%%
 = 0
 DEF FNTimeHudWidget__m_updateMeasurement_1__pO(this%%, p_graphics%%)
-  LOCAL l_graphics%%, l_font%%, jt_0%%, jt_1%%
+  LOCAL l_graphics%%, l_font%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%
   l_graphics%% = p_graphics%%
   l_font%% = FNjm_getFont_0(l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNTimeHudWidget__uset_updateMaxWidth(this%%, FNji((FNjm_getSize_0(l_font%%) * 5)))
   IF (jexc%% <> 0) THEN = 0
-  jt_1%% = this%%
-  jt_0%% = FNji((FNjm_stringWidth_1__hS(l_font%%, FNTimeHudWidget__uget_TIME_STRING(this%%)) + FNMyFontProcessor__s_defaultStringWidth_2__hOI(l_font%%, 3)))
-  jv%% = FNTimeHudWidget__uset_offset(jt_1%%, jt_0%%)
+  jt_3%% = this%%
+  jt_0%% = FNjm_stringWidth_1__hS(l_font%%, FNTimeHudWidget__uget_TIME_STRING(this%%))
+  jt_2%% = jt_0%%
+  jt_1%% = FNMyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int(l_font%%, 3)
+  jv%% = FNTimeHudWidget__uset_offset(jt_3%%, FNji((jt_2%% + jt_1%%)))
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNBasicHud__m_updateMeasurement_1__hO(this%%, l_graphics%%)
+  jv%% = FNBasicHud__m_updateMeasurement_1__hO__xGraphics(this%%, l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

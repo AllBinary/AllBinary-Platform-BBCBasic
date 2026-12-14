@@ -46,8 +46,8 @@ DEF FNGeographicMapEventHandler__new_0
 DEF FNGeographicMapEventHandler__m_addListener_1__pO(this%%, p_gameLayer%%)
   LOCAL l_gameLayer%%
   l_gameLayer%% = p_gameLayer%%
-  IF ((((FNjm_contains_1__hO(FNGeographicMapEventHandler__uget_list(this%%), l_gameLayer%%) <> 0) = 0) AND 1) <> 0) THEN
-    jv%% = FNjm_add_1__hO(FNGeographicMapEventHandler__uget_list(this%%), l_gameLayer%%)
+  IF ((((FNjm_contains_1__hO__xAllBinaryGameLayer(FNGeographicMapEventHandler__uget_list(this%%), l_gameLayer%%) <> 0) = 0) AND 1) <> 0) THEN
+    jv%% = FNjm_add_1__hO__xAllBinaryGameLayer(FNGeographicMapEventHandler__uget_list(this%%), l_gameLayer%%)
     IF (jexc%% <> 0) THEN = 0
   ENDIF
   = 0
@@ -62,18 +62,18 @@ DEF FNGeographicMapEventHandler__m_removeAllListeners_0(this%%)
 DEF FNGeographicMapEventHandler__m_removeListener_1__pO(this%%, p_eventListenerInterface%%)
   LOCAL l_eventListenerInterface%%
   l_eventListenerInterface%% = p_eventListenerInterface%%
-  jv%% = FNjm_remove_1__hO(FNGeographicMapEventHandler__uget_list(this%%), l_eventListenerInterface%%)
+  jv%% = FNjm_remove_1__hO__xEventListenerInterface(FNGeographicMapEventHandler__uget_list(this%%), l_eventListenerInterface%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNBasicEventHandler__m_removeListener_1__hO(this%%, l_eventListenerInterface%%)
+  jv%% = FNBasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(this%%, l_eventListenerInterface%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
 DEF FNGeographicMapEventHandler__m_fireEvent_0(this%%)
-  LOCAL l_index%%, jfirst_N69961%%, l_gameLayer%%, jt_0%%, l_e%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%
+  LOCAL l_index%%, jfirst_N69976%%, l_gameLayer%%, jt_0%%, l_e%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%
   l_index%% = FNjm_size_0(FNGeographicMapEventHandler__uget_list(this%%))
-  jfirst_N69961%% = TRUE
+  jfirst_N69976%% = TRUE
   REPEAT
-    jfirst_N69961%% = FALSE
+    jfirst_N69976%% = FALSE
     l_index%% = FNji(l_index%% - 1)
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
     REPEAT

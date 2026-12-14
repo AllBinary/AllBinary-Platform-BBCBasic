@@ -128,12 +128,12 @@ DEF FNThreadPool__m_runTaskWithPriority_1__pO(this%%, p_task%%)
     UNTIL FALSE
     IF (jexc%% <> 0) THEN = 0
     IF (l_lowerPriorityRunnable%% = FNjgetf_NULL_PRIORITY_RUNNABLE(FNThreadPool__uget_threadObjectUtil(this%%))) THEN
-      jv%% = FNjm_add_1__hO(FNThreadPool__uget_taskQueue(this%%), l_task%%)
+      jv%% = FNjm_add_1__hO__xPriorityRunnable(FNThreadPool__uget_taskQueue(this%%), l_task%%)
       IF (jexc%% <> 0) THEN = 0
     ELSE
-      l_index%% = FNjm_indexOf_1__hO(FNThreadPool__uget_taskQueue(this%%), l_lowerPriorityRunnable%%)
+      l_index%% = FNjm_indexOf_1__hO__xPriorityRunnable(FNThreadPool__uget_taskQueue(this%%), l_lowerPriorityRunnable%%)
       IF (jexc%% <> 0) THEN = 0
-      jv%% = FNjm_addAt_2__hIO(FNThreadPool__uget_taskQueue(this%%), l_index%%, l_task%%)
+      jv%% = FNjm_addAt_2__hIO__xint_PriorityRunnable(FNThreadPool__uget_taskQueue(this%%), l_index%%, l_task%%)
       IF (jexc%% <> 0) THEN = 0
     ENDIF
     jv%% = FNjm_notify_0(this%%)
@@ -149,7 +149,7 @@ DEF FNThreadPool__m_runTask_1__pO(this%%, p_task%%)
     IF (jexc%% <> 0) THEN = 0
   ENDIF
   IF (l_task%% <> 0) THEN
-    jv%% = FNjm_add_1__hO(FNThreadPool__uget_taskQueue(this%%), l_task%%)
+    jv%% = FNjm_add_1__hO__xRunnable(FNThreadPool__uget_taskQueue(this%%), l_task%%)
     IF (jexc%% <> 0) THEN = 0
     jv%% = FNjm_notify_0(this%%)
     IF (jexc%% <> 0) THEN = 0

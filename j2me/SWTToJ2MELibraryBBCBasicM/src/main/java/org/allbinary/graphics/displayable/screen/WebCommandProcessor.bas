@@ -57,7 +57,7 @@ DEF FNWebCommandProcessor__m_process_3__pOOO(this%%, p_midletCommandListener%%, 
       jt_0%% = (FNjm_isSupported_1__hU(FNDesktop__s_getDesktop_0, FNjgetf_BROWSE(FNDesktop__sget_Action)) <> 0)
     ENDIF
     IF jt_0%% THEN
-      jv%% = FNjm_browse_1__hO(FNDesktop__s_getDesktop_0, FNURI__new_1(FNjm_removeAt_1__hI(FNWebCommandProcessor__uget_list(this%%), 0)))
+      jv%% = FNjm_browse_1__hO__xURI(FNDesktop__s_getDesktop_0, FNURI__new_1(FNjm_removeAt_1__hI(FNWebCommandProcessor__uget_list(this%%), 0)))
       IF (jexc%% <> 0) THEN EXIT REPEAT
     ENDIF
     EXIT REPEAT

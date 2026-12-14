@@ -49,26 +49,26 @@ DEF FNCustomMapGenerator__new_1(p_raceTrackGeographicMap%%)
   = this%%
 = 0
 DEF FNCustomMapGenerator__m_copyMapIntoCustomMap_0(this%%)
-  LOCAL l_mapArray%%, l_startIndex2%%, l_index%%, jfirst_N77438%%, l_index2%%, jfirst_N77446%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%
+  LOCAL l_mapArray%%, l_startIndex2%%, l_index%%, jfirst_N77453%%, l_index2%%, jfirst_N77461%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%
   l_mapArray%% = FNjm_getMapArray_0(FNjm_getRaceTrackData_0(FNCustomMapGenerator__uget_raceTrackGeographicMap(this%%)))
   IF (jexc%% <> 0) THEN = 0
   l_startIndex2%% = FNji((FNjr_alen(FNjr_aget(l_mapArray%%, 0)) - 1))
   IF (jexc%% <> 0) THEN = 0
   l_index%% = FNji((FNjr_alen(l_mapArray%%) - 1))
-  jfirst_N77438%% = TRUE
+  jfirst_N77453%% = TRUE
   REPEAT
-    IF (NOT jfirst_N77438%%) THEN
+    IF (NOT jfirst_N77453%%) THEN
       l_index%% = FNji((l_index%% - 1))
     ENDIF
-    jfirst_N77438%% = FALSE
+    jfirst_N77453%% = FALSE
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
     l_index2%% = l_startIndex2%%
-    jfirst_N77446%% = TRUE
+    jfirst_N77461%% = TRUE
     REPEAT
-      IF (NOT jfirst_N77446%%) THEN
+      IF (NOT jfirst_N77461%%) THEN
         l_index2%% = FNji((l_index2%% - 1))
       ENDIF
-      jfirst_N77446%% = FALSE
+      jfirst_N77461%% = FALSE
       IF (NOT (l_index2%% >= 0)) THEN EXIT REPEAT
       jt_0%% = FNjr_aget(FNCustomMapGenerator__uget_customMapArray(this%%), l_index%%)
       jt_2%% = jt_0%%
@@ -93,8 +93,8 @@ DEF FNCustomMapGenerator__m_getCustomType_3__pIII(this%%, p_column%%, p_row%%, p
   IF (jexc%% <> 0) THEN = 0
   l_cellPosition%% = FNjm_getAt_2__hII(l_geographicMapCellPositionFactory%%, l_column%%, l_row%%)
   IF (jexc%% <> 0) THEN = 0
-  IF (FNjm_isCellPositionWithDrop_1__hO(FNCustomMapGenerator__uget_dropCellPositionHistory(this%%), l_cellPosition%%) <> 0) THEN
-    l_layer%% = FNjm_getLayerInterface_1__hO(FNCustomMapGenerator__uget_dropCellPositionHistory(this%%), l_cellPosition%%)
+  IF (FNjm_isCellPositionWithDrop_1__hO__xCellPosition(FNCustomMapGenerator__uget_dropCellPositionHistory(this%%), l_cellPosition%%) <> 0) THEN
+    l_layer%% = FNjm_getLayerInterface_1__hO__xCellPosition(FNCustomMapGenerator__uget_dropCellPositionHistory(this%%), l_cellPosition%%)
     IF (jexc%% <> 0) THEN = 0
     IF (l_layer%% = FNAllBinaryLayer__sget_NULL_ALLBINARY_LAYER) THEN = l_emptyType%%
     l_rtsLayer%% = l_layer%%

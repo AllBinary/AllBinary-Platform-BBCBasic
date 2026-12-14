@@ -56,56 +56,56 @@ DEF FNReleaseControlledMotionGestureListener__m_onEvent_1__pO(this%%, p_eventObj
 DEF FNReleaseControlledMotionGestureListener__m_onUpMotionGestureEvent_1__pO(this%%, p_ev%%)
   LOCAL l_ev%%
   l_ev%% = p_ev%%
-  jv%% = FNjm_onMotionGestureEvent_1__hO(this%%, l_ev%%)
+  jv%% = FNjm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this%%, l_ev%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
 DEF FNReleaseControlledMotionGestureListener__m_onDownMotionGestureEvent_1__pO(this%%, p_ev%%)
   LOCAL l_ev%%
   l_ev%% = p_ev%%
-  jv%% = FNjm_onMotionGestureEvent_1__hO(this%%, l_ev%%)
+  jv%% = FNjm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this%%, l_ev%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
 DEF FNReleaseControlledMotionGestureListener__m_onLeftMotionGestureEvent_1__pO(this%%, p_ev%%)
   LOCAL l_ev%%
   l_ev%% = p_ev%%
-  jv%% = FNjm_onMotionGestureEvent_1__hO(this%%, l_ev%%)
+  jv%% = FNjm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this%%, l_ev%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
 DEF FNReleaseControlledMotionGestureListener__m_onRightMotionGestureEvent_1__pO(this%%, p_ev%%)
   LOCAL l_ev%%
   l_ev%% = p_ev%%
-  jv%% = FNjm_onMotionGestureEvent_1__hO(this%%, l_ev%%)
+  jv%% = FNjm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this%%, l_ev%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
 DEF FNReleaseControlledMotionGestureListener__m_onDiagonalDownRightMotionGestureEvent_1__pO(this%%, p_ev%%)
   LOCAL l_ev%%
   l_ev%% = p_ev%%
-  jv%% = FNjm_onMotionGestureEvent_1__hO(this%%, l_ev%%)
+  jv%% = FNjm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this%%, l_ev%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
 DEF FNReleaseControlledMotionGestureListener__m_onDiagonalDownLeftMotionGestureEvent_1__pO(this%%, p_ev%%)
   LOCAL l_ev%%
   l_ev%% = p_ev%%
-  jv%% = FNjm_onMotionGestureEvent_1__hO(this%%, l_ev%%)
+  jv%% = FNjm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this%%, l_ev%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
 DEF FNReleaseControlledMotionGestureListener__m_onDiagonalUpRightMotionGestureEvent_1__pO(this%%, p_ev%%)
   LOCAL l_ev%%
   l_ev%% = p_ev%%
-  jv%% = FNjm_onMotionGestureEvent_1__hO(this%%, l_ev%%)
+  jv%% = FNjm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this%%, l_ev%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
 DEF FNReleaseControlledMotionGestureListener__m_onDiagonalUpLeftMotionGestureEvent_1__pO(this%%, p_ev%%)
   LOCAL l_ev%%
   l_ev%% = p_ev%%
-  jv%% = FNjm_onMotionGestureEvent_1__hO(this%%, l_ev%%)
+  jv%% = FNjm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this%%, l_ev%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
@@ -115,7 +115,7 @@ DEF FNReleaseControlledMotionGestureListener__m_onPressedMotionGestureEvent_1__p
   jv%% = FNReleaseControlledMotionGestureListener__uset_isMouseGestureOccurring(this%%, 1)
   jv%% = FNReleaseControlledMotionGestureListener__uset_currentMotionGesture(this%%, FNjgetf_NO_MOTION(FNTouchMotionGestureFactory__s_getInstance_0))
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_onMotionGestureEvent_1__hO(this%%, l_ev%%)
+  jv%% = FNjm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this%%, l_ev%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
@@ -168,11 +168,11 @@ DEF FNReleaseControlledMotionGestureListener__m_onMotionGestureEvent_1__pO(this%
   l_motionGestureInput%% = FNjm_getMotionGesture_0(l_ev%%)
   IF (jexc%% <> 0) THEN = 0
   IF (l_motionGestureInput%% = FNjgetf_PRESSED(FNTouchMotionGestureFactory__s_getInstance_0)) THEN
-    jv%% = FNjm_onPressedMotionGestureEvent_1__hO(this%%, l_ev%%)
+    jv%% = FNjm_onPressedMotionGestureEvent_1__hO__xMotionGestureEvent(this%%, l_ev%%)
     IF (jexc%% <> 0) THEN = 0
   ELSE
     IF (l_motionGestureInput%% = FNjgetf_RELEASED(FNTouchMotionGestureFactory__s_getInstance_0)) THEN
-      jv%% = FNjm_released_1__hO(this%%, l_ev%%)
+      jv%% = FNjm_released_1__hO__xMotionGestureEvent(this%%, l_ev%%)
       IF (jexc%% <> 0) THEN = 0
     ELSE
       IF (FNReleaseControlledMotionGestureListener__uget_currentMotionGesture(this%%) <> l_motionGestureInput%%) THEN

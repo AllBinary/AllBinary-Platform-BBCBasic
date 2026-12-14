@@ -77,9 +77,9 @@ DEF FNCountedLayersHudPaintable__m_updateMeasurement_1__pO(this%%, p_graphics%%)
 = 0
 DEF FNCountedLayersHudPaintable__m_paint_1__pO(this%%, p_graphics%%)
   LOCAL l_graphics%%, l_lastWidth%%, l_widthEdge%%, l_size%%, l_count%%, l_y%%, l_countedLayerInterfaceFactory%%, l_pickedUpLayerInterfaceFactoryInterface%%, l_layerInterface%%
-  LOCAL l_charArray%%, l_index%%, jfirst_N73070%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%
+  LOCAL l_charArray%%, l_index%%, jfirst_N73085%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%
   l_graphics%% = p_graphics%%
-  jv%% = FNjm_process_1__hO(FNCountedLayersHudPaintable__uget_myFontProcessor(this%%), l_graphics%%)
+  jv%% = FNjm_process_1__hO__xGraphics(FNCountedLayersHudPaintable__uget_myFontProcessor(this%%), l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   l_lastWidth%% = FNjm_getLastWidth_0(FNCountedLayersHudPaintable__uget_displayInfoSingleton(this%%))
   IF (jexc%% <> 0) THEN = 0
@@ -92,12 +92,12 @@ DEF FNCountedLayersHudPaintable__m_paint_1__pO(this%%, p_graphics%%)
   l_layerInterface%% = 0
   l_charArray%% = 0
   l_index%% = FNCountedLayersHudPaintable__uget_startIndex(this%%)
-  jfirst_N73070%% = TRUE
+  jfirst_N73085%% = TRUE
   REPEAT
-    IF (NOT jfirst_N73070%%) THEN
+    IF (NOT jfirst_N73085%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N73070%% = FALSE
+    jfirst_N73085%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     l_countedLayerInterfaceFactory%% = FNjr_aget(FNCountedLayersHudPaintable__uget_partInterfaceArray(this%%), l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -109,11 +109,11 @@ DEF FNCountedLayersHudPaintable__m_paint_1__pO(this%%, p_graphics%%)
       l_y%% = FNji((40 + FNji((l_count%% * FNCountedLayersHudPaintable__uget_height(this%%)))))
       jv%% = FNjm_setPosition_3__hIII(l_layerInterface%%, l_widthEdge%%, l_y%%, FNjm_getZP_0(l_layerInterface%%))
       IF (jexc%% <> 0) THEN EXIT REPEAT
-      jv%% = FNjm_paint_1__hO(l_layerInterface%%, l_graphics%%)
+      jv%% = FNjm_paint_1__hO__xGraphics(l_layerInterface%%, l_graphics%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
       jv%% = FNjm_setColor_1__hI(l_graphics%%, FNCountedLayersHudPaintable__uget_countedTotalStringColor(this%%))
       IF (jexc%% <> 0) THEN EXIT REPEAT
-      jv%% = FNjm_paint_1__hO(l_countedLayerInterfaceFactory%%, l_graphics%%)
+      jv%% = FNjm_paint_1__hO__xGraphics(l_countedLayerInterfaceFactory%%, l_graphics%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
       l_charArray%% = FNjm_getTotalString_0(l_countedLayerInterfaceFactory%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT

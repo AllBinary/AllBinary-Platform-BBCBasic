@@ -43,7 +43,11 @@ DEF FNTrackingEventCircularStaticPool__s_getInstance_0
   = 0
 = 0
 DEF FNTrackingEventCircularStaticPool__m_init_0(this%%)
-  jv%% = FNjm_initAllBinaryEventCircularPool_1__hO(FNTrackingEventCircularStaticPool__uget_EVENT_POOL(this%%), FNTrackingEventFactory__new_0)
+  LOCAL jt_0%%, jt_1%%, jt_2%%
+  jt_0%% = FNTrackingEventCircularStaticPool__uget_EVENT_POOL(this%%)
+  jt_2%% = jt_0%%
+  jt_1%% = FNTrackingEventFactory__new_0
+  jv%% = FNjm_initAllBinaryEventCircularPool_1__hO__xTrackingEventFactory(jt_2%%, jt_1%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
@@ -52,7 +56,7 @@ DEF FNTrackingEventCircularStaticPool__m_getNextInstance_1__pO(this%%, p_layerIn
   l_layerInterface%% = p_layerInterface%%
   l_trackingEvent%% = FNjm_getNextInstance_0(FNTrackingEventCircularStaticPool__uget_EVENT_POOL(this%%))
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_setLayerInterfaceForCircularStaticPool_1__hO(l_trackingEvent%%, l_layerInterface%%)
+  jv%% = FNjm_setLayerInterfaceForCircularStaticPool_1__hO__xAllBinaryLayer(l_trackingEvent%%, l_layerInterface%%)
   IF (jexc%% <> 0) THEN = 0
   = l_trackingEvent%%
   = 0

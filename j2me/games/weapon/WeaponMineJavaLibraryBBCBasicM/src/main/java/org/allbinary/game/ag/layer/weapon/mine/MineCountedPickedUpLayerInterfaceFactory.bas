@@ -74,9 +74,9 @@ DEF FNMineCountedPickedUpLayerInterfaceFactory__m_getNextInstance_4__pOIII(this%
   l_x%% = p_x%%
   l_y%% = p_y%%
   l_z%% = p_z%%
-  l_sourceLayerInterface%% = FNjm_get_1__hO(l_hashtable%%, FNjm_getAt_1__hI(FNMineCountedPickedUpLayerInterfaceFactory__uget_smallIntegerSingletonFactory(this%%), 0))
+  l_sourceLayerInterface%% = FNjm_get_1__hO__xAny(l_hashtable%%, FNjm_getAt_1__hI(FNMineCountedPickedUpLayerInterfaceFactory__uget_smallIntegerSingletonFactory(this%%), 0))
   IF (jexc%% <> 0) THEN = 0
-  l_angle%% = FNjm_get_1__hO(l_hashtable%%, FNjm_getAt_1__hI(FNMineCountedPickedUpLayerInterfaceFactory__uget_smallIntegerSingletonFactory(this%%), 1))
+  l_angle%% = FNjm_get_1__hO__xAny(l_hashtable%%, FNjm_getAt_1__hI(FNMineCountedPickedUpLayerInterfaceFactory__uget_smallIntegerSingletonFactory(this%%), 1))
   IF (jexc%% <> 0) THEN = 0
   l_scoreableInterface%% = l_sourceLayerInterface%%
   jt_0%% = FNMineCountedPickedUpLayerInterfaceFactory__uget_weaponLayerCircularStaticPool(this%%)

@@ -131,7 +131,7 @@ DEF FNMultipassWaypointPathRunnable__m_processFirstRunnable_0(this%%)
     jt_3%% = FNjm_getWaypoint_0(FNjm_getWaypointBehavior_0(FNMultipassWaypointPathRunnable__uget_targetPathFindingLayer(this%%)))
     jt_5%% = jt_3%%
     jt_4%% = l_geographicMapCellPosition%%
-    jv%% = FNMultipassWaypointPathRunnable__uset_pathFindingInfo(jt_6%%, FNjm_getPathFindingInfo_1__hO(jt_5%%, jt_4%%))
+    jv%% = FNMultipassWaypointPathRunnable__uset_pathFindingInfo(jt_6%%, FNjm_getPathFindingInfo_1__hO__xGeographicMapCellPosition(jt_5%%, jt_4%%))
     IF (jexc%% <> 0) THEN EXIT REPEAT
     l_localPathFindingInfo%% = FNMultipassWaypointPathRunnable__uget_pathFindingInfo(this%%)
     jt_13%% = this%%
@@ -268,108 +268,111 @@ DEF FNMultipassWaypointPathRunnable__m_processEndRunnable_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-REM jclass FirstRunnable extends WaypointPathRunnableBase
+REM jclass FirstRunnable extends ARunnable
 REM jfield FirstRunnable jouter multipassWaypointPathRunnable
 REM jouter FirstRunnable MultipassWaypointPathRunnable
 REM jglobal o_FirstRunnable__sinit%% 0
 DEF FNFirstRunnable__clinit
   IF (o_FirstRunnable__sinit%% <> 0) THEN = 0
   o_FirstRunnable__sinit%% = 1
-  jv%% = FNWaypointPathRunnableBase__clinit
+  jv%% = FNARunnable__clinit
   = 0
 = 0
 DEF FNFirstRunnable__initFields(this%%)
   = 0
 = 0
-DEF FNMultipassWaypointPathRunnable__init_1(this%%, p_multipassWaypointPathRunnable%%)
+DEF FNFirstRunnable__init_2(this%%, p_jouter%%, p_multipassWaypointPathRunnable%%)
   LOCAL l_multipassWaypointPathRunnable%%
+  jv%% = FNFirstRunnable__uset_jouter(this%%, p_jouter%%)
   l_multipassWaypointPathRunnable%% = p_multipassWaypointPathRunnable%%
-  jv%% = FNWaypointPathRunnableBase__init_0(this%%)
+  jv%% = FNARunnable__init_0(this%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNMultipassWaypointPathRunnable__initFields(this%%)
-  jv%% = FNMultipassWaypointPathRunnable__uset_multipassWaypointPathRunnable(this%%, l_multipassWaypointPathRunnable%%)
+  jv%% = FNFirstRunnable__initFields(this%%)
+  jv%% = FNFirstRunnable__uset_multipassWaypointPathRunnable(this%%, l_multipassWaypointPathRunnable%%)
   = 0
 = 0
-DEF FNMultipassWaypointPathRunnable__new_1(p_multipassWaypointPathRunnable%%)
+DEF FNFirstRunnable__new_2(p_jouter%%, p_multipassWaypointPathRunnable%%)
   LOCAL this%%
-  jv%% = FNMultipassWaypointPathRunnable__clinit
-  this%% = FNjnew(jcid_MultipassWaypointPathRunnable%%, jsize_MultipassWaypointPathRunnable%%)
-  jv%% = FNMultipassWaypointPathRunnable__init_1(this%%, p_multipassWaypointPathRunnable%%)
+  jv%% = FNFirstRunnable__clinit
+  this%% = FNjnew(jcid_FirstRunnable%%, jsize_FirstRunnable%%)
+  jv%% = FNFirstRunnable__init_2(this%%, p_jouter%%, p_multipassWaypointPathRunnable%%)
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNMultipassWaypointPathRunnable__m_run_0(this%%)
-  jv%% = FNjm_processFirstRunnable_0(FNMultipassWaypointPathRunnable__uget_multipassWaypointPathRunnable(this%%))
+DEF FNFirstRunnable__m_run_0(this%%)
+  jv%% = FNjm_processFirstRunnable_0(FNFirstRunnable__uget_multipassWaypointPathRunnable(this%%))
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-REM jclass SecondRunnable extends WaypointPathRunnableBase
+REM jclass SecondRunnable extends ARunnable
 REM jfield SecondRunnable jouter multipassWaypointPathRunnable
 REM jouter SecondRunnable MultipassWaypointPathRunnable
 REM jglobal o_SecondRunnable__sinit%% 0
 DEF FNSecondRunnable__clinit
   IF (o_SecondRunnable__sinit%% <> 0) THEN = 0
   o_SecondRunnable__sinit%% = 1
-  jv%% = FNWaypointPathRunnableBase__clinit
+  jv%% = FNARunnable__clinit
   = 0
 = 0
 DEF FNSecondRunnable__initFields(this%%)
   = 0
 = 0
-DEF FNMultipassWaypointPathRunnable__init_1(this%%, p_multipassWaypointPathRunnable%%)
+DEF FNSecondRunnable__init_2(this%%, p_jouter%%, p_multipassWaypointPathRunnable%%)
   LOCAL l_multipassWaypointPathRunnable%%
+  jv%% = FNSecondRunnable__uset_jouter(this%%, p_jouter%%)
   l_multipassWaypointPathRunnable%% = p_multipassWaypointPathRunnable%%
-  jv%% = FNWaypointPathRunnableBase__init_0(this%%)
+  jv%% = FNARunnable__init_0(this%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNMultipassWaypointPathRunnable__initFields(this%%)
-  jv%% = FNMultipassWaypointPathRunnable__uset_multipassWaypointPathRunnable(this%%, l_multipassWaypointPathRunnable%%)
+  jv%% = FNSecondRunnable__initFields(this%%)
+  jv%% = FNSecondRunnable__uset_multipassWaypointPathRunnable(this%%, l_multipassWaypointPathRunnable%%)
   = 0
 = 0
-DEF FNMultipassWaypointPathRunnable__new_1(p_multipassWaypointPathRunnable%%)
+DEF FNSecondRunnable__new_2(p_jouter%%, p_multipassWaypointPathRunnable%%)
   LOCAL this%%
-  jv%% = FNMultipassWaypointPathRunnable__clinit
-  this%% = FNjnew(jcid_MultipassWaypointPathRunnable%%, jsize_MultipassWaypointPathRunnable%%)
-  jv%% = FNMultipassWaypointPathRunnable__init_1(this%%, p_multipassWaypointPathRunnable%%)
+  jv%% = FNSecondRunnable__clinit
+  this%% = FNjnew(jcid_SecondRunnable%%, jsize_SecondRunnable%%)
+  jv%% = FNSecondRunnable__init_2(this%%, p_jouter%%, p_multipassWaypointPathRunnable%%)
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNMultipassWaypointPathRunnable__m_run_0(this%%)
-  jv%% = FNjm_processSecondRunnable_0(FNMultipassWaypointPathRunnable__uget_multipassWaypointPathRunnable(this%%))
+DEF FNSecondRunnable__m_run_0(this%%)
+  jv%% = FNjm_processSecondRunnable_0(FNSecondRunnable__uget_multipassWaypointPathRunnable(this%%))
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-REM jclass EndRunnable extends WaypointPathRunnableBase
+REM jclass EndRunnable extends ARunnable
 REM jfield EndRunnable jouter multipassWaypointPathRunnable
 REM jouter EndRunnable MultipassWaypointPathRunnable
 REM jglobal o_EndRunnable__sinit%% 0
 DEF FNEndRunnable__clinit
   IF (o_EndRunnable__sinit%% <> 0) THEN = 0
   o_EndRunnable__sinit%% = 1
-  jv%% = FNWaypointPathRunnableBase__clinit
+  jv%% = FNARunnable__clinit
   = 0
 = 0
 DEF FNEndRunnable__initFields(this%%)
   = 0
 = 0
-DEF FNMultipassWaypointPathRunnable__init_1(this%%, p_multipassWaypointPathRunnable%%)
+DEF FNEndRunnable__init_2(this%%, p_jouter%%, p_multipassWaypointPathRunnable%%)
   LOCAL l_multipassWaypointPathRunnable%%
+  jv%% = FNEndRunnable__uset_jouter(this%%, p_jouter%%)
   l_multipassWaypointPathRunnable%% = p_multipassWaypointPathRunnable%%
-  jv%% = FNWaypointPathRunnableBase__init_0(this%%)
+  jv%% = FNARunnable__init_0(this%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNMultipassWaypointPathRunnable__initFields(this%%)
-  jv%% = FNMultipassWaypointPathRunnable__uset_multipassWaypointPathRunnable(this%%, l_multipassWaypointPathRunnable%%)
+  jv%% = FNEndRunnable__initFields(this%%)
+  jv%% = FNEndRunnable__uset_multipassWaypointPathRunnable(this%%, l_multipassWaypointPathRunnable%%)
   = 0
 = 0
-DEF FNMultipassWaypointPathRunnable__new_1(p_multipassWaypointPathRunnable%%)
+DEF FNEndRunnable__new_2(p_jouter%%, p_multipassWaypointPathRunnable%%)
   LOCAL this%%
-  jv%% = FNMultipassWaypointPathRunnable__clinit
-  this%% = FNjnew(jcid_MultipassWaypointPathRunnable%%, jsize_MultipassWaypointPathRunnable%%)
-  jv%% = FNMultipassWaypointPathRunnable__init_1(this%%, p_multipassWaypointPathRunnable%%)
+  jv%% = FNEndRunnable__clinit
+  this%% = FNjnew(jcid_EndRunnable%%, jsize_EndRunnable%%)
+  jv%% = FNEndRunnable__init_2(this%%, p_jouter%%, p_multipassWaypointPathRunnable%%)
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNMultipassWaypointPathRunnable__m_run_0(this%%)
-  jv%% = FNjm_processEndRunnable_0(FNMultipassWaypointPathRunnable__uget_multipassWaypointPathRunnable(this%%))
+DEF FNEndRunnable__m_run_0(this%%)
+  jv%% = FNjm_processEndRunnable_0(FNEndRunnable__uget_multipassWaypointPathRunnable(this%%))
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

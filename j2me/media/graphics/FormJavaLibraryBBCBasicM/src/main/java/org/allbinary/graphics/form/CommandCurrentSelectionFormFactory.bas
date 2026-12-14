@@ -37,7 +37,7 @@ DEF FNCommandCurrentSelectionFormFactory__s_getInstance_8__pSAOOIZOO(p_title%%, 
   IF (FNjm_isFeature_1__hU(FNFeatures__s_getInstance_0, FNjgetf_TOUCH_ENABLED(FNTouchFeatureFactory__s_getInstance_0)) <> 0) THEN
     l_scrollSelectionForm%% = FNCommandCurrentSelectionForm__new_6(l_title%%, l_items%%, l_border%%, l_moveForSmallScreen%%, l_backgroundBasicColor%%, l_foregroundBasicColor%%)
     IF (jexc%% <> 0) THEN = 0
-    jv%% = FNjm_init_2__hOO(l_scrollSelectionForm%%, l_rectangle%%, l_formType%%)
+    jv%% = FNjm_init_2__hOO__xRectangle_FormType(l_scrollSelectionForm%%, l_rectangle%%, l_formType%%)
     IF (jexc%% <> 0) THEN = 0
     = l_scrollSelectionForm%%
   ELSE

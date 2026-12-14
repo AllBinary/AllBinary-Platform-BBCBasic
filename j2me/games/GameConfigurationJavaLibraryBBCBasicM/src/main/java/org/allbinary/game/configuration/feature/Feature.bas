@@ -55,7 +55,7 @@ DEF FNFeature__s_add_2__pSO(p_name%%, p_gameFeature%%)
   jv%% = FNFeature__clinit
   l_name%% = p_name%%
   l_gameFeature%% = p_gameFeature%%
-  jv%% = FNjm_put_2__hSO(FNFeature__sget_hashtable, l_name%%, l_gameFeature%%)
+  jv%% = FNjm_put_2__hSO__xString_Feature(FNFeature__sget_hashtable, l_name%%, l_gameFeature%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

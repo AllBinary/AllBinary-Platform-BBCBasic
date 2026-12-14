@@ -50,15 +50,15 @@ DEF FNSpriteIndexedAnimation__m_getAnimationSize_0(this%%)
   = 0
 = 0
 DEF FNSpriteIndexedAnimation__m_setBasicColorP_1__pO(this%%, p_basicColor%%)
-  LOCAL l_basicColor%%, l_index%%, jfirst_N73762%%
+  LOCAL l_basicColor%%, l_index%%, jfirst_N73789%%
   l_basicColor%% = p_basicColor%%
   l_index%% = 0
-  jfirst_N73762%% = TRUE
+  jfirst_N73789%% = TRUE
   REPEAT
-    IF (NOT jfirst_N73762%%) THEN
+    IF (NOT jfirst_N73789%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N73762%% = FALSE
+    jfirst_N73789%% = FALSE
     IF (NOT (l_index%% < FNjr_alen(FNSpriteIndexedAnimation__uget_basicColorArray(this%%)))) THEN EXIT REPEAT
     IF (l_basicColor%% = FNjr_aget(FNSpriteIndexedAnimation__uget_basicColorArray(this%%), l_index%%)) THEN
       jv%% = FNjm_setFrame_1__hI(this%%, l_index%%)
@@ -87,7 +87,7 @@ DEF FNSpriteIndexedAnimation__m_paintFrame_4__pOIII(this%%, p_graphics%%, p_fram
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_setPosition_2__hII(FNSpriteIndexedAnimation__uget_sprite(this%%), l_x%%, l_y%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_paint_1__hO(FNSpriteIndexedAnimation__uget_sprite(this%%), l_graphics%%)
+  jv%% = FNjm_paint_1__hO__xGraphics(FNSpriteIndexedAnimation__uget_sprite(this%%), l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
@@ -98,14 +98,14 @@ DEF FNSpriteIndexedAnimation__m_paintXY_3__pOII(this%%, p_graphics%%, p_x%%, p_y
   l_y%% = p_y%%
   jv%% = FNjm_setPosition_2__hII(FNSpriteIndexedAnimation__uget_sprite(this%%), l_x%%, l_y%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_paint_1__hO(FNSpriteIndexedAnimation__uget_sprite(this%%), l_graphics%%)
+  jv%% = FNjm_paint_1__hO__xGraphics(FNSpriteIndexedAnimation__uget_sprite(this%%), l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
 DEF FNSpriteIndexedAnimation__m_paint_1__pO(this%%, p_graphics%%)
   LOCAL l_graphics%%
   l_graphics%% = p_graphics%%
-  jv%% = FNjm_paint_1__hO(FNSpriteIndexedAnimation__uget_sprite(this%%), l_graphics%%)
+  jv%% = FNjm_paint_1__hO__xGraphics(FNSpriteIndexedAnimation__uget_sprite(this%%), l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

@@ -92,7 +92,7 @@ DEF FNSmallBasicColorCacheFactory__m_getAndOrCreate_1__pI(this%%, p_colorAsInt%%
   jt_3%% = FNjgetf_EMPTY_STRING(FNStringUtil__s_getInstance_0)
   l_basicColor%% = FNjm_createInstanceAN_3__hIIS(jt_4%%, jt_5%%, jt_6%%, jt_3%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_add_1__hO(this%%, l_basicColor%%)
+  jv%% = FNjm_add_1__hO__xBasicColor(this%%, l_basicColor%%)
   IF (jexc%% <> 0) THEN = 0
   = l_basicColor%%
   = 0

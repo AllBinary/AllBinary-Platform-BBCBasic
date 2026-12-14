@@ -80,9 +80,9 @@ DEF FNUpgradeDowngradeTouchButtonsBuilder__m_getList_0(this%%)
       jt_23%% = FNjm_getRowsRemainderHalf_0(l_touchButtonLocationHelper%%)
       l_DOWN%% = FNTouchButton__s_createButton_6__hUUUUII(jt_24%%, jt_25%%, jt_26%%, jt_27%%, jt_28%%, jt_23%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
-      jv%% = FNjm_add_1__hO(l_list%%, l_UP%%)
+      jv%% = FNjm_add_1__hO__xTouchButton(l_list%%, l_UP%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
-      jv%% = FNjm_add_1__hO(l_list%%, l_DOWN%%)
+      jv%% = FNjm_add_1__hO__xTouchButton(l_list%%, l_DOWN%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
     ENDIF
     = l_list%%

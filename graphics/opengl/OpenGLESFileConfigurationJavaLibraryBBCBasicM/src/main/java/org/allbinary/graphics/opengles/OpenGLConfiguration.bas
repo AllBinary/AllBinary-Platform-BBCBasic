@@ -224,7 +224,7 @@ DEF FNOpenGLConfiguration__m_read_0(this%%)
   = 0
 = 0
 DEF FNOpenGLConfiguration__m_write_0(this%%)
-  LOCAL l_closeable%%, l_fileInputStreamFactory%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, l_fileOutputStream%%, l_dataOutputStream%%, jt_5%%, l_e%%, jsave_N75077%%
+  LOCAL l_closeable%%, l_fileInputStreamFactory%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, l_fileOutputStream%%, l_dataOutputStream%%, jt_5%%, l_e%%, jsave_N75197%%
   l_closeable%% = FNNullCloseable__sget_NULL_CLOSEABLE
   REPEAT
     jv%% = FNPreLogUtil__s_put_3__hSOS(FNjr_concat(FNjr_str(jls_eb34348b7bac344a%%), FNjm_toString_0(this%%)), this%%, FNjr_str(jls_efb2a684e4afb7d5%%))
@@ -270,12 +270,12 @@ DEF FNOpenGLConfiguration__m_write_0(this%%)
     jv%% = FNjthrow(l_e%%)
     IF (jexc%% <> 0) THEN = 0
   ENDIF
-  jsave_N75077%% = jexc%%
+  jsave_N75197%% = jexc%%
   jexc%% = 0
-  jv%% = FNjm_close_1__hO(FNStreamUtil__s_getInstance_0, l_closeable%%)
+  jv%% = FNjm_close_1__hO__xCloseable(FNStreamUtil__s_getInstance_0, l_closeable%%)
   IF (jexc%% <> 0) THEN = 0
   IF (jexc%% = 0) THEN
-    jexc%% = jsave_N75077%%
+    jexc%% = jsave_N75197%%
   ENDIF
   IF (jexc%% <> 0) THEN = 0
   = 0
@@ -395,7 +395,7 @@ DEF FNOpenGLConfiguration__m_update_2__pOZ(this%%, p_gameFeature%%, p_colorLocke
   IF (jexc%% <> 0) THEN = 0
   l_modified%% = 0
   IF (l_gameFeature%% = FNjgetf_OPENGL(l_openGLFeatureFactory%%)) THEN
-    IF (FNjm_isFeature_1__hO(l_features%%, l_gameFeature%%) <> 0) THEN
+    IF (FNjm_isFeature_1__hO__xFeature(l_features%%, l_gameFeature%%) <> 0) THEN
       IF ((((FNjm_isOpenGL_0(this%%) <> 0) = 0) AND 1) <> 0) THEN
         jv%% = FNjm_setOpenGL_1__hZ(this%%, 1)
         IF (jexc%% <> 0) THEN = 0
@@ -414,9 +414,9 @@ DEF FNOpenGLConfiguration__m_update_2__pOZ(this%%, p_gameFeature%%, p_colorLocke
     jt_0%% = (l_gameFeature%% = FNjgetf_OPENGL_AS_GAME_THREAD(l_openGLFeatureFactory%%))
   ENDIF
   IF jt_0%% THEN
-    IF (FNjm_isFeature_1__hO(l_features%%, l_gameFeature%%) <> 0) THEN
+    IF (FNjm_isFeature_1__hO__xFeature(l_features%%, l_gameFeature%%) <> 0) THEN
       IF (l_gameFeature%% <> FNjm_getType_0(this%%)) THEN
-        jv%% = FNjm_setType_1__hO(this%%, l_gameFeature%%)
+        jv%% = FNjm_setType_1__hO__xOpenGLFeature(this%%, l_gameFeature%%)
         IF (jexc%% <> 0) THEN = 0
         l_modified%% = 1
       ENDIF
@@ -431,9 +431,9 @@ DEF FNOpenGLConfiguration__m_update_2__pOZ(this%%, p_gameFeature%%, p_colorLocke
     jt_2%% = (l_gameFeature%% = FNjgetf_IMAGE_COLOR_DEPTH_8888(l_openGLFeatureFactory%%))
   ENDIF
   IF jt_2%% THEN
-    IF (FNjm_isFeature_1__hO(l_features%%, l_gameFeature%%) <> 0) THEN
+    IF (FNjm_isFeature_1__hO__xFeature(l_features%%, l_gameFeature%%) <> 0) THEN
       IF (FNjm_getImageColor_0(this%%) <> l_gameFeature%%) THEN
-        jv%% = FNjm_setImageColor_1__hO(this%%, l_gameFeature%%)
+        jv%% = FNjm_setImageColor_1__hO__xOpenGLFeature(this%%, l_gameFeature%%)
         IF (jexc%% <> 0) THEN = 0
         IF (l_colorLocked%% <> 0) THEN
           IF (l_gameFeature%% = FNjgetf_IMAGE_COLOR_DEPTH_4444(l_openGLFeatureFactory%%)) THEN
@@ -464,9 +464,9 @@ DEF FNOpenGLConfiguration__m_update_2__pOZ(this%%, p_gameFeature%%, p_colorLocke
     jt_4%% = (l_gameFeature%% = FNjgetf_OPENGL_COLOR_DEPTH_8888(l_openGLFeatureFactory%%))
   ENDIF
   IF jt_4%% THEN
-    IF (FNjm_isFeature_1__hO(l_features%%, l_gameFeature%%) <> 0) THEN
+    IF (FNjm_isFeature_1__hO__xFeature(l_features%%, l_gameFeature%%) <> 0) THEN
       IF (FNjm_getColor_0(this%%) <> l_gameFeature%%) THEN
-        jv%% = FNjm_setColor_1__hO(this%%, l_gameFeature%%)
+        jv%% = FNjm_setColor_1__hO__xOpenGLFeature(this%%, l_gameFeature%%)
         IF (jexc%% <> 0) THEN = 0
         l_modified%% = 1
       ENDIF
@@ -477,8 +477,8 @@ DEF FNOpenGLConfiguration__m_update_2__pOZ(this%%, p_gameFeature%%, p_colorLocke
     jt_5%% = (l_gameFeature%% = FNjgetf_OPENGL_MINIMUM(l_openGLFeatureFactory%%))
   ENDIF
   IF jt_5%% THEN
-    IF (FNjm_isFeature_1__hO(l_features%%, l_gameFeature%%) <> 0) THEN
-      jv%% = FNjm_setVersionSelector_1__hO(this%%, l_gameFeature%%)
+    IF (FNjm_isFeature_1__hO__xFeature(l_features%%, l_gameFeature%%) <> 0) THEN
+      jv%% = FNjm_setVersionSelector_1__hO__xOpenGLFeature(this%%, l_gameFeature%%)
       IF (jexc%% <> 0) THEN = 0
     ENDIF
     l_modified%% = 1

@@ -66,7 +66,7 @@ DEF FNBasicGraphicsPipeline__m_translate_2__pII(this%%, p_x%%, p_y%%)
       jv%% = FNjm_add_1__hU(jt_1%%, jt_0%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
     ELSE
-      jv%% = FNjm_add_1__hO(l_newBasicArrayList%%, l_secondPoint%%)
+      jv%% = FNjm_add_1__hO__xGPoint(l_newBasicArrayList%%, l_secondPoint%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
     ENDIF
   UNTIL FALSE
@@ -120,10 +120,10 @@ DEF FNBasicGraphicsPipeline__m_rotate_1__pI(this%%, p_angle%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
       l_point%% = FNjm_createXY_2__hII(l_pointFactory%%, FNjidiv(FNji(l_secondX%%), 10000), FNjidiv(FNji(l_secondY%%), 10000))
       IF (jexc%% <> 0) THEN EXIT REPEAT
-      jv%% = FNjm_add_1__hO(l_newBasicArrayList%%, l_point%%)
+      jv%% = FNjm_add_1__hO__xGPoint(l_newBasicArrayList%%, l_point%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
     ELSE
-      jv%% = FNjm_add_1__hO(l_newBasicArrayList%%, l_secondPoint%%)
+      jv%% = FNjm_add_1__hO__xGPoint(l_newBasicArrayList%%, l_secondPoint%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
     ENDIF
   UNTIL FALSE
@@ -165,10 +165,10 @@ DEF FNBasicGraphicsPipeline__m_mirror_1__pI(this%%, p_width%%)
       ENDIF
       l_point%% = FNjm_createXY_2__hII(l_pointFactory%%, l_newX%%, FNjm_getY_0(l_secondPoint%%))
       IF (jexc%% <> 0) THEN EXIT REPEAT
-      jv%% = FNjm_add_1__hO(l_newBasicArrayList%%, l_point%%)
+      jv%% = FNjm_add_1__hO__xGPoint(l_newBasicArrayList%%, l_point%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
     ELSE
-      jv%% = FNjm_add_1__hO(l_newBasicArrayList%%, l_secondPoint%%)
+      jv%% = FNjm_add_1__hO__xGPoint(l_newBasicArrayList%%, l_secondPoint%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
     ENDIF
   UNTIL FALSE

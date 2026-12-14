@@ -46,8 +46,8 @@ DEF FNDestroyedEventHandler__new_0
 DEF FNDestroyedEventHandler__m_addListener_1__pO(this%%, p_collidableDestroyableDamageableLayer%%)
   LOCAL l_collidableDestroyableDamageableLayer%%
   l_collidableDestroyableDamageableLayer%% = p_collidableDestroyableDamageableLayer%%
-  IF ((((FNjm_contains_1__hO(FNDestroyedEventHandler__uget_list(this%%), l_collidableDestroyableDamageableLayer%%) <> 0) = 0) AND 1) <> 0) THEN
-    jv%% = FNjm_add_1__hO(FNDestroyedEventHandler__uget_list(this%%), l_collidableDestroyableDamageableLayer%%)
+  IF ((((FNjm_contains_1__hO__xCollidableDestroyableDamageableLayer(FNDestroyedEventHandler__uget_list(this%%), l_collidableDestroyableDamageableLayer%%) <> 0) = 0) AND 1) <> 0) THEN
+    jv%% = FNjm_add_1__hO__xCollidableDestroyableDamageableLayer(FNDestroyedEventHandler__uget_list(this%%), l_collidableDestroyableDamageableLayer%%)
     IF (jexc%% <> 0) THEN = 0
   ENDIF
   = 0
@@ -62,25 +62,25 @@ DEF FNDestroyedEventHandler__m_removeAllListeners_0(this%%)
 DEF FNDestroyedEventHandler__m_removeListener_1__pO(this%%, p_eventListenerInterface%%)
   LOCAL l_eventListenerInterface%%
   l_eventListenerInterface%% = p_eventListenerInterface%%
-  jv%% = FNjm_remove_1__hO(FNDestroyedEventHandler__uget_list(this%%), l_eventListenerInterface%%)
+  jv%% = FNjm_remove_1__hO__xEventListenerInterface(FNDestroyedEventHandler__uget_list(this%%), l_eventListenerInterface%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNBasicEventHandler__m_removeListener_1__hO(this%%, l_eventListenerInterface%%)
+  jv%% = FNBasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(this%%, l_eventListenerInterface%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
 DEF FNDestroyedEventHandler__m_fireEvent_1__pO(this%%, p_eventObject%%)
-  LOCAL l_eventObject%%, l_index%%, jfirst_N74330%%, l_collidableDestroyableDamageableLayer%%, jt_0%%, l_e%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%
+  LOCAL l_eventObject%%, l_index%%, jfirst_N74345%%, l_collidableDestroyableDamageableLayer%%, jt_0%%, l_e%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%
   l_eventObject%% = p_eventObject%%
   l_index%% = FNjm_size_0(FNDestroyedEventHandler__uget_list(this%%))
-  jfirst_N74330%% = TRUE
+  jfirst_N74345%% = TRUE
   REPEAT
-    jfirst_N74330%% = FALSE
+    jfirst_N74345%% = FALSE
     l_index%% = FNji(l_index%% - 1)
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
     REPEAT
       l_collidableDestroyableDamageableLayer%% = FNjr_aget(FNjgetf_objectArray(FNDestroyedEventHandler__uget_list(this%%)), l_index%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
-      jv%% = FNjm_onDestroyed_1__hO(l_collidableDestroyableDamageableLayer%%, l_eventObject%%)
+      jv%% = FNjm_onDestroyed_1__hO__xDestroyedEvent(l_collidableDestroyableDamageableLayer%%, l_eventObject%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
       EXIT REPEAT
     UNTIL FALSE
@@ -103,7 +103,7 @@ DEF FNDestroyedEventHandler__m_fireEvent_1__pO(this%%, p_eventObject%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
   UNTIL FALSE
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNBasicEventHandler__m_fireEvent_1__hO(this%%, l_eventObject%%)
+  jv%% = FNBasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject(this%%, l_eventObject%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
@@ -112,7 +112,7 @@ DEF FNDestroyedEventHandler__m_process_2__pOO(this%%, p_eventObject%%, p_eventLi
   l_eventObject%% = p_eventObject%%
   l_eventListenerInterface%% = p_eventListenerInterface%%
   l_destroyedEventListenerInterface%% = l_eventListenerInterface%%
-  jv%% = FNjm_onDestroyed_1__hO(l_destroyedEventListenerInterface%%, l_eventObject%%)
+  jv%% = FNjm_onDestroyed_1__hO__xDestroyedEvent(l_destroyedEventListenerInterface%%, l_eventObject%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

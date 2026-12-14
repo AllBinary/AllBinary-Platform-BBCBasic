@@ -133,7 +133,7 @@ DEF FNOperatingSystemFactory__m_getOperatingSystemInstance_0(this%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
       jv%% = FNjr_println(FNjm_toString_0(l_log%%))
       IF (jexc%% <> 0) THEN EXIT REPEAT
-      jv%% = FNjm_putL_1__hO(FNOperatingSystemFactory__uget_logUtil(this%%), l_log%%)
+      jv%% = FNjm_putL_1__hO__xLog(FNOperatingSystemFactory__uget_logUtil(this%%), l_log%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
     ENDIF
     = FNOperatingSystemFactory__uget_genericOperatingSystem(this%%)

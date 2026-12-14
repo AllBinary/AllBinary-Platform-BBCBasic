@@ -123,7 +123,7 @@ DEF FNGameInputMappingCanvas__m_initCommands_1__pO(this%%, p_cmdListener%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_addCommand_1__hU(this%%, FNGameInputMappingInstructionsCanvas__sget_DISPLAY)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_setCommandListener_1__hO(this%%, l_cmdListener%%)
+  jv%% = FNjm_setCommandListener_1__hO__xCommandListener(this%%, l_cmdListener%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
@@ -175,7 +175,7 @@ DEF FNGameInputMappingCanvas__m_addGameKey_2__pIZ(this%%, p_keyCode%%, p_repeate
     IF (jexc%% <> 0) THEN EXIT REPEAT
     l_input%% = FNjm_getInstanceById_1__hI(FNGameInputMappingCanvas__uget_inputFactory(this%%), l_keyCode%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
-    jv%% = FNjm_processInputMapping_2__hOO(this%%, l_gameKey%%, l_input%%)
+    jv%% = FNjm_processInputMapping_2__hOO__xGameKey_Input(this%%, l_gameKey%%, l_input%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     EXIT REPEAT
   UNTIL FALSE
@@ -206,11 +206,11 @@ DEF FNGameInputMappingCanvas__m_processInputMapping_2__pOO(this%%, p_gameKey%%, 
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_append_1__hS(l_stringBuffer%%, FNjr_str(jls_fa6e169f0246dec4%%))
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_append_1__hS(l_stringBuffer%%, FNjm_toString_1__hO(FNGameInputMappingCanvas__uget_stringUtil(this%%), l_gameKey%%))
+  jv%% = FNjm_append_1__hS(l_stringBuffer%%, FNjm_toString_1__hO__xGameKey(FNGameInputMappingCanvas__uget_stringUtil(this%%), l_gameKey%%))
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_append_1__hS(l_stringBuffer%%, FNjr_str(jls_41e4a282d4feb48d%%))
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_append_1__hS(l_stringBuffer%%, FNjm_toString_1__hO(FNGameInputMappingCanvas__uget_stringUtil(this%%), l_input%%))
+  jv%% = FNjm_append_1__hS(l_stringBuffer%%, FNjm_toString_1__hO__xInput(FNGameInputMappingCanvas__uget_stringUtil(this%%), l_input%%))
   IF (jexc%% <> 0) THEN = 0
   jt_0%% = FNGameInputMappingCanvas__uget_logUtil(this%%)
   jt_3%% = jt_0%%
@@ -221,10 +221,10 @@ DEF FNGameInputMappingCanvas__m_processInputMapping_2__pOO(this%%, p_gameKey%%, 
   jv%% = FNjm_putF_3__hSOS(jt_3%%, jt_4%%, jt_5%%, jt_2%%)
   IF (jexc%% <> 0) THEN = 0
   IF (FNGameInputMappingCanvas__uget_selectedGameKey(this%%) <> FNGameInputMappingCanvas__uget_NONE(this%%)) THEN
-    jv%% = FNjm_gameActionCrud_2__hOO(this%%, l_gameKey%%, l_input%%)
+    jv%% = FNjm_gameActionCrud_2__hOO__xGameKey_Input(this%%, l_gameKey%%, l_input%%)
     IF (jexc%% <> 0) THEN = 0
   ELSE
-    jv%% = FNjm_setSelectedAction_1__hO(this%%, l_gameKey%%)
+    jv%% = FNjm_setSelectedAction_1__hO__xGameKey(this%%, l_gameKey%%)
     IF (jexc%% <> 0) THEN = 0
   ENDIF
   = 0
@@ -236,7 +236,7 @@ DEF FNGameInputMappingCanvas__m_setSelectedAction_1__pO(this%%, p_gameKey%%)
   jt_6%% = jt_3%%
   jt_0%% = FNjm_append_1__hS(FNStringMaker__new_0, FNjr_str(jls_4616ce0de0707fe6%%))
   jt_2%% = jt_0%%
-  jt_1%% = FNjm_toString_1__hO(FNGameInputMappingCanvas__uget_stringUtil(this%%), l_gameKey%%)
+  jt_1%% = FNjm_toString_1__hO__xGameKey(FNGameInputMappingCanvas__uget_stringUtil(this%%), l_gameKey%%)
   jt_4%% = FNjm_toString_0(FNjm_append_1__hS(jt_2%%, jt_1%%))
   jt_7%% = jt_4%%
   jt_8%% = this%%
@@ -283,14 +283,14 @@ DEF FNGameInputMappingCanvas__m_gameActionCrud_2__pOO(this%%, p_gameKey%%, p_inp
     jt_5%% = FNGameInputMappingCanvas__uget_selectedGameKey(this%%)
     l_list%% = FNjm_getMappedInput_1__hO(jt_6%%, jt_5%%)
     IF (jexc%% <> 0) THEN = 0
-    l_isInputAlreadyMappedToSelectedAction%% = FNjm_contains_1__hO(l_list%%, l_input%%)
+    l_isInputAlreadyMappedToSelectedAction%% = FNjm_contains_1__hO__xInput(l_list%%, l_input%%)
     IF (jexc%% <> 0) THEN = 0
     IF (l_isInputAlreadyMappedToSelectedAction%% <> 0) THEN
       jt_10%% = FNGameInputMappingCanvas__uget_logUtil(this%%)
       jt_13%% = jt_10%%
       jt_7%% = FNjm_append_1__hS(FNStringMaker__new_0, FNjr_str(jls_b9dc8fe1f55f84d7%%))
       jt_9%% = jt_7%%
-      jt_8%% = FNjm_toString_1__hO(FNGameInputMappingCanvas__uget_stringUtil(this%%), l_input%%)
+      jt_8%% = FNjm_toString_1__hO__xInput(FNGameInputMappingCanvas__uget_stringUtil(this%%), l_input%%)
       jt_11%% = FNjm_toString_0(FNjm_append_1__hS(jt_9%%, jt_8%%))
       jt_14%% = jt_11%%
       jt_15%% = this%%
@@ -308,15 +308,15 @@ DEF FNGameInputMappingCanvas__m_gameActionCrud_2__pOO(this%%, p_gameKey%%, p_inp
       jv%% = FNjm_onChangeRepaint_1__hO(FNGameInputMappingCanvas__uget_repaintBehavior(this%%), this%%)
       IF (jexc%% <> 0) THEN = 0
     ELSE
-      jv%% = FNjm_addNewMapping_2__hOO(this%%, l_gameKey%%, l_input%%)
+      jv%% = FNjm_addNewMapping_2__hOO__xGameKey_Input(this%%, l_gameKey%%, l_input%%)
       IF (jexc%% <> 0) THEN = 0
     ENDIF
   ELSE
-    IF (FNjm_isDelete_1__hO(FNGameInputMappingCanvas__uget_inputMapping(this%%), l_input%%) <> 0) THEN
+    IF (FNjm_isDelete_1__hO__xInput(FNGameInputMappingCanvas__uget_inputMapping(this%%), l_input%%) <> 0) THEN
       jv%% = FNjm_deleteCurrentMapping_0(this%%)
       IF (jexc%% <> 0) THEN = 0
     ELSE
-      jv%% = FNjm_setSelectedAction_1__hO(this%%, l_gameKey%%)
+      jv%% = FNjm_setSelectedAction_1__hO__xGameKey(this%%, l_gameKey%%)
       IF (jexc%% <> 0) THEN = 0
     ENDIF
   ENDIF
@@ -333,11 +333,11 @@ DEF FNGameInputMappingCanvas__m_addNewMapping_2__pOO(this%%, p_gameKey%%, p_inpu
   jt_1%% = FNjgetf_START(FNGameInputMappingCanvas__uget_commonStrings(this%%))
   jv%% = FNjm_putF_3__hSOS(jt_2%%, jt_1%%, this%%, l_METHOD_NAME%%)
   IF (jexc%% <> 0) THEN = 0
-  l_isInputAlreadyMapped%% = FNjm_isMapped_1__hO(FNjm_getInputMapping_0(FNGameInputMappingCanvas__uget_inputMapping(this%%)), l_input%%)
+  l_isInputAlreadyMapped%% = FNjm_isMapped_1__hO__xInput(FNjm_getInputMapping_0(FNGameInputMappingCanvas__uget_inputMapping(this%%)), l_input%%)
   IF (jexc%% <> 0) THEN = 0
   jt_3%% = ((((l_isInputAlreadyMapped%% <> 0) = 0) AND 1) <> 0)
   IF jt_3%% THEN
-    jt_3%% = ((((FNjm_isSystemInput_1__hO(FNGameInputMappingCanvas__uget_inputMapping(this%%), l_input%%) <> 0) = 0) AND 1) <> 0)
+    jt_3%% = ((((FNjm_isSystemInput_1__hO__xInput(FNGameInputMappingCanvas__uget_inputMapping(this%%), l_input%%) <> 0) = 0) AND 1) <> 0)
   ENDIF
   IF jt_3%% THEN
     l_stringBuffer%% = FNStringMaker__new_0
@@ -367,7 +367,7 @@ DEF FNGameInputMappingCanvas__m_addNewMapping_2__pOO(this%%, p_gameKey%%, p_inpu
   ELSE
     jv%% = FNjm_putF_3__hSOS(FNGameInputMappingCanvas__uget_logUtil(this%%), FNjr_str(jls_98e1ae840651ae46%%), this%%, l_METHOD_NAME%%)
     IF (jexc%% <> 0) THEN = 0
-    jv%% = FNjm_setSelectedAction_1__hO(this%%, l_gameKey%%)
+    jv%% = FNjm_setSelectedAction_1__hO__xGameKey(this%%, l_gameKey%%)
     IF (jexc%% <> 0) THEN = 0
   ENDIF
   = 0
@@ -448,13 +448,13 @@ DEF FNGameInputMappingCanvas__m_update_0(this%%)
 DEF FNGameInputMappingCanvas__m_paint_1__pO(this%%, p_graphics%%)
   LOCAL l_graphics%%
   l_graphics%% = p_graphics%%
-  jv%% = FNjm_paint_1__hO(FNGameInputMappingCanvas__uget_colorFillPaintable(this%%), l_graphics%%)
+  jv%% = FNjm_paint_1__hO__xGraphics(FNGameInputMappingCanvas__uget_colorFillPaintable(this%%), l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_paint_1__hO(FNGameInputMappingCanvas__uget_helpPaintable(this%%), l_graphics%%)
+  jv%% = FNjm_paint_1__hO__xGraphics(FNGameInputMappingCanvas__uget_helpPaintable(this%%), l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_paint_1__hO(FNGameInputMappingCanvas__uget_paintable(this%%), l_graphics%%)
+  jv%% = FNjm_paint_1__hO__xGraphics(FNGameInputMappingCanvas__uget_paintable(this%%), l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNGameCommandCanvas__m_paint_1__hO(this%%, l_graphics%%)
+  jv%% = FNGameCommandCanvas__m_paint_1__hO__xGraphics(this%%, l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

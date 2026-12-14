@@ -64,14 +64,14 @@ DEF FNRTSLayerSelectedLogHelper__m_setClosestGeographicMapCellHistory_2__pOO(thi
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_append_1__hS(l_stringBuffer%%, FNjr_str(jls_f322c031ff68adb2%%))
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_append_1__hS(l_stringBuffer%%, FNjm_toString_1__hO(FNStringUtil__s_getInstance_0, l_pathsList%%))
+  jv%% = FNjm_append_1__hS(l_stringBuffer%%, FNjm_toString_1__hO__xBasicArrayList(FNStringUtil__s_getInstance_0, l_pathsList%%))
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_putF_3__hSOS(FNRTSLayerSelectedLogHelper__uget_logUtil(this%%), FNjm_toString_0(l_stringBuffer%%), this%%, FNjr_str(jls_e58a9827fde3d3e5%%))
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
 DEF FNRTSLayerSelectedLogHelper__m_trackTo_5__pOOIIS(this%%, p_associatedAdvancedRTSGameLayer%%, p_nextUnvisitedPathGeographicMapCellPosition%%, p_dx%%, p_dy%%, p_reason%%)
-  LOCAL l_associatedAdvancedRTSGameLayer%%, l_nextUnvisitedPathGeographicMapCellPosition%%, l_dx%%, l_dy%%, l_reason%%, l_stringBuffer%%
+  LOCAL l_associatedAdvancedRTSGameLayer%%, l_nextUnvisitedPathGeographicMapCellPosition%%, l_dx%%, l_dy%%, l_reason%%, l_stringBuffer%%, jt_0%%, jt_1%%
   l_associatedAdvancedRTSGameLayer%% = p_associatedAdvancedRTSGameLayer%%
   l_nextUnvisitedPathGeographicMapCellPosition%% = p_nextUnvisitedPathGeographicMapCellPosition%%
   l_dx%% = p_dx%%
@@ -83,7 +83,9 @@ DEF FNRTSLayerSelectedLogHelper__m_trackTo_5__pOOIIS(this%%, p_associatedAdvance
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_append_1__hS(l_stringBuffer%%, FNjgetf_SPACE(FNRTSLayerSelectedLogHelper__uget_commonSeps(this%%)))
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_append_1__hS(l_stringBuffer%%, FNjm_toString_1__hO(FNStringUtil__s_getInstance_0, l_nextUnvisitedPathGeographicMapCellPosition%%))
+  jt_1%% = l_stringBuffer%%
+  jt_0%% = FNjm_toString_1__hO__xGeographicMapCellPosition(FNStringUtil__s_getInstance_0, l_nextUnvisitedPathGeographicMapCellPosition%%)
+  jv%% = FNjm_append_1__hS(jt_1%%, jt_0%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_append_1__hS(l_stringBuffer%%, FNjgetf_DX_LABEL(FNRTSLayerSelectedLogHelper__uget_positionStrings(this%%)))
   IF (jexc%% <> 0) THEN = 0
@@ -329,29 +331,32 @@ DEF FNRTSLayerSelectedLogHelper__m_noRotation_1__pO(this%%, p_associatedAdvanced
 = 0
 DEF FNRTSLayerSelectedLogHelper__m_notOnPath_4__pOOOO(this%%, p_associatedAdvancedRTSGameLayer%%, p_geographicMapCellHistory%%, p_currentGeographicMapCellPosition%%, p_pathList%%)
   LOCAL l_associatedAdvancedRTSGameLayer%%, l_geographicMapCellHistory%%, l_currentGeographicMapCellPosition%%, l_pathList%%, l_stringUtil%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%
-  LOCAL jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%, jt_12%%, jt_13%%, jt_14%%
+  LOCAL jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%, jt_12%%, jt_13%%, jt_14%%, jt_15%%, jt_16%%, jt_17%%
   l_associatedAdvancedRTSGameLayer%% = p_associatedAdvancedRTSGameLayer%%
   l_geographicMapCellHistory%% = p_geographicMapCellHistory%%
   l_currentGeographicMapCellPosition%% = p_currentGeographicMapCellPosition%%
   l_pathList%% = p_pathList%%
   l_stringUtil%% = FNStringUtil__s_getInstance_0
   IF (jexc%% <> 0) THEN = 0
-  jt_9%% = FNRTSLayerSelectedLogHelper__uget_logUtil(this%%)
-  jt_12%% = jt_9%%
+  jt_12%% = FNRTSLayerSelectedLogHelper__uget_logUtil(this%%)
+  jt_15%% = jt_12%%
   jt_0%% = FNjm_append_1__hS(FNStringMaker__new_0, FNjm_getName_0(l_associatedAdvancedRTSGameLayer%%))
   jt_2%% = jt_0%%
   jt_1%% = FNjgetf_SPACE(FNCommonSeps__s_getInstance_0)
   jt_3%% = FNjm_appendint_1__hI(FNjm_append_1__hS(jt_2%%, jt_1%%), FNjm_getTotalVisited_0(l_geographicMapCellHistory%%))
   jt_5%% = jt_3%%
   jt_4%% = FNjgetf_SPACE(FNCommonSeps__s_getInstance_0)
-  jt_6%% = FNjm_append_1__hS(FNjm_append_1__hS(jt_5%%, jt_4%%), FNjm_toString_1__hO(l_stringUtil%%, l_currentGeographicMapCellPosition%%))
+  jt_6%% = FNjm_append_1__hS(jt_5%%, jt_4%%)
   jt_8%% = jt_6%%
-  jt_7%% = FNjr_str(jls_940613ce9b30cca8%%)
-  jt_10%% = FNjm_toString_0(FNjm_append_1__hS(FNjm_append_1__hS(jt_8%%, jt_7%%), FNjm_toString_1__hO(l_stringUtil%%, l_pathList%%)))
-  jt_13%% = jt_10%%
-  jt_14%% = this%%
-  jt_11%% = FNjr_str(jls_eecdda2b12958550%%)
-  jv%% = FNjm_putF_3__hSOS(jt_12%%, jt_13%%, jt_14%%, jt_11%%)
+  jt_7%% = FNjm_toString_1__hO__xGeographicMapCellPosition(l_stringUtil%%, l_currentGeographicMapCellPosition%%)
+  jt_9%% = FNjm_append_1__hS(FNjm_append_1__hS(jt_8%%, jt_7%%), FNjr_str(jls_940613ce9b30cca8%%))
+  jt_11%% = jt_9%%
+  jt_10%% = FNjm_toString_1__hO__xBasicArrayList(l_stringUtil%%, l_pathList%%)
+  jt_13%% = FNjm_toString_0(FNjm_append_1__hS(jt_11%%, jt_10%%))
+  jt_16%% = jt_13%%
+  jt_17%% = this%%
+  jt_14%% = FNjr_str(jls_eecdda2b12958550%%)
+  jv%% = FNjm_putF_3__hSOS(jt_15%%, jt_16%%, jt_17%%, jt_14%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

@@ -46,7 +46,7 @@ DEF FNEndGameProcessor__m_process_0(this%%)
         IF (l_highScores%% <> FNNullHighScoresSingletonFactory__s_getInstance_0) THEN
           jv%% = FNjm_selectHighScores_0(l_highScoresBase%%)
           IF (jexc%% <> 0) THEN = 0
-          jv%% = FNjm_setHighScores_1__hO(FNjm_getRealHighScoresPaintable_0(FNEndGameProcessor__uget_gameCanvas(this%%)), l_highScores%%)
+          jv%% = FNjm_setHighScores_1__hO__xHighScores(FNjm_getRealHighScoresPaintable_0(FNEndGameProcessor__uget_gameCanvas(this%%)), l_highScores%%)
           IF (jexc%% <> 0) THEN = 0
           jt_3%% = FNEndGameProcessor__uget_gameCanvas(this%%)
           jt_5%% = jt_3%%

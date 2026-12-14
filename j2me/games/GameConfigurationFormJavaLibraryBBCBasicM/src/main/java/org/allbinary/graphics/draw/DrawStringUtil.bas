@@ -147,7 +147,7 @@ DEF FNDrawStringUtil__m_drawCenterStrings_6__pOAIIII(this%%, p_graphics%%, p_str
         jt_1%% = l_extraLines%%
         l_extraLines%% = FNji(l_extraLines%% + 1)
         jt_4%% = FNji((jt_3%% + FNji((FNji((jt_2%% + jt_1%%)) * l_charHeight%%))))
-        jv%% = FNjm_drawCenterString_6__hOSIIII(jt_5%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_4%%)
+        jv%% = FNjm_drawCenterString_6__hOSIIII__xGraphics_String_int_int_int_int(jt_5%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_4%%)
         IF (jexc%% <> 0) THEN EXIT WHILE
         l_offset%% = FNji((l_offset%% + l_currentLength%%))
         l_currentLength%% = l_linePortion%%

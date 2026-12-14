@@ -37,7 +37,7 @@ DEF FNPCGameInputMapping__m_init_1__pO(this%%, p_abeClientInformation%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNPCKeyFactory__s_getInstance_0
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNPersistentInputMapping__m_init_1__hO(this%%, l_abeClientInformation%%)
+  jv%% = FNPersistentInputMapping__m_init_1__hO__xAbeClientInformationInterface(this%%, l_abeClientInformation%%)
   IF (jexc%% <> 0) THEN = 0
   jt_6%% = (FNjm_getTotalMapped_0(this%%) = 0)
   IF NOT jt_6%% THEN
@@ -46,7 +46,7 @@ DEF FNPCGameInputMapping__m_init_1__pO(this%%, p_abeClientInformation%%)
   IF jt_6%% THEN
     jv%% = FNjm_addMapping_1__hU(FNjm_getInputMapping_0(this%%), FNjm_getDefault_0(this%%))
     IF (jexc%% <> 0) THEN = 0
-    jv%% = FNjm_save_1__hO(this%%, l_abeClientInformation%%)
+    jv%% = FNjm_save_1__hO__xAbeClientInformationInterface(this%%, l_abeClientInformation%%)
     IF (jexc%% <> 0) THEN = 0
   ENDIF
   = 0

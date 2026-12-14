@@ -30,7 +30,7 @@ DEF FNGameInputLayerProcessor__m_processAt_3__pOOI(this%%, p_allBinaryLayerManag
   l_layerInterface%% = p_layerInterface%%
   l_index%% = p_index%%
   l_gameInputInterface%% = l_layerInterface%%
-  jv%% = FNjm_processInput_1__hO(l_gameInputInterface%%, l_allBinaryLayerManager%%)
+  jv%% = FNjm_processInput_1__hO__xAllBinaryLayerManager(l_gameInputInterface%%, l_allBinaryLayerManager%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

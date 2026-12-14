@@ -123,7 +123,7 @@ DEF FNCellPositionsUtil__m_getAll_5__pOOIIO(this%%, p_geographicMapInterface%%, 
       jt_5%% = FNji((FNjm_getRow_0(l_topRightGeographicMapCellPosition%%) + l_rowIndex%%))
       l_geographicMapCellPosition%% = FNjm_getAt_2__hII(jt_6%%, jt_7%%, jt_5%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
-      jv%% = FNjm_add_1__hO(l_reusableList%%, l_geographicMapCellPosition%%)
+      jv%% = FNjm_add_1__hO__xGeographicMapCellPosition(l_reusableList%%, l_geographicMapCellPosition%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
     UNTIL FALSE
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -168,12 +168,12 @@ DEF FNCellPositionsUtil__m_getAllSurrounding_3__pOOO(this%%, p_geographicMapInte
       IF (NOT (l_index2%% >= 0)) THEN EXIT REPEAT
       l_geographicMapCellPosition%% = FNjm_get_1__hI(l_surroundingGeographicMapCellPositionList%%, l_index2%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
-      jt_6%% = ((((FNjm_contains_1__hO(l_reusableList%%, l_geographicMapCellPosition%%) <> 0) = 0) AND 1) <> 0)
+      jt_6%% = ((((FNjm_contains_1__hO__xGeographicMapCellPosition(l_reusableList%%, l_geographicMapCellPosition%%) <> 0) = 0) AND 1) <> 0)
       IF jt_6%% THEN
-        jt_6%% = ((((FNjm_contains_1__hO(l_occupyList%%, l_geographicMapCellPosition%%) <> 0) = 0) AND 1) <> 0)
+        jt_6%% = ((((FNjm_contains_1__hO__xGeographicMapCellPosition(l_occupyList%%, l_geographicMapCellPosition%%) <> 0) = 0) AND 1) <> 0)
       ENDIF
       IF jt_6%% THEN
-        jv%% = FNjm_add_1__hO(l_reusableList%%, l_geographicMapCellPosition%%)
+        jv%% = FNjm_add_1__hO__xGeographicMapCellPosition(l_reusableList%%, l_geographicMapCellPosition%%)
         IF (jexc%% <> 0) THEN EXIT REPEAT
       ENDIF
     UNTIL FALSE
@@ -212,7 +212,7 @@ DEF FNCellPositionsUtil__m_getAllSurroundingAt_3__pOOO(this%%, p_geographicMapIn
     IF (FNjm_isOnTileLayer_2__hII(l_tiledLayer%%, l_column%%, l_row%%) <> 0) THEN
       l_geographicMapCellPosition%% = FNjm_getAt_2__hII(l_geographicMapCellPositionFactory%%, l_column%%, l_row%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
-      jv%% = FNjm_add_1__hO(l_reusableSurroundingList%%, l_geographicMapCellPosition%%)
+      jv%% = FNjm_add_1__hO__xGeographicMapCellPosition(l_reusableSurroundingList%%, l_geographicMapCellPosition%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
     ENDIF
   UNTIL FALSE

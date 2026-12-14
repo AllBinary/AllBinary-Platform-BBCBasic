@@ -358,7 +358,7 @@ DEF FNDisplayInfoSingleton__m_add_1__pS(this%%, p_reason%%)
   IF (jexc%% <> 0) THEN = 0
   jt_6%% = FNDisplayInfoSingleton__uget_logUtil(this%%)
   jt_9%% = jt_6%%
-  jt_7%% = FNjm_toStringAppend_1__hO(this%%, l_stringMaker%%)
+  jt_7%% = FNjm_toStringAppend_1__hO__xStringMaker(this%%, l_stringMaker%%)
   jt_10%% = jt_7%%
   jt_11%% = this%%
   jt_8%% = FNDisplayInfoSingleton__uget_FIRE_METHOD_NAME(this%%)
@@ -610,7 +610,7 @@ DEF FNDisplayInfoSingleton__m_toString_0(this%%)
   LOCAL l_stringBuffer%%
   l_stringBuffer%% = FNStringMaker__new_0
   IF (jexc%% <> 0) THEN = 0
-  = FNjm_toStringAppend_1__hO(this%%, l_stringBuffer%%)
+  = FNjm_toStringAppend_1__hO__xStringMaker(this%%, l_stringBuffer%%)
   = 0
 = 0
 DEF FNDisplayInfoSingleton__m_toStringAppend_1__pO(this%%, p_stringBuffer%%)

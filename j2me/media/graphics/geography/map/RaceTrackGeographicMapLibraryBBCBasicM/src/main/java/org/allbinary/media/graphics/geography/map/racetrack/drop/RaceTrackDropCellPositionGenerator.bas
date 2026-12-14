@@ -43,16 +43,19 @@ DEF FNRaceTrackDropCellPositionGenerator__m_init_0(this%%)
   = 0
 = 0
 DEF FNRaceTrackDropCellPositionGenerator__m_isDropAllowedAt_1__pO(this%%, p_geographicMapCellPosition%%)
-  LOCAL l_geographicMapCellPosition%%, l_raceTrackGeographicMapCellType%%, l_raceTrackGeographicMapCellTypeFactory%%, jt_0%%
+  LOCAL l_geographicMapCellPosition%%, jt_0%%, jt_1%%, jt_2%%, l_raceTrackGeographicMapCellType%%, l_raceTrackGeographicMapCellTypeFactory%%, jt_3%%
   l_geographicMapCellPosition%% = p_geographicMapCellPosition%%
-  l_raceTrackGeographicMapCellType%% = FNjm_getCellTypeAt_1__hO(FNRaceTrackDropCellPositionGenerator__uget_raceTrackGeographicMap(this%%), l_geographicMapCellPosition%%)
+  jt_0%% = FNRaceTrackDropCellPositionGenerator__uget_raceTrackGeographicMap(this%%)
+  jt_2%% = jt_0%%
+  jt_1%% = l_geographicMapCellPosition%%
+  l_raceTrackGeographicMapCellType%% = FNjm_getCellTypeAt_1__hO__xGeographicMapCellPosition(jt_2%%, jt_1%%)
   IF (jexc%% <> 0) THEN = 0
   l_raceTrackGeographicMapCellTypeFactory%% = FNRaceTrackDropCellPositionGenerator__uget_raceTrackGeographicMapCellTypeFactory(this%%)
-  jt_0%% = (l_raceTrackGeographicMapCellType%% = FNjgetf_HORIZONTAL_STRAIGHT_ROAD_CELL_TYPE(l_raceTrackGeographicMapCellTypeFactory%%))
-  IF NOT jt_0%% THEN
-    jt_0%% = (l_raceTrackGeographicMapCellType%% = FNjgetf_VERTICAL_STRAIGHT_ROAD_CELL_TYPE(l_raceTrackGeographicMapCellTypeFactory%%))
+  jt_3%% = (l_raceTrackGeographicMapCellType%% = FNjgetf_HORIZONTAL_STRAIGHT_ROAD_CELL_TYPE(l_raceTrackGeographicMapCellTypeFactory%%))
+  IF NOT jt_3%% THEN
+    jt_3%% = (l_raceTrackGeographicMapCellType%% = FNjgetf_VERTICAL_STRAIGHT_ROAD_CELL_TYPE(l_raceTrackGeographicMapCellTypeFactory%%))
   ENDIF
-  IF jt_0%% THEN = 1
+  IF jt_3%% THEN = 1
   = 0
   = 0
 = 0
@@ -90,10 +93,10 @@ DEF FNRaceTrackDropCellPositionGenerator__m_update_2__pOO(this%%, p_allBinaryGam
     IF (jexc%% <> 0) THEN EXIT REPEAT
     l_total%% = 0
     l_ahead%% = l_index%%
-    WHILE (FNjm_isDropAllowedAt_1__hO(this%%, FNjm_get_1__hI(l_trackedList%%, l_ahead%%)) <> 0)
+    WHILE (FNjm_isDropAllowedAt_1__hO__xGeographicMapCellPosition(this%%, FNjm_get_1__hI(l_trackedList%%, l_ahead%%)) <> 0)
       l_total%% = FNji((l_total%% + 1))
       IF (l_total%% > FNRaceTrackDropCellPositionGenerator__uget_STRAIGHTAWAY(this%%)) THEN
-        jv%% = FNjm_add_1__hO(FNRaceTrackDropCellPositionGenerator__uget_list(this%%), l_geographicMapCellPosition%%)
+        jv%% = FNjm_add_1__hO__xGeographicMapCellPosition(FNRaceTrackDropCellPositionGenerator__uget_list(this%%), l_geographicMapCellPosition%%)
         IF (jexc%% <> 0) THEN EXIT WHILE
         EXIT WHILE
       ENDIF
@@ -113,7 +116,7 @@ DEF FNRaceTrackDropCellPositionGenerator__m_update_2__pOO(this%%, p_allBinaryGam
     ENDIF
     jfirst_N73353%% = FALSE
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
-    jv%% = FNjm_drop_2__hOI(this%%, l_allBinaryGameLayerManager%%, l_index%%)
+    jv%% = FNjm_drop_2__hOI__xAllBinaryGameLayerManager_int(this%%, l_allBinaryGameLayerManager%%, l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
   UNTIL FALSE
   IF (jexc%% <> 0) THEN = 0
@@ -131,7 +134,7 @@ DEF FNRaceTrackDropCellPositionGenerator__m_processTick_1__pO(this%%, p_allBinar
     jt_4%% = FNRaceTrackDropCellPositionGenerator__uget_list(this%%)
     l_index%% = FNjm_getRandomIndex_1__hO(jt_5%%, jt_4%%)
     IF (jexc%% <> 0) THEN = 0
-    jv%% = FNjm_drop_2__hOI(this%%, l_allBinaryLayerManager%%, l_index%%)
+    jv%% = FNjm_drop_2__hOI__xAllBinaryLayerManager_int(this%%, l_allBinaryLayerManager%%, l_index%%)
     IF (jexc%% <> 0) THEN = 0
   ENDIF
   = 0

@@ -31,7 +31,7 @@ DEF FNGameCanvasNonBotPaintable__new_1(p_gameCanvas%%)
 DEF FNGameCanvasNonBotPaintable__m_paint_1__pO(this%%, p_graphics%%)
   LOCAL l_graphics%%
   l_graphics%% = p_graphics%%
-  jv%% = FNjm_nonBotPaint_1__hO(FNGameCanvasNonBotPaintable__uget_gameCanvas(this%%), l_graphics%%)
+  jv%% = FNjm_nonBotPaint_1__hO__xGraphics(FNGameCanvasNonBotPaintable__uget_gameCanvas(this%%), l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

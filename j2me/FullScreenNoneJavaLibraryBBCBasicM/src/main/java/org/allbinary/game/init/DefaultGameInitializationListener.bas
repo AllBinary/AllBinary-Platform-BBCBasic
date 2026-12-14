@@ -26,7 +26,7 @@ DEF FNDefaultGameInitializationListener__init_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_removeAllListeners_0(l_gameInitializedEventHandler%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_addListenerInterface_1__hO(l_gameInitializedEventHandler%%, this%%)
+  jv%% = FNjm_addListenerInterface_1__hO__xGameInitializedListenerInterface(l_gameInitializedEventHandler%%, this%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

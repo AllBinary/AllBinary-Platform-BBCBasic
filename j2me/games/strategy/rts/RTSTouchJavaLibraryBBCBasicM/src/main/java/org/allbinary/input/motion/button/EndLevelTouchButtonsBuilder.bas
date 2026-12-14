@@ -45,7 +45,7 @@ DEF FNEndLevelTouchButtonsBuilder__m_getList_0(this%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     jv%% = FNjm_addAllList_1__hU(l_list%%, FNjm_getList_0(FNUpgradeDowngradeTouchButtonsBuilder__new_0))
     IF (jexc%% <> 0) THEN EXIT REPEAT
-    jv%% = FNjm_addList_1__hO(this%%, l_list%%)
+    jv%% = FNjm_addList_1__hO__xBasicArrayList(this%%, l_list%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     = l_list%%
     EXIT REPEAT

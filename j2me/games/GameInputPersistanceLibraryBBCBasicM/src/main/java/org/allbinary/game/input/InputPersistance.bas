@@ -34,11 +34,11 @@ DEF FNInputPersistance__new_1(p_name%%)
 DEF FNInputPersistance__m_loadAll_1__pO(this%%, p_abeClientInformation%%)
   LOCAL l_abeClientInformation%%, l_recordStore%%, l_recordEnum%%, l_gameActionInputId%%, l_inputId%%, l_gameActionInput%%, l_input%%, l_hashtable%%, l_gameKeyFactory%%, l_stringBuffer%%
   LOCAL l_inputFactory%%, l_smallIntegerSingletonFactory%%, l_stdUtil%%, l_recordAsBytes%%, l_byteArrayInputStream%%, l_inputStream%%, l_id%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%
-  LOCAL jt_4%%, jt_5%%, l_value%%, l_gameActionInputIdAsString%%, jt_6%%, l_e%%, jsave_N72849%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%
+  LOCAL jt_4%%, jt_5%%, l_value%%, l_gameActionInputIdAsString%%, jt_6%%, l_e%%, jsave_N72892%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%
   l_abeClientInformation%% = p_abeClientInformation%%
   l_recordStore%% = FNNullRecordStore__sget_NULL_RECORD_STORE
   REPEAT
-    l_recordStore%% = FNRecordStore__s_openRecordStore_2__hUZ(FNjm_getRecordId_1__hO(this%%, l_abeClientInformation%%), 1)
+    l_recordStore%% = FNRecordStore__s_openRecordStore_2__hUZ(FNjm_getRecordId_1__hO__xAbeClientInformationInterface(this%%, l_abeClientInformation%%), 1)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     l_recordEnum%% = FNjm_enumerateRecords_3__hUUZ(l_recordStore%%, FNNullRecordFilter__sget_NULL_RECORD_FILTER, FNNullRecordComparator__sget_NULL_RECORD_COMPARATOR, 1)
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -73,7 +73,7 @@ DEF FNInputPersistance__m_loadAll_1__pO(this%%, p_abeClientInformation%%)
       jt_2%% = FNjgetf_LOAD_ALL(FNInputPersistance__uget_persistanceStrings(this%%))
       jv%% = FNjm_putF_3__hSOS(jt_3%%, jt_4%%, jt_5%%, jt_2%%)
       IF (jexc%% <> 0) THEN EXIT WHILE
-      l_recordAsBytes%% = FNjm_getRecord_2__hOI(FNInputPersistance__uget_tsUtil(this%%), l_recordStore%%, l_id%%)
+      l_recordAsBytes%% = FNjm_getRecord_2__hOI__xRecordStore_int(FNInputPersistance__uget_tsUtil(this%%), l_recordStore%%, l_id%%)
       IF (jexc%% <> 0) THEN EXIT WHILE
       IF (l_recordAsBytes%% <> 0) THEN
         l_byteArrayInputStream%% = FNByteArrayInputStream__new_1(l_recordAsBytes%%)
@@ -129,11 +129,11 @@ DEF FNInputPersistance__m_loadAll_1__pO(this%%, p_abeClientInformation%%)
             ENDIF
           ELSE
           ENDIF
-          jv%% = FNjm_put_2__hOO(l_hashtable%%, l_input%%, l_gameActionInput%%)
+          jv%% = FNjm_put_2__hOO__xInput_Input(l_hashtable%%, l_input%%, l_gameActionInput%%)
           IF (jexc%% <> 0) THEN EXIT WHILE
         ENDWHILE
         IF (jexc%% <> 0) THEN EXIT WHILE
-        jv%% = FNjm_add_1__hO(FNInputPersistance__uget_valueList(this%%), l_hashtable%%)
+        jv%% = FNjm_add_1__hO__xABHashtable(FNInputPersistance__uget_valueList(this%%), l_hashtable%%)
         IF (jexc%% <> 0) THEN EXIT WHILE
         jv%% = FNjm_add_1__hU(FNInputPersistance__uget_idList(this%%), FNjm_getAt_1__hI(l_smallIntegerSingletonFactory%%, l_id%%))
         IF (jexc%% <> 0) THEN EXIT WHILE
@@ -153,7 +153,7 @@ DEF FNInputPersistance__m_loadAll_1__pO(this%%, p_abeClientInformation%%)
     jv%% = FNjthrow(l_e%%)
     IF (jexc%% <> 0) THEN = 0
   ENDIF
-  jsave_N72849%% = jexc%%
+  jsave_N72892%% = jexc%%
   jexc%% = 0
   IF (l_recordStore%% <> 0) THEN
     jt_7%% = FNjgetf_CLOSING_RECORDSTORE(FNInputPersistance__uget_persistanceStrings(this%%))
@@ -166,15 +166,15 @@ DEF FNInputPersistance__m_loadAll_1__pO(this%%, p_abeClientInformation%%)
     IF (jexc%% <> 0) THEN = 0
   ENDIF
   IF (jexc%% = 0) THEN
-    jexc%% = jsave_N72849%%
+    jexc%% = jsave_N72892%%
   ENDIF
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
 DEF FNInputPersistance__m_save_2__pOO(this%%, p_abeClientInformation%%, p_hashtable%%)
   LOCAL l_abeClientInformation%%, l_hashtable%%, l_recordStore%%, l_stringBuffer%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, l_byteArrayOutputStream%%, l_outputStream%%
-  LOCAL l_gameActionInput%%, l_list%%, l_input%%, l_savedGameBytes%%, l_commonSeps%%, l_smallIntegerSingletonFactory%%, l_inputObjectArray%%, l_size%%, l_index%%, jfirst_N76155%%
-  LOCAL l_index2%%, jfirst_N76292%%, l_gameActionInputIdAsString%%, l_inputIdAsString%%, jt_7%%, l_e%%, jsave_N75367%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%
+  LOCAL l_gameActionInput%%, l_list%%, l_input%%, l_savedGameBytes%%, l_commonSeps%%, l_smallIntegerSingletonFactory%%, l_inputObjectArray%%, l_size%%, l_index%%, jfirst_N76198%%
+  LOCAL l_index2%%, jfirst_N76335%%, l_gameActionInputIdAsString%%, l_inputIdAsString%%, jt_7%%, l_e%%, jsave_N75410%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%
   l_abeClientInformation%% = p_abeClientInformation%%
   l_hashtable%% = p_hashtable%%
   l_recordStore%% = FNNullRecordStore__sget_NULL_RECORD_STORE
@@ -183,14 +183,14 @@ DEF FNInputPersistance__m_save_2__pOO(this%%, p_abeClientInformation%%, p_hashta
     IF (jexc%% <> 0) THEN EXIT REPEAT
     jt_0%% = FNjm_append_1__hS(l_stringBuffer%%, FNjgetf_SAVING(FNInputPersistance__uget_persistanceStrings(this%%)))
     jt_2%% = jt_0%%
-    jt_1%% = FNjm_toString_1__hO(FNStringUtil__s_getInstance_0, l_hashtable%%)
+    jt_1%% = FNjm_toString_1__hO__xABHashtable(FNStringUtil__s_getInstance_0, l_hashtable%%)
     jt_3%% = FNjm_toString_0(FNjm_append_1__hS(jt_2%%, jt_1%%))
     jt_5%% = jt_3%%
     jt_6%% = this%%
     jt_4%% = FNjgetf_SAVE(FNInputPersistance__uget_commonStrings(this%%))
     jv%% = FNPreLogUtil__s_put_3__hSOS(jt_5%%, jt_6%%, jt_4%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
-    l_recordStore%% = FNRecordStore__s_openRecordStore_2__hUZ(FNjm_getRecordId_1__hO(this%%, l_abeClientInformation%%), 1)
+    l_recordStore%% = FNRecordStore__s_openRecordStore_2__hUZ(FNjm_getRecordId_1__hO__xAbeClientInformationInterface(this%%, l_abeClientInformation%%), 1)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     l_byteArrayOutputStream%% = FNByteArrayOutputStream__new_0
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -204,28 +204,28 @@ DEF FNInputPersistance__m_save_2__pOO(this%%, p_abeClientInformation%%, p_hashta
     IF (jexc%% <> 0) THEN EXIT REPEAT
     l_smallIntegerSingletonFactory%% = FNSmallIntegerSingletonFactory__s_getInstance_0
     IF (jexc%% <> 0) THEN EXIT REPEAT
-    l_inputObjectArray%% = FNjm_getKeysAsArray_1__hO(FNInputPersistance__uget_hashtableUtil(this%%), l_hashtable%%)
+    l_inputObjectArray%% = FNjm_getKeysAsArray_1__hO__xABHashtable(FNInputPersistance__uget_hashtableUtil(this%%), l_hashtable%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     l_size%% = FNjr_alen(l_inputObjectArray%%)
     l_index%% = 0
-    jfirst_N76155%% = TRUE
+    jfirst_N76198%% = TRUE
     REPEAT
-      IF (NOT jfirst_N76155%%) THEN
+      IF (NOT jfirst_N76198%%) THEN
         l_index%% = FNji((l_index%% + 1))
       ENDIF
-      jfirst_N76155%% = FALSE
+      jfirst_N76198%% = FALSE
       IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
       l_gameActionInput%% = FNjr_aget(l_inputObjectArray%%, l_index%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
-      l_list%% = FNjm_get_1__hO(l_hashtable%%, FNjr_aget(l_inputObjectArray%%, l_index%%))
+      l_list%% = FNjm_get_1__hO__xAny(l_hashtable%%, FNjr_aget(l_inputObjectArray%%, l_index%%))
       IF (jexc%% <> 0) THEN EXIT REPEAT
       l_index2%% = 0
-      jfirst_N76292%% = TRUE
+      jfirst_N76335%% = TRUE
       REPEAT
-        IF (NOT jfirst_N76292%%) THEN
+        IF (NOT jfirst_N76335%%) THEN
           l_index2%% = FNji((l_index2%% + 1))
         ENDIF
-        jfirst_N76292%% = FALSE
+        jfirst_N76335%% = FALSE
         IF (NOT (l_index2%% < FNjm_size_0(l_list%%))) THEN EXIT REPEAT
         l_gameActionInputIdAsString%% = FNjm_toString_0(FNjm_getAt_1__hI(l_smallIntegerSingletonFactory%%, FNjm_getId_0(l_gameActionInput%%)))
         IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -259,7 +259,7 @@ DEF FNInputPersistance__m_save_2__pOO(this%%, p_abeClientInformation%%, p_hashta
     jv%% = FNjthrow(l_e%%)
     IF (jexc%% <> 0) THEN = 0
   ENDIF
-  jsave_N75367%% = jexc%%
+  jsave_N75410%% = jexc%%
   jexc%% = 0
   IF (l_recordStore%% <> 0) THEN
     jt_8%% = FNjgetf_CLOSING_RECORDSTORE(FNInputPersistance__uget_persistanceStrings(this%%))
@@ -272,7 +272,7 @@ DEF FNInputPersistance__m_save_2__pOO(this%%, p_abeClientInformation%%, p_hashta
     IF (jexc%% <> 0) THEN = 0
   ENDIF
   IF (jexc%% = 0) THEN
-    jexc%% = jsave_N75367%%
+    jexc%% = jsave_N75410%%
   ENDIF
   IF (jexc%% <> 0) THEN = 0
   = 0

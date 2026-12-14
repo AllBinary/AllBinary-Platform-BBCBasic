@@ -44,7 +44,7 @@ DEF FNPaintableToImageUtil__s_getImage_3__pOII(p_paintableInterface%%, p_width%%
   IF (jexc%% <> 0) THEN = 0
   l_graphics%% = FNjm_getGraphics_0(l_image%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_paint_1__hO(l_paintableInterface%%, l_graphics%%)
+  jv%% = FNjm_paint_1__hO__xGraphics(l_paintableInterface%%, l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   = l_image%%
   = 0

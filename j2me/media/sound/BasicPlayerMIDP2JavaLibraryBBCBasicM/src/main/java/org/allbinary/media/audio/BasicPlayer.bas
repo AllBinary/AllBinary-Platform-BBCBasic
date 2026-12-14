@@ -62,8 +62,8 @@ DEF FNBasicPlayer__m_close_0(this%%)
 DEF FNBasicPlayer__m_addPlayerListener_1__pO(this%%, p_playerListener%%)
   LOCAL l_playerListener%%
   l_playerListener%% = p_playerListener%%
-  IF ((((FNjm_contains_1__hO(FNBasicPlayer__uget_listenersList(this%%), l_playerListener%%) <> 0) = 0) AND 1) <> 0) THEN
-    jv%% = FNjm_add_1__hO(FNBasicPlayer__uget_listenersList(this%%), l_playerListener%%)
+  IF ((((FNjm_contains_1__hO__xPlayerListener(FNBasicPlayer__uget_listenersList(this%%), l_playerListener%%) <> 0) = 0) AND 1) <> 0) THEN
+    jv%% = FNjm_add_1__hO__xPlayerListener(FNBasicPlayer__uget_listenersList(this%%), l_playerListener%%)
     IF (jexc%% <> 0) THEN = 0
   ENDIF
   = 0
@@ -71,7 +71,7 @@ DEF FNBasicPlayer__m_addPlayerListener_1__pO(this%%, p_playerListener%%)
 DEF FNBasicPlayer__m_removePlayerListener_1__pO(this%%, p_playerListener%%)
   LOCAL l_playerListener%%
   l_playerListener%% = p_playerListener%%
-  jv%% = FNjm_remove_1__hO(FNBasicPlayer__uget_listenersList(this%%), l_playerListener%%)
+  jv%% = FNjm_remove_1__hO__xPlayerListener(FNBasicPlayer__uget_listenersList(this%%), l_playerListener%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

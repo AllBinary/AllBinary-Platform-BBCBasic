@@ -27,7 +27,7 @@ DEF FNDemoCanvasProgressUtil__s_showProgress_1__pO(p_demoCanvas%%)
   LOCAL l_demoCanvas%%
   jv%% = FNDemoCanvasProgressUtil__clinit
   l_demoCanvas%% = p_demoCanvas%%
-  jv%% = FNDemoCanvasProgressUtil__s_showProgressOptionallyInTheBackground_2__hOZ(l_demoCanvas%%, 0)
+  jv%% = FNDemoCanvasProgressUtil__s_showProgressOptionallyInTheBackground_2__hOZ__xDemoCanvas_boolean(l_demoCanvas%%, 0)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
@@ -46,7 +46,7 @@ DEF FNDemoCanvasProgressUtil__s_showProgressOptionallyInTheBackground_2__pOZ(p_d
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjr_aset(l_paintableArray%%, 1, FNjm_getDefaultPaintableInterface_0(l_demoCanvas%%))
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_setDefaultPaintableInterface_1__hO(l_demoCanvas%%, FNPaintableComposite__new_1(l_paintableArray%%))
+  jv%% = FNjm_setDefaultPaintableInterface_1__hO__xPaintableComposite(l_demoCanvas%%, FNPaintableComposite__new_1(l_paintableArray%%))
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_setPaintableInterface_1__hU(l_demoCanvas%%, FNjm_getDefaultPaintableInterface_0(l_demoCanvas%%))
   IF (jexc%% <> 0) THEN = 0

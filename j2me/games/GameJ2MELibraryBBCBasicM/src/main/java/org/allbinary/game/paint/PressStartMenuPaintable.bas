@@ -60,7 +60,7 @@ DEF FNPressStartMenuPaintable__m_updateMeasurement_1__pO(this%%, p_graphics%%)
   jv%% = FNPressStartMenuPaintable__uset_beginWidth(jt_1%%, jt_0%%)
   IF (jexc%% <> 0) THEN = 0
   jt_3%% = this%%
-  jt_2%% = FNji((FNji((4 * FNMyFontProcessor__s_defaultCharWidth_1__hO(l_font%%))) + FNjishr(FNjm_getHeight_0(l_font%%), 1)))
+  jt_2%% = FNji((FNji((4 * FNMyFontProcessor__s_defaultCharWidth_1__hO__xFont(l_font%%))) + FNjishr(FNjm_getHeight_0(l_font%%), 1)))
   jv%% = FNPressStartMenuPaintable__uset_line(jt_3%%, jt_2%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNPressStartMenuPaintable__uset_myFontProcessor(this%%, FNMyFontProcessor__s_getInstance_0)
@@ -80,7 +80,7 @@ DEF FNPressStartMenuPaintable__m_paint_1__pO(this%%, p_graphics%%)
     ENDIF
   ENDIF
   IF (FNjm_isFlash_0(this%%) <> 0) THEN
-    jv%% = FNjm_process_1__hO(FNPressStartMenuPaintable__uget_myFontProcessor(this%%), l_graphics%%)
+    jv%% = FNjm_process_1__hO__xGraphics(FNPressStartMenuPaintable__uget_myFontProcessor(this%%), l_graphics%%)
     IF (jexc%% <> 0) THEN = 0
     jt_4%% = l_graphics%%
     jt_0%% = FNPressStartMenuPaintable__uget_startString(this%%)

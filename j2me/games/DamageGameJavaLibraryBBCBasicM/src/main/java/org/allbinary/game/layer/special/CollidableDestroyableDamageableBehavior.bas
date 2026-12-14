@@ -34,7 +34,7 @@ DEF FNCollidableDestroyableDamageableBehavior__m_isCollision_2__pOO(this%%, p_ow
   l_ownerLayer%% = p_ownerLayer%%
   l_collisionLayer%% = p_collisionLayer%%
   IF (FNjr_aget(FNjm_getGroupInterface_0(l_ownerLayer%%), 0) <> FNjr_aget(FNjm_getGroupInterface_0(l_collisionLayer%%), 0)) THEN
-    = FNCollidableBaseBehavior__m_isCollision_2__hOO(this%%, l_ownerLayer%%, l_collisionLayer%%)
+    = FNCollidableBaseBehavior__m_isCollision_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(this%%, l_ownerLayer%%, l_collisionLayer%%)
   ENDIF
   = 0
   = 0

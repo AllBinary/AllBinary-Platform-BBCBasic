@@ -21,9 +21,9 @@ DEF FNLine__init_2(this%%, p_p1%%, p_p2%%)
   jv%% = FNLine__uset_p1(this%%, FNjgetf_ZERO_ZERO(FNPointFactory__s_getInstance_0))
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNLine__uset_p2(this%%, FNLine__uget_p1(this%%))
-  jv%% = FNjm_setP1_1__hO(this%%, l_p1%%)
+  jv%% = FNjm_setP1_1__hO__xGPoint(this%%, l_p1%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_setP2_1__hO(this%%, l_p2%%)
+  jv%% = FNjm_setP2_1__hO__xGPoint(this%%, l_p2%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

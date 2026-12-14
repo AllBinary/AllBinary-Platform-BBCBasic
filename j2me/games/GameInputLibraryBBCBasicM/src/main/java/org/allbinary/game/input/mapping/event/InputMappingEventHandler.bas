@@ -45,7 +45,7 @@ DEF FNInputMappingEventHandler__m_process_2__pOO(this%%, p_eventObject%%, p_even
   l_eventObject%% = p_eventObject%%
   l_eventListenerInterface%% = p_eventListenerInterface%%
   l_inputMappingEventListenerInterface%% = l_eventListenerInterface%%
-  jv%% = FNjm_onInputMappingEvent_1__hO(l_inputMappingEventListenerInterface%%, l_eventObject%%)
+  jv%% = FNjm_onInputMappingEvent_1__hO__xInputMappingEvent(l_inputMappingEventListenerInterface%%, l_eventObject%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

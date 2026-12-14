@@ -33,8 +33,8 @@ DEF FNAdvertisements__new_0
 DEF FNAdvertisements__m_addPage_1__pO(this%%, p_advertisementProcessorInterface%%)
   LOCAL l_advertisementProcessorInterface%%
   l_advertisementProcessorInterface%% = p_advertisementProcessorInterface%%
-  IF ((((FNjm_contains_1__hO(FNAdvertisements__uget_pageList(this%%), l_advertisementProcessorInterface%%) <> 0) = 0) AND 1) <> 0) THEN
-    jv%% = FNjm_add_1__hO(FNAdvertisements__uget_pageList(this%%), l_advertisementProcessorInterface%%)
+  IF ((((FNjm_contains_1__hO__xAdvertisementProcessorInterface(FNAdvertisements__uget_pageList(this%%), l_advertisementProcessorInterface%%) <> 0) = 0) AND 1) <> 0) THEN
+    jv%% = FNjm_add_1__hO__xAdvertisementProcessorInterface(FNAdvertisements__uget_pageList(this%%), l_advertisementProcessorInterface%%)
     IF (jexc%% <> 0) THEN = 0
   ENDIF
   = 0
@@ -88,8 +88,8 @@ DEF FNAdvertisements__m_stopAllPage_0(this%%)
 DEF FNAdvertisements__m_addBanner_1__pO(this%%, p_advertisementProcessorInterface%%)
   LOCAL l_advertisementProcessorInterface%%
   l_advertisementProcessorInterface%% = p_advertisementProcessorInterface%%
-  IF ((((FNjm_contains_1__hO(FNAdvertisements__uget_bannerList(this%%), l_advertisementProcessorInterface%%) <> 0) = 0) AND 1) <> 0) THEN
-    jv%% = FNjm_add_1__hO(FNAdvertisements__uget_bannerList(this%%), l_advertisementProcessorInterface%%)
+  IF ((((FNjm_contains_1__hO__xAdvertisementProcessorInterface(FNAdvertisements__uget_bannerList(this%%), l_advertisementProcessorInterface%%) <> 0) = 0) AND 1) <> 0) THEN
+    jv%% = FNjm_add_1__hO__xAdvertisementProcessorInterface(FNAdvertisements__uget_bannerList(this%%), l_advertisementProcessorInterface%%)
     IF (jexc%% <> 0) THEN = 0
   ENDIF
   = 0

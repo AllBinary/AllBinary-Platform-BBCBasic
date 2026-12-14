@@ -141,7 +141,7 @@ DEF FNGeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToAdjacentC
 = 0
 DEF FNGeographicMapDirectionUtil__m_getDirectionFromCellPositionToCellPosition_2__pOO(this%%, p_fromGeographicMapCellPosition%%, p_toGeographicMapCellPosition%%)
   LOCAL l_fromGeographicMapCellPosition%%, l_toGeographicMapCellPosition%%, l_fromColumn%%, l_fromRow%%, l_goColumn%%, l_goRow%%, l_directionFactory%%, l_stringMaker%%, jt_0%%
-  LOCAL jt_1%%, jt_2%%, l_string%%
+  LOCAL jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, l_string%%
   l_fromGeographicMapCellPosition%% = p_fromGeographicMapCellPosition%%
   l_toGeographicMapCellPosition%% = p_toGeographicMapCellPosition%%
   l_fromColumn%% = FNjm_getColumn_0(l_fromGeographicMapCellPosition%%)
@@ -169,10 +169,13 @@ DEF FNGeographicMapDirectionUtil__m_getDirectionFromCellPositionToCellPosition_2
   ENDIF
   l_stringMaker%% = FNStringMaker__new_0
   IF (jexc%% <> 0) THEN = 0
-  jt_0%% = FNjm_append_1__hS(l_stringMaker%%, FNCellPosition__s_toStringCellPosition_1__hO(l_fromGeographicMapCellPosition%%))
+  jt_0%% = FNjm_append_1__hS(l_stringMaker%%, FNCellPosition__s_toStringCellPosition_1__hO__xGeographicMapCellPosition(l_fromGeographicMapCellPosition%%))
   jt_2%% = jt_0%%
   jt_1%% = FNjr_str(jls_00a00d4ea91014b6%%)
-  l_string%% = FNjm_toString_0(FNjm_append_1__hS(FNjm_append_1__hS(jt_2%%, jt_1%%), FNCellPosition__s_toStringCellPosition_1__hO(l_toGeographicMapCellPosition%%)))
+  jt_3%% = FNjm_append_1__hS(jt_2%%, jt_1%%)
+  jt_5%% = jt_3%%
+  jt_4%% = FNCellPosition__s_toStringCellPosition_1__hO__xGeographicMapCellPosition(l_toGeographicMapCellPosition%%)
+  l_string%% = FNjm_toString_0(FNjm_append_1__hS(jt_5%%, jt_4%%))
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_delete_2__hII(l_stringMaker%%, 0, FNjm_length_0(l_stringMaker%%))
   IF (jexc%% <> 0) THEN = 0
@@ -233,11 +236,11 @@ DEF FNGeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToCellPosit
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_append_1__hS(l_stringBuffer%%, FNGeographicMapDirectionUtil__uget_ERROR(this%%))
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_append_1__hS(l_stringBuffer%%, FNCellPosition__s_toStringCellPosition_1__hO(l_fromGeographicMapCellPosition%%))
+  jv%% = FNjm_append_1__hS(l_stringBuffer%%, FNCellPosition__s_toStringCellPosition_1__hO__xGeographicMapCellPosition(l_fromGeographicMapCellPosition%%))
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_append_1__hS(l_stringBuffer%%, FNGeographicMapDirectionUtil__uget_EQUAL(this%%))
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_append_1__hS(l_stringBuffer%%, FNCellPosition__s_toStringCellPosition_1__hO(l_toGeographicMapCellPosition%%))
+  jv%% = FNjm_append_1__hS(l_stringBuffer%%, FNCellPosition__s_toStringCellPosition_1__hO__xGeographicMapCellPosition(l_toGeographicMapCellPosition%%))
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjthrow(FNException__new_1(FNjm_toString_0(l_stringBuffer%%)))
   IF (jexc%% <> 0) THEN = 0

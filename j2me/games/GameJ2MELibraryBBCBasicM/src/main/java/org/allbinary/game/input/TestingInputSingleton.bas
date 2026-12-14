@@ -104,7 +104,7 @@ DEF FNTestingInputSingleton__m_initInputProcessorsForTestInput_1__pO(this%%, p_a
   = 0
 = 0
 DEF FNTestingInputSingleton__m_processInputList_2__pOO(this%%, p_allbinaryLayerManager%%, p_list%%)
-  LOCAL l_allbinaryLayerManager%%, l_list%%, l_key%%, l_gameKeyEvent%%, l_size%%, l_index%%, jfirst_N79115%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%
+  LOCAL l_allbinaryLayerManager%%, l_list%%, l_key%%, l_gameKeyEvent%%, l_size%%, l_index%%, jfirst_N79235%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%
   l_allbinaryLayerManager%% = p_allbinaryLayerManager%%
   l_list%% = p_list%%
   l_key%% = 0
@@ -112,12 +112,12 @@ DEF FNTestingInputSingleton__m_processInputList_2__pOO(this%%, p_allbinaryLayerM
   l_size%% = FNjm_size_0(l_list%%)
   IF (jexc%% <> 0) THEN = 0
   l_index%% = 0
-  jfirst_N79115%% = TRUE
+  jfirst_N79235%% = TRUE
   REPEAT
-    IF (NOT jfirst_N79115%%) THEN
+    IF (NOT jfirst_N79235%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N79115%% = FALSE
+    jfirst_N79235%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     l_gameKeyEvent%% = FNjr_aget(FNjgetf_objectArray(l_list%%), l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -146,7 +146,7 @@ DEF FNTestingInputSingleton__m_processInput_1__pO(this%%, p_allbinaryLayerManage
 DEF FNTestingInputSingleton__m_paint_1__pO(this%%, p_graphics%%)
   LOCAL l_graphics%%
   l_graphics%% = p_graphics%%
-  jv%% = FNjm_paint_1__hO(FNTestingInputSingleton__uget_testInputPaintable(this%%), l_graphics%%)
+  jv%% = FNjm_paint_1__hO__xGraphics(FNTestingInputSingleton__uget_testInputPaintable(this%%), l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

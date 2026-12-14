@@ -46,7 +46,7 @@ DEF FNBasicHud__init_4(this%%, p_location%%, p_direction%%, p_bufferZone%%, p_ba
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_onDisplayChangeEvent_1__hU(this%%, FNjgetf_displayChangeEvent(FNDisplayInfoSingleton__s_getInstance_0))
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_setBasicColorP_1__hO(this%%, l_basicColor%%)
+  jv%% = FNjm_setBasicColorP_1__hO__xBasicColor(this%%, l_basicColor%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNBasicHud__uset_color(this%%, FNjm_intValue_0(l_basicColor%%))
   IF (jexc%% <> 0) THEN = 0
@@ -259,7 +259,7 @@ DEF FNBasicHud__m_paintSSO_4__pOSSI(this%%, p_graphics%%, p_string%%, p_string2%
   l_string%% = p_string%%
   l_string2%% = p_string2%%
   l_offset%% = p_offset%%
-  jv%% = FNjm_process_1__hO(FNBasicHud__uget_myFontProcessor(this%%), l_graphics%%)
+  jv%% = FNjm_process_1__hO__xGraphics(FNBasicHud__uget_myFontProcessor(this%%), l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_setBasicColorP_2__hOO(FNBasicHud__uget_basicSetColorUtil(this%%), l_graphics%%, FNjm_getBasicColorP_0(this%%))
   IF (jexc%% <> 0) THEN = 0
@@ -288,7 +288,7 @@ DEF FNBasicHud__m_paintSSOO_5__pOSSII(this%%, p_graphics%%, p_string%%, p_string
   l_string2%% = p_string2%%
   l_offset%% = p_offset%%
   l_offset2%% = p_offset2%%
-  jv%% = FNjm_process_1__hO(FNBasicHud__uget_myFontProcessor(this%%), l_graphics%%)
+  jv%% = FNjm_process_1__hO__xGraphics(FNBasicHud__uget_myFontProcessor(this%%), l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_setColor_1__hI(l_graphics%%, FNjm_getColor_0(this%%))
   IF (jexc%% <> 0) THEN = 0
@@ -322,7 +322,7 @@ DEF FNBasicHud__m_paintDXY_9__pOAIIAIIII(this%%, p_graphics%%, p_charArray%%, p_
   l_len2%% = p_len2%%
   l_xOffset%% = p_xOffset%%
   l_xOffset2%% = p_xOffset2%%
-  jv%% = FNjm_process_1__hO(FNBasicHud__uget_myFontProcessor(this%%), l_graphics%%)
+  jv%% = FNjm_process_1__hO__xGraphics(FNBasicHud__uget_myFontProcessor(this%%), l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_setBasicColorP_2__hOO(FNBasicHud__uget_basicSetColorUtil(this%%), l_graphics%%, FNjm_getBasicColorP_0(this%%))
   IF (jexc%% <> 0) THEN = 0
@@ -361,7 +361,7 @@ DEF FNBasicHud__m_paintDX_8__pOAIIAIII(this%%, p_graphics%%, p_charArray%%, p_of
   l_offset2%% = p_offset2%%
   l_len2%% = p_len2%%
   l_xOffset%% = p_xOffset%%
-  jv%% = FNjm_process_1__hO(FNBasicHud__uget_myFontProcessor(this%%), l_graphics%%)
+  jv%% = FNjm_process_1__hO__xGraphics(FNBasicHud__uget_myFontProcessor(this%%), l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_setBasicColorP_2__hOO(FNBasicHud__uget_basicSetColorUtil(this%%), l_graphics%%, FNjm_getBasicColorP_0(this%%))
   IF (jexc%% <> 0) THEN = 0
@@ -395,7 +395,7 @@ DEF FNBasicHud__m_paintOffsetAndLength_4__pOAII(this%%, p_graphics%%, p_charArra
   l_charArray%% = p_charArray%%
   l_offset%% = p_offset%%
   l_len%% = p_len%%
-  jv%% = FNjm_process_1__hO(FNBasicHud__uget_myFontProcessor(this%%), l_graphics%%)
+  jv%% = FNjm_process_1__hO__xGraphics(FNBasicHud__uget_myFontProcessor(this%%), l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_setBasicColorP_2__hOO(FNBasicHud__uget_basicSetColorUtil(this%%), l_graphics%%, FNjm_getBasicColorP_0(this%%))
   IF (jexc%% <> 0) THEN = 0
@@ -417,7 +417,7 @@ DEF FNBasicHud__m_paintString_2__pOS(this%%, p_graphics%%, p_string%%)
   LOCAL l_graphics%%, l_string%%, l_y%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%
   l_graphics%% = p_graphics%%
   l_string%% = p_string%%
-  jv%% = FNjm_process_1__hO(FNBasicHud__uget_myFontProcessor(this%%), l_graphics%%)
+  jv%% = FNjm_process_1__hO__xGraphics(FNBasicHud__uget_myFontProcessor(this%%), l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_setBasicColorP_2__hOO(FNBasicHud__uget_basicSetColorUtil(this%%), l_graphics%%, FNjm_getBasicColorP_0(this%%))
   IF (jexc%% <> 0) THEN = 0

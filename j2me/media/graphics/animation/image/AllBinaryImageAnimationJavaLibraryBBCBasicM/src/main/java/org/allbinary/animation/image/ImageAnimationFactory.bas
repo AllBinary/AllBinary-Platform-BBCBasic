@@ -71,7 +71,7 @@ DEF FNImageAnimationFactory__m_getInstance_1__pI(this%%, p_instanceId%%)
   IF (jexc%% <> 0) THEN = 0
   l_openGLUtil%% = FNOpenGLUtil__s_getInstance_0
   IF (jexc%% <> 0) THEN = 0
-  l_scaledImage%% = FNjm_addImage_1__hO(l_openGLUtil%%, l_scaledImage%%)
+  l_scaledImage%% = FNjm_addImage_1__hO__xImage(l_openGLUtil%%, l_scaledImage%%)
   IF (jexc%% <> 0) THEN = 0
   jt_10%% = (FNjgetf_dx(FNImageAnimationFactory__uget_animationFactoryInitializationVisitor(this%%)) <> 0)
   IF NOT jt_10%% THEN

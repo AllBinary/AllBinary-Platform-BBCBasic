@@ -149,7 +149,7 @@ DEF FNUnitLayer__init_25(this%%, p_remoteInfo%%, p_parentLayer%%, p_advancedRTSP
   jv%% = FNAdvancedRTSGameLayer__init_18(jt_15%%, jt_16%%, jt_17%%, jt_18%%, jt_19%%, jt_20%%, jt_21%%, jt_22%%, jt_23%%, jt_24%%, jt_25%%, jt_26%%, jt_27%%, jt_28%%, jt_29%%, jt_30%%, jt_31%%, jt_32%%, jt_14%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNUnitLayer__initFields(this%%)
-  jv%% = FNjm_setCollidableInferface_1__hO(this%%, FNCollidableUnitBehavior__new_1(1))
+  jv%% = FNjm_setCollidableInferface_1__hO__xCollidableUnitBehavior(this%%, FNCollidableUnitBehavior__new_1(1))
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNUnitLayer__uset_waypointLayerInterfaceFactoryInterface(this%%, l_waypointLayerInterfaceFactoryInterface%%)
   jv%% = FNUnitLayer__uset_maxResourceLoad(this%%, FNjm_shortValue_0(l_maxResourceLoad%%))
@@ -181,12 +181,12 @@ DEF FNUnitLayer__init_25(this%%, p_remoteInfo%%, p_parentLayer%%, p_advancedRTSP
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNUnitLayer__uset_initResourceAnimation(this%%, FNjm_getInstance_1__hI(l_resourceAnimationInterfaceFactoryInterface%%, 0))
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_setFrameByDirection_1__hO(FNUnitLayer__uget_initResourceAnimation(this%%), l_direction%%)
+  jv%% = FNjm_setFrameByDirection_1__hO__xDirection(FNUnitLayer__uget_initResourceAnimation(this%%), l_direction%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_setFrameByDirection_1__hO(FNUnitLayer__uget_decalAnimation(this%%), l_direction%%)
+  jv%% = FNjm_setFrameByDirection_1__hO__xDirection(FNUnitLayer__uget_decalAnimation(this%%), l_direction%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNUnitLayer__uset_rotationAnimationInterfaceP(this%%, FNUnitLayer__uget_indexedButShouldBeRotationAnimationInterface(this%%))
-  jv%% = FNjm_setFrameByDirection_1__hO(FNUnitLayer__uget_rotationAnimationInterfaceP(this%%), l_direction%%)
+  jv%% = FNjm_setFrameByDirection_1__hO__xDirection(FNUnitLayer__uget_rotationAnimationInterfaceP(this%%), l_direction%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_setMaxLevel_1__hI(this%%, 12)
   IF (jexc%% <> 0) THEN = 0
@@ -256,9 +256,9 @@ DEF FNUnitLayer__new_25(p_remoteInfo%%, p_parentLayer%%, p_advancedRTSProperties
 DEF FNUnitLayer__m_setAllBinaryGameLayerManager_1__pO(this%%, p_allBinaryGameLayerManager%%)
   LOCAL l_allBinaryGameLayerManager%%
   l_allBinaryGameLayerManager%% = p_allBinaryGameLayerManager%%
-  jv%% = FNAdvancedRTSGameLayer__m_setAllBinaryGameLayerManager_1__hO(this%%, l_allBinaryGameLayerManager%%)
+  jv%% = FNAdvancedRTSGameLayer__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(this%%, l_allBinaryGameLayerManager%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_setAllBinaryGameLayerManager_1__hO(FNUnitLayer__uget_initPathAnimation(this%%), l_allBinaryGameLayerManager%%)
+  jv%% = FNjm_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(FNUnitLayer__uget_initPathAnimation(this%%), l_allBinaryGameLayerManager%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
@@ -284,7 +284,7 @@ DEF FNUnitLayer__m_updateWaypointBehavior_1__pO(this%%, p_geographicMapInterface
   jt_7%% = jt_2%%
   jt_3%% = FNUnitLayer__uget_z(this%%)
   jt_9%% = FNUnitWaypointBehavior2__new_2(jt_8%%, FNjm_getNextInstance_4__hOUUU(jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_3%%))
-  jv%% = FNjm_setWaypointBehavior_1__hO(jt_10%%, jt_9%%)
+  jv%% = FNjm_setWaypointBehavior_1__hO__xUnitWaypointBehavior2(jt_10%%, jt_9%%)
   IF (jexc%% <> 0) THEN = 0
   l_features%% = FNFeatures__s_getInstance_0
   IF (jexc%% <> 0) THEN = 0
@@ -295,9 +295,9 @@ DEF FNUnitLayer__m_updateWaypointBehavior_1__pO(this%%, p_geographicMapInterface
   ENDIF
   l_waypoint%% = jt_11%%
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_setWaypoint_1__hO(FNjm_getWaypointBehavior_0(this%%), l_waypoint%%)
+  jv%% = FNjm_setWaypoint_1__hO__xWaypointBase(FNjm_getWaypointBehavior_0(this%%), l_waypoint%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNAdvancedRTSGameLayer__m_updateWaypointBehavior_1__hO(this%%, l_geographicMapInterface%%)
+  jv%% = FNAdvancedRTSGameLayer__m_updateWaypointBehavior_1__hO__xBasicGeographicMap(this%%, l_geographicMapInterface%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_initRangeHack_0(this%%)
   IF (jexc%% <> 0) THEN = 0
@@ -306,7 +306,7 @@ DEF FNUnitLayer__m_updateWaypointBehavior_1__pO(this%%, p_geographicMapInterface
 DEF FNUnitLayer__m_construct_1__pO(this%%, p_rtsPlayerLayerInterface%%)
   LOCAL l_rtsPlayerLayerInterface%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%
   l_rtsPlayerLayerInterface%% = p_rtsPlayerLayerInterface%%
-  jv%% = FNAdvancedRTSGameLayer__m_construct_1__hO(this%%, l_rtsPlayerLayerInterface%%)
+  jv%% = FNAdvancedRTSGameLayer__m_construct_1__hO__xRTSPlayerLayerInterface(this%%, l_rtsPlayerLayerInterface%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_addListenerInterface_1__hO(FNTrackingEventHandler__s_getInstance_0, this%%)
   IF (jexc%% <> 0) THEN = 0
@@ -330,13 +330,13 @@ DEF FNUnitLayer__m_construct_1__pO(this%%, p_rtsPlayerLayerInterface%%)
 = 0
 DEF FNUnitLayer__m_updateSensorGeographicMapCellPositionList_0(this%%)
   LOCAL l_currentGeographicMapCellPosition%%, l_sensorRange%%, l_geographicMapCompositeInterface%%, l_geographicMapInterface%%, l_tiledLayer%%, l_totalCells%%, l_geographicMapCellPositionFactory%%
-  LOCAL l_column%%, l_row%%, l_lastColumn%%, l_lastRow%%, l_firstColumn%%, l_firstRow%%, l_index%%, jfirst_N105285%%, l_index2%%, jfirst_N105293%%, l_geographicMapCellPosition%%
+  LOCAL l_column%%, l_row%%, l_lastColumn%%, l_lastRow%%, l_firstColumn%%, l_firstRow%%, l_index%%, jfirst_N106235%%, l_index2%%, jfirst_N106243%%, l_geographicMapCellPosition%%
   IF (FNjm_shouldProcess_0(FNVisibleCellPositionsSingleton__s_getInstance_0) <> 0) THEN
     l_currentGeographicMapCellPosition%% = FNjm_getCurrentGeographicMapCellPosition_0(this%%)
     IF (jexc%% <> 0) THEN = 0
     jv%% = FNjm_clear_0(FNUnitLayer__uget_sensorGeographicMapCellPositionList(this%%))
     IF (jexc%% <> 0) THEN = 0
-    jv%% = FNjm_add_1__hO(FNUnitLayer__uget_sensorGeographicMapCellPositionList(this%%), l_currentGeographicMapCellPosition%%)
+    jv%% = FNjm_add_1__hO__xGeographicMapCellPosition(FNUnitLayer__uget_sensorGeographicMapCellPositionList(this%%), l_currentGeographicMapCellPosition%%)
     IF (jexc%% <> 0) THEN = 0
     l_sensorRange%% = FNji((FNUnitLayer__uget_weaponRange(this%%) * FNUnitLayer__sget_SENSOR_RANGE_MULTIPLIER))
     l_geographicMapCompositeInterface%% = FNUnitLayer__uget_allBinaryGameLayerManagerP(this%%)
@@ -371,25 +371,25 @@ DEF FNUnitLayer__m_updateSensorGeographicMapCellPositionList_0(this%%)
       l_firstRow%% = 0
     ENDIF
     l_index%% = FNji((l_lastColumn%% - 1))
-    jfirst_N105285%% = TRUE
+    jfirst_N106235%% = TRUE
     REPEAT
-      IF (NOT jfirst_N105285%%) THEN
+      IF (NOT jfirst_N106235%%) THEN
         l_index%% = FNji((l_index%% - 1))
       ENDIF
-      jfirst_N105285%% = FALSE
+      jfirst_N106235%% = FALSE
       IF (NOT (l_index%% >= l_firstColumn%%)) THEN EXIT REPEAT
       l_index2%% = FNji((l_lastRow%% - 1))
-      jfirst_N105293%% = TRUE
+      jfirst_N106243%% = TRUE
       REPEAT
-        IF (NOT jfirst_N105293%%) THEN
+        IF (NOT jfirst_N106243%%) THEN
           l_index2%% = FNji((l_index2%% - 1))
         ENDIF
-        jfirst_N105293%% = FALSE
+        jfirst_N106243%% = FALSE
         IF (NOT (l_index2%% >= l_firstRow%%)) THEN EXIT REPEAT
         l_geographicMapCellPosition%% = FNjm_getAt_2__hII(l_geographicMapCellPositionFactory%%, l_index%%, l_index2%%)
         IF (jexc%% <> 0) THEN EXIT REPEAT
-        IF ((((FNjm_contains_1__hO(FNUnitLayer__uget_sensorGeographicMapCellPositionList(this%%), l_geographicMapCellPosition%%) <> 0) = 0) AND 1) <> 0) THEN
-          jv%% = FNjm_add_1__hO(FNUnitLayer__uget_sensorGeographicMapCellPositionList(this%%), l_geographicMapCellPosition%%)
+        IF ((((FNjm_contains_1__hO__xGeographicMapCellPosition(FNUnitLayer__uget_sensorGeographicMapCellPositionList(this%%), l_geographicMapCellPosition%%) <> 0) = 0) AND 1) <> 0) THEN
+          jv%% = FNjm_add_1__hO__xGeographicMapCellPosition(FNUnitLayer__uget_sensorGeographicMapCellPositionList(this%%), l_geographicMapCellPosition%%)
           IF (jexc%% <> 0) THEN EXIT REPEAT
         ENDIF
       UNTIL FALSE
@@ -439,7 +439,7 @@ DEF FNUnitLayer__m_setSelected_1__pZ(this%%, p_selected%%)
   = 0
 = 0
 DEF FNUnitLayer__m_setClosestGeographicMapCellHistory_1__pO(this%%, p_pathsList%%)
-  LOCAL l_pathsList%%, l_closestIndex%%, l_shortestDistance%%, l_currentDistance%%, l_index%%, jfirst_N106319%%, l_geographicMapCellPositionBasicArrayList%%, l_geographicMapCellPosition%%
+  LOCAL l_pathsList%%, l_closestIndex%%, l_shortestDistance%%, l_currentDistance%%, l_index%%, jfirst_N107269%%, l_geographicMapCellPositionBasicArrayList%%, l_geographicMapCellPosition%%
   l_pathsList%% = p_pathsList%%
   jv%% = FNjm_setClosestGeographicMapCellHistory_2__hOO(FNUnitLayer__uget_rtsLogHelper(this%%), this%%, l_pathsList%%)
   IF (jexc%% <> 0) THEN = 0
@@ -447,12 +447,12 @@ DEF FNUnitLayer__m_setClosestGeographicMapCellHistory_1__pO(this%%, p_pathsList%
   l_shortestDistance%% = FNInteger__sget_MAX_VALUE
   l_currentDistance%% = FNInteger__sget_MAX_VALUE
   l_index%% = FNji((FNjm_size_0(l_pathsList%%) - 1))
-  jfirst_N106319%% = TRUE
+  jfirst_N107269%% = TRUE
   REPEAT
-    IF (NOT jfirst_N106319%%) THEN
+    IF (NOT jfirst_N107269%%) THEN
       l_index%% = FNji((l_index%% - 1))
     ENDIF
-    jfirst_N106319%% = FALSE
+    jfirst_N107269%% = FALSE
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
     l_geographicMapCellPositionBasicArrayList%% = FNjm_get_1__hI(l_pathsList%%, l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -471,7 +471,7 @@ DEF FNUnitLayer__m_setClosestGeographicMapCellHistory_1__pO(this%%, p_pathsList%
     IF (jexc%% <> 0) THEN = 0
     l_geographicMapCellPosition%% = FNjm_get_1__hI(l_geographicMapCellPositionBasicArrayList%%, 0)
     IF (jexc%% <> 0) THEN = 0
-    jv%% = FNjm_teleportTo_1__hO(this%%, l_geographicMapCellPosition%%)
+    jv%% = FNjm_teleportTo_1__hO__xGeographicMapCellPosition(this%%, l_geographicMapCellPosition%%)
     IF (jexc%% <> 0) THEN = 0
   ENDIF
   = 0
@@ -480,7 +480,7 @@ DEF FNUnitLayer__m_init_2__pOO(this%%, p_geographicMapCellHistory%%, p_geographi
   LOCAL l_geographicMapCellHistory%%, l_geographicMapCellPositionBasicArrayList%%
   l_geographicMapCellHistory%% = p_geographicMapCellHistory%%
   l_geographicMapCellPositionBasicArrayList%% = p_geographicMapCellPositionBasicArrayList%%
-  jv%% = FNjm_trackAll_1__hO(l_geographicMapCellHistory%%, l_geographicMapCellPositionBasicArrayList%%)
+  jv%% = FNjm_trackAll_1__hO__xBasicArrayList(l_geographicMapCellHistory%%, l_geographicMapCellPositionBasicArrayList%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
@@ -491,7 +491,7 @@ DEF FNUnitLayer__m_onMovement_1__pO(this%%, p_trackingEvent%%)
     l_layerInterface%% = FNjm_getLayerInterface_0(l_trackingEvent%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     IF (FNjr_aget(FNjm_getGroupInterface_0(l_layerInterface%%), 0) <> FNjr_aget(FNjm_getGroupInterface_0(this%%), 0)) THEN
-      jv%% = FNjm_add_1__hO(FNjm_getPossibleTargetList_0(FNjm_getUnitWaypointBehavior_0(this%%)), l_layerInterface%%)
+      jv%% = FNjm_add_1__hO__xAdvancedRTSGameLayer(FNjm_getPossibleTargetList_0(FNjm_getUnitWaypointBehavior_0(this%%)), l_layerInterface%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
       jv%% = FNjm_onMovementFound_1__hO(l_layerInterface%%, FNjm_getTrackingEvent_0(this%%))
       IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -523,7 +523,7 @@ DEF FNUnitLayer__m_onMovementFound_1__pO(this%%, p_trackingEvent%%)
   l_layerInterface%% = FNjm_getLayerInterface_0(l_trackingEvent%%)
   IF (jexc%% <> 0) THEN = 0
   IF (FNjr_aget(FNjm_getGroupInterface_0(l_layerInterface%%), 0) <> FNjr_aget(FNjm_getGroupInterface_0(this%%), 0)) THEN
-    jv%% = FNjm_add_1__hO(FNjm_getPossibleTargetList_0(FNjm_getUnitWaypointBehavior_0(this%%)), l_layerInterface%%)
+    jv%% = FNjm_add_1__hO__xAdvancedRTSGameLayer(FNjm_getPossibleTargetList_0(FNjm_getUnitWaypointBehavior_0(this%%)), l_layerInterface%%)
     IF (jexc%% <> 0) THEN = 0
   ENDIF
   = 0
@@ -590,12 +590,12 @@ DEF FNUnitLayer__m_processBuiltTick_1__pO(this%%, p_allBinaryLayerManager%%)
       IF (jexc%% <> 0) THEN = 0
     ENDIF
   ELSE
-    jv%% = FNAdvancedRTSGameLayer__m_processBuiltTick_1__hO(this%%, l_allBinaryLayerManager%%)
+    jv%% = FNAdvancedRTSGameLayer__m_processBuiltTick_1__hO__xAllBinaryLayerManager(this%%, l_allBinaryLayerManager%%)
     IF (jexc%% <> 0) THEN = 0
   ENDIF
   jv%% = FNjm_tick_0(FNUnitLayer__uget_captionAnimationHelper(this%%))
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_processTick_1__hO(FNjm_getUnitWaypointBehavior_0(this%%), l_allBinaryLayerManager%%)
+  jv%% = FNjm_processTick_1__hO__xAllBinaryLayerManager(FNjm_getUnitWaypointBehavior_0(this%%), l_allBinaryLayerManager%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
@@ -627,7 +627,7 @@ DEF FNUnitLayer__m_getCurrentGeographicMapCellPosition_0(this%%)
   l_geographicMapCellPosition%% = FNjm_getCellPositionAtXY_2__hUU(jt_3%%, jt_4%%, jt_2%%)
   IF (jexc%% <> 0) THEN = 0
   l_raceTrackGeographicMap%% = l_geographicMapInterface%%
-  IF ((((FNjm_isValid_1__hO(l_raceTrackGeographicMap%%, l_geographicMapCellPosition%%) <> 0) = 0) AND 1) <> 0) THEN
+  IF ((((FNjm_isValid_1__hO__xGeographicMapCellPosition(l_raceTrackGeographicMap%%, l_geographicMapCellPosition%%) <> 0) = 0) AND 1) <> 0) THEN
     jv%% = FNjthrow(FNException__new_1(FNjr_concat(FNjr_str(jls_8b5e691c3115ec0e%%), FNjr_strOf(l_geographicMapCellPosition%%))))
     IF (jexc%% <> 0) THEN = 0
   ENDIF
@@ -639,7 +639,7 @@ DEF FNUnitLayer__m_fire_2__pOO(this%%, p_layerManager%%, p_gameKeyEvent%%)
   l_layerManager%% = p_layerManager%%
   l_gameKeyEvent%% = p_gameKeyEvent%%
   IF (FNjm_isTimeTNT_0(FNUnitLayer__uget_fireTimeHelper(this%%)) <> 0) THEN
-    jv%% = FNjm_fireAll_1__hO(this%%, l_layerManager%%)
+    jv%% = FNjm_fireAll_1__hO__xAllBinaryLayerManager(this%%, l_layerManager%%)
     IF (jexc%% <> 0) THEN = 0
   ELSE
     jv%% = FNjm_reload_0(this%%)
@@ -708,23 +708,23 @@ DEF FNUnitLayer__m_initInputProcessors_0(this%%)
   = 0
 = 0
 DEF FNUnitLayer__m_processInput_1__pO(this%%, p_layerManager%%)
-  LOCAL l_layerManager%%, l_list%%, l_size%%, l_index%%, jfirst_N110784%%, l_anyType%%, l_key%%
+  LOCAL l_layerManager%%, l_list%%, l_size%%, l_index%%, jfirst_N111734%%, l_anyType%%, l_key%%
   l_layerManager%% = p_layerManager%%
   l_list%% = FNjm_getGameKeyEventList_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   l_size%% = FNjm_size_0(l_list%%)
   IF (jexc%% <> 0) THEN = 0
   l_index%% = 0
-  jfirst_N110784%% = TRUE
+  jfirst_N111734%% = TRUE
   REPEAT
-    IF (NOT jfirst_N110784%%) THEN
+    IF (NOT jfirst_N111734%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N110784%% = FALSE
+    jfirst_N111734%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     l_anyType%% = FNjm_get_1__hI(l_list%%, l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
-    l_key%% = FNGameKeyEventUtil__s_getKey_1__hO(l_anyType%%)
+    l_key%% = FNGameKeyEventUtil__s_getKey_1__hO__xAny(l_anyType%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     jv%% = FNjm_processEvent_2__hOU(FNjr_aget(FNUnitLayer__uget_inputProcessorArray(this%%), l_key%%), l_layerManager%%, FNGameKeyEvent__sget_NONE)
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -769,7 +769,7 @@ DEF FNUnitLayer__m_fireAll_1__pO(this%%, p_layerManager%%)
   IF (jexc%% <> 0) THEN = 0
   l_salvoInterface%% = FNjr_aget(FNjm_getPartInterfaceArray_0(this%%), 0)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_process_3__hOII(l_salvoInterface%%, l_layerManager%%, FNjr_i16(l_angle%%), FNjr_i16(90))
+  jv%% = FNjm_process_3__hOII__xAllBinaryLayerManager_short_short(l_salvoInterface%%, l_layerManager%%, FNjr_i16(l_angle%%), FNjr_i16(90))
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
@@ -997,7 +997,7 @@ DEF FNUnitLayer__m_handleDeltalY_2__pII(this%%, p_dx%%, p_dy%%)
   = 0
 = 0
 DEF FNUnitLayer__m_trackToDXYTargetAngle_3__pIII(this%%, p_dx%%, p_dy%%, p_targetAngle%%)
-  LOCAL l_dx%%, l_dy%%, l_targetAngle%%, l_list%%, l_index%%, jfirst_N115749%%, l_steeringVisitor%%, l_anyType%%
+  LOCAL l_dx%%, l_dy%%, l_targetAngle%%, l_list%%, l_index%%, jfirst_N116699%%, l_steeringVisitor%%, l_anyType%%
   l_dx%% = p_dx%%
   l_dy%% = p_dy%%
   l_targetAngle%% = p_targetAngle%%
@@ -1005,12 +1005,12 @@ DEF FNUnitLayer__m_trackToDXYTargetAngle_3__pIII(this%%, p_dx%%, p_dy%%, p_targe
   IF (jexc%% <> 0) THEN = 0
   IF (FNjm_size_0(l_list%%) > 0) THEN
     l_index%% = FNji((FNjm_size_0(l_list%%) - 1))
-    jfirst_N115749%% = TRUE
+    jfirst_N116699%% = TRUE
     REPEAT
-      IF (NOT jfirst_N115749%%) THEN
+      IF (NOT jfirst_N116699%%) THEN
         l_index%% = FNji((l_index%% - 1))
       ENDIF
-      jfirst_N115749%% = FALSE
+      jfirst_N116699%% = FALSE
       IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
       l_steeringVisitor%% = FNjm_get_1__hI(l_list%%, l_index%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -1074,8 +1074,8 @@ DEF FNUnitLayer__m_fireOrMove_0(this%%)
 = 0
 DEF FNUnitLayer__m_move_0(this%%)
   LOCAL l_velocityProperties%%, l_velocityXScaled%%, l_velocityYScaled%%, l_geographicMapCompositeInterface%%, l_geographicMapInterface%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%
-  LOCAL jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%, l_cellPosition%%, l_tiledLayer%%, l_tiledLayerUtil%%, l_x%%, l_y%%, l_allbinaryLayer%%, jt_10%%, jt_11%%, l_e%%, jt_12%%
-  LOCAL jt_13%%, jt_14%%, jt_15%%, jt_16%%, jt_17%%
+  LOCAL jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%, l_cellPosition%%, l_tiledLayer%%, l_tiledLayerUtil%%, l_x%%, l_y%%, l_allbinaryLayer%%, jt_10%%, jt_11%%, jt_12%%
+  LOCAL l_e%%, jt_13%%, jt_14%%, jt_15%%, jt_16%%, jt_17%%, jt_18%%
   REPEAT
     l_velocityProperties%% = FNjm_getVelocityProperties_0(FNjm_getVehicleProperties_0(this%%))
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -1112,18 +1112,19 @@ DEF FNUnitLayer__m_move_0(this%%)
         IF (jexc%% <> 0) THEN EXIT REPEAT
         l_x%% = FNji((FNUnitLayer__uget_x(this%%) + FNji(l_velocityXScaled%%)))
         l_y%% = FNji((FNUnitLayer__uget_y(this%%) + FNji(l_velocityYScaled%%)))
-        l_x%% = FNjm_keepOnMapX_3__hOII(l_tiledLayerUtil%%, l_tiledLayer%%, l_x%%, FNjm_getWidth_0(this%%))
+        l_x%% = FNjm_keepOnMapX_3__hOII__xAllBinaryTiledLayer_int_int(l_tiledLayerUtil%%, l_tiledLayer%%, l_x%%, FNjm_getWidth_0(this%%))
         IF (jexc%% <> 0) THEN EXIT REPEAT
-        l_y%% = FNjm_keepOnMapY_3__hOII(l_tiledLayerUtil%%, l_tiledLayer%%, l_y%%, FNjm_getHeight_0(this%%))
+        l_y%% = FNjm_keepOnMapY_3__hOII__xAllBinaryTiledLayer_int_int(l_tiledLayerUtil%%, l_tiledLayer%%, l_y%%, FNjm_getHeight_0(this%%))
         IF (jexc%% <> 0) THEN EXIT REPEAT
         jv%% = FNjm_setPosition_3__hIIU(this%%, l_x%%, l_y%%, FNUnitLayer__uget_z(this%%))
         IF (jexc%% <> 0) THEN EXIT REPEAT
       ELSE
-        l_allbinaryLayer%% = FNjm_getLayerInterface_1__hO(FNDropCellPositionHistory__s_getInstance_0, l_cellPosition%%)
+        l_allbinaryLayer%% = FNjm_getLayerInterface_1__hO__xGeographicMapCellPosition(FNDropCellPositionHistory__s_getInstance_0, l_cellPosition%%)
         IF (jexc%% <> 0) THEN EXIT REPEAT
         jv%% = FNjm_setMovingFromStopped_1__hZ(FNjm_getUnitWaypointBehavior_0(this%%), 0)
         IF (jexc%% <> 0) THEN EXIT REPEAT
-        jv%% = FNjm_addBuildingChase_2__hOO(FNjm_getUnitWaypointBehavior_0(this%%), l_allbinaryLayer%%, l_cellPosition%%)
+        jt_10%% = FNjm_getUnitWaypointBehavior_0(this%%)
+        jv%% = FNjm_addBuildingChase_2__hOO__xAllBinaryLayer_GeographicMapCellPosition(jt_10%%, l_allbinaryLayer%%, l_cellPosition%%)
         IF (jexc%% <> 0) THEN EXIT REPEAT
       ENDIF
     ENDIF
@@ -1134,30 +1135,30 @@ DEF FNUnitLayer__m_move_0(this%%)
       jv%% = FNjm_setMovingFromStopped_1__hZ(FNjm_getUnitWaypointBehavior_0(this%%), 0)
       IF (jexc%% <> 0) THEN EXIT REPEAT
     ENDIF
-    jt_10%% = (FNjm_isMovingFromStopped_0(FNjm_getUnitWaypointBehavior_0(this%%)) <> 0)
-    IF jt_10%% THEN
-      jt_10%% = (FNjm_isVisible_0(this%%) <> 0)
+    jt_11%% = (FNjm_isMovingFromStopped_0(FNjm_getUnitWaypointBehavior_0(this%%)) <> 0)
+    IF jt_11%% THEN
+      jt_11%% = (FNjm_isVisible_0(this%%) <> 0)
     ENDIF
-    IF jt_10%% THEN
+    IF jt_11%% THEN
       jv%% = FNjm_add_1__hO(FNSecondaryPlayerQueueFactory__s_getInstance_0, FNUnitLayer__uget_moveSoundInterface(this%%))
       IF (jexc%% <> 0) THEN EXIT REPEAT
     ENDIF
     EXIT REPEAT
   UNTIL FALSE
-  jt_11%% = (jexc%% <> 0)
-  IF jt_11%% THEN
-    jt_11%% = FNjr_catch(jcid_Exception%%)
+  jt_12%% = (jexc%% <> 0)
+  IF jt_12%% THEN
+    jt_12%% = FNjr_catch(jcid_Exception%%)
   ENDIF
-  IF jt_11%% THEN
+  IF jt_12%% THEN
     l_e%% = jexc%%
     jexc%% = 0
-    jt_12%% = FNUnitLayer__uget_logUtil(this%%)
-    jt_15%% = jt_12%%
-    jt_13%% = FNjgetf_EXCEPTION(FNUnitLayer__uget_commonStrings(this%%))
+    jt_13%% = FNUnitLayer__uget_logUtil(this%%)
     jt_16%% = jt_13%%
-    jt_17%% = this%%
-    jt_14%% = FNjr_str(jls_3734a903022249b3%%)
-    jv%% = FNjm_put_4__hSOSU(jt_15%%, jt_16%%, jt_17%%, jt_14%%, l_e%%)
+    jt_14%% = FNjgetf_EXCEPTION(FNUnitLayer__uget_commonStrings(this%%))
+    jt_17%% = jt_14%%
+    jt_18%% = this%%
+    jt_15%% = FNjr_str(jls_3734a903022249b3%%)
+    jv%% = FNjm_put_4__hSOSU(jt_16%%, jt_17%%, jt_18%%, jt_15%%, l_e%%)
     IF (jexc%% <> 0) THEN = 0
   ENDIF
   IF (jexc%% <> 0) THEN = 0
@@ -1177,7 +1178,7 @@ DEF FNUnitLayer__m_paint_1__pO(this%%, p_graphics%%)
   LOCAL l_graphics%%, l_viewPosition%%, l_viewX%%, l_viewY%%
   l_graphics%% = p_graphics%%
   IF (FNjm_isVisible_0(this%%) <> 0) THEN
-    jv%% = FNAdvancedRTSGameLayer__m_paint_1__hO(this%%, l_graphics%%)
+    jv%% = FNAdvancedRTSGameLayer__m_paint_1__hO__xGraphics(this%%, l_graphics%%)
     IF (jexc%% <> 0) THEN = 0
     l_viewPosition%% = FNjm_getViewPosition_0(this%%)
     IF (jexc%% <> 0) THEN = 0
@@ -1185,21 +1186,21 @@ DEF FNUnitLayer__m_paint_1__pO(this%%, p_graphics%%)
     IF (jexc%% <> 0) THEN = 0
     l_viewY%% = FNjm_getY_0(l_viewPosition%%)
     IF (jexc%% <> 0) THEN = 0
-    jv%% = FNjm_paintXY_3__hOII(FNUnitLayer__uget_decalAnimation(this%%), l_graphics%%, l_viewX%%, l_viewY%%)
+    jv%% = FNjm_paintXY_3__hOII__xGraphics_int_int(FNUnitLayer__uget_decalAnimation(this%%), l_graphics%%, l_viewX%%, l_viewY%%)
     IF (jexc%% <> 0) THEN = 0
-    jv%% = FNjm_paintXY_3__hOII(FNUnitLayer__uget_rangeAnimation(this%%), l_graphics%%, l_viewX%%, l_viewY%%)
+    jv%% = FNjm_paintXY_3__hOII__xGraphics_int_int(FNUnitLayer__uget_rangeAnimation(this%%), l_graphics%%, l_viewX%%, l_viewY%%)
     IF (jexc%% <> 0) THEN = 0
-    jv%% = FNjm_paintXY_3__hOII(FNUnitLayer__uget_sensorRangeAnimation(this%%), l_graphics%%, l_viewX%%, l_viewY%%)
+    jv%% = FNjm_paintXY_3__hOII__xGraphics_int_int(FNUnitLayer__uget_sensorRangeAnimation(this%%), l_graphics%%, l_viewX%%, l_viewY%%)
     IF (jexc%% <> 0) THEN = 0
-    jv%% = FNjm_paint_1__hO(FNUnitLayer__uget_damageFloatersPaintableInterface(this%%), l_graphics%%)
+    jv%% = FNjm_paint_1__hO__xGraphics(FNUnitLayer__uget_damageFloatersPaintableInterface(this%%), l_graphics%%)
     IF (jexc%% <> 0) THEN = 0
-    jv%% = FNjm_paint_1__hO(FNUnitLayer__uget_healthBar(this%%), l_graphics%%)
+    jv%% = FNjm_paint_1__hO__xGraphics(FNUnitLayer__uget_healthBar(this%%), l_graphics%%)
     IF (jexc%% <> 0) THEN = 0
-    jv%% = FNjm_paintXY_3__hOII(FNUnitLayer__uget_captionAnimationHelper(this%%), l_graphics%%, l_viewX%%, l_viewY%%)
+    jv%% = FNjm_paintXY_3__hOII__xGraphics_int_int(FNUnitLayer__uget_captionAnimationHelper(this%%), l_graphics%%, l_viewX%%, l_viewY%%)
     IF (jexc%% <> 0) THEN = 0
-    jv%% = FNjm_paintXY_3__hOII(FNUnitLayer__uget_pathAnimation(this%%), l_graphics%%, l_viewX%%, l_viewY%%)
+    jv%% = FNjm_paintXY_3__hOII__xGraphics_int_int(FNUnitLayer__uget_pathAnimation(this%%), l_graphics%%, l_viewX%%, l_viewY%%)
     IF (jexc%% <> 0) THEN = 0
-    jv%% = FNjm_paintXY_3__hOII(FNUnitLayer__uget_resourceAnimation(this%%), l_graphics%%, l_viewX%%, l_viewY%%)
+    jv%% = FNjm_paintXY_3__hOII__xGraphics_int_int(FNUnitLayer__uget_resourceAnimation(this%%), l_graphics%%, l_viewX%%, l_viewY%%)
     IF (jexc%% <> 0) THEN = 0
   ENDIF
   = 0
@@ -1209,7 +1210,7 @@ DEF FNUnitLayer__m_onBuildingEvent_1__pO(this%%, p_event%%)
   l_event%% = p_event%%
   l_buildingLayer%% = FNjm_getRtsLayer_0(l_event%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_moveAwayFromBuilding_1__hO(FNjm_getUnitWaypointBehavior_0(this%%), l_buildingLayer%%)
+  jv%% = FNjm_moveAwayFromBuilding_1__hO__xBuildingLayer(FNjm_getUnitWaypointBehavior_0(this%%), l_buildingLayer%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

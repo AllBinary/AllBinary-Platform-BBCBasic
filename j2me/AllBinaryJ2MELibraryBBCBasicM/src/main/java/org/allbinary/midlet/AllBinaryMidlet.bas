@@ -69,28 +69,24 @@ DEF FNAllBinaryMidlet__new_0
   = this%%
 = 0
 DEF FNAllBinaryMidlet__m_setDisplay_1__pO(this%%, p_newDisplay%%)
-  LOCAL l_newDisplay%%, l_title%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%, l_display%%
+  LOCAL l_newDisplay%%, l_title%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, l_display%%
   l_newDisplay%% = p_newDisplay%%
   l_title%% = FNjgetf_EMPTY_STRING(FNStringUtil__s_getInstance_0)
   IF (jexc%% <> 0) THEN = 0
   IF (l_newDisplay%% <> FNNullCanvas__sget_NULL_CANVAS) THEN
     l_title%% = FNjm_getTitle_0(l_newDisplay%%)
     IF (jexc%% <> 0) THEN = 0
-    jt_3%% = FNAllBinaryMidlet__uget_logUtil(this%%)
-    jt_6%% = jt_3%%
+    jt_4%% = FNAllBinaryMidlet__uget_logUtil(this%%)
     jt_0%% = FNjm_append_1__hS(FNjm_append_1__hS(FNStringMaker__new_0, FNAllBinaryMidlet__uget_SETTING_(this%%)), l_title%%)
     jt_2%% = jt_0%%
     jt_1%% = FNAllBinaryMidlet__uget__DISPLAY_(this%%)
-    jt_4%% = FNjm_toString_0(FNjm_append_1__hS(FNjm_append_1__hS(jt_2%%, jt_1%%), FNjm_toString_1__hO(FNStringUtil__s_getInstance_0, l_newDisplay%%)))
-    jt_7%% = jt_4%%
-    jt_8%% = this%%
-    jt_5%% = FNAllBinaryMidlet__uget_SET_DISPLAY(this%%)
-    jv%% = FNjm_putF_3__hSOS(jt_6%%, jt_7%%, jt_8%%, jt_5%%)
+    jt_3%% = FNjm_append_1__hS(FNjm_append_1__hS(jt_2%%, jt_1%%), FNjm_toString_1__hO__xDisplayable(FNStringUtil__s_getInstance_0, l_newDisplay%%))
+    jv%% = FNjm_putF_3__hSOS(jt_4%%, FNjm_toString_0(jt_3%%), this%%, FNAllBinaryMidlet__uget_SET_DISPLAY(this%%))
     IF (jexc%% <> 0) THEN = 0
   ENDIF
   l_display%% = FNjm_getDisplay_0(this%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_setCurrent_1__hO(l_display%%, l_newDisplay%%)
+  jv%% = FNjm_setCurrent_1__hO__xDisplayable(l_display%%, l_newDisplay%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
@@ -164,7 +160,7 @@ DEF FNAllBinaryMidlet__m_setStartStateHashtable_1__pO(this%%, p_hashtable%%)
   jt_6%% = jt_3%%
   jt_0%% = FNjm_append_1__hS(FNStringMaker__new_0, FNjgetf_START_LABEL(FNCommonLabels__s_getInstance_0))
   jt_2%% = jt_0%%
-  jt_1%% = FNjm_toString_1__hO(FNStringUtil__s_getInstance_0, l_hashtable%%)
+  jt_1%% = FNjm_toString_1__hO__xABHashtable(FNStringUtil__s_getInstance_0, l_hashtable%%)
   jt_4%% = FNjm_toString_0(FNjm_append_1__hS(jt_2%%, jt_1%%))
   jt_7%% = jt_4%%
   jt_8%% = this%%

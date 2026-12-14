@@ -35,25 +35,25 @@ DEF FNPlayerGameInput__new_3(p_gameKeyEventList%%, p_removalGameKeyEventList%%, 
 DEF FNPlayerGameInput__m_onPressGameKeyEvent_1__pO(this%%, p_gameKeyEvent%%)
   LOCAL l_gameKeyEvent%%
   l_gameKeyEvent%% = p_gameKeyEvent%%
-  jv%% = FNjm_add_1__hO(this%%, l_gameKeyEvent%%)
+  jv%% = FNjm_add_1__hO__xGameKeyEvent(this%%, l_gameKeyEvent%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_addForRemoval_1__hO(this%%, l_gameKeyEvent%%)
+  jv%% = FNjm_addForRemoval_1__hO__xGameKeyEvent(this%%, l_gameKeyEvent%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
 DEF FNPlayerGameInput__m_onDownGameKeyEvent_1__pO(this%%, p_gameKeyEvent%%)
   LOCAL l_gameKeyEvent%%
   l_gameKeyEvent%% = p_gameKeyEvent%%
-  jv%% = FNjm_add_1__hO(this%%, l_gameKeyEvent%%)
+  jv%% = FNjm_add_1__hO__xGameKeyEvent(this%%, l_gameKeyEvent%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
 DEF FNPlayerGameInput__m_onDownKeyEvent_1__pO(this%%, p_gameKeyEvent%%)
   LOCAL l_gameKeyEvent%%
   l_gameKeyEvent%% = p_gameKeyEvent%%
-  jv%% = FNjm_add_1__hO(this%%, l_gameKeyEvent%%)
+  jv%% = FNjm_add_1__hO__xGameKeyEvent(this%%, l_gameKeyEvent%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_addForRemoval_1__hO(this%%, l_gameKeyEvent%%)
+  jv%% = FNjm_addForRemoval_1__hO__xGameKeyEvent(this%%, l_gameKeyEvent%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
@@ -68,7 +68,7 @@ DEF FNPlayerGameInput__m_onDownKey_1__pO(this%%, p_gameKeyEvent%%)
 DEF FNPlayerGameInput__m_onUpGameKeyEvent_1__pO(this%%, p_gameKeyEvent%%)
   LOCAL l_gameKeyEvent%%
   l_gameKeyEvent%% = p_gameKeyEvent%%
-  jv%% = FNjm_addForRemoval_1__hO(this%%, l_gameKeyEvent%%)
+  jv%% = FNjm_addForRemoval_1__hO__xGameKeyEvent(this%%, l_gameKeyEvent%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

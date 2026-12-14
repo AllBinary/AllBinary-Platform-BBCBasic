@@ -71,16 +71,16 @@ DEF FNRotationAnimation__m_setFrame_1__pI(this%%, p_index%%)
 DEF FNRotationAnimation__m_setFrameByDirection_1__pO(this%%, p_direction%%)
   LOCAL l_direction%%, l_angle%%
   l_direction%% = p_direction%%
-  l_angle%% = FNjm_getFrameAngle_1__hO(FNRotationAnimation__uget_directionUtil(this%%), l_direction%%)
+  l_angle%% = FNjm_getFrameAngle_1__hO__xDirection(FNRotationAnimation__uget_directionUtil(this%%), l_direction%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_adjustFrameToAngle_1__hO(this%%, l_angle%%)
+  jv%% = FNjm_adjustFrameToAngle_1__hO__xAngle(this%%, l_angle%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
 DEF FNRotationAnimation__m_setFrameToAngle_1__pO(this%%, p_angle%%)
   LOCAL l_angle%%
   l_angle%% = p_angle%%
-  jv%% = FNjm_adjustFrameToAngle_1__hO(this%%, l_angle%%)
+  jv%% = FNjm_adjustFrameToAngle_1__hO__xAngle(this%%, l_angle%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

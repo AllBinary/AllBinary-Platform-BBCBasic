@@ -228,6 +228,14 @@
             <optional>true</optional>
         </dependency>
         <!-- C3: (added to NoSystemJavaLibraryBBCBasic) of LogJ2MEJavaLibraryBBCBasic is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <!-- BBC BASIC integration s1 (BBCBasicLogJ2SEProvider): LogJ2SE is BasePreloaderFile's own optional provider: its
+             AbPathData has getExtension/getExtensionIndex/getNameFromPath that AbFilePath/PathUtil call (strict BBC BASIC program) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>LogJ2SEJavaLibraryBBCBasic</artifactId>
+            <version>1.0.0-SNAPSHOT</version>
+            <optional>true</optional>
+        </dependency>
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>LogJ2MEJavaLibraryBBCBasic</artifactId>

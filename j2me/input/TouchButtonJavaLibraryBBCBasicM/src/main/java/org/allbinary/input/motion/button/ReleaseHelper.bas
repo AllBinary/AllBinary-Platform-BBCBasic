@@ -46,10 +46,10 @@ DEF FNReleaseHelper__m_release_2__pOI(this%%, p_touchButtonInput%%, p_deviceId%%
     IF (jexc%% <> 0) THEN EXIT REPEAT
     l_gameKeyEvent%% = FNjm_getGameKeyEvent_0(l_nextTouchButtonInput%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
-    jv%% = FNjm_fireEvent_1__hO(FNjgetf_upGameKeyEventHandler(FNReleaseHelper__uget_touchButtonRecognizer(this%%)), l_gameKeyEvent%%)
+    jv%% = FNjm_fireEvent_1__hO__xGameKeyEvent(FNjgetf_upGameKeyEventHandler(FNReleaseHelper__uget_touchButtonRecognizer(this%%)), l_gameKeyEvent%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     jt_0%% = FNjm_getInstanceForDevice_1__hI(FNjgetf_upGameKeyEventHandler(FNReleaseHelper__uget_touchButtonRecognizer(this%%)), l_deviceId%%)
-    jv%% = FNjm_fireEvent_1__hO(jt_0%%, l_gameKeyEvent%%)
+    jv%% = FNjm_fireEvent_1__hO__xGameKeyEvent(jt_0%%, l_gameKeyEvent%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     jv%% = FNjm_removeAt_1__hI(FNjgetf_currentlyPressedTouchButtonSingleton(FNReleaseHelper__uget_touchButtonRecognizer(this%%)), l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT

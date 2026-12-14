@@ -42,18 +42,18 @@ DEF FNTopViewCharacterBehavior__m_terrainMove_4__pOAII(this%%, p_layer%%, p_geog
   = 0
 = 0
 DEF FNTopViewCharacterBehavior__m_hasSolidBlock_2__pAA(this%%, p_geographicMapInterfaceArray%%, p_geographicMapCellTypeArray%%)
-  LOCAL l_geographicMapInterfaceArray%%, l_geographicMapCellTypeArray%%, l_size%%, l_basicTopViewGeographicMapCellTypeFactory%%, l_index%%, jfirst_N70375%%
+  LOCAL l_geographicMapInterfaceArray%%, l_geographicMapCellTypeArray%%, l_size%%, l_basicTopViewGeographicMapCellTypeFactory%%, l_index%%, jfirst_N70390%%
   l_geographicMapInterfaceArray%% = p_geographicMapInterfaceArray%%
   l_geographicMapCellTypeArray%% = p_geographicMapCellTypeArray%%
   l_size%% = FNjr_alen(l_geographicMapInterfaceArray%%)
   l_basicTopViewGeographicMapCellTypeFactory%% = 0
   l_index%% = 0
-  jfirst_N70375%% = TRUE
+  jfirst_N70390%% = TRUE
   REPEAT
-    IF (NOT jfirst_N70375%%) THEN
+    IF (NOT jfirst_N70390%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N70375%% = FALSE
+    jfirst_N70390%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     l_basicTopViewGeographicMapCellTypeFactory%% = FNjm_getGeographicMapCellTypeFactory_0(FNjr_aget(l_geographicMapInterfaceArray%%, l_index%%))
     IF (jexc%% <> 0) THEN EXIT REPEAT

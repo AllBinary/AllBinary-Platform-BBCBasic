@@ -58,7 +58,7 @@ DEF FNPreLogUtil__s_putOE_4__pSOSO(p_specialMessage%%, p_anyType%%, p_functionNa
     l_className%% = FNjr_newString1(FNjr_classNameOf(l_anyType%%))
     IF (jexc%% <> 0) THEN = 0
   ENDIF
-  l_message%% = FNjm_get_4__hSSSO(FNLogFormatUtil__s_getInstance_0, l_className%%, l_functionName%%, l_specialMessage%%, l_exception%%)
+  l_message%% = FNjm_get_4__hSSSO__xString_String_String_Any(FNLogFormatUtil__s_getInstance_0, l_className%%, l_functionName%%, l_specialMessage%%, l_exception%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjr_print(FNPreLogUtil__sget_LOG_SUCCESS)
   IF (jexc%% <> 0) THEN = 0
@@ -83,7 +83,7 @@ DEF FNPreLogUtil__s_putSE_4__pSSSO(p_specialMessage%%, p_className%%, p_function
   l_className%% = p_className%%
   l_functionName%% = p_functionName%%
   l_exception%% = p_exception%%
-  l_message%% = FNjm_get_4__hSSSO(FNLogFormatUtil__s_getInstance_0, l_className%%, l_functionName%%, l_specialMessage%%, l_exception%%)
+  l_message%% = FNjm_get_4__hSSSO__xString_String_String_Any(FNLogFormatUtil__s_getInstance_0, l_className%%, l_functionName%%, l_specialMessage%%, l_exception%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjr_print(FNPreLogUtil__sget_LOG_SUCCESS)
   IF (jexc%% <> 0) THEN = 0

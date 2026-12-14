@@ -86,11 +86,11 @@ DEF FNImageUtil__m_create_2__pII(this%%, p_width%%, p_height%%)
   l_height%% = p_height%%
   l_display%% = FNjm_getDisplay_0(FNBareMain__sget_shell)
   IF (jexc%% <> 0) THEN = 0
-  = FNImage__new_3(l_display%%, l_width%%, l_height%%)
+  = FNSwtGraphicsImage__new_3(l_display%%, l_width%%, l_height%%)
   = 0
 = 0
 DEF FNImageUtil__m_createBufferedImage_3__pAIZ(this%%, p_bufferedImageArray%%, p_percent%%, p_scale%%)
-  LOCAL l_bufferedImageArray%%, l_percent%%, l_scale%%, l_size%%, l_scaledBufferedImageArray%%, l_bufferedImage%%, l_imageData%%, l_index%%, jfirst_N91094%%, l_newWidth%%
+  LOCAL l_bufferedImageArray%%, l_percent%%, l_scale%%, l_size%%, l_scaledBufferedImageArray%%, l_bufferedImage%%, l_imageData%%, l_index%%, jfirst_N96644%%, l_newWidth%%
   LOCAL l_newHeight%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%
   l_bufferedImageArray%% = p_bufferedImageArray%%
   l_percent%% = p_percent%%
@@ -101,12 +101,12 @@ DEF FNImageUtil__m_createBufferedImage_3__pAIZ(this%%, p_bufferedImageArray%%, p
   l_bufferedImage%% = 0
   l_imageData%% = 0
   l_index%% = 0
-  jfirst_N91094%% = TRUE
+  jfirst_N96644%% = TRUE
   REPEAT
-    IF (NOT jfirst_N91094%%) THEN
+    IF (NOT jfirst_N96644%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N91094%% = FALSE
+    jfirst_N96644%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     l_bufferedImage%% = FNjr_aget(l_bufferedImageArray%%, l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -117,7 +117,7 @@ DEF FNImageUtil__m_createBufferedImage_3__pAIZ(this%%, p_bufferedImageArray%%, p
     jt_0%% = l_scaledBufferedImageArray%%
     jt_2%% = jt_0%%
     jt_3%% = l_index%%
-    jt_1%% = FNjm_createBufferedImage5_4__hOIIZ(this%%, l_bufferedImage%%, l_newWidth%%, l_newHeight%%, l_scale%%)
+    jt_1%% = FNjm_createBufferedImage5_4__hOIIZ__xSwtGraphicsImage_int_int_boolean(this%%, l_bufferedImage%%, l_newWidth%%, l_newHeight%%, l_scale%%)
     jv%% = FNjr_aset(jt_2%%, jt_3%%, jt_1%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
   UNTIL FALSE
@@ -126,7 +126,7 @@ DEF FNImageUtil__m_createBufferedImage_3__pAIZ(this%%, p_bufferedImageArray%%, p
   = 0
 = 0
 DEF FNImageUtil__m_createBufferedImage2_3__pADZ(this%%, p_bufferedImageArray%%, p_percent%%, p_scale%%)
-  LOCAL l_bufferedImageArray%%, l_percent%%, l_scale%%, l_size%%, l_scaledBufferedImageArray%%, l_bufferedImage%%, l_imageData%%, l_index%%, jfirst_N91769%%, l_newWidth%%
+  LOCAL l_bufferedImageArray%%, l_percent%%, l_scale%%, l_size%%, l_scaledBufferedImageArray%%, l_bufferedImage%%, l_imageData%%, l_index%%, jfirst_N97319%%, l_newWidth%%
   LOCAL l_newHeight%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%
   l_bufferedImageArray%% = p_bufferedImageArray%%
   l_percent%% = p_percent%%
@@ -137,12 +137,12 @@ DEF FNImageUtil__m_createBufferedImage2_3__pADZ(this%%, p_bufferedImageArray%%, 
   l_bufferedImage%% = 0
   l_imageData%% = 0
   l_index%% = 0
-  jfirst_N91769%% = TRUE
+  jfirst_N97319%% = TRUE
   REPEAT
-    IF (NOT jfirst_N91769%%) THEN
+    IF (NOT jfirst_N97319%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N91769%% = FALSE
+    jfirst_N97319%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     l_bufferedImage%% = FNjr_aget(l_bufferedImageArray%%, l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -153,7 +153,7 @@ DEF FNImageUtil__m_createBufferedImage2_3__pADZ(this%%, p_bufferedImageArray%%, 
     jt_0%% = l_scaledBufferedImageArray%%
     jt_2%% = jt_0%%
     jt_3%% = l_index%%
-    jt_1%% = FNjm_createBufferedImage5_4__hOIIZ(this%%, l_bufferedImage%%, l_newWidth%%, l_newHeight%%, l_scale%%)
+    jt_1%% = FNjm_createBufferedImage5_4__hOIIZ__xSwtGraphicsImage_int_int_boolean(this%%, l_bufferedImage%%, l_newWidth%%, l_newHeight%%, l_scale%%)
     jv%% = FNjr_aset(jt_2%%, jt_3%%, jt_1%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
   UNTIL FALSE
@@ -162,7 +162,7 @@ DEF FNImageUtil__m_createBufferedImage2_3__pADZ(this%%, p_bufferedImageArray%%, 
   = 0
 = 0
 DEF FNImageUtil__m_createBufferedImage3_4__pAIIZ(this%%, p_bufferedImageArray%%, p_width%%, p_height%%, p_scale%%)
-  LOCAL l_bufferedImageArray%%, l_width%%, l_height%%, l_scale%%, l_size%%, l_scaledBufferedImageArray%%, l_index%%, jfirst_N92372%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%
+  LOCAL l_bufferedImageArray%%, l_width%%, l_height%%, l_scale%%, l_size%%, l_scaledBufferedImageArray%%, l_index%%, jfirst_N97922%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%
   l_bufferedImageArray%% = p_bufferedImageArray%%
   l_width%% = p_width%%
   l_height%% = p_height%%
@@ -171,12 +171,12 @@ DEF FNImageUtil__m_createBufferedImage3_4__pAIIZ(this%%, p_bufferedImageArray%%,
   l_scaledBufferedImageArray%% = FNjr_newArray(l_size%%)
   IF (jexc%% <> 0) THEN = 0
   l_index%% = 0
-  jfirst_N92372%% = TRUE
+  jfirst_N97922%% = TRUE
   REPEAT
-    IF (NOT jfirst_N92372%%) THEN
+    IF (NOT jfirst_N97922%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N92372%% = FALSE
+    jfirst_N97922%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     jt_0%% = l_scaledBufferedImageArray%%
     jt_2%% = jt_0%%
@@ -194,7 +194,7 @@ DEF FNImageUtil__m_createBufferedImage4_3__pOII(this%%, p_bufferedImage%%, p_new
   l_bufferedImage%% = p_bufferedImage%%
   l_newWidth%% = p_newWidth%%
   l_newHeight%% = p_newHeight%%
-  = FNjm_createBufferedImage5_4__hOIIZ(this%%, l_bufferedImage%%, l_newWidth%%, l_newHeight%%, 1)
+  = FNjm_createBufferedImage5_4__hOIIZ__xSwtGraphicsImage_int_int_boolean(this%%, l_bufferedImage%%, l_newWidth%%, l_newHeight%%, 1)
   = 0
 = 0
 DEF FNImageUtil__m_createBufferedImage5_4__pOIIZ(this%%, p_bufferedImage%%, p_newWidth%%, p_newHeight%%, p_scale%%)
@@ -203,7 +203,7 @@ DEF FNImageUtil__m_createBufferedImage5_4__pOIIZ(this%%, p_bufferedImage%%, p_ne
   l_newWidth%% = p_newWidth%%
   l_newHeight%% = p_newHeight%%
   l_scale%% = p_scale%%
-  = FNjm_createBufferedImage6_5__hOIIZZ(this%%, l_bufferedImage%%, l_newWidth%%, l_newHeight%%, l_scale%%, 0)
+  = FNjm_createBufferedImage6_5__hOIIZZ__xSwtGraphicsImage_int_int_boolean_boolean(this%%, l_bufferedImage%%, l_newWidth%%, l_newHeight%%, l_scale%%, 0)
   = 0
 = 0
 DEF FNImageUtil__m_createBufferedImage6_5__pOIIZZ(this%%, p_bufferedImage%%, p_newWidth%%, p_newHeight%%, p_scale%%, p_allowTranslate%%)
@@ -259,7 +259,7 @@ DEF FNImageUtil__m_createBufferedImage6_5__pOIIZZ(this%%, p_bufferedImage%%, p_n
     jv%% = FNjm_putF_3__hSOS(jt_17%%, jt_18%%, jt_19%%, jt_16%%)
     IF (jexc%% <> 0) THEN = 0
   ENDIF
-  l_newBufferedImage%% = FNImage__new_3(FNjm_getDisplay_0(FNBareMain__sget_shell), l_newWidth%%, l_newHeight%%)
+  l_newBufferedImage%% = FNSwtGraphicsImage__new_3(FNjm_getDisplay_0(FNBareMain__sget_shell), l_newWidth%%, l_newHeight%%)
   IF (jexc%% <> 0) THEN = 0
   l_gc%% = FNGC__new_1(l_newBufferedImage%%)
   IF (jexc%% <> 0) THEN = 0
@@ -269,7 +269,7 @@ DEF FNImageUtil__m_createBufferedImage6_5__pOIIZZ(this%%, p_bufferedImage%%, p_n
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_translate_2__hDD(l_affineTransform%%, l_dx%%, l_dy%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_setTransform_1__hO(l_gc%%, l_affineTransform%%)
+  jv%% = FNjm_setTransform_1__hO__xTransform(l_gc%%, l_affineTransform%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_setAntialias_1__hI(l_gc%%, FNSWT__sget_ON)
   IF (jexc%% <> 0) THEN = 0
@@ -280,7 +280,7 @@ DEF FNImageUtil__m_createBufferedImage6_5__pOIIZZ(this%%, p_bufferedImage%%, p_n
   jt_20%% = FNjgetf_width(FNjm_getBounds_0(l_bufferedImage%%))
   jt_24%% = jt_20%%
   jt_21%% = FNjgetf_height(FNjm_getBounds_0(l_bufferedImage%%))
-  jv%% = FNjm_drawImage_9__hOIIUIIIII(jt_22%%, jt_23%%, 0, 0, jt_24%%, jt_21%%, 0, 0, l_newWidth%%, l_newHeight%%)
+  jv%% = FNjm_drawImage_9__hOIIUUIIII(jt_22%%, jt_23%%, 0, 0, jt_24%%, jt_21%%, 0, 0, l_newWidth%%, l_newHeight%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_dispose_0(l_gc%%)
   IF (jexc%% <> 0) THEN = 0
@@ -295,9 +295,9 @@ DEF FNImageUtil__m_drawTransformedImage_6__pOOIIII(this%%, p_image%%, p_parent%%
   l_dy%% = p_dy%%
   l_width%% = p_width%%
   l_height%% = p_height%%
-  l_imageCanvas%% = FNCanvas__new_2(l_parent%%, FNSWT__sget_NONE)
+  l_imageCanvas%% = FNSwtWidgetsCanvas__new_2(l_parent%%, FNSWT__sget_NONE)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_addPaintListener_1__hO(l_imageCanvas%%, FNImageUtil_1__new_6(this%%, l_dx%%, l_dy%%, l_image%%, l_width%%, l_height%%))
+  jv%% = FNjm_addPaintListener_1__hO__xPaintListener(l_imageCanvas%%, FNImageUtil_1__new_6(this%%, l_dx%%, l_dy%%, l_image%%, l_width%%, l_height%%))
   IF (jexc%% <> 0) THEN = 0
   = l_imageCanvas%%
   = 0
@@ -374,7 +374,7 @@ DEF FNImageUtil_1__m_paintControl_1__pO(this%%, p_event%%)
   jt_3%% = FNImageUtil_1__uget_c_width(this%%)
   jt_9%% = jt_3%%
   jt_4%% = FNImageUtil_1__uget_c_height(this%%)
-  jv%% = FNjm_drawImage_9__hOIIUIIIII(jt_5%%, jt_6%%, 0, 0, jt_7%%, jt_8%%, 0, 0, jt_9%%, jt_4%%)
+  jv%% = FNjm_drawImage_9__hOIIUUIIII(jt_5%%, jt_6%%, 0, 0, jt_7%%, jt_8%%, 0, 0, jt_9%%, jt_4%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

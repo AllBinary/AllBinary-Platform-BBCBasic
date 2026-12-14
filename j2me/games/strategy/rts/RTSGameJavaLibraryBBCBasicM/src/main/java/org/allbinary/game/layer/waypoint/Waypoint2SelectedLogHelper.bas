@@ -96,7 +96,7 @@ DEF FNWaypoint2SelectedLogHelper__m_processPossibleTarget_6__pOOOIZZ(this%%, p_a
   l_isCurrentTargetDestroyed%% = p_isCurrentTargetDestroyed%%
   jt_0%% = (FNjm_isWaypointListEmptyOrOnlyTargets_0(l_waypointBehaviorBase%%) <> 0)
   IF jt_0%% THEN
-    jt_0%% = (FNjm_isInSensorRange_2__hOI(l_waypointBehaviorBase%%, l_layerInterface%%, l_anotherTargetDistance%%) <> 0)
+    jt_0%% = (FNjm_isInSensorRange_2__hOI__xCollidableDestroyableDamageableLayer_int(l_waypointBehaviorBase%%, l_layerInterface%%, l_anotherTargetDistance%%) <> 0)
   ENDIF
   IF jt_0%% THEN
     l_stringBuffer%% = FNStringMaker__new_0
@@ -312,7 +312,7 @@ DEF FNWaypoint2SelectedLogHelper__m_processWaypointTracked_2__pOO(this%%, p_asso
   = 0
 = 0
 DEF FNWaypoint2SelectedLogHelper__m_processWaypointTrackedVisit_2__pOO(this%%, p_associatedAdvancedRTSGameLayer%%, p_geographicMapCellPosition%%)
-  LOCAL l_associatedAdvancedRTSGameLayer%%, l_geographicMapCellPosition%%, l_stringBuffer%%
+  LOCAL l_associatedAdvancedRTSGameLayer%%, l_geographicMapCellPosition%%, l_stringBuffer%%, jt_0%%, jt_1%%
   l_associatedAdvancedRTSGameLayer%% = p_associatedAdvancedRTSGameLayer%%
   l_geographicMapCellPosition%% = p_geographicMapCellPosition%%
   l_stringBuffer%% = FNStringMaker__new_0
@@ -321,7 +321,9 @@ DEF FNWaypoint2SelectedLogHelper__m_processWaypointTrackedVisit_2__pOO(this%%, p
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_append_1__hS(l_stringBuffer%%, FNjr_str(jls_9b3fd63b8f5080a3%%))
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_append_1__hS(l_stringBuffer%%, FNjm_toString_1__hO(FNWaypoint2SelectedLogHelper__uget_stringUtil(this%%), l_geographicMapCellPosition%%))
+  jt_1%% = l_stringBuffer%%
+  jt_0%% = FNjm_toString_1__hO__xGeographicMapCellPosition(FNWaypoint2SelectedLogHelper__uget_stringUtil(this%%), l_geographicMapCellPosition%%)
+  jv%% = FNjm_append_1__hS(jt_1%%, jt_0%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_putF_3__hSOS(FNWaypoint2SelectedLogHelper__uget_logUtil(this%%), FNjm_toString_0(l_stringBuffer%%), this%%, FNjr_str(jls_c0f197a6cc19b39f%%))
   IF (jexc%% <> 0) THEN = 0
@@ -454,7 +456,7 @@ DEF FNWaypoint2SelectedLogHelper__m_removeWaypointList_3__pOOO(this%%, p_associa
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_append_1__hS(l_stringBuffer%%, FNjr_str(jls_91aa998451a49cb2%%))
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_append_1__hS(l_stringBuffer%%, FNjm_toString_1__hO(FNWaypoint2SelectedLogHelper__uget_stringUtil(this%%), l_list%%))
+  jv%% = FNjm_append_1__hS(l_stringBuffer%%, FNjm_toString_1__hO__xBasicArrayList(FNWaypoint2SelectedLogHelper__uget_stringUtil(this%%), l_list%%))
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_putF_3__hSOS(FNWaypoint2SelectedLogHelper__uget_logUtil(this%%), FNjm_toString_0(l_stringBuffer%%), this%%, FNjr_str(jls_ba9d7a292fbb40b9%%))
   IF (jexc%% <> 0) THEN = 0

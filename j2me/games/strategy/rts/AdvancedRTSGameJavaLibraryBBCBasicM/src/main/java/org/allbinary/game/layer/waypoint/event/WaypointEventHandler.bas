@@ -29,7 +29,7 @@ DEF FNWaypointEventHandler__m_process_2__pOO(this%%, p_eventObject%%, p_eventLis
   l_eventObject%% = p_eventObject%%
   l_eventListenerInterface%% = p_eventListenerInterface%%
   l_waypointEventListenerInterface%% = l_eventListenerInterface%%
-  jv%% = FNjm_onWaypointEvent_1__hO(l_waypointEventListenerInterface%%, l_eventObject%%)
+  jv%% = FNjm_onWaypointEvent_1__hO__xRTSLayerEvent(l_waypointEventListenerInterface%%, l_eventObject%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

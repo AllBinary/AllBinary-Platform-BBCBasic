@@ -74,7 +74,7 @@ DEF FNScrollCurrentSelectionForm__m_init_2__pOO(this%%, p_rectangle%%, p_formTyp
   LOCAL l_rectangle%%, l_formType%%, l_formTypeFactory%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%
   l_rectangle%% = p_rectangle%%
   l_formType%% = p_formType%%
-  jv%% = FNScrollSelectionForm__m_init_2__hOO(this%%, l_rectangle%%, l_formType%%)
+  jv%% = FNScrollSelectionForm__m_init_2__hOO__xRectangle_FormType(this%%, l_rectangle%%, l_formType%%)
   IF (jexc%% <> 0) THEN = 0
   l_formTypeFactory%% = FNFormTypeFactory__s_getInstance_0
   IF (jexc%% <> 0) THEN = 0
@@ -130,18 +130,18 @@ DEF FNScrollCurrentSelectionForm__m_processTempHorizontalForm_0(this%%)
   = 0
 = 0
 DEF FNScrollCurrentSelectionForm__m_processHorizontalForm_0(this%%)
-  LOCAL l_size%%, l_totalWidth%%, l_item%%, l_index%%, jfirst_N75084%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, l_maxTitleHeight%%
+  LOCAL l_size%%, l_totalWidth%%, l_item%%, l_index%%, jfirst_N75104%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, l_maxTitleHeight%%
   l_size%% = FNjm_size_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   l_totalWidth%% = 0
   l_item%% = 0
   l_index%% = 0
-  jfirst_N75084%% = TRUE
+  jfirst_N75104%% = TRUE
   REPEAT
-    IF (NOT jfirst_N75084%%) THEN
+    IF (NOT jfirst_N75104%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N75084%% = FALSE
+    jfirst_N75104%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     l_item%% = FNjm_get_1__hI(this%%, l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -168,18 +168,18 @@ DEF FNScrollCurrentSelectionForm__m_processHorizontalForm_0(this%%)
   = 0
 = 0
 DEF FNScrollCurrentSelectionForm__m_processVerticalForm_0(this%%)
-  LOCAL l_totalHeight%%, l_size%%, l_item2%%, l_index%%, jfirst_N75641%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, l_maxTitleHeight%%
+  LOCAL l_totalHeight%%, l_size%%, l_item2%%, l_index%%, jfirst_N75661%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, l_maxTitleHeight%%
   l_totalHeight%% = 0
   l_size%% = FNjm_size_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   l_item2%% = 0
   l_index%% = 0
-  jfirst_N75641%% = TRUE
+  jfirst_N75661%% = TRUE
   REPEAT
-    IF (NOT jfirst_N75641%%) THEN
+    IF (NOT jfirst_N75661%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N75641%% = FALSE
+    jfirst_N75661%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     l_item2%% = FNjm_get_1__hI(this%%, l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -219,7 +219,7 @@ DEF FNScrollCurrentSelectionForm__m_getXTempHorizontalForm_4__pIOII(this%%, p_in
   l_item%% = p_item%%
   l_dx%% = p_dx%%
   l_dy%% = p_dy%%
-  = FNjm_getDiffX_1__hO(this%%, l_item%%)
+  = FNjm_getDiffX_1__hO__xABCustomItem(this%%, l_item%%)
   = 0
 = 0
 DEF FNScrollCurrentSelectionForm__m_getXHorizontalForm_4__pIOII(this%%, p_index%%, p_item%%, p_dx%%, p_dy%%)
@@ -237,7 +237,7 @@ DEF FNScrollCurrentSelectionForm__m_getXVerticalForm_4__pIOII(this%%, p_index%%,
   l_item%% = p_item%%
   l_dx%% = p_dx%%
   l_dy%% = p_dy%%
-  = FNji((FNjm_getDiffX_1__hO(this%%, l_item%%) + FNScrollCurrentSelectionForm__uget_halfBorder(this%%)))
+  = FNji((FNjm_getDiffX_1__hO__xABCustomItem(this%%, l_item%%) + FNScrollCurrentSelectionForm__uget_halfBorder(this%%)))
   = 0
 = 0
 DEF FNScrollCurrentSelectionForm__m_getDiffX_1__pO(this%%, p_item%%)
@@ -255,8 +255,9 @@ DEF FNScrollCurrentSelectionForm__m_getDy_0(this%%)
   = 0
 = 0
 DEF FNScrollCurrentSelectionForm__m_paint_1__pO(this%%, p_graphics%%)
-  LOCAL l_graphics%%, l_delta%%, l_deltaX%%, l_deltaY%%, l_size%%, l_formTypeFactory%%, l_item%%, l_index%%, jfirst_N77097%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%
-  LOCAL jt_6%%, l_diffX%%, jt_7%%, l_e%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%, jt_12%%, jt_13%%
+  LOCAL l_graphics%%, l_delta%%, l_deltaX%%, l_deltaY%%, l_size%%, l_formTypeFactory%%, l_item%%, l_index%%, jfirst_N77117%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%
+  LOCAL jt_6%%, l_diffX%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%, jt_12%%, jt_13%%, jt_14%%, jt_15%%, jt_16%%, jt_17%%, jt_18%%, jt_19%%, jt_20%%, jt_21%%, jt_22%%, l_e%%
+  LOCAL jt_23%%, jt_24%%, jt_25%%, jt_26%%, jt_27%%, jt_28%%
   l_graphics%% = p_graphics%%
   REPEAT
     jv%% = FNjm_process_0(FNScrollCurrentSelectionForm__uget_processor(this%%))
@@ -272,12 +273,12 @@ DEF FNScrollCurrentSelectionForm__m_paint_1__pO(this%%, p_graphics%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     l_item%% = 0
     l_index%% = 0
-    jfirst_N77097%% = TRUE
+    jfirst_N77117%% = TRUE
     REPEAT
-      IF (NOT jfirst_N77097%%) THEN
+      IF (NOT jfirst_N77117%%) THEN
         l_index%% = FNji((l_index%% + 1))
       ENDIF
-      jfirst_N77097%% = FALSE
+      jfirst_N77117%% = FALSE
       IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
       l_item%% = FNjm_get_1__hI(this%%, l_index%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -288,17 +289,32 @@ DEF FNScrollCurrentSelectionForm__m_paint_1__pO(this%%, p_graphics%%)
       jt_1%% = FNScrollCurrentSelectionForm__uget_dx(this%%)
       jt_6%% = jt_1%%
       jt_2%% = FNScrollCurrentSelectionForm__uget_dy(this%%)
-      l_diffX%% = FNjm_getDx_4__hIOII(jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_2%%)
+      l_diffX%% = FNjm_getDx_4__hIOII__xint_ABCustomItem_int_int(jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_2%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
       IF (l_index%% = FNjm_getSelectedIndex_0(this%%)) THEN
-        l_delta%% = FNjm_paintItem_5__hOIOII(this%%, l_graphics%%, l_index%%, l_item%%, FNji((l_deltaX%% + l_diffX%%)), l_deltaY%%)
+        l_delta%% = FNjm_paintItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int(this%%, l_graphics%%, l_index%%, l_item%%, FNji((l_deltaX%% + l_diffX%%)), l_deltaY%%)
         IF (jexc%% <> 0) THEN EXIT REPEAT
-        jv%% = FNjm_paint_4__hOIII(FNScrollCurrentSelectionForm__uget_paintable(this%%), l_graphics%%, l_index%%, FNji((l_deltaX%% + l_diffX%%)), l_deltaY%%)
+        jt_7%% = FNScrollCurrentSelectionForm__uget_paintable(this%%)
+        jt_9%% = jt_7%%
+        jt_10%% = l_graphics%%
+        jt_11%% = l_index%%
+        jt_8%% = FNji((l_deltaX%% + l_diffX%%))
+        jv%% = FNjm_paint_4__hOIII__xGraphics_int_int_int(jt_9%%, jt_10%%, jt_11%%, jt_8%%, l_deltaY%%)
         IF (jexc%% <> 0) THEN EXIT REPEAT
       ELSE
-        l_delta%% = FNjm_paintUnselectedItem_5__hOIOII(this%%, l_graphics%%, l_index%%, l_item%%, FNji((l_deltaX%% + l_diffX%%)), l_deltaY%%)
+        jt_13%% = this%%
+        jt_14%% = l_graphics%%
+        jt_15%% = l_index%%
+        jt_16%% = l_item%%
+        jt_12%% = FNji((l_deltaX%% + l_diffX%%))
+        l_delta%% = FNjm_paintUnselectedItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int(jt_13%%, jt_14%%, jt_15%%, jt_16%%, jt_12%%, l_deltaY%%)
         IF (jexc%% <> 0) THEN EXIT REPEAT
-        jv%% = FNjm_paint_4__hOIII(FNScrollCurrentSelectionForm__uget_paintable(this%%), l_graphics%%, l_index%%, FNji((l_deltaX%% + l_diffX%%)), l_deltaY%%)
+        jt_17%% = FNScrollCurrentSelectionForm__uget_paintable(this%%)
+        jt_19%% = jt_17%%
+        jt_20%% = l_graphics%%
+        jt_21%% = l_index%%
+        jt_18%% = FNji((l_deltaX%% + l_diffX%%))
+        jv%% = FNjm_paint_4__hOIII__xGraphics_int_int_int(jt_19%%, jt_20%%, jt_21%%, jt_18%%, l_deltaY%%)
         IF (jexc%% <> 0) THEN EXIT REPEAT
       ENDIF
       IF (FNScrollCurrentSelectionForm__uget_formType(this%%) = FNjgetf_TEMP_HORIZONTAL_FORM(l_formTypeFactory%%)) THEN
@@ -318,20 +334,20 @@ DEF FNScrollCurrentSelectionForm__m_paint_1__pO(this%%, p_graphics%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     EXIT REPEAT
   UNTIL FALSE
-  jt_7%% = (jexc%% <> 0)
-  IF jt_7%% THEN
-    jt_7%% = FNjr_catch(jcid_Exception%%)
+  jt_22%% = (jexc%% <> 0)
+  IF jt_22%% THEN
+    jt_22%% = FNjr_catch(jcid_Exception%%)
   ENDIF
-  IF jt_7%% THEN
+  IF jt_22%% THEN
     l_e%% = jexc%%
     jexc%% = 0
-    jt_8%% = FNScrollCurrentSelectionForm__uget_logUtil(this%%)
-    jt_11%% = jt_8%%
-    jt_9%% = FNjgetf_EXCEPTION(FNScrollCurrentSelectionForm__uget_commonStrings(this%%))
-    jt_12%% = jt_9%%
-    jt_13%% = this%%
-    jt_10%% = FNjgetf_PAINT(FNScrollCurrentSelectionForm__uget_canvasStrings(this%%))
-    jv%% = FNjm_put_4__hSOSU(jt_11%%, jt_12%%, jt_13%%, jt_10%%, l_e%%)
+    jt_23%% = FNScrollCurrentSelectionForm__uget_logUtil(this%%)
+    jt_26%% = jt_23%%
+    jt_24%% = FNjgetf_EXCEPTION(FNScrollCurrentSelectionForm__uget_commonStrings(this%%))
+    jt_27%% = jt_24%%
+    jt_28%% = this%%
+    jt_25%% = FNjgetf_PAINT(FNScrollCurrentSelectionForm__uget_canvasStrings(this%%))
+    jv%% = FNjm_put_4__hSOSU(jt_26%%, jt_27%%, jt_28%%, jt_25%%, l_e%%)
     IF (jexc%% <> 0) THEN = 0
   ENDIF
   IF (jexc%% <> 0) THEN = 0

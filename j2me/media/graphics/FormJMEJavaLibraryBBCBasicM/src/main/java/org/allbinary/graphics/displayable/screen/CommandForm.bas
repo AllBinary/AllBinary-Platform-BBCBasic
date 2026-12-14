@@ -129,25 +129,25 @@ DEF FNCommandForm__m_getSourceId_0(this%%)
 DEF FNCommandForm__m_addCommand_1__pO(this%%, p_command%%)
   LOCAL l_command%%
   l_command%% = p_command%%
-  jv%% = FNjm_push_1__hO(FNCommandForm__uget_commandStack(this%%), l_command%%)
+  jv%% = FNjm_push_1__hO__xCommand(FNCommandForm__uget_commandStack(this%%), l_command%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNForm__m_addCommand_1__hO(this%%, l_command%%)
+  jv%% = FNForm__m_addCommand_1__hO__xCommand(this%%, l_command%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
 DEF FNCommandForm__m_removeAllCommands_0(this%%)
-  LOCAL l_size%%, l_index%%, jfirst_N77903%%
+  LOCAL l_size%%, l_index%%, jfirst_N78666%%
   l_size%% = FNjm_size_0(FNCommandForm__uget_commandStack(this%%))
   IF (jexc%% <> 0) THEN = 0
   l_index%% = 0
-  jfirst_N77903%% = TRUE
+  jfirst_N78666%% = TRUE
   REPEAT
-    IF (NOT jfirst_N77903%%) THEN
+    IF (NOT jfirst_N78666%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N77903%% = FALSE
+    jfirst_N78666%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
-    jv%% = FNForm__m_removeCommand_1__hO(this%%, FNjm_pop_0(FNCommandForm__uget_commandStack(this%%)))
+    jv%% = FNForm__m_removeCommand_1__hO__xCommand(this%%, FNjm_pop_0(FNCommandForm__uget_commandStack(this%%)))
     IF (jexc%% <> 0) THEN EXIT REPEAT
   UNTIL FALSE
   IF (jexc%% <> 0) THEN = 0

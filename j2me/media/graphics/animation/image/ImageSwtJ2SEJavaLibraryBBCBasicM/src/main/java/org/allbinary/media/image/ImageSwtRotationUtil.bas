@@ -103,7 +103,7 @@ DEF FNImageSwtRotationUtil__m_rotateImage_4__pOOOI(this%%, p_originalSwtImage%%,
   l_newSwtImage%% = p_newSwtImage%%
   l_gc%% = p_gc%%
   l_totalAngle%% = p_totalAngle%%
-  = FNjm_getRotatedImage2_4__hOOOI(this%%, l_originalSwtImage%%, l_newSwtImage%%, l_gc%%, l_totalAngle%%)
+  = FNjm_getRotatedImage2_4__hOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int(this%%, l_originalSwtImage%%, l_newSwtImage%%, l_gc%%, l_totalAngle%%)
   = 0
 = 0
 DEF FNImageSwtRotationUtil__m_getRotatedImageSWT_4__pOOOI(this%%, p_bufferedImage%%, p_newSwtImage%%, p_gc%%, p_totalAngle%%)
@@ -112,11 +112,11 @@ DEF FNImageSwtRotationUtil__m_getRotatedImageSWT_4__pOOOI(this%%, p_bufferedImag
   l_newSwtImage%% = p_newSwtImage%%
   l_gc%% = p_gc%%
   l_totalAngle%% = p_totalAngle%%
-  = FNjm_getRotatedImage2_4__hOOOI(this%%, l_bufferedImage%%, l_newSwtImage%%, l_gc%%, l_totalAngle%%)
+  = FNjm_getRotatedImage2_4__hOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int(this%%, l_bufferedImage%%, l_newSwtImage%%, l_gc%%, l_totalAngle%%)
   = 0
 = 0
 DEF FNImageSwtRotationUtil__m_getRotatedImages_3__pOII(this%%, p_bufferedImage%%, p_numberOfFrames%%, p_totalAngle%%)
-  LOCAL l_bufferedImage%%, l_numberOfFrames%%, l_totalAngle%%, l_bufferedImageArray%%, l_angle%%, l_size%%, l_index%%, jfirst_N76485%%
+  LOCAL l_bufferedImage%%, l_numberOfFrames%%, l_totalAngle%%, l_bufferedImageArray%%, l_angle%%, l_size%%, l_index%%, jfirst_N76648%%
   l_bufferedImage%% = p_bufferedImage%%
   l_numberOfFrames%% = p_numberOfFrames%%
   l_totalAngle%% = p_totalAngle%%
@@ -125,15 +125,15 @@ DEF FNImageSwtRotationUtil__m_getRotatedImages_3__pOII(this%%, p_bufferedImage%%
   l_angle%% = 0
   l_size%% = FNjr_alen(l_bufferedImageArray%%)
   l_index%% = 0
-  jfirst_N76485%% = TRUE
+  jfirst_N76648%% = TRUE
   REPEAT
-    IF (NOT jfirst_N76485%%) THEN
+    IF (NOT jfirst_N76648%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N76485%% = FALSE
+    jfirst_N76648%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     l_angle%% = FNji((FNjidiv(l_totalAngle%%, l_size%%) * l_index%%))
-    jv%% = FNjr_aset(l_bufferedImageArray%%, l_index%%, FNjm_getRotatedImage_2__hOI(this%%, l_bufferedImage%%, l_angle%%))
+    jv%% = FNjr_aset(l_bufferedImageArray%%, l_index%%, FNjm_getRotatedImage_2__hOI__xSwtGraphicsImage_int(this%%, l_bufferedImage%%, l_angle%%))
     IF (jexc%% <> 0) THEN EXIT REPEAT
   UNTIL FALSE
   IF (jexc%% <> 0) THEN = 0
@@ -142,7 +142,7 @@ DEF FNImageSwtRotationUtil__m_getRotatedImages_3__pOII(this%%, p_bufferedImage%%
 = 0
 DEF FNImageSwtRotationUtil__m_createSpriteImage_1__pA(this%%, p_bufferedImageArray%%)
   LOCAL l_bufferedImageArray%%, l_columns%%, l_rows%%, l_size%%, l_firstBufferedImage%%, l_imageData%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, l_bufferedImage%%, l_gc%%
-  LOCAL l_columnIndex%%, l_rowIndex%%, l_nextBufferedImage%%, l_index%%, jfirst_N77475%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%, jt_12%%, jt_13%%, jt_14%%
+  LOCAL l_columnIndex%%, l_rowIndex%%, l_nextBufferedImage%%, l_index%%, jfirst_N77638%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%, jt_12%%, jt_13%%, jt_14%%
   LOCAL jt_15%%, jt_16%%, jt_17%%, jt_18%%
   l_bufferedImageArray%% = p_bufferedImageArray%%
   l_columns%% = 9
@@ -176,12 +176,12 @@ DEF FNImageSwtRotationUtil__m_createSpriteImage_1__pA(this%%, p_bufferedImageArr
   l_rowIndex%% = 0
   l_nextBufferedImage%% = 0
   l_index%% = 0
-  jfirst_N77475%% = TRUE
+  jfirst_N77638%% = TRUE
   REPEAT
-    IF (NOT jfirst_N77475%%) THEN
+    IF (NOT jfirst_N77638%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N77475%% = FALSE
+    jfirst_N77638%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     jt_5%% = (FNjidiv(l_index%%, 9) <> 0)
     IF jt_5%% THEN

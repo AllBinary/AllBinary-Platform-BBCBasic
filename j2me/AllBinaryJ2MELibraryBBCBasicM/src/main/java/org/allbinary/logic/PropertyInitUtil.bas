@@ -47,7 +47,7 @@ DEF FNPropertyInitUtil__s_getInstance_1__pI(p_value%%)
   jt_3%% = jt_0%%
   jt_4%% = l_logUtil%%
   jt_1%% = FNjgetf_CONSTRUCTOR(l_commonStrings%%)
-  jv%% = FNjm_putF_3__hSOS(jt_2%%, jt_3%%, jt_4%%, jt_1%%)
+  jv%% = FNjm_putF_3__hSOS__xString_LogUtil_String(jt_2%%, jt_3%%, jt_4%%, jt_1%%)
   IF (jexc%% <> 0) THEN = 0
   = FNPropertyInitUtil__sget_instance
   = 0

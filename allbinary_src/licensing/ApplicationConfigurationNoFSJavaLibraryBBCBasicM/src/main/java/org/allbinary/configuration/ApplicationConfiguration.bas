@@ -105,7 +105,7 @@ DEF FNApplicationConfiguration__m_update_1__pO(this%%, p_gameFeature%%)
   IF (l_gameFeature%% = FNjgetf_FULL_SCREEN(FNMainFeatureFactory__s_getInstance_0)) THEN
     l_features%% = FNFeatures__s_getInstance_0
     IF (jexc%% <> 0) THEN = 0
-    IF (FNjm_isFeature_1__hO(l_features%%, l_gameFeature%%) <> 0) THEN
+    IF (FNjm_isFeature_1__hO__xFeature(l_features%%, l_gameFeature%%) <> 0) THEN
       IF ((((FNjm_isFullscreen_0(this%%) <> 0) = 0) AND 1) <> 0) THEN
         jv%% = FNjm_setFullscreen_1__hZ(this%%, 1)
         IF (jexc%% <> 0) THEN = 0

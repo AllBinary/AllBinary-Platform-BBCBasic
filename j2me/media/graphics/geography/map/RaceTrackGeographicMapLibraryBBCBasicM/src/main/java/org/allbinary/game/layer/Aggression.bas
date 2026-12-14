@@ -25,11 +25,11 @@ DEF FNAggression__init_3(this%%, p_ram%%, p_projectile%%, p_drops%%)
   jv%% = FNObject__init_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNAggression__initFields(this%%)
-  jv%% = FNjm_setRam_1__hO(this%%, l_ram%%)
+  jv%% = FNjm_setRam_1__hO__xInteger(this%%, l_ram%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_setProjectile_1__hO(this%%, l_projectile%%)
+  jv%% = FNjm_setProjectile_1__hO__xInteger(this%%, l_projectile%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_setDrops_1__hO(this%%, l_drops%%)
+  jv%% = FNjm_setDrops_1__hO__xInteger(this%%, l_drops%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

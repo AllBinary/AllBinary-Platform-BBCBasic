@@ -45,8 +45,8 @@ DEF FNKeyValueFactory__s_getInstance_0
 DEF FNKeyValueFactory__m_get_1__pS(this%%, p_key%%)
   LOCAL l_key%%
   l_key%% = p_key%%
-  IF ((((FNjm_containsKey_1__hO(FNKeyValueFactory__uget_MAP(this%%), l_key%%) <> 0) = 0) AND 1) <> 0) THEN = l_key%%
-  = FNjm_get_1__hO(FNKeyValueFactory__uget_MAP(this%%), l_key%%)
+  IF ((((FNjm_containsKey_1__hO__xAny(FNKeyValueFactory__uget_MAP(this%%), l_key%%) <> 0) = 0) AND 1) <> 0) THEN = l_key%%
+  = FNjm_get_1__hO__xAny(FNKeyValueFactory__uget_MAP(this%%), l_key%%)
   = 0
 = 0
 

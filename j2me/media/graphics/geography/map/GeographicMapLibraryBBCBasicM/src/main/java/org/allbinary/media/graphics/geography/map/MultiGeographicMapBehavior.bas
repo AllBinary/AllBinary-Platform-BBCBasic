@@ -36,7 +36,7 @@ DEF FNMultiGeographicMapBehavior__m_getCellTypeAt_3__pAAO(this%%, p_geographicMa
     jfirst_N68073%% = FALSE
     l_index%% = FNji(l_index%% - 1)
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
-    l_cellType%% = FNjm_getCellTypeAt_1__hO(FNjr_aget(l_geographicMapInterfaceArray%%, l_index%%), l_geographicMapCellPosition%%)
+    l_cellType%% = FNjm_getCellTypeAt_1__hO__xGeographicMapCellPosition(FNjr_aget(l_geographicMapInterfaceArray%%, l_index%%), l_geographicMapCellPosition%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     jv%% = FNjr_aset(l_geographicMapCellTypeArray%%, l_index%%, l_cellType%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT

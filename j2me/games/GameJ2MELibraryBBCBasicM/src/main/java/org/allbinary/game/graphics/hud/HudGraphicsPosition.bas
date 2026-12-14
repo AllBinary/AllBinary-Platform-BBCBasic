@@ -33,7 +33,7 @@ DEF FNHudGraphicsPosition__init_2(this%%, p_point%%, p_anchor%%)
   jv%% = FNHudGraphicsPosition__initFields(this%%)
   jv%% = FNjm_setAnchor_1__hI(this%%, l_anchor%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_setPoint_1__hO(this%%, l_point%%)
+  jv%% = FNjm_setPoint_1__hO__xGPoint(this%%, l_point%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

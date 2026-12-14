@@ -37,7 +37,7 @@ DEF FNHighScoresCanvasInputProcessor__m_close_0(this%%)
 DEF FNHighScoresCanvasInputProcessor__m_onPressGameKeyEvent_1__pO(this%%, p_gameKeyEvent%%)
   LOCAL l_gameKeyEvent%%
   l_gameKeyEvent%% = p_gameKeyEvent%%
-  jv%% = FNPlayerGameInput__m_onPressGameKeyEvent_1__hO(this%%, l_gameKeyEvent%%)
+  jv%% = FNPlayerGameInput__m_onPressGameKeyEvent_1__hO__xGameKeyEvent(this%%, l_gameKeyEvent%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_update_0(this%%)
   IF (jexc%% <> 0) THEN = 0
@@ -46,7 +46,7 @@ DEF FNHighScoresCanvasInputProcessor__m_onPressGameKeyEvent_1__pO(this%%, p_game
 DEF FNHighScoresCanvasInputProcessor__m_onDownGameKeyEvent_1__pO(this%%, p_gameKeyEvent%%)
   LOCAL l_gameKeyEvent%%
   l_gameKeyEvent%% = p_gameKeyEvent%%
-  jv%% = FNPlayerGameInput__m_onDownGameKeyEvent_1__hO(this%%, l_gameKeyEvent%%)
+  jv%% = FNPlayerGameInput__m_onDownGameKeyEvent_1__hO__xGameKeyEvent(this%%, l_gameKeyEvent%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_update_0(this%%)
   IF (jexc%% <> 0) THEN = 0
@@ -55,7 +55,7 @@ DEF FNHighScoresCanvasInputProcessor__m_onDownGameKeyEvent_1__pO(this%%, p_gameK
 DEF FNHighScoresCanvasInputProcessor__m_onUpGameKeyEvent_1__pO(this%%, p_gameKeyEvent%%)
   LOCAL l_gameKeyEvent%%
   l_gameKeyEvent%% = p_gameKeyEvent%%
-  jv%% = FNPlayerGameInput__m_onUpGameKeyEvent_1__hO(this%%, l_gameKeyEvent%%)
+  jv%% = FNPlayerGameInput__m_onUpGameKeyEvent_1__hO__xGameKeyEvent(this%%, l_gameKeyEvent%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_update_0(this%%)
   IF (jexc%% <> 0) THEN = 0

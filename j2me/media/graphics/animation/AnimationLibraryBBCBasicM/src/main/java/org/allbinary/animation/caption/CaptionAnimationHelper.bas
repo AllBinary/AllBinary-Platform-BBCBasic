@@ -63,7 +63,7 @@ DEF FNCaptionAnimationHelper__m_update_2__pSO(this%%, p_message%%, p_basicColor%
   LOCAL l_message%%, l_basicColor%%
   l_message%% = p_message%%
   l_basicColor%% = p_basicColor%%
-  jv%% = FNjm_setBasicColorP_1__hO(FNCaptionAnimationHelper__uget_textAnimation(this%%), l_basicColor%%)
+  jv%% = FNjm_setBasicColorP_1__hO__xBasicColor(FNCaptionAnimationHelper__uget_textAnimation(this%%), l_basicColor%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_setText_1__hS(FNCaptionAnimationHelper__uget_textAnimation(this%%), l_message%%)
   IF (jexc%% <> 0) THEN = 0
@@ -77,7 +77,7 @@ DEF FNCaptionAnimationHelper__m_paintXY_3__pOII(this%%, p_graphics%%, p_x%%, p_y
   l_graphics%% = p_graphics%%
   l_x%% = p_x%%
   l_y%% = p_y%%
-  jv%% = FNjm_paintXY_3__hOII(FNCaptionAnimationHelper__uget_animation(this%%), l_graphics%%, l_x%%, l_y%%)
+  jv%% = FNjm_paintXY_3__hOII__xGraphics_int_int(FNCaptionAnimationHelper__uget_animation(this%%), l_graphics%%, l_x%%, l_y%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

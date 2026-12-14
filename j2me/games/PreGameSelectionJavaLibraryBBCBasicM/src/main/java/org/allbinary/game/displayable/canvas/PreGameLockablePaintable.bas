@@ -52,7 +52,7 @@ DEF FNPreGameLockablePaintable__m_paint_4__pOIII(this%%, p_graphics%%, p_current
     jt_2%% = FNji((FNjm_getDx_0(FNjm_getPaintableForm_0(this%%)) - FNPreGameLockablePaintable__uget_halfWidth(this%%)))
     jt_6%% = jt_2%%
     jt_3%% = FNji((FNjm_getDy_0(FNjm_getPaintableForm_0(this%%)) + 34))
-    jv%% = FNjm_paintXY_3__hOII(jt_4%%, jt_5%%, jt_6%%, jt_3%%)
+    jv%% = FNjm_paintXY_3__hOII__xGraphics_int_int(jt_4%%, jt_5%%, jt_6%%, jt_3%%)
     IF (jexc%% <> 0) THEN = 0
   ENDIF
   = 0

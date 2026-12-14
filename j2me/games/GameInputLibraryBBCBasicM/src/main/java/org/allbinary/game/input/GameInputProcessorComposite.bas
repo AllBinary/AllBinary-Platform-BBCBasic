@@ -37,7 +37,7 @@ DEF FNGameInputProcessorComposite__m_update_0(this%%)
   REPEAT
     l_list%% = FNjm_getGameKeyEventList_0(this%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
-    jv%% = FNjm_onInput_1__hO(FNGameInputProcessorComposite__uget_gameInputProcessorInterface(this%%), l_list%%)
+    jv%% = FNjm_onInput_1__hO__xBasicArrayList(FNGameInputProcessorComposite__uget_gameInputProcessorInterface(this%%), l_list%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     EXIT REPEAT
   UNTIL FALSE

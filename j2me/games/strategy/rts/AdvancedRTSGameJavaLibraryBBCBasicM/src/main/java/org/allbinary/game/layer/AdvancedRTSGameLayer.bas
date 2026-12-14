@@ -116,12 +116,12 @@ DEF FNAdvancedRTSGameLayer__init_18(this%%, p_remoteInfo%%, p_parentLayer%%, p_a
   jv%% = FNAdvancedRTSGameLayer__initFields(this%%)
   jv%% = FNjm_setVisible_1__hZ(this%%, 0)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_setWaypointBehavior_1__hO(this%%, FNWaypointBehaviorBase__new_0)
+  jv%% = FNjm_setWaypointBehavior_1__hO__xWaypointBehaviorBase(this%%, FNWaypointBehaviorBase__new_0)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNAdvancedRTSGameLayer__uset_shakeListener(this%%, FNjgetf_shakeListener(l_advancedRTSProperties%%))
   jv%% = FNAdvancedRTSGameLayer__uset_vibration(this%%, FNjgetf_vibration(l_advancedRTSProperties%%))
   jv%% = FNAdvancedRTSGameLayer__uset_duration(this%%, FNjgetf_duration(l_advancedRTSProperties%%))
-  jv%% = FNjm_setParentLayer_1__hO(this%%, l_parentLayer%%)
+  jv%% = FNjm_setParentLayer_1__hO__xPathFindingLayerInterface(this%%, l_parentLayer%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
@@ -170,7 +170,7 @@ DEF FNAdvancedRTSGameLayer__new_18(p_remoteInfo%%, p_parentLayer%%, p_advancedRT
 DEF FNAdvancedRTSGameLayer__m_updateWaypointBehavior_1__pO(this%%, p_geographicMapInterface%%)
   LOCAL l_geographicMapInterface%%, jt_0%%, jt_1%%, jt_2%%
   l_geographicMapInterface%% = p_geographicMapInterface%%
-  jv%% = FNRTSLayer__m_updateWaypointBehavior_1__hO(this%%, l_geographicMapInterface%%)
+  jv%% = FNRTSLayer__m_updateWaypointBehavior_1__hO__xBasicGeographicMap(this%%, l_geographicMapInterface%%)
   IF (jexc%% <> 0) THEN = 0
   jt_0%% = FNjm_getWaypoint_0(FNjm_getWaypointBehavior_0(this%%))
   jt_2%% = jt_0%%
@@ -199,9 +199,9 @@ DEF FNAdvancedRTSGameLayer__m_initVisibility_1__pO(this%%, p_rtsPlayerLayerInter
 DEF FNAdvancedRTSGameLayer__m_construct_1__pO(this%%, p_rtsPlayerLayerInterface%%)
   LOCAL l_rtsPlayerLayerInterface%%
   l_rtsPlayerLayerInterface%% = p_rtsPlayerLayerInterface%%
-  jv%% = FNRTSLayer__m_construct_1__hO(this%%, l_rtsPlayerLayerInterface%%)
+  jv%% = FNRTSLayer__m_construct_1__hO__xRTSPlayerLayerInterface(this%%, l_rtsPlayerLayerInterface%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_initVisibility_1__hO(this%%, l_rtsPlayerLayerInterface%%)
+  jv%% = FNjm_initVisibility_1__hO__xRTSPlayerLayerInterface(this%%, l_rtsPlayerLayerInterface%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_addListenerInterface_1__hU(FNBuildingEventHandler__s_getInstance_0, FNjm_getWaypoint_0(FNjm_getWaypointBehavior_0(this%%)))
   IF (jexc%% <> 0) THEN = 0
@@ -271,15 +271,17 @@ DEF FNAdvancedRTSGameLayer__m_isWaypointListEmptyOrOnlyTargets_0(this%%)
   = 0
 = 0
 DEF FNAdvancedRTSGameLayer__m_buildingChase_2__pOO(this%%, p_allbinaryLayer%%, p_cellPosition%%)
-  LOCAL l_allbinaryLayer%%, l_cellPosition%%, l_geographicMapCellPosition%%, jt_0%%, jt_1%%, jt_2%%, l_buildingDirection%%, l_angleInfo%%, l_angle%%, l_gameKeyEventFactory%%
+  LOCAL l_allbinaryLayer%%, l_cellPosition%%, l_geographicMapCellPosition%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, l_buildingDirection%%, l_angleInfo%%, l_angle%%, l_gameKeyEventFactory%%
   l_allbinaryLayer%% = p_allbinaryLayer%%
   l_cellPosition%% = p_cellPosition%%
   l_geographicMapCellPosition%% = FNjm_getCurrentGeographicMapCellPosition_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   jt_0%% = FNGeographicMapDirectionUtil__s_getInstance_0
-  jt_2%% = jt_0%%
+  jt_3%% = jt_0%%
   jt_1%% = l_geographicMapCellPosition%%
-  l_buildingDirection%% = FNjm_getDirectionFromCellPositionToAdjacentCellPosition_2__hOO(jt_2%%, jt_1%%, l_cellPosition%%)
+  jt_4%% = jt_1%%
+  jt_2%% = l_cellPosition%%
+  l_buildingDirection%% = FNjm_getDirectionFromCellPositionToAdjacentCellPosition_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition(jt_3%%, jt_4%%, jt_2%%)
   IF (jexc%% <> 0) THEN = 0
   l_angleInfo%% = FNjm_getAngleInfoP_0(FNjm_getRotationAnimationInterface_0(this%%))
   IF (jexc%% <> 0) THEN = 0
@@ -368,7 +370,7 @@ DEF FNAdvancedRTSGameLayer__m_getSurroundingGeographicMapCellPositionList_0(this
   l_geographicMapCompositeInterface%% = FNAdvancedRTSGameLayer__uget_allBinaryGameLayerManagerP(this%%)
   l_geographicMapInterface%% = FNjr_aget(FNjm_getGeographicMapInterface_0(l_geographicMapCompositeInterface%%), 0)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_update_1__hO(FNAdvancedRTSGameLayer__uget_geographicMapCellPositionAreaBase(this%%), l_geographicMapInterface%%)
+  jv%% = FNjm_update_1__hO__xBasicGeographicMap(FNAdvancedRTSGameLayer__uget_geographicMapCellPositionAreaBase(this%%), l_geographicMapInterface%%)
   IF (jexc%% <> 0) THEN = 0
   = FNjm_getSurroundingGeographicMapCellPositionList_0(FNAdvancedRTSGameLayer__uget_geographicMapCellPositionAreaBase(this%%))
   = 0

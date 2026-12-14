@@ -45,13 +45,13 @@ DEF FNThreadFactoryUtil__s_getInstance_0
 DEF FNThreadFactoryUtil__m_getInstanceGameCanvasRunnable_1__pO(this%%, p_runnable%%)
   LOCAL l_runnable%%
   l_runnable%% = p_runnable%%
-  = FNjm_getInstanceType_2__hOI(this%%, l_runnable%%, FNjm_getType_0(l_runnable%%))
+  = FNjm_getInstanceType_2__hOI__xGameCanvasRunnableInterface_int(this%%, l_runnable%%, FNjm_getType_0(l_runnable%%))
   = 0
 = 0
 DEF FNThreadFactoryUtil__m_getInstanceForRunnable_1__pO(this%%, p_runnable%%)
   LOCAL l_runnable%%
   l_runnable%% = p_runnable%%
-  = FNjm_getInstanceType_2__hOI(this%%, l_runnable%%, FNjm_getType_0(l_runnable%%))
+  = FNjm_getInstanceType_2__hOI__xABRunnable_int(this%%, l_runnable%%, FNjm_getType_0(l_runnable%%))
   = 0
 = 0
 DEF FNThreadFactoryUtil__m_getInstanceType_2__pOI(this%%, p_runnable%%, p_type%%)
@@ -70,22 +70,22 @@ DEF FNThreadFactoryUtil__m_getInstanceType_2__pOI(this%%, p_runnable%%, p_type%%
       IF (jexc%% <> 0) THEN = 0
       jt_1%% = FNjm_append_1__hS(FNStringMaker__new_0, FNjr_str(jls_ba5fddd6845a2f22%%))
       jt_3%% = jt_1%%
-      jt_2%% = FNjm_toString_1__hO(FNStringUtil__s_getInstance_0, l_runnable%%)
+      jt_2%% = FNjm_toString_1__hO__xRunnable(FNStringUtil__s_getInstance_0, l_runnable%%)
       jv%% = FNPreLogUtil__s_put_3__hSOS(FNjm_toString_0(FNjm_append_1__hS(jt_3%%, jt_2%%)), this%%, FNjgetf_CONSTRUCTOR(l_commonStrings%%))
       IF (jexc%% <> 0) THEN = 0
       l_primaryThreadPool%% = FNPrimaryThreadPool__s_getInstance_0
       IF (jexc%% <> 0) THEN = 0
-      jv%% = FNjm_runTask_1__hO(l_primaryThreadPool%%, l_demoGameSingleThreadStartRunnable%%)
+      jv%% = FNjm_runTask_1__hO__xRunnableCanvasSingleThreadStartRunnable(l_primaryThreadPool%%, l_demoGameSingleThreadStartRunnable%%)
       IF (jexc%% <> 0) THEN = 0
     ELSE
       jt_4%% = FNjm_append_1__hS(FNStringMaker__new_0, FNjr_str(jls_a2be0f52501d0a61%%))
       jt_6%% = jt_4%%
-      jt_5%% = FNjm_toString_1__hO(FNStringUtil__s_getInstance_0, l_runnable%%)
+      jt_5%% = FNjm_toString_1__hO__xRunnable(FNStringUtil__s_getInstance_0, l_runnable%%)
       jv%% = FNPreLogUtil__s_put_3__hSOS(FNjm_toString_0(FNjm_append_1__hS(jt_6%%, jt_5%%)), this%%, FNjgetf_CONSTRUCTOR(l_commonStrings%%))
       IF (jexc%% <> 0) THEN = 0
       l_primaryThreadPool%% = FNPrimaryThreadPool__s_getInstance_0
       IF (jexc%% <> 0) THEN = 0
-      jv%% = FNjm_runTask_1__hO(l_primaryThreadPool%%, l_runnable%%)
+      jv%% = FNjm_runTask_1__hO__xRunnable(l_primaryThreadPool%%, l_runnable%%)
       IF (jexc%% <> 0) THEN = 0
     ENDIF
   ENDIF

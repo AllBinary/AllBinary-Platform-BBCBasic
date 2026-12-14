@@ -36,11 +36,13 @@ DEF FNAllBinarySpriteRotationAnimationFactory__s_createWHDY_4__pOIIO(p_image%%, 
   = 0
 = 0
 DEF FNAllBinarySpriteRotationAnimationFactory__s_createWH_2__pOO(p_image%%, p_animationBehaviorFactory%%)
-  LOCAL l_image%%, l_animationBehaviorFactory%%
+  LOCAL l_image%%, l_animationBehaviorFactory%%, jt_0%%, jt_1%%
   jv%% = FNAllBinarySpriteRotationAnimationFactory__clinit
   l_image%% = p_image%%
   l_animationBehaviorFactory%% = p_animationBehaviorFactory%%
-  = FNAllBinarySpriteRotationAnimationFactory__s_createWHDY_4__hOIIO(l_image%%, 0, 0, l_animationBehaviorFactory%%)
+  jt_1%% = l_image%%
+  jt_0%% = l_animationBehaviorFactory%%
+  = FNAllBinarySpriteRotationAnimationFactory__s_createWHDY_4__hOIIO__xImage_int_int_AnimationBehaviorFactory(jt_1%%, 0, 0, jt_0%%)
   = 0
 = 0
 DEF FNAllBinarySpriteRotationAnimationFactory__s_createDXY_4__pOIIO(p_image%%, p_dx%%, p_dy%%, p_animationBehaviorFactory%%)

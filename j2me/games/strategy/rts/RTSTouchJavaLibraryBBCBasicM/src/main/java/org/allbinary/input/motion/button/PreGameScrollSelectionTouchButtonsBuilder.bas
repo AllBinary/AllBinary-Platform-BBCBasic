@@ -87,11 +87,11 @@ DEF FNPreGameScrollSelectionTouchButtonsBuilder__m_getList_0(this%%)
     jt_33%% = FNjm_getRowsRemainderHalf_0(l_touchButtonLocationHelper%%)
     l_START%% = FNTouchButton__s_createButton_6__hUUUUII(jt_34%%, jt_35%%, jt_36%%, jt_37%%, jt_38%%, jt_33%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
-    jv%% = FNjm_add_1__hO(l_list%%, l_LEFT%%)
+    jv%% = FNjm_add_1__hO__xTouchButton(l_list%%, l_LEFT%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
-    jv%% = FNjm_add_1__hO(l_list%%, l_RIGHT%%)
+    jv%% = FNjm_add_1__hO__xTouchButton(l_list%%, l_RIGHT%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
-    jv%% = FNjm_add_1__hO(l_list%%, l_START%%)
+    jv%% = FNjm_add_1__hO__xTouchButton(l_list%%, l_START%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     = l_list%%
     EXIT REPEAT

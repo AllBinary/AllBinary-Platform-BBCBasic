@@ -35,7 +35,7 @@ DEF FNRTSLayerInfoPaintable__m_update_0(this%%)
 DEF FNRTSLayerInfoPaintable__m_paint_1__pO(this%%, p_graphics%%)
   LOCAL l_graphics%%
   l_graphics%% = p_graphics%%
-  jv%% = FNjm_paint_1__hO(FNRTSLayerInfoPaintable__uget_initUpdatePaintable(this%%), l_graphics%%)
+  jv%% = FNjm_paint_1__hO__xGraphics(FNRTSLayerInfoPaintable__uget_initUpdatePaintable(this%%), l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

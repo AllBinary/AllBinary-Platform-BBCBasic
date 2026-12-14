@@ -112,7 +112,7 @@ DEF FNCommandFormInputProcessor__m_processCommand_0(this%%)
     jv%% = FNjm_run_0(FNCommandRunnable__new_2(this%%, l_command%%))
     IF (jexc%% <> 0) THEN = 0
   ELSE
-    jv%% = FNjm_runTask_1__hO(FNPrimaryThreadPool__s_getInstance_0, FNCommandRunnable__new_2(this%%, l_command%%))
+    jv%% = FNjm_runTask_1__hO__xCommandRunnable(FNPrimaryThreadPool__s_getInstance_0, FNCommandRunnable__new_2(this%%, l_command%%))
     IF (jexc%% <> 0) THEN = 0
   ENDIF
   IF (l_command%% = FNjgetf_QUIT_COMMAND(FNGameCommandsFactory__s_getInstance_0)) THEN
@@ -123,7 +123,7 @@ DEF FNCommandFormInputProcessor__m_processCommand_0(this%%)
   = 0
 = 0
 DEF FNCommandFormInputProcessor__m_processInputList_0(this%%)
-  LOCAL l_motionInputsIndex%%, l_list%%, l_size%%, l_key%%, l_gameKeyEvent%%, l_index%%, jfirst_N83522%%, jt_0%%, l_e%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%
+  LOCAL l_motionInputsIndex%%, l_list%%, l_size%%, l_key%%, l_gameKeyEvent%%, l_index%%, jfirst_N83635%%, jt_0%%, l_e%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%
   REPEAT
     l_motionInputsIndex%% = FNjm_processMotionInputs_0(this%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -134,12 +134,12 @@ DEF FNCommandFormInputProcessor__m_processInputList_0(this%%)
     l_key%% = 0
     l_gameKeyEvent%% = 0
     l_index%% = 0
-    jfirst_N83522%% = TRUE
+    jfirst_N83635%% = TRUE
     REPEAT
-      IF (NOT jfirst_N83522%%) THEN
+      IF (NOT jfirst_N83635%%) THEN
         l_index%% = FNji((l_index%% + 1))
       ENDIF
-      jfirst_N83522%% = FALSE
+      jfirst_N83635%% = FALSE
       IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
       l_gameKeyEvent%% = FNjr_aget(FNjgetf_objectArray(l_list%%), l_index%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -186,7 +186,7 @@ DEF FNCommandFormInputProcessor__m_processMotionInputs_0(this%%)
   IF (l_lastIndex%% >= 0) THEN
     l_motionGestureEvent%% = FNjr_aget(FNjgetf_objectArray(FNCommandFormInputProcessor__uget_motionGestureEventList(this%%)), l_lastIndex%%)
     IF (jexc%% <> 0) THEN = 0
-    jv%% = FNjm_processMotionInput_1__hO(this%%, l_motionGestureEvent%%)
+    jv%% = FNjm_processMotionInput_1__hO__xMotionGestureEvent(this%%, l_motionGestureEvent%%)
     IF (jexc%% <> 0) THEN = 0
   ENDIF
   jv%% = FNjm_clear_0(FNCommandFormInputProcessor__uget_motionGestureEventList(this%%))
@@ -204,8 +204,8 @@ DEF FNCommandFormInputProcessor__m_processMotionInput_1__pO(this%%, p_motionGest
   IF (l_motionGestureInput%% = FNjgetf_RELEASED(l_touchMotionGestureFactory%%)) THEN
     l_point%% = FNjm_getCurrentPoint_0(l_motionGestureEvent%%)
     IF (jexc%% <> 0) THEN = 0
-    IF (FNjm_isInForm_1__hO(FNCommandFormInputProcessor__uget_form(this%%), l_point%%) <> 0) THEN
-      l_index%% = FNjm_getSelectedIndexForPoint_1__hO(FNCommandFormInputProcessor__uget_form(this%%), l_point%%)
+    IF (FNjm_isInForm_1__hO__xGPoint(FNCommandFormInputProcessor__uget_form(this%%), l_point%%) <> 0) THEN
+      l_index%% = FNjm_getSelectedIndexForPoint_1__hO__xGPoint(FNCommandFormInputProcessor__uget_form(this%%), l_point%%)
       IF (jexc%% <> 0) THEN = 0
       IF (l_index%% <> (-1)) THEN
         jv%% = FNjm_add_1__hU(FNPrimaryPlayerQueueFactory__s_getInstance_0, FNSelectSound__s_getInstance_0)

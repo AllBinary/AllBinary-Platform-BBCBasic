@@ -41,14 +41,14 @@ DEF FNPlayerComposite__new_2(p_player%%, p_repeatTime%%)
 DEF FNPlayerComposite__m_addPlayerListener_1__pO(this%%, p_playerListener%%)
   LOCAL l_playerListener%%
   l_playerListener%% = p_playerListener%%
-  jv%% = FNjm_addPlayerListener_1__hO(FNPlayerComposite__uget_player(this%%), l_playerListener%%)
+  jv%% = FNjm_addPlayerListener_1__hO__xPlayerListener(FNPlayerComposite__uget_player(this%%), l_playerListener%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
 DEF FNPlayerComposite__m_removePlayerListener_1__pO(this%%, p_playerListener%%)
   LOCAL l_playerListener%%
   l_playerListener%% = p_playerListener%%
-  jv%% = FNjm_removePlayerListener_1__hO(FNPlayerComposite__uget_player(this%%), l_playerListener%%)
+  jv%% = FNjm_removePlayerListener_1__hO__xPlayerListener(FNPlayerComposite__uget_player(this%%), l_playerListener%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
@@ -81,7 +81,7 @@ DEF FNPlayerComposite__m_getTimeBase_0(this%%)
 DEF FNPlayerComposite__m_setTimeBase_1__pO(this%%, p_timeBase%%)
   LOCAL l_timeBase%%
   l_timeBase%% = p_timeBase%%
-  jv%% = FNjm_setTimeBase_1__hO(FNPlayerComposite__uget_player(this%%), l_timeBase%%)
+  jv%% = FNjm_setTimeBase_1__hO__xTimeBase(FNPlayerComposite__uget_player(this%%), l_timeBase%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

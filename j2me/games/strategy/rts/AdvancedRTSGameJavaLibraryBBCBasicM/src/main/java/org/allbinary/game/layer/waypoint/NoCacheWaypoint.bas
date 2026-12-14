@@ -32,7 +32,7 @@ DEF FNNoCacheWaypoint__new_2(p_ownerLayer%%, p_sound%%)
 DEF FNNoCacheWaypoint__m_setAllBinaryGameLayerManager_1__pO(this%%, p_allBinaryGameLayerManager%%)
   LOCAL l_allBinaryGameLayerManager%%
   l_allBinaryGameLayerManager%% = p_allBinaryGameLayerManager%%
-  jv%% = FNWaypointBase__m_setAllBinaryGameLayerManager_1__hO(this%%, l_allBinaryGameLayerManager%%)
+  jv%% = FNWaypointBase__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(this%%, l_allBinaryGameLayerManager%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
@@ -48,24 +48,24 @@ DEF FNNoCacheWaypoint__m_getPathsListFromCacheOnly_1__pO(this%%, p_geographicMap
 DEF FNNoCacheWaypoint__m_getPathsListRunnable_1__pO(this%%, p_geographicMapCellPosition%%)
   LOCAL l_geographicMapCellPosition%%
   l_geographicMapCellPosition%% = p_geographicMapCellPosition%%
-  = FNjm_createPaths_1__hO(this%%, l_geographicMapCellPosition%%)
+  = FNjm_createPaths_1__hO__xGeographicMapCellPosition(this%%, l_geographicMapCellPosition%%)
   = 0
 = 0
 DEF FNNoCacheWaypoint__m_getEndGeographicMapCellPosition_1__pO(this%%, p_startGeographicMapCellPosition%%)
-  LOCAL l_startGeographicMapCellPosition%%, l_endList%%, l_endGeographicMapCellPosition%%, l_index%%, jfirst_N79718%%
+  LOCAL l_startGeographicMapCellPosition%%, l_endList%%, l_endGeographicMapCellPosition%%, l_index%%, jfirst_N79733%%
   l_startGeographicMapCellPosition%% = p_startGeographicMapCellPosition%%
   l_endList%% = FNjm_getEndGeographicMapCellPositionList_0(FNNoCacheWaypoint__uget_ownerLayer(this%%))
   IF (jexc%% <> 0) THEN = 0
-  l_endGeographicMapCellPosition%% = FNjm_getRandom_1__hO(FNBasicArrayListUtil__s_getInstance_0, l_endList%%)
+  l_endGeographicMapCellPosition%% = FNjm_getRandom_1__hO__xBasicArrayList(FNBasicArrayListUtil__s_getInstance_0, l_endList%%)
   IF (jexc%% <> 0) THEN = 0
   IF (l_startGeographicMapCellPosition%% = l_endGeographicMapCellPosition%%) THEN
     l_index%% = FNji((FNjm_size_0(l_endList%%) - 1))
-    jfirst_N79718%% = TRUE
+    jfirst_N79733%% = TRUE
     REPEAT
-      IF (NOT jfirst_N79718%%) THEN
+      IF (NOT jfirst_N79733%%) THEN
         l_index%% = FNji((l_index%% - 1))
       ENDIF
-      jfirst_N79718%% = FALSE
+      jfirst_N79733%% = FALSE
       IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
       l_endGeographicMapCellPosition%% = FNjm_get_1__hI(l_endList%%, l_index%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -79,9 +79,9 @@ DEF FNNoCacheWaypoint__m_getEndGeographicMapCellPosition_1__pO(this%%, p_startGe
 DEF FNNoCacheWaypoint__m_createPaths_1__pO(this%%, p_startGeographicMapCellPosition%%)
   LOCAL l_startGeographicMapCellPosition%%, l_endGeographicMapCellPosition%%, l_geographicMapCompositeInterface%%, l_geographicMapInterface%%, l_raceTrackGeographicMap%%
   LOCAL l_raceTrackGeographicMapCellTypeFactory%%, l_customMapGenerator%%, l_customMapArray%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%
-  LOCAL l_pathFindingInfo%%, l_list%%
+  LOCAL l_pathFindingInfo%%, jt_10%%, jt_11%%, jt_12%%, l_list%%
   l_startGeographicMapCellPosition%% = p_startGeographicMapCellPosition%%
-  l_endGeographicMapCellPosition%% = FNjm_getEndGeographicMapCellPosition_1__hO(this%%, l_startGeographicMapCellPosition%%)
+  l_endGeographicMapCellPosition%% = FNjm_getEndGeographicMapCellPosition_1__hO__xGeographicMapCellPosition(this%%, l_startGeographicMapCellPosition%%)
   IF (jexc%% <> 0) THEN = 0
   IF (l_endGeographicMapCellPosition%% = 0) THEN = FNjm_getImmutableInstance_0(FNBasicArrayListUtil__s_getInstance_0)
   IF (l_startGeographicMapCellPosition%% = l_endGeographicMapCellPosition%%) THEN
@@ -120,7 +120,10 @@ DEF FNNoCacheWaypoint__m_createPaths_1__pO(this%%, p_startGeographicMapCellPosit
   IF (jexc%% <> 0) THEN = 0
   l_pathFindingInfo%% = FNjm_getInstancePathFindingInfo_2__hOA(FNPathFindingInfoFactory__s_getInstance_0, l_raceTrackGeographicMap%%, l_customMapArray%%)
   IF (jexc%% <> 0) THEN = 0
-  l_list%% = FNjm_getInstanceNoCache_3__hOOI(FNPathGenerator__s_getInstance_0, l_geographicMapInterface%%, l_pathFindingInfo%%, 2)
+  jt_10%% = FNPathGenerator__s_getInstance_0
+  jt_12%% = jt_10%%
+  jt_11%% = l_geographicMapInterface%%
+  l_list%% = FNjm_getInstanceNoCache_3__hOOI__xBasicGeographicMap_PathFindingInfo_int(jt_12%%, jt_11%%, l_pathFindingInfo%%, 2)
   IF (jexc%% <> 0) THEN = 0
   IF (FNjm_size_0(l_list%%) < 1) THEN
     jv%% = FNjthrow(FNException__new_1(FNjr_str(jls_530350287d659947%%)))
@@ -159,12 +162,12 @@ DEF FNNoCacheWaypoint__m_visit_1__pO(this%%, p_unitLayer%%)
       l_rtsLayer%% = FNjm_get_1__hI(FNjm_getConnectedWaypointList_0(this%%), 0)
       IF (jexc%% <> 0) THEN EXIT WHILE
       IF (FNjm_isDestroyed_0(l_rtsLayer%%) <> 0) THEN
-        jv%% = FNjm_remove_1__hO(FNjm_getConnectedWaypointList_0(this%%), l_rtsLayer%%)
+        jv%% = FNjm_remove_1__hO__xCollidableDestroyableDamageableLayer(FNjm_getConnectedWaypointList_0(this%%), l_rtsLayer%%)
         IF (jexc%% <> 0) THEN EXIT WHILE
       ELSE
         jv%% = FNjm_handleCost_1__hO(l_unitLayer%%, FNNoCacheWaypoint__uget_ownerLayer(this%%))
         IF (jexc%% <> 0) THEN EXIT WHILE
-        jv%% = FNjm_insertWaypoint_2__hIO(l_unitWaypointBehavior%%, 0, l_rtsLayer%%)
+        jv%% = FNjm_insertWaypoint_2__hIO__xint_CollidableDestroyableDamageableLayer(l_unitWaypointBehavior%%, 0, l_rtsLayer%%)
         IF (jexc%% <> 0) THEN EXIT WHILE
         EXIT WHILE
       ENDIF

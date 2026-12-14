@@ -74,7 +74,7 @@ DEF FNPooledImageArrayRotationAnimationFactory__init_7(this%%, p_image%%, p_widt
   jv%% = FNPooledImageArrayRotationAnimationFactory__uset_animationBehaviorFactory(this%%, l_animationBehaviorFactory%%)
   l_totalAngle%% = FNjgetf_TOTAL_ANGLE(FNAngleFactory__s_getInstance_0)
   IF (jexc%% <> 0) THEN = 0
-  l_imageArray%% = FNjm_generate_3__hOII(FNImageToRotationImageArrayUtil__s_getInstance_0, l_image%%, l_angleIncrement%%, l_totalAngle%%)
+  l_imageArray%% = FNjm_generate_3__hOII__xImage_int_int(FNImageToRotationImageArrayUtil__s_getInstance_0, l_image%%, l_angleIncrement%%, l_totalAngle%%)
   IF (jexc%% <> 0) THEN = 0
   jt_1%% = this%%
   jt_0%% = FNImageArrayRotationAnimationInfo__new_5(l_imageArray%%, l_angleIncrement%%, l_totalAngle%%, l_dx%%, l_dy%%)

@@ -21,7 +21,7 @@ DEF FNDestroyedEvent__init_1(this%%, p_combatGameCanvas%%)
   jv%% = FNAllBinaryEventObject__init_1(this%%, FNDestroyedEventHandler__s_getInstance_0)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNDestroyedEvent__initFields(this%%)
-  jv%% = FNjm_setAllBinaryGameCanvas_1__hO(this%%, l_combatGameCanvas%%)
+  jv%% = FNjm_setAllBinaryGameCanvas_1__hO__xAllBinaryGameCanvas(this%%, l_combatGameCanvas%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

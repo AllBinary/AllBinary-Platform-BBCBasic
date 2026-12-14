@@ -61,7 +61,7 @@ DEF FNLevelHudWidget__m_updateMeasurement_1__pO(this%%, p_graphics%%)
   jt_0%% = FNjm_charsWidth_3__hAII(l_font%%, FNLevelHudWidget__uget_levelString(this%%), 0, FNjr_alen(FNLevelHudWidget__uget_levelString(this%%)))
   jv%% = FNLevelHudWidget__uset_offset(jt_1%%, FNji((jt_0%% + FNjm_getSize_0(l_font%%))))
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNBasicHud__m_updateMeasurement_1__hO(this%%, l_graphics%%)
+  jv%% = FNBasicHud__m_updateMeasurement_1__hO__xGraphics(this%%, l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

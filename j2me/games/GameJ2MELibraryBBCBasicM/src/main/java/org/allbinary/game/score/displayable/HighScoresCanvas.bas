@@ -102,7 +102,7 @@ DEF FNHighScoresCanvas__init_6(this%%, p_commandListener%%, p_allBinaryGameLayer
     jv%% = FNjm_setPaintable_1__hO(this%%, FNjm_getHighScoresPaintable_0(this%%))
     IF (jexc%% <> 0) THEN = 0
   ENDIF
-  jv%% = FNjm_runTask_1__hO(FNSecondaryThreadPool__s_getInstance_0, FNHighScoreRunnable__new_1(this%%))
+  jv%% = FNjm_runTask_1__hO__xHighScoreRunnable(FNSecondaryThreadPool__s_getInstance_0, FNHighScoreRunnable__new_1(this%%))
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
@@ -130,7 +130,7 @@ DEF FNHighScoresCanvas__m_initCommands_1__pO(this%%, p_cmdListener%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_addCommand_1__hU(this%%, FNjgetf_CLOSE_AND_SHOW_GAME_CANVAS(FNGameCommandsFactory__s_getInstance_0))
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_setCommandListener_1__hO(this%%, l_cmdListener%%)
+  jv%% = FNjm_setCommandListener_1__hO__xCommandListener(this%%, l_cmdListener%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
@@ -151,15 +151,15 @@ DEF FNHighScoresCanvas__m_close_0(this%%)
 DEF FNHighScoresCanvas__m_paint_1__pO(this%%, p_graphics%%)
   LOCAL l_graphics%%
   l_graphics%% = p_graphics%%
-  jv%% = FNjm_paint_1__hO(FNHighScoresCanvas__uget_colorFillPaintable(this%%), l_graphics%%)
+  jv%% = FNjm_paint_1__hO__xGraphics(FNHighScoresCanvas__uget_colorFillPaintable(this%%), l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_paint_1__hO(FNHighScoresCanvas__uget_paintable(this%%), l_graphics%%)
+  jv%% = FNjm_paint_1__hO__xGraphics(FNHighScoresCanvas__uget_paintable(this%%), l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   IF (FNHighScoresCanvas__uget_waitPaintable(this%%) <> FNHighScoresCanvas__uget_paintable(this%%)) THEN
-    jv%% = FNjm_paint_1__hO(FNHighScoresCanvas__uget_highScoresCanvasInputProcessor(this%%), l_graphics%%)
+    jv%% = FNjm_paint_1__hO__xGraphics(FNHighScoresCanvas__uget_highScoresCanvasInputProcessor(this%%), l_graphics%%)
     IF (jexc%% <> 0) THEN = 0
   ENDIF
-  jv%% = FNGameCommandCanvas__m_paint_1__hO(this%%, l_graphics%%)
+  jv%% = FNGameCommandCanvas__m_paint_1__hO__xGraphics(this%%, l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNHighScoresCanvas__uset_hasPainted(this%%, 1)
   = 0
@@ -255,7 +255,7 @@ DEF FNHighScoresCanvas__m_updateCommand_1__pO(this%%, p_command%%)
   jt_6%% = jt_3%%
   jt_0%% = FNjm_append_1__hS(FNStringMaker__new_0, FNjgetf_START(FNHighScoresCanvas__uget_commonStrings(this%%)))
   jt_2%% = jt_0%%
-  jt_1%% = FNjm_toString_1__hO(FNHighScoresCanvas__uget_stringUtil(this%%), l_command%%)
+  jt_1%% = FNjm_toString_1__hO__xCommand(FNHighScoresCanvas__uget_stringUtil(this%%), l_command%%)
   jt_4%% = FNjm_toString_0(FNjm_append_1__hS(jt_2%%, jt_1%%))
   jt_7%% = jt_4%%
   jt_8%% = this%%
@@ -264,8 +264,8 @@ DEF FNHighScoresCanvas__m_updateCommand_1__pO(this%%, p_command%%)
   IF (jexc%% <> 0) THEN = 0
   l_gameCommandsFactory%% = FNGameCommandsFactory__s_getInstance_0
   IF (jexc%% <> 0) THEN = 0
-  IF (FNjm_isHighScoreCommand_1__hO(FNHighScoresCanvas__uget_highScoreCommandsFactory(this%%), l_command%%) <> 0) THEN
-    l_index%% = FNjm_getIndex_1__hO(FNHighScoresCanvas__uget_highScoreCommandsFactory(this%%), l_command%%)
+  IF (FNjm_isHighScoreCommand_1__hO__xCommand(FNHighScoresCanvas__uget_highScoreCommandsFactory(this%%), l_command%%) <> 0) THEN
+    l_index%% = FNjm_getIndex_1__hO__xCommand(FNHighScoresCanvas__uget_highScoreCommandsFactory(this%%), l_command%%)
     IF (jexc%% <> 0) THEN = 0
     l_nextIndex%% = FNji((l_index%% + 1))
     l_highScoresArray%% = FNjm_getHighScoresArray_0(FNHighScoresCanvas__uget_highScoresHelper(this%%))

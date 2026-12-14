@@ -61,7 +61,7 @@ DEF FNLayerCollisionUtil__m_isCollision_2__pOO(this%%, p_myLayer%%, p_myLayer2%%
   LOCAL l_myLayer%%, l_myLayer2%%
   l_myLayer%% = p_myLayer%%
   l_myLayer2%% = p_myLayer2%%
-  = FNjm_isCollision_2__hOO(FNLayerCollisionUtil__uget_collisionProcessor(this%%), l_myLayer%%, l_myLayer2%%)
+  = FNjm_isCollision_2__hOO__xAllBinaryLayer_AllBinaryLayer(FNLayerCollisionUtil__uget_collisionProcessor(this%%), l_myLayer%%, l_myLayer2%%)
   = 0
 = 0
 

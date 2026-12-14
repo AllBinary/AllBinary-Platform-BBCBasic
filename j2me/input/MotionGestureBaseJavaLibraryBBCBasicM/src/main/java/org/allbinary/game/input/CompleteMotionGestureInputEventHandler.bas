@@ -44,10 +44,16 @@ DEF FNCompleteMotionGestureInputEventHandler__new_0
   = this%%
 = 0
 DEF FNCompleteMotionGestureInputEventHandler__m_addListener_1__pO(this%%, p_completeMotionGestureInputEventListener%%)
-  LOCAL l_completeMotionGestureInputEventListener%%
+  LOCAL l_completeMotionGestureInputEventListener%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%
   l_completeMotionGestureInputEventListener%% = p_completeMotionGestureInputEventListener%%
-  IF ((((FNjm_contains_1__hO(FNCompleteMotionGestureInputEventHandler__uget_list(this%%), l_completeMotionGestureInputEventListener%%) <> 0) = 0) AND 1) <> 0) THEN
-    jv%% = FNjm_add_1__hO(FNCompleteMotionGestureInputEventHandler__uget_list(this%%), l_completeMotionGestureInputEventListener%%)
+  jt_0%% = FNCompleteMotionGestureInputEventHandler__uget_list(this%%)
+  jt_2%% = jt_0%%
+  jt_1%% = l_completeMotionGestureInputEventListener%%
+  IF ((((FNjm_contains_1__hO__xCompleteMotionGestureInputEventListener(jt_2%%, jt_1%%) <> 0) = 0) AND 1) <> 0) THEN
+    jt_3%% = FNCompleteMotionGestureInputEventHandler__uget_list(this%%)
+    jt_5%% = jt_3%%
+    jt_4%% = l_completeMotionGestureInputEventListener%%
+    jv%% = FNjm_add_1__hO__xCompleteMotionGestureInputEventListener(jt_5%%, jt_4%%)
     IF (jexc%% <> 0) THEN = 0
   ENDIF
   = 0
@@ -62,9 +68,9 @@ DEF FNCompleteMotionGestureInputEventHandler__m_removeAllListeners_0(this%%)
 DEF FNCompleteMotionGestureInputEventHandler__m_removeListener_1__pO(this%%, p_eventListenerInterface%%)
   LOCAL l_eventListenerInterface%%
   l_eventListenerInterface%% = p_eventListenerInterface%%
-  jv%% = FNjm_remove_1__hO(FNCompleteMotionGestureInputEventHandler__uget_list(this%%), l_eventListenerInterface%%)
+  jv%% = FNjm_remove_1__hO__xEventListenerInterface(FNCompleteMotionGestureInputEventHandler__uget_list(this%%), l_eventListenerInterface%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNBasicEventHandler__m_removeListener_1__hO(this%%, l_eventListenerInterface%%)
+  jv%% = FNBasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(this%%, l_eventListenerInterface%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
@@ -80,7 +86,7 @@ DEF FNCompleteMotionGestureInputEventHandler__m_fireEvent_1__pO(this%%, p_eventO
     REPEAT
       l_completeMotionGestureInputEventListener%% = FNjr_aget(FNjgetf_objectArray(FNCompleteMotionGestureInputEventHandler__uget_list(this%%)), l_index%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
-      jv%% = FNjm_onCompleteMotionGestureInputEvent_1__hO(l_completeMotionGestureInputEventListener%%, l_eventObject%%)
+      jv%% = FNjm_onCompleteMotionGestureInputEvent_1__hO__xCompleteMotionGestureInputEvent(l_completeMotionGestureInputEventListener%%, l_eventObject%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
       EXIT REPEAT
     UNTIL FALSE
@@ -103,16 +109,17 @@ DEF FNCompleteMotionGestureInputEventHandler__m_fireEvent_1__pO(this%%, p_eventO
     IF (jexc%% <> 0) THEN EXIT REPEAT
   UNTIL FALSE
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNBasicEventHandler__m_fireEvent_1__hO(this%%, l_eventObject%%)
+  jv%% = FNBasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject(this%%, l_eventObject%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
 DEF FNCompleteMotionGestureInputEventHandler__m_process_2__pOO(this%%, p_eventObject%%, p_eventListenerInterface%%)
-  LOCAL l_eventObject%%, l_eventListenerInterface%%, l_completeMotionGestureInputEventListenerInterface%%
+  LOCAL l_eventObject%%, l_eventListenerInterface%%, l_completeMotionGestureInputEventListenerInterface%%, jt_0%%
   l_eventObject%% = p_eventObject%%
   l_eventListenerInterface%% = p_eventListenerInterface%%
   l_completeMotionGestureInputEventListenerInterface%% = l_eventListenerInterface%%
-  jv%% = FNjm_onCompleteMotionGestureInputEvent_1__hO(l_completeMotionGestureInputEventListenerInterface%%, l_eventObject%%)
+  jt_0%% = l_completeMotionGestureInputEventListenerInterface%%
+  jv%% = FNjm_onCompleteMotionGestureInputEvent_1__hO__xCompleteMotionGestureInputEvent(jt_0%%, l_eventObject%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

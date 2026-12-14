@@ -91,15 +91,23 @@ DEF FNAllBinaryMediaManager__s_shutdown_1__pO(p_soundsFactoryInterface%%)
   = 0
 = 0
 DEF FNAllBinaryMediaManager__s_createPlayer_1__pS(p_resource%%)
-  LOCAL l_resource%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, l_inputStream%%, l_bufferedInputStream%%, jt_6%%, l_e%%, l_logUtil%%, l_commonString%%, jt_7%%, jt_8%%
-  LOCAL jt_9%%, jt_10%%, jt_11%%, jt_12%%
+  LOCAL l_resource%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, l_inputStream%%, l_bufferedInputStream%%, jt_8%%, l_e%%, l_logUtil%%, l_commonString%%
+  LOCAL jt_9%%, jt_10%%, jt_11%%, jt_12%%, jt_13%%, jt_14%%
   jv%% = FNAllBinaryMediaManager__clinit
   l_resource%% = p_resource%%
-  IF (FNjm_startsWith_1__hS(l_resource%%, FNManager__sget_TONE_DEVICE_LOCATOR) <> 0) THEN
-    jt_3%% = FNByteArrayInputStream__new_1(FNjgetf_NULL_BYTE_ARRAY(FNNullUtil__s_getInstance_0))
-    jt_5%% = jt_3%%
-    jt_4%% = FNjm_getName_0(FNjgetf_MIME_AUDIO_TONE(FNAudioContentTypeDataFactory__s_getInstance_0))
-    = FNAllBinaryMediaManager__s_createPlayerFromInputStream_2__hOS(jt_5%%, jt_4%%)
+  jt_0%% = (l_resource%% <> 0)
+  IF jt_0%% THEN
+    jt_0%% = (FNManager__sget_TONE_DEVICE_LOCATOR <> 0)
+  ENDIF
+  jt_1%% = jt_0%%
+  IF jt_1%% THEN
+    jt_1%% = (FNjm_startsWith_1__hS(l_resource%%, FNManager__sget_TONE_DEVICE_LOCATOR) <> 0)
+  ENDIF
+  IF jt_1%% THEN
+    jt_5%% = FNByteArrayInputStream__new_1(FNjgetf_NULL_BYTE_ARRAY(FNNullUtil__s_getInstance_0))
+    jt_7%% = jt_5%%
+    jt_6%% = FNjm_getName_0(FNjgetf_MIME_AUDIO_TONE(FNAudioContentTypeDataFactory__s_getInstance_0))
+    = FNAllBinaryMediaManager__s_createPlayerFromInputStream_2__hOS__xByteArrayInputStream_String(jt_7%%, jt_6%%)
   ELSE
     IF (FNjm_isFeature_1__hU(FNFeatures__s_getInstance_0, FNjgetf_SOUND(FNGameFeatureFactory__s_getInstance_0)) <> 0) THEN
       REPEAT
@@ -110,24 +118,24 @@ DEF FNAllBinaryMediaManager__s_createPlayer_1__pS(p_resource%%)
         = FNPCClipWavPlayer__new_1(l_bufferedInputStream%%)
         EXIT REPEAT
       UNTIL FALSE
-      jt_6%% = (jexc%% <> 0)
-      IF jt_6%% THEN
-        jt_6%% = FNjr_catch(jcid_Exception%%)
+      jt_8%% = (jexc%% <> 0)
+      IF jt_8%% THEN
+        jt_8%% = FNjr_catch(jcid_Exception%%)
       ENDIF
-      IF jt_6%% THEN
+      IF jt_8%% THEN
         l_e%% = jexc%%
         jexc%% = 0
         l_logUtil%% = FNLogUtil__s_getInstance_0
         IF (jexc%% <> 0) THEN = 0
         l_commonString%% = FNCommonStrings__s_getInstance_0
         IF (jexc%% <> 0) THEN = 0
-        jt_10%% = l_logUtil%%
-        jt_7%% = FNjgetf_EXCEPTION(l_commonString%%)
-        jt_11%% = jt_7%%
-        jt_8%% = FNAllBinaryMediaManager__sget_THIS
-        jt_12%% = jt_8%%
-        jt_9%% = FNAllBinaryMediaManager__uget_CREATE_PLAYER(0)
-        jv%% = FNjm_put_4__hSSSU(jt_10%%, jt_11%%, jt_12%%, jt_9%%, l_e%%)
+        jt_12%% = l_logUtil%%
+        jt_9%% = FNjgetf_EXCEPTION(l_commonString%%)
+        jt_13%% = jt_9%%
+        jt_10%% = FNAllBinaryMediaManager__sget_THIS
+        jt_14%% = jt_10%%
+        jt_11%% = FNAllBinaryMediaManager__uget_CREATE_PLAYER(0)
+        jv%% = FNjm_put_4__hSSSU(jt_12%%, jt_13%%, jt_14%%, jt_11%%, l_e%%)
         IF (jexc%% <> 0) THEN = 0
         = FNNoPlayer__sget_NO_PLAYER
       ENDIF

@@ -42,7 +42,7 @@ DEF FNChangedGameFeatureListener__s_getInstance_0
 DEF FNChangedGameFeatureListener__m_isChangedGameConfiguration_1__pO(this%%, p_gameConfiguration%%)
   LOCAL l_gameConfiguration%%
   l_gameConfiguration%% = p_gameConfiguration%%
-  = FNjm_contains_1__hO(FNChangedGameFeatureListener__uget_list(this%%), l_gameConfiguration%%)
+  = FNjm_contains_1__hO__xGameConfiguration(FNChangedGameFeatureListener__uget_list(this%%), l_gameConfiguration%%)
   = 0
 = 0
 

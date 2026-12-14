@@ -153,7 +153,7 @@ DEF FNApplicationConfiguration__m_read_0(this%%)
 = 0
 DEF FNApplicationConfiguration__m_write_0(this%%)
   LOCAL l_closeable%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, l_fileInputStreamFactory%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, l_fileOutputStream%%, l_dataOutputStream%%
-  LOCAL jt_11%%, l_e%%, jsave_N73076%%
+  LOCAL jt_11%%, l_e%%, jsave_N73196%%
   l_closeable%% = FNNullCloseable__sget_NULL_CLOSEABLE
   REPEAT
     jt_0%% = FNApplicationConfiguration__uget_logUtil(this%%)
@@ -211,12 +211,12 @@ DEF FNApplicationConfiguration__m_write_0(this%%)
     jv%% = FNjthrow(l_e%%)
     IF (jexc%% <> 0) THEN = 0
   ENDIF
-  jsave_N73076%% = jexc%%
+  jsave_N73196%% = jexc%%
   jexc%% = 0
-  jv%% = FNjm_close_1__hO(FNStreamUtil__s_getInstance_0, l_closeable%%)
+  jv%% = FNjm_close_1__hO__xCloseable(FNStreamUtil__s_getInstance_0, l_closeable%%)
   IF (jexc%% <> 0) THEN = 0
   IF (jexc%% = 0) THEN
-    jexc%% = jsave_N73076%%
+    jexc%% = jsave_N73196%%
   ENDIF
   IF (jexc%% <> 0) THEN = 0
   = 0
@@ -227,7 +227,7 @@ DEF FNApplicationConfiguration__m_update_1__pO(this%%, p_gameFeature%%)
   IF (l_gameFeature%% = FNjgetf_FULL_SCREEN(FNMainFeatureFactory__s_getInstance_0)) THEN
     l_features%% = FNFeatures__s_getInstance_0
     IF (jexc%% <> 0) THEN = 0
-    IF (FNjm_isFeature_1__hO(l_features%%, l_gameFeature%%) <> 0) THEN
+    IF (FNjm_isFeature_1__hO__xFeature(l_features%%, l_gameFeature%%) <> 0) THEN
       IF ((((FNjm_isFullscreen_0(this%%) <> 0) = 0) AND 1) <> 0) THEN
         jv%% = FNjm_setFullscreen_1__hZ(this%%, 1)
         IF (jexc%% <> 0) THEN = 0

@@ -48,7 +48,7 @@ DEF FNMotionGestureConfiguration__m_addMotionGestureAction_2__pOO(this%%, p_list
   jt_0%% = FNMotionGestureConfiguration__uget_activeCommands(this%%)
   jt_2%% = jt_0%%
   jt_1%% = FNMotionGestureToMotionGestureActionAssociation__new_2(l_list%%, l_commandAction%%)
-  jv%% = FNjm_add_1__hO(jt_2%%, jt_1%%)
+  jv%% = FNjm_add_1__hO__xMotionGestureToMotionGestureActionAssociation(jt_2%%, jt_1%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

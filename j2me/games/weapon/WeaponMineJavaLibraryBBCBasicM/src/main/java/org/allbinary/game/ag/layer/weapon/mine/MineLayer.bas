@@ -59,7 +59,7 @@ DEF FNMineLayer__m_initXYZ_3__pIII(this%%, p_x%%, p_y%%, p_z%%)
   l_z%% = p_z%%
   jv%% = FNjm_setPosition_3__hIII(this%%, FNji((l_x%% + 5)), FNji((l_y%% + 5)), l_z%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_addListener_1__hO(FNMineLayer__uget_viewPositionEventHandler(this%%), this%%)
+  jv%% = FNjm_addListener_1__hO__xAllBinaryLayer(FNMineLayer__uget_viewPositionEventHandler(this%%), this%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_add_1__hU(FNSecondaryPlayerQueueFactory__s_getInstance_0, FNDropWeaponSound__s_getInstance_0)
   IF (jexc%% <> 0) THEN = 0

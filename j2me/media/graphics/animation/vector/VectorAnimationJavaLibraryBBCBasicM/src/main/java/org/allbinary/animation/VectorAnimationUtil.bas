@@ -60,7 +60,7 @@ DEF FNVectorAnimationUtil__m_toAnimationArrayFromListOfPointListWithPointsPerFra
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     l_nextBasicArrayList%% = FNjr_aget(FNjgetf_objectArray(l_vector%%), l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
-    l_framePoints%% = FNjm_toFrameArrayFromPointBasicArrayList_1__hO(this%%, l_nextBasicArrayList%%)
+    l_framePoints%% = FNjm_toFrameArrayFromPointBasicArrayList_1__hO__xBasicArrayList(this%%, l_nextBasicArrayList%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     l_pointIndex%% = 0
     jfirst_N66784%% = TRUE
@@ -100,7 +100,7 @@ DEF FNVectorAnimationUtil__m_toAnimationArrayFromListOfPointList_1__pO(this%%, p
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     l_nextBasicArrayList%% = FNjr_aget(FNjgetf_objectArray(l_vector%%), l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
-    l_framePoints%% = FNjm_toFrameArrayFromPointBasicArrayList_1__hO(this%%, l_nextBasicArrayList%%)
+    l_framePoints%% = FNjm_toFrameArrayFromPointBasicArrayList_1__hO__xBasicArrayList(this%%, l_nextBasicArrayList%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     jv%% = FNjr_aset(l_points%%, l_index%%, FNjr_newArray2(FNjr_alen(l_framePoints%%), 2))
     IF (jexc%% <> 0) THEN EXIT REPEAT

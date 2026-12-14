@@ -59,22 +59,22 @@ DEF FNHighScoresCanvasLevelChangeInputProcessor__m_close_0(this%%)
   = 0
 = 0
 DEF FNHighScoresCanvasLevelChangeInputProcessor__m_update_0(this%%)
-  LOCAL l_list%%, l_size%%, l_index%%, jfirst_N79925%%, l_anyType%%, l_key%%
+  LOCAL l_list%%, l_size%%, l_index%%, jfirst_N80030%%, l_anyType%%, l_key%%
   l_list%% = FNjm_getGameKeyEventList_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   l_size%% = FNjm_size_0(l_list%%)
   IF (jexc%% <> 0) THEN = 0
   l_index%% = 0
-  jfirst_N79925%% = TRUE
+  jfirst_N80030%% = TRUE
   REPEAT
-    IF (NOT jfirst_N79925%%) THEN
+    IF (NOT jfirst_N80030%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N79925%% = FALSE
+    jfirst_N80030%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     l_anyType%% = FNjr_aget(FNjgetf_objectArray(l_list%%), l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
-    l_key%% = FNGameKeyEventUtil__s_getKey_1__hO(l_anyType%%)
+    l_key%% = FNGameKeyEventUtil__s_getKey_1__hO__xAny(l_anyType%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     IF (l_key%% = FNCanvas__sget_RIGHT) THEN
       jv%% = FNjm_nextGameLevel_0(FNjm_getGameInfo_0(FNjm_getHighScoresCanvas_0(this%%)))
@@ -96,7 +96,7 @@ DEF FNHighScoresCanvasLevelChangeInputProcessor__m_update_0(this%%)
 DEF FNHighScoresCanvasLevelChangeInputProcessor__m_paint_1__pO(this%%, p_graphics%%)
   LOCAL l_graphics%%, l_width%%, l_topScoresWidth%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%
   l_graphics%% = p_graphics%%
-  jv%% = FNjm_process_1__hO(FNHighScoresCanvasLevelChangeInputProcessor__uget_myFontProcessor(this%%), l_graphics%%)
+  jv%% = FNjm_process_1__hO__xGraphics(FNHighScoresCanvasLevelChangeInputProcessor__uget_myFontProcessor(this%%), l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   l_width%% = FNjm_getLastWidth_0(FNHighScoresCanvasLevelChangeInputProcessor__uget_displayInfoSingleton(this%%))
   IF (jexc%% <> 0) THEN = 0

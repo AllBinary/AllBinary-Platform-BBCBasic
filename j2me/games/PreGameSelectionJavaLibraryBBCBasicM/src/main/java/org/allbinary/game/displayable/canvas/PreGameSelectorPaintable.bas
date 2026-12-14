@@ -43,13 +43,17 @@ DEF FNPreGameSelectorPaintable__m_update_0(this%%)
   = 0
 = 0
 DEF FNPreGameSelectorPaintable__m_paint_1__pO(this%%, p_graphics%%)
-  LOCAL l_graphics%%
+  LOCAL l_graphics%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%
   l_graphics%% = p_graphics%%
   jv%% = FNjm_setColor_1__hI(l_graphics%%, FNjm_intValue_0(FNjgetf_WHITE(FNBasicColorFactory__s_getInstance_0)))
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_paint_3__hOSI(FNPreGameSelectorPaintable__uget_canvasDrawLineString(this%%), l_graphics%%, FNPreGameSelectorPaintable__uget_title(this%%), 0)
+  jt_0%% = FNPreGameSelectorPaintable__uget_canvasDrawLineString(this%%)
+  jt_2%% = jt_0%%
+  jt_3%% = l_graphics%%
+  jt_1%% = FNPreGameSelectorPaintable__uget_title(this%%)
+  jv%% = FNjm_paint_3__hOSI__xGraphics_String_int(jt_2%%, jt_3%%, jt_1%%, 0)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_paint_1__hO(FNjm_getPreGameSelectionForm_0(this%%), l_graphics%%)
+  jv%% = FNjm_paint_1__hO__xGraphics(FNjm_getPreGameSelectionForm_0(this%%), l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

@@ -35,7 +35,7 @@ DEF FNTouchButtonsPaintable__new_1(p_basicColor%%)
   = this%%
 = 0
 DEF FNTouchButtonsPaintable__m_paint_1__pO(this%%, p_graphics%%)
-  LOCAL l_graphics%%, l_list%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, l_touchButton%%, l_index%%, jfirst_N68955%%, jfirst_N69114%%
+  LOCAL l_graphics%%, l_list%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, l_touchButton%%, l_index%%, jfirst_N68982%%, jfirst_N69141%%
   l_graphics%% = p_graphics%%
   l_list%% = FNjm_getList_0(FNTouchButtonsPaintable__uget_touchButtonFactory(this%%))
   IF (jexc%% <> 0) THEN = 0
@@ -49,26 +49,26 @@ DEF FNTouchButtonsPaintable__m_paint_1__pO(this%%, p_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   l_touchButton%% = 0
   l_index%% = FNjm_size_0(l_list%%)
-  jfirst_N68955%% = TRUE
+  jfirst_N68982%% = TRUE
   REPEAT
-    jfirst_N68955%% = FALSE
+    jfirst_N68982%% = FALSE
     l_index%% = FNji(l_index%% - 1)
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
     l_touchButton%% = FNjr_aget(FNjgetf_objectArray(l_list%%), l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
-    jv%% = FNjm_paint_1__hO(l_touchButton%%, l_graphics%%)
+    jv%% = FNjm_paint_1__hO__xGraphics(l_touchButton%%, l_graphics%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
   UNTIL FALSE
   IF (jexc%% <> 0) THEN = 0
   l_index%% = FNjm_size_0(l_list%%)
-  jfirst_N69114%% = TRUE
+  jfirst_N69141%% = TRUE
   REPEAT
-    jfirst_N69114%% = FALSE
+    jfirst_N69141%% = FALSE
     l_index%% = FNji(l_index%% - 1)
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
     l_touchButton%% = FNjr_aget(FNjgetf_objectArray(l_list%%), l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
-    jv%% = FNjm_paintHint_1__hO(l_touchButton%%, l_graphics%%)
+    jv%% = FNjm_paintHint_1__hO__xGraphics(l_touchButton%%, l_graphics%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
   UNTIL FALSE
   IF (jexc%% <> 0) THEN = 0

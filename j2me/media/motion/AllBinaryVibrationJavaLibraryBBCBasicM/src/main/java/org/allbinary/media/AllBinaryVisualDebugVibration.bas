@@ -58,7 +58,7 @@ DEF FNAllBinaryVisualDebugVibration__m_paint_1__pO(this%%, p_graphics%%)
   l_graphics%% = p_graphics%%
   IF (FNjm_isTimeTNT_0(FNAllBinaryVisualDebugVibration__uget_timeDelayHelper(this%%)) <> 0) THEN
     jv%% = FNjsetf_delay(FNAllBinaryVisualDebugVibration__uget_timeDelayHelper(this%%), FNInteger__sget_MAX_VALUE)
-    jv%% = FNjm_process_1__hO(FNAllBinaryVisualDebugVibration__uget_myFontProcessor(this%%), l_graphics%%)
+    jv%% = FNjm_process_1__hO__xGraphics(FNAllBinaryVisualDebugVibration__uget_myFontProcessor(this%%), l_graphics%%)
     IF (jexc%% <> 0) THEN = 0
     jt_5%% = l_graphics%%
     jt_3%% = FNAllBinaryVisualDebugVibration__uget_VIBRATING(this%%)

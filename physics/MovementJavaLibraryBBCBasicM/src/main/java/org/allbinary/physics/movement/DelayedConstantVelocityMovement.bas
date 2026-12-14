@@ -44,7 +44,7 @@ DEF FNDelayedConstantVelocityMovement__m_process_1__pO(this%%, p_layer%%)
   jt_2%% = jt_0%%
   jt_1%% = FNjgetf_startTime(FNGameTickTimeDelayHelperFactory__s_getInstance_0)
   IF (FNjm_isTime_1__hL(jt_2%%, jt_1%%) <> 0) THEN
-    jv%% = FNBasicConstantVelocityMovement__m_process_1__hO(this%%, l_layer%%)
+    jv%% = FNBasicConstantVelocityMovement__m_process_1__hO__xAllBinaryGameLayer(this%%, l_layer%%)
     IF (jexc%% <> 0) THEN = 0
   ENDIF
   = 0

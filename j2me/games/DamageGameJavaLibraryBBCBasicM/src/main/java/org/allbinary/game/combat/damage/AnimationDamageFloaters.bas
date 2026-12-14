@@ -14,7 +14,7 @@ DEF FNAnimationDamageFloaters__initFields(this%%)
   = 0
 = 0
 DEF FNAnimationDamageFloaters__init_4(this%%, p_layerInterface%%, p_animationInterfaceArray%%, p_dx%%, p_dy%%)
-  LOCAL l_layerInterface%%, l_animationInterfaceArray%%, l_dx%%, l_dy%%, l_index%%, jfirst_N71420%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%
+  LOCAL l_layerInterface%%, l_animationInterfaceArray%%, l_dx%%, l_dy%%, l_index%%, jfirst_N71435%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%
   l_layerInterface%% = p_layerInterface%%
   l_animationInterfaceArray%% = p_animationInterfaceArray%%
   l_dx%% = p_dx%%
@@ -24,12 +24,12 @@ DEF FNAnimationDamageFloaters__init_4(this%%, p_layerInterface%%, p_animationInt
   jv%% = FNAnimationDamageFloaters__initFields(this%%)
   jv%% = FNAnimationDamageFloaters__uset_animationInterfaceArray(this%%, l_animationInterfaceArray%%)
   l_index%% = FNji((FNjr_alen(FNAnimationDamageFloaters__uget_animationInterfaceArray(this%%)) - 1))
-  jfirst_N71420%% = TRUE
+  jfirst_N71435%% = TRUE
   REPEAT
-    IF (NOT jfirst_N71420%%) THEN
+    IF (NOT jfirst_N71435%%) THEN
       l_index%% = FNji((l_index%% - 1))
     ENDIF
-    jfirst_N71420%% = FALSE
+    jfirst_N71435%% = FALSE
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
     jt_0%% = FNjr_aget(FNAnimationDamageFloaters__uget_animationInterfaceArray(this%%), l_index%%)
     jt_2%% = jt_0%%
@@ -67,7 +67,7 @@ DEF FNAnimationDamageFloaters__m_add_1__pI(this%%, p_damage%%)
   = 0
 = 0
 DEF FNAnimationDamageFloaters__m_paint_1__pO(this%%, p_graphics%%)
-  LOCAL l_graphics%%, l_viewPosition%%, l_x%%, l_y%%, l_index%%, jfirst_N72148%%, l_animationInterface%%, l_delta%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, l_e%%
+  LOCAL l_graphics%%, l_viewPosition%%, l_x%%, l_y%%, l_index%%, jfirst_N72163%%, l_animationInterface%%, l_delta%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, l_e%%
   LOCAL l_commonStrings%%, l_canvasStrings%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%
   l_graphics%% = p_graphics%%
   REPEAT
@@ -78,12 +78,12 @@ DEF FNAnimationDamageFloaters__m_paint_1__pO(this%%, p_graphics%%)
     l_y%% = FNjm_getY_0(l_viewPosition%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     l_index%% = 0
-    jfirst_N72148%% = TRUE
+    jfirst_N72163%% = TRUE
     REPEAT
-      IF (NOT jfirst_N72148%%) THEN
+      IF (NOT jfirst_N72163%%) THEN
         l_index%% = FNji((l_index%% + 1))
       ENDIF
-      jfirst_N72148%% = FALSE
+      jfirst_N72163%% = FALSE
       IF (NOT (l_index%% < FNjr_alen(FNAnimationDamageFloaters__uget_animationInterfaceArray(this%%)))) THEN EXIT REPEAT
       l_animationInterface%% = FNjr_aget(FNAnimationDamageFloaters__uget_animationInterfaceArray(this%%), l_index%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -95,7 +95,7 @@ DEF FNAnimationDamageFloaters__m_paint_1__pO(this%%, p_graphics%%)
         jt_0%% = FNji((l_x%% + FNAnimationDamageFloaters__uget_dx(this%%)))
         jt_4%% = jt_0%%
         jt_1%% = FNji((FNji((l_y%% - l_delta%%)) + FNAnimationDamageFloaters__uget_dy(this%%)))
-        jv%% = FNjm_paintXY_3__hOII(jt_2%%, jt_3%%, jt_4%%, jt_1%%)
+        jv%% = FNjm_paintXY_3__hOII__xGraphics_int_int(jt_2%%, jt_3%%, jt_4%%, jt_1%%)
         IF (jexc%% <> 0) THEN EXIT REPEAT
         jv%% = FNjm_nextFrame_0(l_animationInterface%%)
         IF (jexc%% <> 0) THEN EXIT REPEAT

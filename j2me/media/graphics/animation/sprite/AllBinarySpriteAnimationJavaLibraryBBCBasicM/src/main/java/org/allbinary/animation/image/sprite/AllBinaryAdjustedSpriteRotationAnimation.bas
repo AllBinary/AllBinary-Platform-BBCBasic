@@ -45,7 +45,7 @@ DEF FNAllBinaryAdjustedSpriteRotationAnimation__m_paintXY_3__pOII(this%%, p_g%%,
   jt_2%% = FNji((l_y%% + FNAllBinaryAdjustedSpriteRotationAnimation__uget_dy(this%%)))
   jv%% = FNjm_setPosition_2__hII(jt_3%%, jt_4%%, jt_2%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_paint_1__hO(this%%, l_g%%)
+  jv%% = FNjm_paint_1__hO__xGraphics(this%%, l_g%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

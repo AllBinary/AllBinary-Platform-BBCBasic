@@ -21,7 +21,7 @@ DEF FNCircleFilledAnimation__init_3(this%%, p_width%%, p_height%%, p_basicColor%
   jv%% = FNCircleFilledAnimation__initFields(this%%)
   jv%% = FNCircleFilledAnimation__uset_width(this%%, l_width%%)
   jv%% = FNCircleFilledAnimation__uset_height(this%%, l_height%%)
-  jv%% = FNjm_setBasicColorP_1__hO(this%%, l_basicColor%%)
+  jv%% = FNjm_setBasicColorP_1__hO__xBasicColor(this%%, l_basicColor%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
@@ -58,7 +58,7 @@ DEF FNCircleFilledAnimation__m_getBasicColorP_0(this%%)
 DEF FNCircleFilledAnimation__m_setBasicColorP_1__pO(this%%, p_basicColor%%)
   LOCAL l_basicColor%%
   l_basicColor%% = p_basicColor%%
-  jv%% = FNAnimation__m_setBasicColorP_1__hO(this%%, l_basicColor%%)
+  jv%% = FNAnimation__m_setBasicColorP_1__hO__xBasicColor(this%%, l_basicColor%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

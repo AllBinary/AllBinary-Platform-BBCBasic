@@ -32,7 +32,7 @@ DEF FNLoadGameForm__init_4(this%%, p_commandListener%%, p_title%%, p_backgrounBa
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_update_0(this%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_initCommands_1__hO(this%%, l_commandListener%%)
+  jv%% = FNjm_initCommands_1__hO__xCommandListener(this%%, l_commandListener%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
@@ -57,7 +57,7 @@ DEF FNLoadGameForm__m_initCommands_1__pO(this%%, p_cmdListener%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_addCommand_1__hU(this%%, FNjgetf_CLOSE_AND_SHOW_GAME_CANVAS(l_gameCommandsFactory%%))
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_setCommandListener_1__hO(this%%, l_cmdListener%%)
+  jv%% = FNjm_setCommandListener_1__hO__xCommandListener(this%%, l_cmdListener%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
@@ -68,7 +68,7 @@ DEF FNLoadGameForm__m_update_0(this%%)
   jv%% = FNjm_deleteAll_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   IF (FNjm_size_0(l_list%%) > 0) THEN
-    jv%% = FNjm_add_3__hOSI(this%%, l_list%%, FNjr_str(jls_27ba9018f6d7d1a5%%), FNChoice__sget_EXCLUSIVE)
+    jv%% = FNjm_add_3__hOSI__xBasicArrayList_String_int(this%%, l_list%%, FNjr_str(jls_27ba9018f6d7d1a5%%), FNChoice__sget_EXCLUSIVE)
     IF (jexc%% <> 0) THEN = 0
     jv%% = FNLoadGameForm__uset_areChoices(this%%, 1)
   ELSE
@@ -89,7 +89,7 @@ DEF FNLoadGameForm__m_add_3__pOSI(this%%, p_list%%, p_name%%, p_option%%)
   l_list%% = p_list%%
   l_name%% = p_name%%
   l_option%% = p_option%%
-  l_choiceGroup%% = FNjm_getChoiceGroup_3__hOSI(this%%, l_list%%, l_name%%, l_option%%)
+  l_choiceGroup%% = FNjm_getChoiceGroup_3__hOSI__xBasicArrayList_String_int(this%%, l_list%%, l_name%%, l_option%%)
   IF (jexc%% <> 0) THEN = 0
   IF (FNjm_size_0(l_list%%) > 0) THEN
     jv%% = FNjm_setSelectedIndex_2__hIZ(l_choiceGroup%%, 0, 1)
@@ -100,7 +100,7 @@ DEF FNLoadGameForm__m_add_3__pOSI(this%%, p_list%%, p_name%%, p_option%%)
   = 0
 = 0
 DEF FNLoadGameForm__m_getChoiceGroup_3__pOSI(this%%, p_list%%, p_name%%, p_option%%)
-  LOCAL l_list%%, l_name%%, l_option%%, l_METHOD_NAME%%, l_ADDING_CHOICE%%, l_choiceGroup%%, l_size%%, l_index%%, jfirst_N80747%%, l_anyType%%, jt_0%%, jt_1%%, jt_2%%
+  LOCAL l_list%%, l_name%%, l_option%%, l_METHOD_NAME%%, l_ADDING_CHOICE%%, l_choiceGroup%%, l_size%%, l_index%%, jfirst_N81226%%, l_anyType%%, jt_0%%, jt_1%%, jt_2%%
   l_list%% = p_list%%
   l_name%% = p_name%%
   l_option%% = p_option%%
@@ -111,12 +111,12 @@ DEF FNLoadGameForm__m_getChoiceGroup_3__pOSI(this%%, p_list%%, p_name%%, p_optio
   l_size%% = FNjm_size_0(l_list%%)
   IF (jexc%% <> 0) THEN = 0
   l_index%% = 0
-  jfirst_N80747%% = TRUE
+  jfirst_N81226%% = TRUE
   REPEAT
-    IF (NOT jfirst_N80747%%) THEN
+    IF (NOT jfirst_N81226%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N80747%% = FALSE
+    jfirst_N81226%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     l_anyType%% = FNjr_aget(FNjgetf_objectArray(l_list%%), l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT

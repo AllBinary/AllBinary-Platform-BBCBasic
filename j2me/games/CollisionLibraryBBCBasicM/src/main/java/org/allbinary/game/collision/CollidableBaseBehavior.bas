@@ -67,17 +67,22 @@ DEF FNCollidableBaseBehavior__m_collide_2__pOO(this%%, p_ownerLayer%%, p_allbina
   = 0
 = 0
 DEF FNCollidableBaseBehavior__m_isCollision_2__pOO(this%%, p_ownerLayer%%, p_collisionLayer%%)
-  LOCAL l_ownerLayer%%, l_collisionLayer%%
+  LOCAL l_ownerLayer%%, l_collisionLayer%%, jt_0%%
   l_ownerLayer%% = p_ownerLayer%%
   l_collisionLayer%% = p_collisionLayer%%
-  = FNjm_isCollision_2__hOO(FNCollidableBaseBehavior__uget_layerCollisionUtil(this%%), l_ownerLayer%%, l_collisionLayer%%)
+  jt_0%% = FNCollidableBaseBehavior__uget_layerCollisionUtil(this%%)
+  = FNjm_isCollision_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(jt_0%%, l_ownerLayer%%, l_collisionLayer%%)
   = 0
 = 0
 DEF FNCollidableBaseBehavior__m_isCollisionInterface_2__pOO(this%%, p_ownerLayer%%, p_collidableInterfaceCompositeInterface%%)
-  LOCAL l_ownerLayer%%, l_collidableInterfaceCompositeInterface%%
+  LOCAL l_ownerLayer%%, l_collidableInterfaceCompositeInterface%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%
   l_ownerLayer%% = p_ownerLayer%%
   l_collidableInterfaceCompositeInterface%% = p_collidableInterfaceCompositeInterface%%
-  = FNjm_isCollision_2__hOO(FNCollidableBaseBehavior__uget_layerCollisionUtil(this%%), l_ownerLayer%%, l_collidableInterfaceCompositeInterface%%)
+  jt_0%% = FNCollidableBaseBehavior__uget_layerCollisionUtil(this%%)
+  jt_2%% = jt_0%%
+  jt_3%% = l_ownerLayer%%
+  jt_1%% = l_collidableInterfaceCompositeInterface%%
+  = FNjm_isCollision_2__hOO__xCollidableCompositeLayer_AllBinaryLayer(jt_2%%, jt_3%%, jt_1%%)
   = 0
 = 0
 DEF FNCollidableBaseBehavior__m_collideInterface_2__pOO(this%%, p_ownerLayer%%, p_collidableInterfaceCompositeInterface%%)

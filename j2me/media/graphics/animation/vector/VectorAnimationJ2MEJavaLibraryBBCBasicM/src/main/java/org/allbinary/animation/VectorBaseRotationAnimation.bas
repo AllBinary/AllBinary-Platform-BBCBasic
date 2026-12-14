@@ -27,7 +27,7 @@ DEF FNVectorBaseRotationAnimation__init_4(this%%, p_angleInfo%%, p_currentPoints
   jv%% = FNVectorBaseRotationAnimation__initFields(this%%)
   jv%% = FNjm_setPoints_1__hA(this%%, l_currentPoints%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_setBasicColorP_1__hO(this%%, l_basicColor%%)
+  jv%% = FNjm_setBasicColorP_1__hO__xBasicColor(this%%, l_basicColor%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
@@ -169,7 +169,7 @@ DEF FNVectorBaseRotationAnimation__m_getBasicColorP_0(this%%)
 DEF FNVectorBaseRotationAnimation__m_setBasicColorP_1__pO(this%%, p_basicColor%%)
   LOCAL l_basicColor%%
   l_basicColor%% = p_basicColor%%
-  jv%% = FNRotationAnimation__m_setBasicColorP_1__hO(this%%, l_basicColor%%)
+  jv%% = FNRotationAnimation__m_setBasicColorP_1__hO__xBasicColor(this%%, l_basicColor%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

@@ -48,7 +48,7 @@ DEF FNDisposalUtil__m_disposeImage_1__pO(this%%, p_image%%)
   IF (l_image%% = 0) THEN = 0
   IF (FNjm_isMutable_0(l_image%%) <> 0) THEN
     l_mutableImage%% = l_image%%
-    jv%% = FNjm_disposeResource_1__hO(this%%, FNjm_getImage_0(l_mutableImage%%))
+    jv%% = FNjm_disposeResource_1__hO__xResource(this%%, FNjm_getImage_0(l_mutableImage%%))
     IF (jexc%% <> 0) THEN = 0
   ELSE
   ENDIF

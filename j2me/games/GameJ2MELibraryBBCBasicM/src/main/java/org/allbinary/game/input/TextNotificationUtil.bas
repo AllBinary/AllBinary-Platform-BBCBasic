@@ -85,7 +85,7 @@ DEF FNTextNotificationUtil__m_fire_1__pS(this%%, p_message%%)
   jt_2%% = FNTextNotificationUtil__uget_FALSE(this%%)
   l_gameNotificationEvent%% = FNGameNotificationEvent__new_5(jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_2%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_fireEvent_1__hO(FNTextNotificationUtil__uget_gameNotificationEventHandler(this%%), l_gameNotificationEvent%%)
+  jv%% = FNjm_fireEvent_1__hO__xGameNotificationEvent(FNTextNotificationUtil__uget_gameNotificationEventHandler(this%%), l_gameNotificationEvent%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

@@ -36,7 +36,7 @@ DEF FNGameAdState__m_onVirtualKeyboardEvent_1__pO(this%%, p_virtualKeyboardEvent
 DEF FNGameAdState__m_onEvent_1__pO(this%%, p_eventObject%%)
   LOCAL l_eventObject%%
   l_eventObject%% = p_eventObject%%
-  jv%% = FNGameAdStateBase__m_onEvent_1__hO(this%%, l_eventObject%%)
+  jv%% = FNGameAdStateBase__m_onEvent_1__hO__xAllBinaryEventObject(this%%, l_eventObject%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

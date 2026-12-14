@@ -82,16 +82,16 @@ DEF FNPersistentInputMapping__m_setDefault_1__pO(this%%, p_abeClientInformation%
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_addMapping_1__hO(FNjm_getInputMapping_0(this%%), FNjm_getDefault_0(this%%))
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_save_1__hO(this%%, l_abeClientInformation%%)
+  jv%% = FNjm_save_1__hO__xAbeClientInformationInterface(this%%, l_abeClientInformation%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
 DEF FNPersistentInputMapping__m_update_1__pO(this%%, p_abeClientInformation%%)
   LOCAL l_abeClientInformation%%
   l_abeClientInformation%% = p_abeClientInformation%%
-  jv%% = FNjm_deleteAll_1__hO(FNPersistentInputMapping__uget_inputPersistance(this%%), l_abeClientInformation%%)
+  jv%% = FNjm_deleteAll_1__hO__xAbeClientInformationInterface(FNPersistentInputMapping__uget_inputPersistance(this%%), l_abeClientInformation%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_save_1__hO(this%%, l_abeClientInformation%%)
+  jv%% = FNjm_save_1__hO__xAbeClientInformationInterface(this%%, l_abeClientInformation%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
@@ -114,7 +114,7 @@ DEF FNPersistentInputMapping__m_save_1__pO(this%%, p_abeClientInformation%%)
 = 0
 DEF FNPersistentInputMapping__m_init_1__pO(this%%, p_abeClientInformation%%)
   LOCAL l_abeClientInformation%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, l_e%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, l_list%%, l_totalMappedTo%%, l_size%%, l_hashtable%%
-  LOCAL l_enumeration%%, l_mappedToInput%%, l_gameActionInput%%, l_index%%, jfirst_N72047%%, l_stringBuffer%%, jt_11%%, jt_12%%, jt_13%%, jt_14%%, jt_15%%, jt_16%%
+  LOCAL l_enumeration%%, l_mappedToInput%%, l_gameActionInput%%, l_index%%, jfirst_N72090%%, l_stringBuffer%%, jt_11%%, jt_12%%, jt_13%%, jt_14%%, jt_15%%, jt_16%%
   l_abeClientInformation%% = p_abeClientInformation%%
   jt_0%% = FNPersistentInputMapping__uget_logUtil(this%%)
   jt_3%% = jt_0%%
@@ -125,7 +125,7 @@ DEF FNPersistentInputMapping__m_init_1__pO(this%%, p_abeClientInformation%%)
   jv%% = FNjm_putF_3__hSOS(jt_3%%, jt_4%%, jt_5%%, jt_2%%)
   IF (jexc%% <> 0) THEN = 0
   REPEAT
-    jv%% = FNjm_loadAll_1__hO(FNPersistentInputMapping__uget_inputPersistance(this%%), l_abeClientInformation%%)
+    jv%% = FNjm_loadAll_1__hO__xAbeClientInformationInterface(FNPersistentInputMapping__uget_inputPersistance(this%%), l_abeClientInformation%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     EXIT REPEAT
   UNTIL FALSE
@@ -142,11 +142,11 @@ DEF FNPersistentInputMapping__m_init_1__pO(this%%, p_abeClientInformation%%)
     jt_8%% = FNjgetf_INIT(FNPersistentInputMapping__uget_commonStrings(this%%))
     jv%% = FNPreLogUtil__s_putOE_4__hSOSU(jt_9%%, jt_10%%, jt_8%%, l_e%%)
     IF (jexc%% <> 0) THEN = 0
-    jv%% = FNjm_deleteRecoreStore_1__hO(FNPersistentInputMapping__uget_inputPersistance(this%%), l_abeClientInformation%%)
+    jv%% = FNjm_deleteRecoreStore_1__hO__xAbeClientInformationInterface(FNPersistentInputMapping__uget_inputPersistance(this%%), l_abeClientInformation%%)
     IF (jexc%% <> 0) THEN = 0
-    jv%% = FNjm_setDefault_1__hO(this%%, l_abeClientInformation%%)
+    jv%% = FNjm_setDefault_1__hO__xAbeClientInformationInterface(this%%, l_abeClientInformation%%)
     IF (jexc%% <> 0) THEN = 0
-    jv%% = FNjm_loadAll_1__hO(FNPersistentInputMapping__uget_inputPersistance(this%%), l_abeClientInformation%%)
+    jv%% = FNjm_loadAll_1__hO__xAbeClientInformationInterface(FNPersistentInputMapping__uget_inputPersistance(this%%), l_abeClientInformation%%)
     IF (jexc%% <> 0) THEN = 0
   ENDIF
   IF (jexc%% <> 0) THEN = 0
@@ -160,24 +160,24 @@ DEF FNPersistentInputMapping__m_init_1__pO(this%%, p_abeClientInformation%%)
   l_mappedToInput%% = 0
   l_gameActionInput%% = 0
   l_index%% = 0
-  jfirst_N72047%% = TRUE
+  jfirst_N72090%% = TRUE
   REPEAT
-    IF (NOT jfirst_N72047%%) THEN
+    IF (NOT jfirst_N72090%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N72047%% = FALSE
+    jfirst_N72090%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     l_hashtable%% = FNjr_aget(FNjgetf_objectArray(l_list%%), l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     l_enumeration%% = FNjm_keys_0(l_hashtable%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
-    WHILE (FNjm_hasMoreElements_1__hO(FNPersistentInputMapping__uget_enumerationUtil(this%%), l_enumeration%%) <> 0)
-      l_mappedToInput%% = FNjm_nextElement_1__hO(FNPersistentInputMapping__uget_enumerationUtil(this%%), l_enumeration%%)
+    WHILE (FNjm_hasMoreElements_1__hO__xEnumeration(FNPersistentInputMapping__uget_enumerationUtil(this%%), l_enumeration%%) <> 0)
+      l_mappedToInput%% = FNjm_nextElement_1__hO__xEnumeration(FNPersistentInputMapping__uget_enumerationUtil(this%%), l_enumeration%%)
       IF (jexc%% <> 0) THEN EXIT WHILE
-      l_gameActionInput%% = FNjm_get_1__hO(l_hashtable%%, l_mappedToInput%%)
+      l_gameActionInput%% = FNjm_get_1__hO__xInput(l_hashtable%%, l_mappedToInput%%)
       IF (jexc%% <> 0) THEN EXIT WHILE
       l_totalMappedTo%% = FNji((l_totalMappedTo%% + 1))
-      jv%% = FNjm_add_2__hOO(FNjm_getInputMapping_0(this%%), l_gameActionInput%%, l_mappedToInput%%)
+      jv%% = FNjm_add_2__hOO__xInput_Input(FNjm_getInputMapping_0(this%%), l_gameActionInput%%, l_mappedToInput%%)
       IF (jexc%% <> 0) THEN EXIT WHILE
     ENDWHILE
     IF (jexc%% <> 0) THEN EXIT REPEAT

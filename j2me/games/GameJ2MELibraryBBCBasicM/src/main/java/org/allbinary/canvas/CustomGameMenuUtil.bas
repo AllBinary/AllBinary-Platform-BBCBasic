@@ -29,7 +29,7 @@ DEF FNCustomGameMenuUtil__s_add_1__pO(p_canvas%%)
   l_canvas%% = p_canvas%%
   l_gameCommandsFactory%% = FNGameCommandsFactory__s_getInstance_0
   IF (jexc%% <> 0) THEN = 0
-  IF (FNAppletUtil__s_isAppletLoader_1__hO(l_canvas%%) <> 0) THEN
+  IF (FNAppletUtil__s_isAppletLoader_1__hO__xMyCanvas(l_canvas%%) <> 0) THEN
   ELSE
     IF (FNJ2MEUtil__s_isHTML_0 <> 0) THEN
     ELSE

@@ -88,7 +88,7 @@ DEF FNTouchButton__m_paintHint_1__pO(this%%, p_graphics%%)
   jt_1%% = FNTouchButton__uget_animationX(this%%)
   jt_5%% = jt_1%%
   jt_2%% = FNTouchButton__uget_hintAnimationY(this%%)
-  jv%% = FNjm_paintXY_3__hOII(jt_3%%, jt_4%%, jt_5%%, jt_2%%)
+  jv%% = FNjm_paintXY_3__hOII__xGraphics_int_int(jt_3%%, jt_4%%, jt_5%%, jt_2%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
@@ -101,7 +101,7 @@ DEF FNTouchButton__m_paint_1__pO(this%%, p_graphics%%)
   jt_1%% = FNTouchButton__uget_animationX(this%%)
   jt_5%% = jt_1%%
   jt_2%% = FNTouchButton__uget_animationY(this%%)
-  jv%% = FNjm_paintXY_3__hOII(jt_3%%, jt_4%%, jt_5%%, jt_2%%)
+  jv%% = FNjm_paintXY_3__hOII__xGraphics_int_int(jt_3%%, jt_4%%, jt_5%%, jt_2%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

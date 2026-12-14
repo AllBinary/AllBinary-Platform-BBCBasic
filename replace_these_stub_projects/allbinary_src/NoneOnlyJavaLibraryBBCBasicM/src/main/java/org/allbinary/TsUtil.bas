@@ -79,7 +79,7 @@ DEF FNTsUtil__m_equalsNotstring_2__pOO(this%%, p_anyType%%, p_object2%%)
   LOCAL l_anyType%%, l_object2%%
   l_anyType%% = p_anyType%%
   l_object2%% = p_object2%%
-  = FNjm_equals_1__hO(l_anyType%%, l_object2%%)
+  = FNjm_equals_1__hO__xAny(l_anyType%%, l_object2%%)
   = 0
 = 0
 DEF FNTsUtil__m_toNumberFromChar_1__pC(this%%, p_value%%)

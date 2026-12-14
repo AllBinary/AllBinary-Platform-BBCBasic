@@ -32,19 +32,19 @@ DEF FNKeyValuePersistance__new_1(p_recordId%%)
 DEF FNKeyValuePersistance__m_loadAll_1__pO(this%%, p_abeClientInformation%%)
   LOCAL l_abeClientInformation%%
   l_abeClientInformation%% = p_abeClientInformation%%
-  jv%% = FNjm_loadAllSize_2__hOI(this%%, l_abeClientInformation%%, 1)
+  jv%% = FNjm_loadAllSize_2__hOI__xAbeClientInformationInterface_int(this%%, l_abeClientInformation%%, 1)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
 DEF FNKeyValuePersistance__m_loadAllSize_2__pOI(this%%, p_abeClientInformation%%, p_size%%)
   LOCAL l_abeClientInformation%%, l_size%%, l_recordStore%%, l_recordEnum%%, l_hashtable%%, l_name%%, l_value%%, l_smallIntegerSingletonFactory%%, l_stringBuffer%%, l_recordAsBytes%%
-  LOCAL l_byteArrayInputStream%%, l_inputStream%%, l_id%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, l_index%%, jfirst_N72829%%, jt_6%%, l_e%%, jsave_N71857%%, jt_7%%
+  LOCAL l_byteArrayInputStream%%, l_inputStream%%, l_id%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, l_index%%, jfirst_N72872%%, jt_6%%, l_e%%, jsave_N71900%%, jt_7%%
   LOCAL jt_8%%, jt_9%%, jt_10%%
   l_abeClientInformation%% = p_abeClientInformation%%
   l_size%% = p_size%%
   l_recordStore%% = FNNullRecordStore__sget_NULL_RECORD_STORE
   REPEAT
-    l_recordStore%% = FNRecordStore__s_openRecordStore_2__hUZ(FNjm_getRecordId_1__hO(this%%, l_abeClientInformation%%), 1)
+    l_recordStore%% = FNRecordStore__s_openRecordStore_2__hUZ(FNjm_getRecordId_1__hO__xAbeClientInformationInterface(this%%, l_abeClientInformation%%), 1)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     l_recordEnum%% = FNjm_enumerateRecords_3__hUUZ(l_recordStore%%, FNNullRecordFilter__sget_NULL_RECORD_FILTER, FNNullRecordComparator__sget_NULL_RECORD_COMPARATOR, 1)
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -71,7 +71,7 @@ DEF FNKeyValuePersistance__m_loadAllSize_2__pOI(this%%, p_abeClientInformation%%
       jt_2%% = FNjgetf_LOAD_ALL(FNKeyValuePersistance__uget_persistanceStrings(this%%))
       jv%% = FNjm_putF_3__hSOS(jt_3%%, jt_4%%, jt_5%%, jt_2%%)
       IF (jexc%% <> 0) THEN EXIT WHILE
-      l_recordAsBytes%% = FNjm_getRecord_2__hOI(FNKeyValuePersistance__uget_tsUtil(this%%), l_recordStore%%, l_id%%)
+      l_recordAsBytes%% = FNjm_getRecord_2__hOI__xRecordStore_int(FNKeyValuePersistance__uget_tsUtil(this%%), l_recordStore%%, l_id%%)
       IF (jexc%% <> 0) THEN EXIT WHILE
       IF (l_recordAsBytes%% <> 0) THEN
         l_byteArrayInputStream%% = FNByteArrayInputStream__new_1(l_recordAsBytes%%)
@@ -81,12 +81,12 @@ DEF FNKeyValuePersistance__m_loadAllSize_2__pOI(this%%, p_abeClientInformation%%
         l_hashtable%% = FNABHashtable__new_0
         IF (jexc%% <> 0) THEN EXIT WHILE
         l_index%% = 0
-        jfirst_N72829%% = TRUE
+        jfirst_N72872%% = TRUE
         REPEAT
-          IF (NOT jfirst_N72829%%) THEN
+          IF (NOT jfirst_N72872%%) THEN
             l_index%% = FNji((l_index%% + 1))
           ENDIF
-          jfirst_N72829%% = FALSE
+          jfirst_N72872%% = FALSE
           IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
           l_name%% = FNjm_readUTF_0(l_inputStream%%)
           IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -98,7 +98,7 @@ DEF FNKeyValuePersistance__m_loadAllSize_2__pOI(this%%, p_abeClientInformation%%
           IF (jexc%% <> 0) THEN EXIT REPEAT
         UNTIL FALSE
         IF (jexc%% <> 0) THEN EXIT WHILE
-        jv%% = FNjm_add_1__hO(FNKeyValuePersistance__uget_valueList(this%%), l_hashtable%%)
+        jv%% = FNjm_add_1__hO__xABHashtable(FNKeyValuePersistance__uget_valueList(this%%), l_hashtable%%)
         IF (jexc%% <> 0) THEN EXIT WHILE
         jv%% = FNjm_add_1__hU(FNKeyValuePersistance__uget_idList(this%%), FNjm_getAt_1__hI(l_smallIntegerSingletonFactory%%, l_id%%))
         IF (jexc%% <> 0) THEN EXIT WHILE
@@ -117,7 +117,7 @@ DEF FNKeyValuePersistance__m_loadAllSize_2__pOI(this%%, p_abeClientInformation%%
     jv%% = FNjthrow(l_e%%)
     IF (jexc%% <> 0) THEN = 0
   ENDIF
-  jsave_N71857%% = jexc%%
+  jsave_N71900%% = jexc%%
   jexc%% = 0
   IF (l_recordStore%% <> 0) THEN
     jt_7%% = FNjgetf_CLOSING_RECORDSTORE(FNKeyValuePersistance__uget_persistanceStrings(this%%))
@@ -130,14 +130,14 @@ DEF FNKeyValuePersistance__m_loadAllSize_2__pOI(this%%, p_abeClientInformation%%
     IF (jexc%% <> 0) THEN = 0
   ENDIF
   IF (jexc%% = 0) THEN
-    jexc%% = jsave_N71857%%
+    jexc%% = jsave_N71900%%
   ENDIF
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
 DEF FNKeyValuePersistance__m_save_2__pOO(this%%, p_abeClientInformation%%, p_hashtable%%)
   LOCAL l_abeClientInformation%%, l_hashtable%%, l_recordStore%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%, l_byteArrayOutputStream%%, l_outputStream%%
-  LOCAL l_value%%, l_commonSeps%%, l_objectArray%%, l_anyType%%, l_size%%, l_index%%, jfirst_N73961%%, l_tsUtil%%, l_savedGameBytes%%, jt_9%%, l_e%%, jsave_N73302%%, jt_10%%
+  LOCAL l_value%%, l_commonSeps%%, l_objectArray%%, l_anyType%%, l_size%%, l_index%%, jfirst_N74004%%, l_tsUtil%%, l_savedGameBytes%%, jt_9%%, l_e%%, jsave_N73345%%, jt_10%%
   LOCAL jt_11%%, jt_12%%, jt_13%%
   l_abeClientInformation%% = p_abeClientInformation%%
   l_hashtable%% = p_hashtable%%
@@ -147,14 +147,14 @@ DEF FNKeyValuePersistance__m_save_2__pOO(this%%, p_abeClientInformation%%, p_has
     jt_6%% = jt_3%%
     jt_0%% = FNjm_append_1__hS(FNStringMaker__new_0, FNjgetf_SAVING(FNKeyValuePersistance__uget_persistanceStrings(this%%)))
     jt_2%% = jt_0%%
-    jt_1%% = FNjm_toString_1__hO(FNStringUtil__s_getInstance_0, l_hashtable%%)
+    jt_1%% = FNjm_toString_1__hO__xABHashtable(FNStringUtil__s_getInstance_0, l_hashtable%%)
     jt_4%% = FNjm_toString_0(FNjm_append_1__hS(jt_2%%, jt_1%%))
     jt_7%% = jt_4%%
     jt_8%% = this%%
     jt_5%% = FNjgetf_SAVE(FNKeyValuePersistance__uget_commonStrings(this%%))
     jv%% = FNjm_putF_3__hSOS(jt_6%%, jt_7%%, jt_8%%, jt_5%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
-    l_recordStore%% = FNRecordStore__s_openRecordStore_2__hUZ(FNjm_getRecordId_1__hO(this%%, l_abeClientInformation%%), 1)
+    l_recordStore%% = FNRecordStore__s_openRecordStore_2__hUZ(FNjm_getRecordId_1__hO__xAbeClientInformationInterface(this%%, l_abeClientInformation%%), 1)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     l_byteArrayOutputStream%% = FNByteArrayOutputStream__new_0
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -163,25 +163,25 @@ DEF FNKeyValuePersistance__m_save_2__pOO(this%%, p_abeClientInformation%%, p_has
     l_value%% = 0
     l_commonSeps%% = FNCommonSeps__s_getInstance_0
     IF (jexc%% <> 0) THEN EXIT REPEAT
-    l_objectArray%% = FNjm_getKeysAsArray_1__hO(FNHashtableUtil__s_getInstance_0, l_hashtable%%)
+    l_objectArray%% = FNjm_getKeysAsArray_1__hO__xABHashtable(FNHashtableUtil__s_getInstance_0, l_hashtable%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     l_anyType%% = 0
     l_size%% = FNjr_alen(l_objectArray%%)
     l_index%% = 0
-    jfirst_N73961%% = TRUE
+    jfirst_N74004%% = TRUE
     REPEAT
-      IF (NOT jfirst_N73961%%) THEN
+      IF (NOT jfirst_N74004%%) THEN
         l_index%% = FNji((l_index%% + 1))
       ENDIF
-      jfirst_N73961%% = FALSE
+      jfirst_N74004%% = FALSE
       IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
-      jv%% = FNjm_writeUTF_1__hO(l_outputStream%%, FNjr_aget(l_objectArray%%, l_index%%))
+      jv%% = FNjm_writeUTF_1__hO__xString(l_outputStream%%, FNjr_aget(l_objectArray%%, l_index%%))
       IF (jexc%% <> 0) THEN EXIT REPEAT
       jv%% = FNjm_writeUTF_1__hS(l_outputStream%%, FNjgetf_EQUALS(l_commonSeps%%))
       IF (jexc%% <> 0) THEN EXIT REPEAT
       l_anyType%% = FNjr_aget(l_objectArray%%, l_index%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
-      l_value%% = FNjm_get_1__hO(l_hashtable%%, l_anyType%%)
+      l_value%% = FNjm_get_1__hO__xAny(l_hashtable%%, l_anyType%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
       jv%% = FNjm_writeUTF_1__hS(l_outputStream%%, l_value%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -205,7 +205,7 @@ DEF FNKeyValuePersistance__m_save_2__pOO(this%%, p_abeClientInformation%%, p_has
     jv%% = FNjthrow(l_e%%)
     IF (jexc%% <> 0) THEN = 0
   ENDIF
-  jsave_N73302%% = jexc%%
+  jsave_N73345%% = jexc%%
   jexc%% = 0
   IF (l_recordStore%% <> 0) THEN
     jt_10%% = FNjgetf_CLOSING_RECORDSTORE(FNKeyValuePersistance__uget_persistanceStrings(this%%))
@@ -218,7 +218,7 @@ DEF FNKeyValuePersistance__m_save_2__pOO(this%%, p_abeClientInformation%%, p_has
     IF (jexc%% <> 0) THEN = 0
   ENDIF
   IF (jexc%% = 0) THEN
-    jexc%% = jsave_N73302%%
+    jexc%% = jsave_N73345%%
   ENDIF
   IF (jexc%% <> 0) THEN = 0
   = 0

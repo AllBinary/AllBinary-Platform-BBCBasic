@@ -45,7 +45,7 @@ DEF FNOpenGLESImageTranslate__m_translate_4__pOODD(this%%, p_gl%%, p_openGLESIma
   l_openGLESImage%% = p_openGLESImage%%
   l_x%% = p_x%%
   l_y%% = p_y%%
-  jv%% = FNjm_translate_3__hODD(FNjgetf_imageProcessor(l_openGLESImage%%), l_gl%%, l_x%%, l_y%%)
+  jv%% = FNjm_translate_3__hODD__xGL10_float_float(FNjgetf_imageProcessor(l_openGLESImage%%), l_gl%%, l_x%%, l_y%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

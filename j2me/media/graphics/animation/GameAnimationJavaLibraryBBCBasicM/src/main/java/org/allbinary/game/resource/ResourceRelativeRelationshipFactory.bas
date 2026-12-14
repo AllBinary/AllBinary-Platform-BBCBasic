@@ -54,9 +54,9 @@ DEF FNResourceRelativeRelationshipFactory__m_addResourceRelativeRelationship_2__
     l_list%% = FNBasicArrayListD__new_0
     IF (jexc%% <> 0) THEN = 0
   ENDIF
-  jv%% = FNjm_add_1__hO(l_list%%, l_hardPoint%%)
+  jv%% = FNjm_add_1__hO__xRelativeRelationship(l_list%%, l_hardPoint%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_put_2__hSO(FNResourceRelativeRelationshipFactory__uget_hashtable(this%%), l_resource%%, l_list%%)
+  jv%% = FNjm_put_2__hSO__xString_BasicArrayList(FNResourceRelativeRelationshipFactory__uget_hashtable(this%%), l_resource%%, l_list%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

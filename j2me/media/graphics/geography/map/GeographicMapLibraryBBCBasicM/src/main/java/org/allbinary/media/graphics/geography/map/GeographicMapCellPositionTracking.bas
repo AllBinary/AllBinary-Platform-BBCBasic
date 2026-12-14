@@ -41,11 +41,13 @@ DEF FNGeographicMapCellPositionTracking__new_0
   = this%%
 = 0
 DEF FNGeographicMapCellPositionTracking__m_getCurrentOverCellType_1__pO(this%%, p_geographicMap%%)
-  LOCAL l_geographicMap%%, l_geographicMapCellPosition%%
+  LOCAL l_geographicMap%%, l_geographicMapCellPosition%%, jt_0%%, jt_1%%
   l_geographicMap%% = p_geographicMap%%
   l_geographicMapCellPosition%% = FNGeographicMapCellPositionTracking__uget_currentGeographicMapCellPosition(this%%)
   IF (l_geographicMapCellPosition%% <> FNGeographicMapCellPositionTracking__uget_previousGeographicMapCellPosition(this%%)) THEN
-    jv%% = FNGeographicMapCellPositionTracking__uset_currentCellType(this%%, FNjm_getCellTypeAt_1__hO(l_geographicMap%%, l_geographicMapCellPosition%%))
+    jt_1%% = this%%
+    jt_0%% = FNjm_getCellTypeAt_1__hO__xGeographicMapCellPosition(l_geographicMap%%, l_geographicMapCellPosition%%)
+    jv%% = FNGeographicMapCellPositionTracking__uset_currentCellType(jt_1%%, jt_0%%)
     IF (jexc%% <> 0) THEN = 0
   ENDIF
   = FNGeographicMapCellPositionTracking__uget_currentCellType(this%%)

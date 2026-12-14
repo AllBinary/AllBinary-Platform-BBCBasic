@@ -59,8 +59,8 @@ DEF FNTouchButtonsPaintableComposite__m_onEvent_1__pO(this%%, p_eventObject%%)
 DEF FNTouchButtonsPaintableComposite__m_onCompleteMotionGestureInputEvent_1__pO(this%%, p_completeMotionGestureInputEvent%%)
   LOCAL l_completeMotionGestureInputEvent%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, l_touchMotionGestureFactory%%, l_gameKeyCompleteMotionGestureInputEvent%%, l_gameKey%%
   LOCAL l_motionGestureInput%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%, jt_12%%, jt_13%%, jt_14%%, jt_15%%, jt_16%%, jt_17%%, jt_18%%, jt_19%%, jt_20%%, jt_21%%
-  LOCAL jt_22%%, jt_23%%, jt_24%%, jt_25%%, jt_26%%, jt_27%%, jt_28%%, jt_29%%, jt_30%%, jt_31%%, jt_32%%, jt_33%%, jt_34%%, jt_35%%, jt_36%%, jt_37%%, l_e%%, jt_38%%, jt_39%%
-  LOCAL jt_40%%, jt_41%%, jt_42%%, jt_43%%
+  LOCAL jt_22%%, jt_23%%, jt_24%%, jt_25%%, jt_26%%, jt_27%%, jt_28%%, jt_29%%, jt_30%%, jt_31%%, jt_32%%, jt_33%%, jt_34%%, jt_35%%, jt_36%%, jt_37%%, jt_38%%, l_e%%, jt_39%%
+  LOCAL jt_40%%, jt_41%%, jt_42%%, jt_43%%, jt_44%%
   l_completeMotionGestureInputEvent%% = p_completeMotionGestureInputEvent%%
   REPEAT
     jt_0%% = FNTouchButtonsPaintableComposite__uget_logUtil(this%%)
@@ -121,34 +121,35 @@ DEF FNTouchButtonsPaintableComposite__m_onCompleteMotionGestureInputEvent_1__pO(
     jt_34%% = jt_31%%
     jt_25%% = FNjm_append_1__hS(FNStringMaker__new_0, FNjr_str(jls_a0884754bf51c9a8%%))
     jt_27%% = jt_25%%
-    jt_26%% = FNjm_toString_1__hO(FNStringUtil__s_getInstance_0, l_gameKey%%)
+    jt_26%% = FNjm_toString_1__hO__xGameKey(FNStringUtil__s_getInstance_0, l_gameKey%%)
     jt_28%% = FNjm_append_1__hS(FNjm_append_1__hS(jt_27%%, jt_26%%), FNjr_str(jls_6d8e8b9d1956d720%%))
     jt_30%% = jt_28%%
-    jt_29%% = FNjm_toString_1__hO(FNStringUtil__s_getInstance_0, l_motionGestureInput%%)
+    jt_29%% = FNjm_toString_1__hO__xMotionGestureInput(FNStringUtil__s_getInstance_0, l_motionGestureInput%%)
     jt_32%% = FNjm_toString_0(FNjm_append_1__hS(jt_30%%, jt_29%%))
     jt_35%% = jt_32%%
     jt_36%% = this%%
     jt_33%% = FNTouchButtonsPaintableComposite__uget_METHOD_NAME(this%%)
     jv%% = FNjm_putF_3__hSOS(jt_34%%, jt_35%%, jt_36%%, jt_33%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
-    jv%% = FNjm_processInputMapping_2__hOO(FNTouchButtonsPaintableComposite__uget_inputMappingInterface(this%%), l_gameKey%%, l_motionGestureInput%%)
+    jt_37%% = FNTouchButtonsPaintableComposite__uget_inputMappingInterface(this%%)
+    jv%% = FNjm_processInputMapping_2__hOO__xGameKey_MotionGestureInput(jt_37%%, l_gameKey%%, l_motionGestureInput%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     EXIT REPEAT
   UNTIL FALSE
-  jt_37%% = (jexc%% <> 0)
-  IF jt_37%% THEN
-    jt_37%% = FNjr_catch(jcid_Exception%%)
+  jt_38%% = (jexc%% <> 0)
+  IF jt_38%% THEN
+    jt_38%% = FNjr_catch(jcid_Exception%%)
   ENDIF
-  IF jt_37%% THEN
+  IF jt_38%% THEN
     l_e%% = jexc%%
     jexc%% = 0
-    jt_38%% = FNTouchButtonsPaintableComposite__uget_logUtil(this%%)
-    jt_41%% = jt_38%%
-    jt_39%% = FNjgetf_EXCEPTION(FNTouchButtonsPaintableComposite__uget_commonStrings(this%%))
+    jt_39%% = FNTouchButtonsPaintableComposite__uget_logUtil(this%%)
     jt_42%% = jt_39%%
-    jt_43%% = this%%
-    jt_40%% = FNTouchButtonsPaintableComposite__uget_METHOD_NAME(this%%)
-    jv%% = FNjm_put_4__hSOSU(jt_41%%, jt_42%%, jt_43%%, jt_40%%, l_e%%)
+    jt_40%% = FNjgetf_EXCEPTION(FNTouchButtonsPaintableComposite__uget_commonStrings(this%%))
+    jt_43%% = jt_40%%
+    jt_44%% = this%%
+    jt_41%% = FNTouchButtonsPaintableComposite__uget_METHOD_NAME(this%%)
+    jv%% = FNjm_put_4__hSOSU(jt_42%%, jt_43%%, jt_44%%, jt_41%%, l_e%%)
     IF (jexc%% <> 0) THEN = 0
   ENDIF
   IF (jexc%% <> 0) THEN = 0

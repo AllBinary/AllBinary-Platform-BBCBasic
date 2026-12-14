@@ -56,9 +56,9 @@ DEF FNRaceTrackPickupLayer__m_setTiledLayer_1__pO(this%%, p_tiledLayer%%)
   l_tiledLayer%% = p_tiledLayer%%
   l_viewPosition%% = FNjm_getViewPosition_0(this%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_setTiledLayer_1__hO(l_viewPosition%%, l_tiledLayer%%)
+  jv%% = FNjm_setTiledLayer_1__hO__xAllBinaryTiledLayer(l_viewPosition%%, l_tiledLayer%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_addListener_1__hO(FNRaceTrackPickupLayer__uget_viewPositionEventHandler(this%%), this%%)
+  jv%% = FNjm_addListener_1__hO__xAllBinaryLayer(FNRaceTrackPickupLayer__uget_viewPositionEventHandler(this%%), this%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

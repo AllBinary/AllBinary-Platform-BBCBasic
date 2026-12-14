@@ -62,30 +62,30 @@ DEF FNInputMapping__m_remove_2__pOO(this%%, p_input%%, p_mappedToInput%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_append_1__hS(l_stringBuffer%%, FNjgetf_START_LABEL(FNCommonLabels__s_getInstance_0))
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_append_1__hS(l_stringBuffer%%, FNjm_toString_1__hO(l_stringUtil%%, l_input%%))
+  jv%% = FNjm_append_1__hS(l_stringBuffer%%, FNjm_toString_1__hO__xInput(l_stringUtil%%, l_input%%))
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_append_1__hS(l_stringBuffer%%, FNjr_str(jls_00a00d4ea91014b6%%))
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_append_1__hS(l_stringBuffer%%, FNjm_toString_1__hO(l_stringUtil%%, l_mappedToInput%%))
+  jv%% = FNjm_append_1__hS(l_stringBuffer%%, FNjm_toString_1__hO__xInput(l_stringUtil%%, l_mappedToInput%%))
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_putF_3__hSOS(FNInputMapping__uget_logUtil(this%%), FNjm_toString_0(l_stringBuffer%%), this%%, FNjr_str(jls_3971a49ad1765d9d%%))
   IF (jexc%% <> 0) THEN = 0
-  l_list%% = FNjm_getMappedInput_1__hO(this%%, l_input%%)
+  l_list%% = FNjm_getMappedInput_1__hO__xInput(this%%, l_input%%)
   IF (jexc%% <> 0) THEN = 0
-  IF (FNjm_contains_1__hO(l_list%%, l_mappedToInput%%) <> 0) THEN
-    jv%% = FNjm_remove_1__hO(l_list%%, l_mappedToInput%%)
+  IF (FNjm_contains_1__hO__xInput(l_list%%, l_mappedToInput%%) <> 0) THEN
+    jv%% = FNjm_remove_1__hO__xInput(l_list%%, l_mappedToInput%%)
     IF (jexc%% <> 0) THEN = 0
-    jv%% = FNjm_remove_1__hO(FNInputMapping__uget_mappedList(this%%), l_mappedToInput%%)
+    jv%% = FNjm_remove_1__hO__xInput(FNInputMapping__uget_mappedList(this%%), l_mappedToInput%%)
     IF (jexc%% <> 0) THEN = 0
     jv%% = FNjm_delete_2__hII(l_stringBuffer%%, 0, FNjm_length_0(l_stringBuffer%%))
     IF (jexc%% <> 0) THEN = 0
     jv%% = FNjm_append_1__hS(l_stringBuffer%%, FNjr_str(jls_a01651f745d49c51%%))
     IF (jexc%% <> 0) THEN = 0
-    jv%% = FNjm_append_1__hS(l_stringBuffer%%, FNjm_toString_1__hO(l_stringUtil%%, l_input%%))
+    jv%% = FNjm_append_1__hS(l_stringBuffer%%, FNjm_toString_1__hO__xInput(l_stringUtil%%, l_input%%))
     IF (jexc%% <> 0) THEN = 0
     jv%% = FNjm_append_1__hS(l_stringBuffer%%, FNjr_str(jls_00a00d4ea91014b6%%))
     IF (jexc%% <> 0) THEN = 0
-    jv%% = FNjm_append_1__hS(l_stringBuffer%%, FNjm_toString_1__hO(l_stringUtil%%, l_mappedToInput%%))
+    jv%% = FNjm_append_1__hS(l_stringBuffer%%, FNjm_toString_1__hO__xInput(l_stringUtil%%, l_mappedToInput%%))
     IF (jexc%% <> 0) THEN = 0
     jv%% = FNjm_putF_3__hSOS(FNInputMapping__uget_logUtil(this%%), FNjm_toString_0(l_stringBuffer%%), this%%, FNjr_str(jls_3971a49ad1765d9d%%))
     IF (jexc%% <> 0) THEN = 0
@@ -94,11 +94,11 @@ DEF FNInputMapping__m_remove_2__pOO(this%%, p_input%%, p_mappedToInput%%)
     IF (jexc%% <> 0) THEN = 0
     jv%% = FNjm_append_1__hS(l_stringBuffer%%, FNjr_str(jls_89cbe45bbe38a1af%%))
     IF (jexc%% <> 0) THEN = 0
-    jv%% = FNjm_append_1__hS(l_stringBuffer%%, FNjm_toString_1__hO(l_stringUtil%%, l_input%%))
+    jv%% = FNjm_append_1__hS(l_stringBuffer%%, FNjm_toString_1__hO__xInput(l_stringUtil%%, l_input%%))
     IF (jexc%% <> 0) THEN = 0
     jv%% = FNjm_append_1__hS(l_stringBuffer%%, FNjr_str(jls_00a00d4ea91014b6%%))
     IF (jexc%% <> 0) THEN = 0
-    jv%% = FNjm_append_1__hS(l_stringBuffer%%, FNjm_toString_1__hO(l_stringUtil%%, l_mappedToInput%%))
+    jv%% = FNjm_append_1__hS(l_stringBuffer%%, FNjm_toString_1__hO__xInput(l_stringUtil%%, l_mappedToInput%%))
     IF (jexc%% <> 0) THEN = 0
     jv%% = FNjm_putF_3__hSOS(FNInputMapping__uget_logUtil(this%%), FNjm_toString_0(l_stringBuffer%%), this%%, FNjr_str(jls_3971a49ad1765d9d%%))
     IF (jexc%% <> 0) THEN = 0
@@ -116,12 +116,12 @@ DEF FNInputMapping__m_add_2__pOO(this%%, p_input%%, p_mappedToInput%%)
   LOCAL l_input%%, l_mappedToInput%%, l_list%%
   l_input%% = p_input%%
   l_mappedToInput%% = p_mappedToInput%%
-  l_list%% = FNjm_getMappedInput_1__hO(this%%, l_input%%)
+  l_list%% = FNjm_getMappedInput_1__hO__xInput(this%%, l_input%%)
   IF (jexc%% <> 0) THEN = 0
-  IF ((((FNjm_contains_1__hO(l_list%%, l_mappedToInput%%) <> 0) = 0) AND 1) <> 0) THEN
-    jv%% = FNjm_add_1__hO(l_list%%, l_mappedToInput%%)
+  IF ((((FNjm_contains_1__hO__xInput(l_list%%, l_mappedToInput%%) <> 0) = 0) AND 1) <> 0) THEN
+    jv%% = FNjm_add_1__hO__xInput(l_list%%, l_mappedToInput%%)
     IF (jexc%% <> 0) THEN = 0
-    jv%% = FNjm_add_1__hO(FNInputMapping__uget_mappedList(this%%), l_mappedToInput%%)
+    jv%% = FNjm_add_1__hO__xInput(FNInputMapping__uget_mappedList(this%%), l_mappedToInput%%)
     IF (jexc%% <> 0) THEN = 0
   ENDIF
   = 0
@@ -129,18 +129,18 @@ DEF FNInputMapping__m_add_2__pOO(this%%, p_input%%, p_mappedToInput%%)
 DEF FNInputMapping__m_isMapped_1__pO(this%%, p_input%%)
   LOCAL l_input%%
   l_input%% = p_input%%
-  = FNjm_contains_1__hO(FNInputMapping__uget_mappedList(this%%), l_input%%)
+  = FNjm_contains_1__hO__xInput(FNInputMapping__uget_mappedList(this%%), l_input%%)
   = 0
 = 0
 DEF FNInputMapping__m_getMappedInput_1__pO(this%%, p_id%%)
   LOCAL l_id%%, l_mappingInputCanBeNullList%%, l_list%%
   l_id%% = p_id%%
-  l_mappingInputCanBeNullList%% = FNjm_get_1__hO(FNInputMapping__uget_hashtable(this%%), l_id%%)
+  l_mappingInputCanBeNullList%% = FNjm_get_1__hO__xInput(FNInputMapping__uget_hashtable(this%%), l_id%%)
   IF (jexc%% <> 0) THEN = 0
   IF (l_mappingInputCanBeNullList%% = 0) THEN
     l_list%% = FNBasicArrayListD__new_0
     IF (jexc%% <> 0) THEN = 0
-    jv%% = FNjm_put_2__hOO(FNInputMapping__uget_hashtable(this%%), l_id%%, l_list%%)
+    jv%% = FNjm_put_2__hOO__xInput_BasicArrayList(FNInputMapping__uget_hashtable(this%%), l_id%%, l_list%%)
     IF (jexc%% <> 0) THEN = 0
     = l_list%%
   ENDIF

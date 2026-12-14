@@ -51,21 +51,25 @@ DEF FNLayerProcessor__m_getLayerManager_0(this%%)
   = 0
 = 0
 DEF FNLayerProcessor__m_process_1__pO(this%%, p_allBinaryLayerManager%%)
-  LOCAL l_allBinaryLayerManager%%, l_layerManager%%, l_size%%, l_index%%, jfirst_N69925%%
+  LOCAL l_allBinaryLayerManager%%, l_layerManager%%, l_size%%, l_index%%, jfirst_N69940%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%
   l_allBinaryLayerManager%% = p_allBinaryLayerManager%%
   l_layerManager%% = FNjm_getLayerManager_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   l_size%% = FNjm_getSize_0(l_layerManager%%)
   IF (jexc%% <> 0) THEN = 0
   l_index%% = 0
-  jfirst_N69925%% = TRUE
+  jfirst_N69940%% = TRUE
   REPEAT
-    IF (NOT jfirst_N69925%%) THEN
+    IF (NOT jfirst_N69940%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N69925%% = FALSE
+    jfirst_N69940%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
-    jv%% = FNjm_processAt_3__hOOI(this%%, l_allBinaryLayerManager%%, FNjm_getLayerAt_1__hI(l_layerManager%%, l_index%%), l_index%%)
+    jt_2%% = this%%
+    jt_0%% = l_allBinaryLayerManager%%
+    jt_3%% = jt_0%%
+    jt_1%% = FNjm_getLayerAt_1__hI(l_layerManager%%, l_index%%)
+    jv%% = FNjm_processAt_3__hOOI__xAllBinaryLayerManager_AllBinaryLayer_int(jt_2%%, jt_3%%, jt_1%%, l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
   UNTIL FALSE
   IF (jexc%% <> 0) THEN = 0

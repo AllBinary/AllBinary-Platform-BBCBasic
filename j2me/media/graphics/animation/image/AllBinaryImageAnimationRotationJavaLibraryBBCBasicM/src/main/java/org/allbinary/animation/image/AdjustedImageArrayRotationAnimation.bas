@@ -88,7 +88,7 @@ DEF FNAdjustedImageArrayRotationAnimation__m_paintXY_3__pOII(this%%, p_graphics%
   jt_0%% = FNji((l_x%% + FNAdjustedImageArrayRotationAnimation__uget_dx(this%%)))
   jt_4%% = jt_0%%
   jt_1%% = FNji((l_y%% + FNAdjustedImageArrayRotationAnimation__uget_dy(this%%)))
-  jv%% = FNImageArrayRotationAnimation__m_paintXY_3__hOII(jt_2%%, jt_3%%, jt_4%%, jt_1%%)
+  jv%% = FNImageArrayRotationAnimation__m_paintXY_3__hOII__xGraphics_int_int(jt_2%%, jt_3%%, jt_4%%, jt_1%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

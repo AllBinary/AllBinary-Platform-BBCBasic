@@ -59,7 +59,7 @@ DEF FNAnimationFrameToImageUtil__m_getInstanceTranslate_3__pIIO(this%%, p_width%
   l_tranlateY%% = FNjishr(l_height%%, 2)
   jv%% = FNjm_translate_2__hII(l_graphics%%, l_tranlateX%%, l_tranlateY%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_paintXY_3__hOII(l_animationInterface%%, l_graphics%%, 0, 0)
+  jv%% = FNjm_paintXY_3__hOII__xGraphics_int_int(l_animationInterface%%, l_graphics%%, 0, 0)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_translate_2__hII(l_graphics%%, FNji((0 - l_tranlateX%%)), FNji((0 - l_tranlateY%%)))
   IF (jexc%% <> 0) THEN = 0
@@ -78,7 +78,7 @@ DEF FNAnimationFrameToImageUtil__m_getInstanceWH_3__pIIO(this%%, p_width%%, p_he
   IF (jexc%% <> 0) THEN = 0
   l_graphics%% = FNjm_getGraphics_0(l_image%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_paintXY_3__hOII(l_animationInterface%%, l_graphics%%, 0, 0)
+  jv%% = FNjm_paintXY_3__hOII__xGraphics_int_int(l_animationInterface%%, l_graphics%%, 0, 0)
   IF (jexc%% <> 0) THEN = 0
   = l_image%%
   = 0

@@ -48,17 +48,17 @@ DEF FNGroupLayerManagerListener__new_0
   = this%%
 = 0
 DEF FNGroupLayerManagerListener__m_clear_0(this%%)
-  LOCAL l_groupList%%, l_size%%, l_index%%, jfirst_N71357%%
+  LOCAL l_groupList%%, l_size%%, l_index%%, jfirst_N72567%%
   l_groupList%% = 0
   l_size%% = FNjm_size_0(FNGroupLayerManagerListener__uget_list(this%%))
   IF (jexc%% <> 0) THEN = 0
   l_index%% = FNji((l_size%% - 1))
-  jfirst_N71357%% = TRUE
+  jfirst_N72567%% = TRUE
   REPEAT
-    IF (NOT jfirst_N71357%%) THEN
+    IF (NOT jfirst_N72567%%) THEN
       l_index%% = FNji((l_index%% - 1))
     ENDIF
-    jfirst_N71357%% = FALSE
+    jfirst_N72567%% = FALSE
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
     l_groupList%% = FNjr_aget(FNjgetf_objectArray(FNGroupLayerManagerListener__uget_list(this%%)), l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -111,19 +111,19 @@ DEF FNGroupLayerManagerListener__m_getGroupSizeById_1__pI(this%%, p_groupId%%)
   = 0
 = 0
 DEF FNGroupLayerManagerListener__m_areAllOtherGroupsEmpty_1__pO(this%%, p_groupInterface%%)
-  LOCAL l_groupInterface%%, l_id%%, l_size%%, l_index%%, jfirst_N72390%%, l_groupSize%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%
+  LOCAL l_groupInterface%%, l_id%%, l_size%%, l_index%%, jfirst_N73600%%, l_groupSize%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%
   l_groupInterface%% = p_groupInterface%%
   l_id%% = FNjm_getGroupId_0(l_groupInterface%%)
   IF (jexc%% <> 0) THEN = 0
   l_size%% = FNjm_size_0(FNGroupLayerManagerListener__uget_list(this%%))
   IF (jexc%% <> 0) THEN = 0
   l_index%% = FNji((l_size%% - 1))
-  jfirst_N72390%% = TRUE
+  jfirst_N73600%% = TRUE
   REPEAT
-    IF (NOT jfirst_N72390%%) THEN
+    IF (NOT jfirst_N73600%%) THEN
       l_index%% = FNji((l_index%% - 1))
     ENDIF
-    jfirst_N72390%% = FALSE
+    jfirst_N73600%% = FALSE
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
     IF (l_id%% <> l_index%%) THEN
       l_groupSize%% = FNjm_getGroupSizeById_1__hI(this%%, l_index%%)
@@ -146,7 +146,7 @@ DEF FNGroupLayerManagerListener__m_areAllOtherGroupsEmpty_1__pO(this%%, p_groupI
   = 0
 = 0
 DEF FNGroupLayerManagerListener__m_isIdInList_2__pIO(this%%, p_id%%, p_excludeGroupList%%)
-  LOCAL l_id%%, l_excludeGroupList%%, l_size%%, l_groupInterfaceArray%%, l_groupInterface%%, l_groupId%%, l_index%%, jfirst_N72862%%, l_size2%%, l_index2%%, jfirst_N72978%%
+  LOCAL l_id%%, l_excludeGroupList%%, l_size%%, l_groupInterfaceArray%%, l_groupInterface%%, l_groupId%%, l_index%%, jfirst_N74072%%, l_size2%%, l_index2%%, jfirst_N74188%%
   l_id%% = p_id%%
   l_excludeGroupList%% = p_excludeGroupList%%
   l_size%% = FNjm_size_0(l_excludeGroupList%%)
@@ -155,23 +155,23 @@ DEF FNGroupLayerManagerListener__m_isIdInList_2__pIO(this%%, p_id%%, p_excludeGr
   l_groupInterface%% = 0
   l_groupId%% = 0
   l_index%% = FNji((l_size%% - 1))
-  jfirst_N72862%% = TRUE
+  jfirst_N74072%% = TRUE
   REPEAT
-    IF (NOT jfirst_N72862%%) THEN
+    IF (NOT jfirst_N74072%%) THEN
       l_index%% = FNji((l_index%% - 1))
     ENDIF
-    jfirst_N72862%% = FALSE
+    jfirst_N74072%% = FALSE
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
     l_groupInterfaceArray%% = FNjr_aget(FNjgetf_objectArray(l_excludeGroupList%%), l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     l_size2%% = FNjr_alen(l_groupInterfaceArray%%)
     l_index2%% = 0
-    jfirst_N72978%% = TRUE
+    jfirst_N74188%% = TRUE
     REPEAT
-      IF (NOT jfirst_N72978%%) THEN
+      IF (NOT jfirst_N74188%%) THEN
         l_index2%% = FNji((l_index2%% + 1))
       ENDIF
-      jfirst_N72978%% = FALSE
+      jfirst_N74188%% = FALSE
       IF (NOT (l_index2%% < l_size2%%)) THEN EXIT REPEAT
       l_groupInterface%% = FNjr_aget(l_groupInterfaceArray%%, l_index2%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -186,20 +186,20 @@ DEF FNGroupLayerManagerListener__m_isIdInList_2__pIO(this%%, p_id%%, p_excludeGr
   = 0
 = 0
 DEF FNGroupLayerManagerListener__m_areAllOtherGroupsLessThan_2__pOI(this%%, p_excludeGroupList%%, p_maxSize%%)
-  LOCAL l_excludeGroupList%%, l_maxSize%%, l_size%%, l_index%%, jfirst_N73379%%, l_groupSize%%
+  LOCAL l_excludeGroupList%%, l_maxSize%%, l_size%%, l_index%%, jfirst_N74589%%, l_groupSize%%
   l_excludeGroupList%% = p_excludeGroupList%%
   l_maxSize%% = p_maxSize%%
   l_size%% = FNjm_size_0(FNGroupLayerManagerListener__uget_list(this%%))
   IF (jexc%% <> 0) THEN = 0
   l_index%% = FNji((l_size%% - 1))
-  jfirst_N73379%% = TRUE
+  jfirst_N74589%% = TRUE
   REPEAT
-    IF (NOT jfirst_N73379%%) THEN
+    IF (NOT jfirst_N74589%%) THEN
       l_index%% = FNji((l_index%% - 1))
     ENDIF
-    jfirst_N73379%% = FALSE
+    jfirst_N74589%% = FALSE
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
-    IF ((((FNjm_isIdInList_2__hIO(this%%, l_index%%, l_excludeGroupList%%) <> 0) = 0) AND 1) <> 0) THEN
+    IF ((((FNjm_isIdInList_2__hIO__xint_BasicArrayList(this%%, l_index%%, l_excludeGroupList%%) <> 0) = 0) AND 1) <> 0) THEN
       l_groupSize%% = FNjm_getGroupSizeById_1__hI(this%%, l_index%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
       IF (l_groupSize%% >= l_maxSize%%) THEN = 0
@@ -213,7 +213,7 @@ DEF FNGroupLayerManagerListener__m_init_1__pI(this%%, p_total%%)
   LOCAL l_total%%
   l_total%% = p_total%%
   WHILE (FNjm_size_0(FNGroupLayerManagerListener__uget_list(this%%)) <= FNji((l_total%% + 1)))
-    jv%% = FNjm_add_1__hO(FNGroupLayerManagerListener__uget_list(this%%), FNBasicArrayListD__new_0)
+    jv%% = FNjm_add_1__hO__xBasicArrayListD(FNGroupLayerManagerListener__uget_list(this%%), FNBasicArrayListD__new_0)
     IF (jexc%% <> 0) THEN EXIT WHILE
   ENDWHILE
   IF (jexc%% <> 0) THEN = 0
@@ -227,7 +227,7 @@ DEF FNGroupLayerManagerListener__m_onEvent_1__pO(this%%, p_eventObject%%)
   = 0
 = 0
 DEF FNGroupLayerManagerListener__m_onCreateLayerManagerEvent_1__pO(this%%, p_layerManagerEvent%%)
-  LOCAL l_layerManagerEvent%%, l_layerInterface%%, l_groupInterfaceArray%%, l_size%%, l_id%%, l_groupList%%, l_index%%, jfirst_N74131%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%
+  LOCAL l_layerManagerEvent%%, l_layerInterface%%, l_groupInterfaceArray%%, l_size%%, l_id%%, l_groupList%%, l_index%%, jfirst_N75341%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%
   LOCAL jt_5%%
   l_layerManagerEvent%% = p_layerManagerEvent%%
   l_layerInterface%% = FNjm_getLayerInterface_0(l_layerManagerEvent%%)
@@ -238,12 +238,12 @@ DEF FNGroupLayerManagerListener__m_onCreateLayerManagerEvent_1__pO(this%%, p_lay
   l_id%% = 0
   l_groupList%% = 0
   l_index%% = 0
-  jfirst_N74131%% = TRUE
+  jfirst_N75341%% = TRUE
   REPEAT
-    IF (NOT jfirst_N74131%%) THEN
+    IF (NOT jfirst_N75341%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N74131%% = FALSE
+    jfirst_N75341%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     l_id%% = FNjm_getGroupId_0(FNjr_aget(l_groupInterfaceArray%%, l_index%%))
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -259,8 +259,8 @@ DEF FNGroupLayerManagerListener__m_onCreateLayerManagerEvent_1__pO(this%%, p_lay
       jv%% = FNjm_putF_3__hSOS(jt_3%%, jt_4%%, jt_5%%, jt_2%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
     ENDIF
-    IF ((((FNjm_contains_1__hO(l_groupList%%, l_layerInterface%%) <> 0) = 0) AND 1) <> 0) THEN
-      jv%% = FNjm_add_1__hO(l_groupList%%, l_layerInterface%%)
+    IF ((((FNjm_contains_1__hO__xAllBinaryLayer(l_groupList%%, l_layerInterface%%) <> 0) = 0) AND 1) <> 0) THEN
+      jv%% = FNjm_add_1__hO__xAllBinaryLayer(l_groupList%%, l_layerInterface%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
     ELSE
     ENDIF
@@ -269,7 +269,7 @@ DEF FNGroupLayerManagerListener__m_onCreateLayerManagerEvent_1__pO(this%%, p_lay
   = 0
 = 0
 DEF FNGroupLayerManagerListener__m_onDeleteLayerManagerEvent_1__pO(this%%, p_layerManagerEvent%%)
-  LOCAL l_layerManagerEvent%%, l_layerInterface%%, l_groupInterfaceArray%%, l_size%%, l_id%%, l_groupList%%, l_index%%, jfirst_N74796%%
+  LOCAL l_layerManagerEvent%%, l_layerInterface%%, l_groupInterfaceArray%%, l_size%%, l_id%%, l_groupList%%, l_index%%, jfirst_N76006%%
   l_layerManagerEvent%% = p_layerManagerEvent%%
   l_layerInterface%% = FNjm_getLayerInterface_0(l_layerManagerEvent%%)
   IF (jexc%% <> 0) THEN = 0
@@ -279,25 +279,25 @@ DEF FNGroupLayerManagerListener__m_onDeleteLayerManagerEvent_1__pO(this%%, p_lay
   l_id%% = 0
   l_groupList%% = 0
   l_index%% = 0
-  jfirst_N74796%% = TRUE
+  jfirst_N76006%% = TRUE
   REPEAT
-    IF (NOT jfirst_N74796%%) THEN
+    IF (NOT jfirst_N76006%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N74796%% = FALSE
+    jfirst_N76006%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     l_id%% = FNjm_getGroupId_0(FNjr_aget(l_groupInterfaceArray%%, l_index%%))
     IF (jexc%% <> 0) THEN EXIT REPEAT
     l_groupList%% = FNjr_aget(FNjgetf_objectArray(FNGroupLayerManagerListener__uget_list(this%%)), l_id%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
-    jv%% = FNjm_remove_1__hO(l_groupList%%, l_layerInterface%%)
+    jv%% = FNjm_remove_1__hO__xAllBinaryLayer(l_groupList%%, l_layerInterface%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
   UNTIL FALSE
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
 DEF FNGroupLayerManagerListener__m_log_0(this%%)
-  LOCAL l_stringBuffer%%, l_GROUP%%, l_SPACE%%, l_TOTAL_LABEL%%, l_size%%, l_index%%, jfirst_N75334%%, l_groupList%%
+  LOCAL l_stringBuffer%%, l_GROUP%%, l_SPACE%%, l_TOTAL_LABEL%%, l_size%%, l_index%%, jfirst_N76544%%, l_groupList%%
   l_stringBuffer%% = FNStringMaker__new_0
   IF (jexc%% <> 0) THEN = 0
   l_GROUP%% = FNjr_str(jls_84e6c03b73e1be98%%)
@@ -308,12 +308,12 @@ DEF FNGroupLayerManagerListener__m_log_0(this%%)
   l_size%% = FNjm_size_0(FNGroupLayerManagerListener__uget_list(this%%))
   IF (jexc%% <> 0) THEN = 0
   l_index%% = FNji((l_size%% - 1))
-  jfirst_N75334%% = TRUE
+  jfirst_N76544%% = TRUE
   REPEAT
-    IF (NOT jfirst_N75334%%) THEN
+    IF (NOT jfirst_N76544%%) THEN
       l_index%% = FNji((l_index%% - 1))
     ENDIF
-    jfirst_N75334%% = FALSE
+    jfirst_N76544%% = FALSE
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
     l_groupList%% = FNjr_aget(FNjgetf_objectArray(FNGroupLayerManagerListener__uget_list(this%%)), l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT

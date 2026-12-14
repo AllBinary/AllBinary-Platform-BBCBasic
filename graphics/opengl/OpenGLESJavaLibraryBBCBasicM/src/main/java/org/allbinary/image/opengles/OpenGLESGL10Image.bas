@@ -65,7 +65,7 @@ DEF FNOpenGLESGL10Image__m_set_1__pO(this%%, p_gl%%)
   LOCAL l_gl%%, l_gl10%%
   l_gl%% = p_gl%%
   l_gl10%% = l_gl%%
-  IF (FNOpenGLESImage__m_initTexture_1__hO(this%%, l_gl10%%) <> 0) THEN
+  IF (FNOpenGLESImage__m_initTexture_1__hO__xGL10(this%%, l_gl10%%) <> 0) THEN
     jv%% = FNjm_load_6__hOIIOIZ(FNOpenGLESGL10Image__uget_textureFactory(this%%), l_gl10%%, FNGL10__sget_GL_TEXTURE_2D, 0, this%%, 0, 1)
     IF (jexc%% <> 0) THEN = 0
     jv%% = FNjm_glDisable_1__hI(l_gl10%%, FNGL10__sget_GL_TEXTURE_2D)
@@ -77,7 +77,7 @@ DEF FNOpenGLESGL10Image__m_set_1__pO(this%%, p_gl%%)
   = 0
 = 0
 DEF FNOpenGLESGL10Image__m_drawRegion_9__pOIDDDDIII(this%%, p_gl%%, p_viewHeight%%, p_x_src%%, p_y_src%%, p_width%%, p_height%%, p_x%%, p_y%%, p_z%%)
-  LOCAL l_gl%%, l_viewHeight%%, l_x_src%%, l_y_src%%, l_width%%, l_height%%, l_x%%, l_y%%, l_z%%, jt_0%%
+  LOCAL l_gl%%, l_viewHeight%%, l_x_src%%, l_y_src%%, l_width%%, l_height%%, l_x%%, l_y%%, l_z%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%
   l_gl%% = p_gl%%
   l_viewHeight%% = p_viewHeight%%
   l_x_src%% = p_x_src%%
@@ -88,7 +88,10 @@ DEF FNOpenGLESGL10Image__m_drawRegion_9__pOIDDDDIII(this%%, p_gl%%, p_viewHeight
   l_y%% = p_y%%
   l_z%% = p_z%%
   jt_0%% = FNOpenGLESGL10Image__uget_openGLESImageDraw(this%%)
-  jv%% = FNjm_drawRegion_9__hOIDDDDIII(jt_0%%, l_gl%%, l_viewHeight%%, l_x_src%%, l_y_src%%, l_width%%, l_height%%, l_x%%, l_y%%, l_z%%)
+  jt_2%% = jt_0%%
+  jt_3%% = l_gl%%
+  jt_1%% = l_viewHeight%%
+  jv%% = FNjm_drawRegion_9__hOIDDDDIII__xGL10_int_float_float_float_float_int_int_int(jt_2%%, jt_3%%, jt_1%%, l_x_src%%, l_y_src%%, l_width%%, l_height%%, l_x%%, l_y%%, l_z%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
@@ -98,7 +101,7 @@ DEF FNOpenGLESGL10Image__m_draw_4__pOIII(this%%, p_gl%%, p_x%%, p_y%%, p_z%%)
   l_x%% = p_x%%
   l_y%% = p_y%%
   l_z%% = p_z%%
-  jv%% = FNjm_draw_4__hOIII(FNOpenGLESGL10Image__uget_openGLESImageDraw(this%%), l_gl%%, l_x%%, l_y%%, l_z%%)
+  jv%% = FNjm_draw_4__hOIII__xGL10_int_int_int(FNOpenGLESGL10Image__uget_openGLESImageDraw(this%%), l_gl%%, l_x%%, l_y%%, l_z%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
@@ -250,7 +253,7 @@ DEF FNOpenGLESGL10Image_1__m_drawRegion_9__pOIDDDDIII(this%%, p_gl%%, p_viewHeig
   jt_42%% = FNjgetf_scaleX(FNOpenGLESGL10Image_1__uget_openGLESImageProperties(this%%))
   jt_46%% = jt_42%%
   jt_43%% = FNjgetf_scaleY(FNOpenGLESGL10Image_1__uget_openGLESImageProperties(this%%))
-  jv%% = FNjm_scale_3__hUDD(jt_44%%, jt_45%%, jt_46%%, jt_43%%)
+  jv%% = FNjm_scale_3__hUDD__xGL10_float_float(jt_44%%, jt_45%%, jt_46%%, jt_43%%)
   IF (jexc%% <> 0) THEN = 0
   jt_51%% = l_imageProcessor%%
   jt_52%% = l_gl%%
@@ -261,7 +264,7 @@ DEF FNOpenGLESGL10Image_1__m_drawRegion_9__pOIDDDDIII(this%%, p_gl%%, p_viewHeig
   jt_49%% = FNjgetf_bluef(FNOpenGLESGL10Image_1__uget_openGLESImageProperties(this%%))
   jt_55%% = jt_49%%
   jt_50%% = FNjgetf_alphaf(FNOpenGLESGL10Image_1__uget_openGLESImageProperties(this%%))
-  jv%% = FNjm_colorMask_5__hUDDDD(jt_51%%, jt_52%%, jt_53%%, jt_54%%, jt_55%%, jt_50%%)
+  jv%% = FNjm_colorMask_5__hUDDDD__xGL10_float_float_float_float(jt_51%%, jt_52%%, jt_53%%, jt_54%%, jt_55%%, jt_50%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_translate2_2__hUO(FNOpenGLESGL10Image_1__uget_openGLESImageTranslate(this%%), l_gl%%, FNOpenGLESGL10Image_1__uget_jouter(this%%))
   IF (jexc%% <> 0) THEN = 0
@@ -372,7 +375,7 @@ DEF FNOpenGLESGL10Image_1__m_draw_4__pOIII(this%%, p_gl%%, p_x%%, p_y%%, p_z%%)
   jt_22%% = FNjgetf_scaleX(FNOpenGLESGL10Image_1__uget_openGLESImageProperties(this%%))
   jt_26%% = jt_22%%
   jt_23%% = FNjgetf_scaleY(FNOpenGLESGL10Image_1__uget_openGLESImageProperties(this%%))
-  jv%% = FNjm_scale_3__hUDD(jt_24%%, jt_25%%, jt_26%%, jt_23%%)
+  jv%% = FNjm_scale_3__hUDD__xGL10_float_float(jt_24%%, jt_25%%, jt_26%%, jt_23%%)
   IF (jexc%% <> 0) THEN = 0
   jt_31%% = l_imageProcessor%%
   jt_32%% = l_gl%%
@@ -383,7 +386,7 @@ DEF FNOpenGLESGL10Image_1__m_draw_4__pOIII(this%%, p_gl%%, p_x%%, p_y%%, p_z%%)
   jt_29%% = FNjgetf_bluef(FNOpenGLESGL10Image_1__uget_openGLESImageProperties(this%%))
   jt_35%% = jt_29%%
   jt_30%% = FNjgetf_alphaf(FNOpenGLESGL10Image_1__uget_openGLESImageProperties(this%%))
-  jv%% = FNjm_colorMask_5__hUDDDD(jt_31%%, jt_32%%, jt_33%%, jt_34%%, jt_35%%, jt_30%%)
+  jv%% = FNjm_colorMask_5__hUDDDD__xGL10_float_float_float_float(jt_31%%, jt_32%%, jt_33%%, jt_34%%, jt_35%%, jt_30%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_translate2_2__hUO(FNOpenGLESGL10Image_1__uget_openGLESImageTranslate(this%%), l_gl%%, FNOpenGLESGL10Image_1__uget_jouter(this%%))
   IF (jexc%% <> 0) THEN = 0

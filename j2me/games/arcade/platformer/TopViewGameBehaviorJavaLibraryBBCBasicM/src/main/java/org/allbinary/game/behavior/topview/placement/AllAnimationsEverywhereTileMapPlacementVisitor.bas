@@ -24,27 +24,27 @@ DEF FNAllAnimationsEverywhereTileMapPlacementVisitor__new_0
   = this%%
 = 0
 DEF FNAllAnimationsEverywhereTileMapPlacementVisitor__m_visit_2__pOA(this%%, p_lastMap%%, p_mapData%%)
-  LOCAL l_lastMap%%, l_mapData%%, l_size%%, l_size2%%, l_index%%, jfirst_N67621%%, l_index2%%, jfirst_N67629%%
+  LOCAL l_lastMap%%, l_mapData%%, l_size%%, l_size2%%, l_index%%, jfirst_N67648%%, l_index2%%, jfirst_N67656%%
   l_lastMap%% = p_lastMap%%
   l_mapData%% = p_mapData%%
   l_size%% = FNjr_alen(l_mapData%%)
   l_size2%% = FNji((FNjr_alen(FNjr_aget(l_mapData%%, 0)) - 7))
   IF (jexc%% <> 0) THEN = 0
   l_index%% = 0
-  jfirst_N67621%% = TRUE
+  jfirst_N67648%% = TRUE
   REPEAT
-    IF (NOT jfirst_N67621%%) THEN
+    IF (NOT jfirst_N67648%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N67621%% = FALSE
+    jfirst_N67648%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     l_index2%% = 0
-    jfirst_N67629%% = TRUE
+    jfirst_N67656%% = TRUE
     REPEAT
-      IF (NOT jfirst_N67629%%) THEN
+      IF (NOT jfirst_N67656%%) THEN
         l_index2%% = FNji((l_index2%% + 7))
       ENDIF
-      jfirst_N67629%% = FALSE
+      jfirst_N67656%% = FALSE
       IF (NOT (l_index2%% < l_size2%%)) THEN EXIT REPEAT
       jv%% = FNjr_aset(FNjr_aget(l_mapData%%, l_index%%), l_index2%%, 1)
       IF (jexc%% <> 0) THEN EXIT REPEAT

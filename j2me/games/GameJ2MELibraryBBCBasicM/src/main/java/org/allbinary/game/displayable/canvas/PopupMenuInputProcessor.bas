@@ -57,7 +57,7 @@ DEF FNPopupMenuInputProcessor__m_processInput_1__pI(this%%, p_key%%)
   = 0
 = 0
 DEF FNPopupMenuInputProcessor__m_processInputList_0(this%%)
-  LOCAL l_motionInputsIndex%%, l_list%%, l_size%%, l_key%%, l_gameKeyEvent%%, l_index%%, jfirst_N82819%%, jt_0%%, l_e%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%
+  LOCAL l_motionInputsIndex%%, l_list%%, l_size%%, l_key%%, l_gameKeyEvent%%, l_index%%, jfirst_N82909%%, jt_0%%, l_e%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%
   REPEAT
     l_motionInputsIndex%% = FNjm_processMotionInputs_0(this%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -68,12 +68,12 @@ DEF FNPopupMenuInputProcessor__m_processInputList_0(this%%)
     l_key%% = 0
     l_gameKeyEvent%% = 0
     l_index%% = 0
-    jfirst_N82819%% = TRUE
+    jfirst_N82909%% = TRUE
     REPEAT
-      IF (NOT jfirst_N82819%%) THEN
+      IF (NOT jfirst_N82909%%) THEN
         l_index%% = FNji((l_index%% + 1))
       ENDIF
-      jfirst_N82819%% = FALSE
+      jfirst_N82909%% = FALSE
       IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
       l_gameKeyEvent%% = FNjr_aget(FNjgetf_objectArray(l_list%%), l_index%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -120,7 +120,7 @@ DEF FNPopupMenuInputProcessor__m_processMotionInputs_0(this%%)
   IF (l_lastIndex%% >= 0) THEN
     l_motionGestureEvent%% = FNjr_aget(FNjgetf_objectArray(FNPopupMenuInputProcessor__uget_motionGestureEventList(this%%)), l_lastIndex%%)
     IF (jexc%% <> 0) THEN = 0
-    jv%% = FNjm_processMotionInput_1__hO(this%%, l_motionGestureEvent%%)
+    jv%% = FNjm_processMotionInput_1__hO__xMotionGestureEvent(this%%, l_motionGestureEvent%%)
     IF (jexc%% <> 0) THEN = 0
   ENDIF
   jv%% = FNjm_clear_0(FNPopupMenuInputProcessor__uget_motionGestureEventList(this%%))

@@ -44,7 +44,7 @@ DEF FNFillAnimation__m_setBasicColorP_1__pO(this%%, p_basicColor%%)
   IF jt_0%% THEN
     l_changed%% = 1
   ENDIF
-  jv%% = FNIndexedAnimation__m_setBasicColorP_1__hO(this%%, l_basicColor%%)
+  jv%% = FNIndexedAnimation__m_setBasicColorP_1__hO__xBasicColor(this%%, l_basicColor%%)
   IF (jexc%% <> 0) THEN = 0
   IF (l_changed%% <> 0) THEN
     jv%% = FNjm_updateModifiers_0(this%%)
@@ -63,7 +63,7 @@ DEF FNFillAnimation__m_changeBasicColor_1__pO(this%%, p_basicColor%%)
   IF jt_0%% THEN
     l_changed%% = 1
   ENDIF
-  jv%% = FNIndexedAnimation__m_changeBasicColor_1__hO(this%%, l_basicColor%%)
+  jv%% = FNIndexedAnimation__m_changeBasicColor_1__hO__xBasicColor(this%%, l_basicColor%%)
   IF (jexc%% <> 0) THEN = 0
   IF (l_changed%% <> 0) THEN
     jv%% = FNjm_updateModifiers_0(this%%)

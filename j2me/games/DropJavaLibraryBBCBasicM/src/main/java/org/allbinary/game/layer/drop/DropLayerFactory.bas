@@ -61,7 +61,7 @@ DEF FNDropLayerFactory__m_getRandomInstance_0(this%%)
 DEF FNDropLayerFactory__m_add_1__pO(this%%, p_layerInterfaceFactoryInterface%%)
   LOCAL l_layerInterfaceFactoryInterface%%
   l_layerInterfaceFactoryInterface%% = p_layerInterfaceFactoryInterface%%
-  jv%% = FNjm_add_1__hO(FNDropLayerFactory__uget_list(this%%), l_layerInterfaceFactoryInterface%%)
+  jv%% = FNjm_add_1__hO__xPickedUpLayerInterfaceFactoryInterface(FNDropLayerFactory__uget_list(this%%), l_layerInterfaceFactoryInterface%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

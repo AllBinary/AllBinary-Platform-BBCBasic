@@ -27,7 +27,7 @@ DEF FNTouchJ2ME__init_0(this%%)
   jt_0%% = l_motionGesturesHandler%%
   jt_2%% = jt_0%%
   jt_1%% = FNGameMotionGestureListener__new_1(FNMotionGestureReceiveInterfaceFactory__s_getInstance_0)
-  jv%% = FNjm_addListenerInterface_1__hO(jt_2%%, jt_1%%)
+  jv%% = FNjm_addListenerInterface_1__hO__xGameMotionGestureListener(jt_2%%, jt_1%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

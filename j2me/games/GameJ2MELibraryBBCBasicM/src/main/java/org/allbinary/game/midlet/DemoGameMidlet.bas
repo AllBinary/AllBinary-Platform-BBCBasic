@@ -89,7 +89,7 @@ DEF FNDemoGameMidlet__m_setDemo_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_start_0(l_progressCanvas%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_runTask_1__hO(FNPrimaryThreadPool__s_getInstance_0, FNDemoRunnable__new_1(this%%))
+  jv%% = FNjm_runTask_1__hO__xDemoRunnable(FNPrimaryThreadPool__s_getInstance_0, FNDemoRunnable__new_1(this%%))
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
@@ -106,7 +106,7 @@ DEF FNDemoGameMidlet__m_createGame_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_setStartStateHashtable_1__hU(this%%, FNjgetf_NULL_TABLE(FNStdUtil__s_getInstance_0))
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_runTask_1__hO(FNPrimaryThreadPool__s_getInstance_0, FNCreateGameRunnable__new_2(this%%, l_hashtable%%))
+  jv%% = FNjm_runTask_1__hO__xCreateGameRunnable(FNPrimaryThreadPool__s_getInstance_0, FNCreateGameRunnable__new_2(this%%, l_hashtable%%))
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_putF_3__hSOS(FNDemoGameMidlet__uget_logUtil(this%%), FNjgetf_END(FNDemoGameMidlet__uget_commonStrings(this%%)), this%%, l_CREATE_GAME%%)
   IF (jexc%% <> 0) THEN = 0

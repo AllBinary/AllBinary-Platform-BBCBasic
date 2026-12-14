@@ -14,7 +14,7 @@ DEF FNResolveCompleteMotionGestureListener__initFields(this%%)
   = 0
 = 0
 DEF FNResolveCompleteMotionGestureListener__init_0(this%%)
-  LOCAL l_commonStrings%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%
+  LOCAL l_commonStrings%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%
   jv%% = FNObject__init_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNResolveCompleteMotionGestureListener__initFields(this%%)
@@ -28,7 +28,10 @@ DEF FNResolveCompleteMotionGestureListener__init_0(this%%)
   jt_2%% = FNjgetf_CONSTRUCTOR(l_commonStrings%%)
   jv%% = FNjm_putF_3__hSOS(jt_3%%, jt_4%%, jt_5%%, jt_2%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_addListener_1__hO(FNCompleteMotionGestureInputEventHandler__s_getInstance_0, FNGameKeyFromMotionGestureEventListener__new_0)
+  jt_6%% = FNCompleteMotionGestureInputEventHandler__s_getInstance_0
+  jt_8%% = jt_6%%
+  jt_7%% = FNGameKeyFromMotionGestureEventListener__new_0
+  jv%% = FNjm_addListener_1__hO__xGameKeyFromMotionGestureEventListener(jt_8%%, jt_7%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
@@ -41,7 +44,7 @@ DEF FNResolveCompleteMotionGestureListener__new_0
   = this%%
 = 0
 DEF FNResolveCompleteMotionGestureListener__m_onMotionGestureCompleted_1__pO(this%%, p_list%%)
-  LOCAL l_list%%, l_configuration%%, l_commandActionsList%%, l_size%%, l_index%%, jfirst_N69522%%, l_association%%, l_completeMotionGestureInputEvent%%
+  LOCAL l_list%%, l_configuration%%, l_commandActionsList%%, l_size%%, l_index%%, jfirst_N69522%%, l_association%%, l_completeMotionGestureInputEvent%%, jt_0%%, jt_1%%, jt_2%%
   l_list%% = p_list%%
   l_configuration%% = FNMotionGestureConfigurationFactory__s_getInstance_0
   IF (jexc%% <> 0) THEN = 0
@@ -59,10 +62,13 @@ DEF FNResolveCompleteMotionGestureListener__m_onMotionGestureCompleted_1__pO(thi
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
     l_association%% = FNjr_aget(FNjgetf_objectArray(l_commandActionsList%%), l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
-    IF (FNjm_isMotionGestureArrayEquals_1__hO(l_association%%, l_list%%) = 1) THEN
+    IF (FNjm_isMotionGestureArrayEquals_1__hO__xBasicArrayList(l_association%%, l_list%%) = 1) THEN
       l_completeMotionGestureInputEvent%% = FNjm_getCommandAction_0(l_association%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
-      jv%% = FNjm_fireEvent_1__hO(FNCompleteMotionGestureInputEventHandler__s_getInstance_0, l_completeMotionGestureInputEvent%%)
+      jt_0%% = FNCompleteMotionGestureInputEventHandler__s_getInstance_0
+      jt_2%% = jt_0%%
+      jt_1%% = l_completeMotionGestureInputEvent%%
+      jv%% = FNjm_fireEvent_1__hO__xGameKeyCompleteMotionGestureInputEvent(jt_2%%, jt_1%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
       EXIT REPEAT
     ENDIF

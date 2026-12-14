@@ -34,7 +34,7 @@ DEF FNTileLayerPositionIntoViewPositionUtil__s_init_2__pOO(p_gameCanvasInterface
   IF (jexc%% <> 0) THEN = 0
   l_tiledLayer%% = FNjm_getAllBinaryTiledLayer_0(l_geographicMapInterface%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_setTiledLayer_1__hO(l_viewPosition%%, l_tiledLayer%%)
+  jv%% = FNjm_setTiledLayer_1__hO__xAllBinaryTiledLayer(l_viewPosition%%, l_tiledLayer%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

@@ -221,7 +221,7 @@ DEF FNGameConfigurationCentral__m_load_1__pO(this%%, p_abeClientInformation%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     jv%% = FNjm_clear_0(l_keyValuePersistance%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
-    jv%% = FNjm_loadAll_1__hO(l_keyValuePersistance%%, l_abeClientInformation%%)
+    jv%% = FNjm_loadAll_1__hO__xAbeClientInformationInterface(l_keyValuePersistance%%, l_abeClientInformation%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     l_list%% = FNjm_getIds_0(l_keyValuePersistance%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -230,7 +230,7 @@ DEF FNGameConfigurationCentral__m_load_1__pO(this%%, p_abeClientInformation%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
       l_anyType%% = FNjm_getName_0(FNGameConfigurationCentral__uget_SCALE(this%%))
       IF (jexc%% <> 0) THEN EXIT REPEAT
-      l_value%% = FNjm_get_1__hO(l_hashtable%%, l_anyType%%)
+      l_value%% = FNjm_get_1__hO__xAny(l_hashtable%%, l_anyType%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
       jt_0%% = FNGameConfigurationCentral__uget_SCALE(this%%)
       jt_2%% = jt_0%%

@@ -39,14 +39,14 @@ DEF FNNumberOnOwnGroupSequenceAI__m_processAI_1__pO(this%%, p_allBinaryLayerMana
   l_index%% = FNjm_getIndex_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   IF (FNjr_alen(FNNumberOnOwnGroupSequenceAI__uget_numberOnSameTeam(this%%)) > l_index%%) THEN
-    l_size%% = FNjm_getGroupSizeFromInterface_1__hO(FNGroupLayerManagerListener__s_getInstance_0, l_layerInterface%%)
+    l_size%% = FNjm_getGroupSizeFromInterface_1__hO__xAllBinaryLayer(FNGroupLayerManagerListener__s_getInstance_0, l_layerInterface%%)
     IF (jexc%% <> 0) THEN = 0
     IF (FNjm_intValue_0(FNjr_aget(FNNumberOnOwnGroupSequenceAI__uget_numberOnSameTeam(this%%), l_index%%)) > l_size%%) THEN
       jv%% = FNjm_next_0(this%%)
       IF (jexc%% <> 0) THEN = 0
     ENDIF
   ENDIF
-  jv%% = FNSequenceAI__m_processAI_1__hO(this%%, l_allBinaryLayerManager%%)
+  jv%% = FNSequenceAI__m_processAI_1__hO__xAllBinaryLayerManager(this%%, l_allBinaryLayerManager%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

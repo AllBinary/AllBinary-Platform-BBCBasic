@@ -74,7 +74,7 @@ DEF FNRTSLayerUtil__m_createWeaponProperties_3__pOII(this%%, p_weaponProperties%
   = 0
 = 0
 DEF FNRTSLayerUtil__m_downgrade_1__pO(this%%, p_rtsLayer%%)
-  LOCAL l_rtsLayer%%, l_partInterfaceArray%%, l_size%%, l_partInterface%%, l_index%%, jfirst_N80758%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%
+  LOCAL l_rtsLayer%%, l_partInterfaceArray%%, l_size%%, l_partInterface%%, l_index%%, jfirst_N80816%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%
   l_rtsLayer%% = p_rtsLayer%%
   jv%% = FNjm_setLevel_1__hI(l_rtsLayer%%, FNji((FNjm_getLevel_0(l_rtsLayer%%) - 1)))
   IF (jexc%% <> 0) THEN = 0
@@ -83,9 +83,9 @@ DEF FNRTSLayerUtil__m_downgrade_1__pO(this%%, p_rtsLayer%%)
   l_size%% = FNjr_alen(l_partInterfaceArray%%)
   l_partInterface%% = 0
   l_index%% = l_size%%
-  jfirst_N80758%% = TRUE
+  jfirst_N80816%% = TRUE
   REPEAT
-    jfirst_N80758%% = FALSE
+    jfirst_N80816%% = FALSE
     l_index%% = FNji(l_index%% - 1)
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
     l_partInterface%% = FNjr_aget(l_partInterfaceArray%%, l_index%%)
@@ -106,7 +106,7 @@ DEF FNRTSLayerUtil__m_downgrade_1__pO(this%%, p_rtsLayer%%)
   = 0
 = 0
 DEF FNRTSLayerUtil__m_upgrade_1__pO(this%%, p_rtsLayer%%)
-  LOCAL l_rtsLayer%%, l_partInterfaceArray%%, l_size%%, l_partInterface%%, l_index%%, jfirst_N81212%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%
+  LOCAL l_rtsLayer%%, l_partInterfaceArray%%, l_size%%, l_partInterface%%, l_index%%, jfirst_N81270%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%
   l_rtsLayer%% = p_rtsLayer%%
   jv%% = FNjm_setLevel_1__hI(l_rtsLayer%%, FNji((FNjm_getLevel_0(l_rtsLayer%%) + 1)))
   IF (jexc%% <> 0) THEN = 0
@@ -115,9 +115,9 @@ DEF FNRTSLayerUtil__m_upgrade_1__pO(this%%, p_rtsLayer%%)
   l_size%% = FNjr_alen(l_partInterfaceArray%%)
   l_partInterface%% = 0
   l_index%% = l_size%%
-  jfirst_N81212%% = TRUE
+  jfirst_N81270%% = TRUE
   REPEAT
-    jfirst_N81212%% = FALSE
+    jfirst_N81270%% = FALSE
     l_index%% = FNji(l_index%% - 1)
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
     l_partInterface%% = FNjr_aget(l_partInterfaceArray%%, l_index%%)
@@ -157,7 +157,7 @@ DEF FNRTSLayerUtil__m_getWeaponPropertiesCost_1__pO(this%%, p_weaponProperties%%
   = 0
 = 0
 DEF FNRTSLayerUtil__m_getCost_1__pO(this%%, p_rtsLayer%%)
-  LOCAL l_rtsLayer%%, l_total%%, l_partInterfaceArray%%, l_size%%, l_partInterface%%, l_weaponProperties%%, l_index%%, jfirst_N82102%%
+  LOCAL l_rtsLayer%%, l_total%%, l_partInterfaceArray%%, l_size%%, l_partInterface%%, l_weaponProperties%%, l_index%%, jfirst_N82160%%
   l_rtsLayer%% = p_rtsLayer%%
   l_total%% = 0
   l_partInterfaceArray%% = FNjm_getPartInterfaceArray_0(l_rtsLayer%%)
@@ -166,18 +166,18 @@ DEF FNRTSLayerUtil__m_getCost_1__pO(this%%, p_rtsLayer%%)
   l_partInterface%% = 0
   l_weaponProperties%% = 0
   l_index%% = FNji((l_size%% - 1))
-  jfirst_N82102%% = TRUE
+  jfirst_N82160%% = TRUE
   REPEAT
-    IF (NOT jfirst_N82102%%) THEN
+    IF (NOT jfirst_N82160%%) THEN
       l_index%% = FNji((l_index%% - 1))
     ENDIF
-    jfirst_N82102%% = FALSE
+    jfirst_N82160%% = FALSE
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
     l_partInterface%% = FNjr_aget(l_partInterfaceArray%%, l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     l_weaponProperties%% = FNjm_getWeaponProperties_0(l_partInterface%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
-    l_total%% = FNji((l_total%% + FNjm_getWeaponPropertiesCost_1__hO(this%%, l_weaponProperties%%)))
+    l_total%% = FNji((l_total%% + FNjm_getWeaponPropertiesCost_1__hO__xWeaponProperties(this%%, l_weaponProperties%%)))
     IF (jexc%% <> 0) THEN EXIT REPEAT
   UNTIL FALSE
   IF (jexc%% <> 0) THEN = 0
@@ -186,7 +186,7 @@ DEF FNRTSLayerUtil__m_getCost_1__pO(this%%, p_rtsLayer%%)
 = 0
 DEF FNRTSLayerUtil__m_getDowngradeCost_1__pO(this%%, p_rtsLayer%%)
   LOCAL l_rtsLayer%%, l_partInterfaceArray%%, l_size%%, l_downgradeCost%%, l_partInterface%%, l_weaponProperties%%, l_downgradeWeaponCost%%, l_currentWeaponCost%%, l_index%%
-  LOCAL jfirst_N82592%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%
+  LOCAL jfirst_N82650%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%
   l_rtsLayer%% = p_rtsLayer%%
   l_partInterfaceArray%% = FNjm_getPartInterfaceArray_0(l_rtsLayer%%)
   IF (jexc%% <> 0) THEN = 0
@@ -197,41 +197,45 @@ DEF FNRTSLayerUtil__m_getDowngradeCost_1__pO(this%%, p_rtsLayer%%)
   l_downgradeWeaponCost%% = 0
   l_currentWeaponCost%% = 0
   l_index%% = FNji((l_size%% - 1))
-  jfirst_N82592%% = TRUE
+  jfirst_N82650%% = TRUE
   REPEAT
-    IF (NOT jfirst_N82592%%) THEN
+    IF (NOT jfirst_N82650%%) THEN
       l_index%% = FNji((l_index%% - 1))
     ENDIF
-    jfirst_N82592%% = FALSE
+    jfirst_N82650%% = FALSE
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
     l_partInterface%% = FNjr_aget(l_partInterfaceArray%%, l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     l_weaponProperties%% = FNjm_getWeaponProperties_0(l_partInterface%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
-    jt_1%% = this%%
-    jt_0%% = FNjm_createWeaponProperties_3__hOII(this%%, l_weaponProperties%%, FNji((FNjm_getLevel_0(l_rtsLayer%%) - 1)), FNjm_getLevel_0(l_rtsLayer%%))
-    l_downgradeWeaponCost%% = FNjm_getWeaponPropertiesCost_1__hO(jt_1%%, jt_0%%)
+    jt_5%% = this%%
+    jt_2%% = this%%
+    jt_3%% = l_weaponProperties%%
+    jt_0%% = FNji((FNjm_getLevel_0(l_rtsLayer%%) - 1))
+    jt_4%% = jt_0%%
+    jt_1%% = FNjm_getLevel_0(l_rtsLayer%%)
+    l_downgradeWeaponCost%% = FNjm_getWeaponPropertiesCost_1__hO(jt_5%%, FNjm_createWeaponProperties_3__hOII__xWeaponProperties_int_int(jt_2%%, jt_3%%, jt_4%%, jt_1%%))
     IF (jexc%% <> 0) THEN EXIT REPEAT
-    l_currentWeaponCost%% = FNjm_getWeaponPropertiesCost_1__hO(this%%, l_weaponProperties%%)
+    l_currentWeaponCost%% = FNjm_getWeaponPropertiesCost_1__hO__xWeaponProperties(this%%, l_weaponProperties%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     l_downgradeCost%% = FNji((l_downgradeCost%% + FNji((l_currentWeaponCost%% - l_downgradeWeaponCost%%))))
   UNTIL FALSE
   IF (jexc%% <> 0) THEN = 0
   l_downgradeCost%% = FNjidiv(FNji((l_downgradeCost%% * 9)), 10)
-  jt_2%% = FNRTSLayerUtil__uget_logUtil(this%%)
-  jt_5%% = jt_2%%
-  jt_3%% = FNjm_toString_0(FNjm_appendint_1__hI(FNjm_append_1__hS(FNStringMaker__new_0, FNjr_str(jls_85bf633742036c95%%)), l_downgradeCost%%))
-  jt_6%% = jt_3%%
-  jt_7%% = this%%
-  jt_4%% = FNjr_str(jls_62bc00694b2b30cb%%)
-  jv%% = FNjm_putF_3__hSOS(jt_5%%, jt_6%%, jt_7%%, jt_4%%)
+  jt_6%% = FNRTSLayerUtil__uget_logUtil(this%%)
+  jt_9%% = jt_6%%
+  jt_7%% = FNjm_toString_0(FNjm_appendint_1__hI(FNjm_append_1__hS(FNStringMaker__new_0, FNjr_str(jls_85bf633742036c95%%)), l_downgradeCost%%))
+  jt_10%% = jt_7%%
+  jt_11%% = this%%
+  jt_8%% = FNjr_str(jls_62bc00694b2b30cb%%)
+  jv%% = FNjm_putF_3__hSOS(jt_9%%, jt_10%%, jt_11%%, jt_8%%)
   IF (jexc%% <> 0) THEN = 0
   = l_downgradeCost%%
   = 0
 = 0
 DEF FNRTSLayerUtil__m_getUpgradeCost_1__pO(this%%, p_rtsLayer%%)
   LOCAL l_rtsLayer%%, l_upgradeCost%%, l_partInterfaceArray%%, l_size%%, l_partInterface%%, l_weaponProperties%%, l_upgradedWeaponCost%%, l_currentWeaponCost%%, l_index%%
-  LOCAL jfirst_N83355%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%
+  LOCAL jfirst_N83413%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%
   l_rtsLayer%% = p_rtsLayer%%
   l_upgradeCost%% = 0
   l_partInterfaceArray%% = FNjm_getPartInterfaceArray_0(l_rtsLayer%%)
@@ -242,48 +246,52 @@ DEF FNRTSLayerUtil__m_getUpgradeCost_1__pO(this%%, p_rtsLayer%%)
   l_upgradedWeaponCost%% = 0
   l_currentWeaponCost%% = 0
   l_index%% = FNji((l_size%% - 1))
-  jfirst_N83355%% = TRUE
+  jfirst_N83413%% = TRUE
   REPEAT
-    IF (NOT jfirst_N83355%%) THEN
+    IF (NOT jfirst_N83413%%) THEN
       l_index%% = FNji((l_index%% - 1))
     ENDIF
-    jfirst_N83355%% = FALSE
+    jfirst_N83413%% = FALSE
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
     l_partInterface%% = FNjr_aget(l_partInterfaceArray%%, l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     l_weaponProperties%% = FNjm_getWeaponProperties_0(l_partInterface%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
-    jt_1%% = this%%
-    jt_0%% = FNjm_createWeaponProperties_3__hOII(this%%, l_weaponProperties%%, FNji((FNjm_getLevel_0(l_rtsLayer%%) + 1)), FNjm_getLevel_0(l_rtsLayer%%))
-    l_upgradedWeaponCost%% = FNjm_getWeaponPropertiesCost_1__hO(jt_1%%, jt_0%%)
+    jt_5%% = this%%
+    jt_2%% = this%%
+    jt_3%% = l_weaponProperties%%
+    jt_0%% = FNji((FNjm_getLevel_0(l_rtsLayer%%) + 1))
+    jt_4%% = jt_0%%
+    jt_1%% = FNjm_getLevel_0(l_rtsLayer%%)
+    l_upgradedWeaponCost%% = FNjm_getWeaponPropertiesCost_1__hO(jt_5%%, FNjm_createWeaponProperties_3__hOII__xWeaponProperties_int_int(jt_2%%, jt_3%%, jt_4%%, jt_1%%))
     IF (jexc%% <> 0) THEN EXIT REPEAT
-    l_currentWeaponCost%% = FNjm_getWeaponPropertiesCost_1__hO(this%%, l_weaponProperties%%)
+    l_currentWeaponCost%% = FNjm_getWeaponPropertiesCost_1__hO__xWeaponProperties(this%%, l_weaponProperties%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     l_upgradeCost%% = FNji((l_upgradeCost%% + FNji((l_upgradedWeaponCost%% - l_currentWeaponCost%%))))
   UNTIL FALSE
   IF (jexc%% <> 0) THEN = 0
-  jt_2%% = FNRTSLayerUtil__uget_logUtil(this%%)
-  jt_5%% = jt_2%%
-  jt_3%% = FNjm_toString_0(FNjm_appendint_1__hI(FNjm_append_1__hS(FNStringMaker__new_0, FNjr_str(jls_85bf633742036c95%%)), l_upgradeCost%%))
-  jt_6%% = jt_3%%
-  jt_7%% = this%%
-  jt_4%% = FNjr_str(jls_4369a5b413406c34%%)
-  jv%% = FNjm_putF_3__hSOS(jt_5%%, jt_6%%, jt_7%%, jt_4%%)
+  jt_6%% = FNRTSLayerUtil__uget_logUtil(this%%)
+  jt_9%% = jt_6%%
+  jt_7%% = FNjm_toString_0(FNjm_appendint_1__hI(FNjm_append_1__hS(FNStringMaker__new_0, FNjr_str(jls_85bf633742036c95%%)), l_upgradeCost%%))
+  jt_10%% = jt_7%%
+  jt_11%% = this%%
+  jt_8%% = FNjr_str(jls_4369a5b413406c34%%)
+  jv%% = FNjm_putF_3__hSOS(jt_9%%, jt_10%%, jt_11%%, jt_8%%)
   IF (jexc%% <> 0) THEN = 0
   = l_upgradeCost%%
   = 0
 = 0
 DEF FNRTSLayerUtil__m_destroyAndClear_1__pO(this%%, p_list%%)
-  LOCAL l_list%%, l_rtsLayer%%, l_index%%, jfirst_N83874%%
+  LOCAL l_list%%, l_rtsLayer%%, l_index%%, jfirst_N83932%%
   l_list%% = p_list%%
   l_rtsLayer%% = 0
   l_index%% = FNji((FNjm_size_0(l_list%%) - 1))
-  jfirst_N83874%% = TRUE
+  jfirst_N83932%% = TRUE
   REPEAT
-    IF (NOT jfirst_N83874%%) THEN
+    IF (NOT jfirst_N83932%%) THEN
       l_index%% = FNji((l_index%% - 1))
     ENDIF
-    jfirst_N83874%% = FALSE
+    jfirst_N83932%% = FALSE
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
     l_rtsLayer%% = FNjm_get_1__hI(l_list%%, l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -305,7 +313,7 @@ DEF FNRTSLayerUtil__m_createFakeRTSLayerHashtable_1__pO(this%%, p_baseRaceTrackG
   jt_1%% = l_layerManager%%
   jt_0%% = FNjr_newArray(1)
   jv%% = FNjr_aput(jt_0%%, 0, l_baseRaceTrackGeographicMap%%)
-  jv%% = FNjm_setGeographicMapInterface_1__hA(jt_1%%, jt_0%%)
+  jv%% = FNjm_setGeographicMapInterface_1__hA__xBasicGeographicMapA(jt_1%%, jt_0%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_put_2__hUO(l_hashtable%%, FNAllBinaryGameLayerManager__sget_ID, l_layerManager%%)
   IF (jexc%% <> 0) THEN = 0

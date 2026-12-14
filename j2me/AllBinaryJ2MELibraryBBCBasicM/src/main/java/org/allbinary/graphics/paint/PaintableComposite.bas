@@ -39,7 +39,7 @@ DEF FNPaintableComposite__m_paint_1__pO(this%%, p_graphics%%)
     ENDIF
     jfirst_N66519%% = FALSE
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
-    jv%% = FNjm_paint_1__hO(FNjr_aget(FNPaintableComposite__uget_paintableArray(this%%), l_index%%), l_graphics%%)
+    jv%% = FNjm_paint_1__hO__xGraphics(FNjr_aget(FNPaintableComposite__uget_paintableArray(this%%), l_index%%), l_graphics%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
   UNTIL FALSE
   IF (jexc%% <> 0) THEN = 0
@@ -56,7 +56,7 @@ DEF FNPaintableComposite__m_paintThreed_1__pO(this%%, p_graphics%%)
     ENDIF
     jfirst_N66722%% = FALSE
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
-    jv%% = FNjm_paintThreed_1__hO(FNjr_aget(FNPaintableComposite__uget_paintableArray(this%%), l_index%%), l_graphics%%)
+    jv%% = FNjm_paintThreed_1__hO__xGraphics(FNjr_aget(FNPaintableComposite__uget_paintableArray(this%%), l_index%%), l_graphics%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
   UNTIL FALSE
   IF (jexc%% <> 0) THEN = 0

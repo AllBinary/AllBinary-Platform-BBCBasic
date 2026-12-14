@@ -45,7 +45,7 @@ DEF FNAssignWaypointsUtil__s_getInstance_0
   = 0
 = 0
 DEF FNAssignWaypointsUtil__m_set_2__pOO(this%%, p_unitLayer%%, p_ownerAdvancedRTSGameLayer%%)
-  LOCAL l_unitLayer%%, l_ownerAdvancedRTSGameLayer%%, l_list%%, l_unitWaypointBehavior%%, l_index%%, jfirst_N79143%%, l_ownedWaypointLayer%%, l_waypointLayer%%, jt_0%%, l_e%%
+  LOCAL l_unitLayer%%, l_ownerAdvancedRTSGameLayer%%, l_list%%, l_unitWaypointBehavior%%, l_index%%, jfirst_N79158%%, l_ownedWaypointLayer%%, l_waypointLayer%%, jt_0%%, l_e%%
   LOCAL l_commonStrings%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%
   l_unitLayer%% = p_unitLayer%%
   l_ownerAdvancedRTSGameLayer%% = p_ownerAdvancedRTSGameLayer%%
@@ -55,16 +55,16 @@ DEF FNAssignWaypointsUtil__m_set_2__pOO(this%%, p_unitLayer%%, p_ownerAdvancedRT
     l_unitWaypointBehavior%% = FNjm_getWaypointBehavior_0(l_unitLayer%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     l_index%% = FNji((FNjm_size_0(l_list%%) - 1))
-    jfirst_N79143%% = TRUE
+    jfirst_N79158%% = TRUE
     REPEAT
-      IF (NOT jfirst_N79143%%) THEN
+      IF (NOT jfirst_N79158%%) THEN
         l_index%% = FNji((l_index%% - 1))
       ENDIF
-      jfirst_N79143%% = FALSE
+      jfirst_N79158%% = FALSE
       IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
       l_ownedWaypointLayer%% = FNjm_get_1__hI(l_list%%, l_index%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
-      jv%% = FNjm_setRtsLayer_1__hO(FNAssignWaypointsUtil__uget_WAYPOINT_EVENT(this%%), l_ownedWaypointLayer%%)
+      jv%% = FNjm_setRtsLayer_1__hO__xRTSLayer(FNAssignWaypointsUtil__uget_WAYPOINT_EVENT(this%%), l_ownedWaypointLayer%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
       jv%% = FNjm_onWaypointEvent_1__hO(l_unitWaypointBehavior%%, FNAssignWaypointsUtil__uget_WAYPOINT_EVENT(this%%))
       IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -73,7 +73,7 @@ DEF FNAssignWaypointsUtil__m_set_2__pOO(this%%, p_unitLayer%%, p_ownerAdvancedRT
     l_waypointLayer%% = FNjm_getWaypointLayer_0(FNPrimaryWaypointHelper__s_getInstance_0)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     IF (l_waypointLayer%% <> FNNullPathFindingLayer__sget_NULL_PATH_FINDING_LAYER) THEN
-      jv%% = FNjm_setRtsLayer_1__hO(FNAssignWaypointsUtil__uget_WAYPOINT_EVENT(this%%), l_waypointLayer%%)
+      jv%% = FNjm_setRtsLayer_1__hO__xPathFindingLayerInterface(FNAssignWaypointsUtil__uget_WAYPOINT_EVENT(this%%), l_waypointLayer%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
       jv%% = FNjm_onWaypointEvent_1__hO(l_unitWaypointBehavior%%, FNAssignWaypointsUtil__uget_WAYPOINT_EVENT(this%%))
       IF (jexc%% <> 0) THEN EXIT REPEAT

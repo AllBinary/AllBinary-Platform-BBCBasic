@@ -56,14 +56,14 @@ DEF FNCompositeGroup__m_add_1__pO(this%%, p_groupInterface%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_putF_3__hSOS(FNCompositeGroup__uget_logUtil(this%%), FNjm_toString_0(l_stringBuffer%%), this%%, FNjgetf_ADD(l_commonStrings%%))
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_add_1__hO(FNCompositeGroup__uget_list(this%%), l_groupInterface%%)
+  jv%% = FNjm_add_1__hO__xGroup(FNCompositeGroup__uget_list(this%%), l_groupInterface%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
 DEF FNCompositeGroup__m_isInGroup_1__pO(this%%, p_groupInterface%%)
   LOCAL l_groupInterface%%
   l_groupInterface%% = p_groupInterface%%
-  IF (FNjm_contains_1__hO(FNCompositeGroup__uget_list(this%%), l_groupInterface%%) <> 0) THEN
+  IF (FNjm_contains_1__hO__xGroup(FNCompositeGroup__uget_list(this%%), l_groupInterface%%) <> 0) THEN
     = 1
   ELSE
     = 0

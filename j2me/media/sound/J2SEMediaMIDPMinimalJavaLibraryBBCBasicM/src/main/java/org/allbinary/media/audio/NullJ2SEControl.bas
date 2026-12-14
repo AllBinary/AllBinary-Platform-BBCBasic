@@ -1,10 +1,10 @@
 REM jpackage org.allbinary.media.audio
-REM jclass NullJ2SEControl extends Control
+REM jclass NullJ2SEControl extends SoundControl
 REM jglobal o_NullJ2SEControl__sinit%% 0
 DEF FNNullJ2SEControl__clinit
   IF (o_NullJ2SEControl__sinit%% <> 0) THEN = 0
   o_NullJ2SEControl__sinit%% = 1
-  jv%% = FNControl__clinit
+  jv%% = FNSoundControl__clinit
   = 0
 = 0
 DEF FNNullJ2SEControl__initFields(this%%)
@@ -13,7 +13,7 @@ DEF FNNullJ2SEControl__initFields(this%%)
 DEF FNNullJ2SEControl__init_1(this%%, p_type%%)
   LOCAL l_type%%
   l_type%% = p_type%%
-  jv%% = FNControl__init_1(this%%, l_type%%)
+  jv%% = FNSoundControl__init_1(this%%, l_type%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNNullJ2SEControl__initFields(this%%)
   = 0

@@ -63,7 +63,7 @@ DEF FNGameKeyEvent__new_6(p_anyType%%, p_sourceId%%, p_originalKey%%, p_gameActi
 DEF FNGameKeyEvent__m_init_1__pO(this%%, p_anyType%%)
   LOCAL l_anyType%%
   l_anyType%% = p_anyType%%
-  jv%% = FNjm_setSource_1__hO(this%%, l_anyType%%)
+  jv%% = FNjm_setSource_1__hO__xAny(this%%, l_anyType%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

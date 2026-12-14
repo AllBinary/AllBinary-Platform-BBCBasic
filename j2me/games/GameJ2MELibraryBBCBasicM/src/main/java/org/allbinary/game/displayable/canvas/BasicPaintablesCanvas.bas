@@ -42,25 +42,25 @@ DEF FNBasicPaintablesCanvas__new_4(p_cmdListener%%, p_name%%, p_allBinaryGameLay
   = this%%
 = 0
 DEF FNBasicPaintablesCanvas__m_paint_1__pO(this%%, p_graphics%%)
-  LOCAL l_graphics%%, l_index%%, jfirst_N78999%%
+  LOCAL l_graphics%%, l_index%%, jfirst_N79104%%
   l_graphics%% = p_graphics%%
-  jv%% = FNjm_paint_1__hO(FNBasicPaintablesCanvas__uget_colorFillPaintable(this%%), l_graphics%%)
+  jv%% = FNjm_paint_1__hO__xGraphics(FNBasicPaintablesCanvas__uget_colorFillPaintable(this%%), l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_setColor_1__hU(l_graphics%%, FNBasicPaintablesCanvas__uget_foregroundColor(this%%))
   IF (jexc%% <> 0) THEN = 0
   l_index%% = FNji((FNjr_alen(FNBasicPaintablesCanvas__uget_paintableArray(this%%)) - 1))
-  jfirst_N78999%% = TRUE
+  jfirst_N79104%% = TRUE
   REPEAT
-    IF (NOT jfirst_N78999%%) THEN
+    IF (NOT jfirst_N79104%%) THEN
       l_index%% = FNji((l_index%% - 1))
     ENDIF
-    jfirst_N78999%% = FALSE
+    jfirst_N79104%% = FALSE
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
-    jv%% = FNjm_paint_1__hO(FNjr_aget(FNBasicPaintablesCanvas__uget_paintableArray(this%%), l_index%%), l_graphics%%)
+    jv%% = FNjm_paint_1__hO__xGraphics(FNjr_aget(FNBasicPaintablesCanvas__uget_paintableArray(this%%), l_index%%), l_graphics%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
   UNTIL FALSE
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNGameCommandCanvas__m_paint_1__hO(this%%, l_graphics%%)
+  jv%% = FNGameCommandCanvas__m_paint_1__hO__xGraphics(this%%, l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

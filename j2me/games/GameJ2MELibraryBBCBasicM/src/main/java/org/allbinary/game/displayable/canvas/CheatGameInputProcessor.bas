@@ -44,7 +44,7 @@ DEF FNCheatGameInputProcessor__new_1(p_gameCanvas%%)
   = this%%
 = 0
 DEF FNCheatGameInputProcessor__m_update_0(this%%)
-  LOCAL l_gameLayerManager%%, l_list%%, l_size%%, l_index%%, jfirst_N83136%%, l_anyType%%, l_key%%, jt_0%%, l_e%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%
+  LOCAL l_gameLayerManager%%, l_list%%, l_size%%, l_index%%, jfirst_N83214%%, l_anyType%%, l_key%%, jt_0%%, l_e%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%
   REPEAT
     l_gameLayerManager%% = FNjm_getLayerManager_0(FNCheatGameInputProcessor__uget_gameCanvas(this%%))
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -53,16 +53,16 @@ DEF FNCheatGameInputProcessor__m_update_0(this%%)
     l_size%% = FNjm_size_0(l_list%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     l_index%% = 0
-    jfirst_N83136%% = TRUE
+    jfirst_N83214%% = TRUE
     REPEAT
-      IF (NOT jfirst_N83136%%) THEN
+      IF (NOT jfirst_N83214%%) THEN
         l_index%% = FNji((l_index%% + 1))
       ENDIF
-      jfirst_N83136%% = FALSE
+      jfirst_N83214%% = FALSE
       IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
       l_anyType%% = FNjr_aget(FNjgetf_objectArray(l_list%%), l_index%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
-      l_key%% = FNGameKeyEventUtil__s_getKey_1__hO(l_anyType%%)
+      l_key%% = FNGameKeyEventUtil__s_getKey_1__hO__xAny(l_anyType%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
       IF (l_key%% = FNjm_getId_0(FNjgetf_LEVEL_DOWN(FNCheatGameInputProcessor__uget_gameKeyFactory(this%%)))) THEN
         jv%% = FNjm_strafeLeft_0(FNCheatGameInputProcessor__sget_inputProcessor)

@@ -11,13 +11,15 @@ DEF FNLifeLayerCircularStaticPool__initFields(this%%)
   = 0
 = 0
 DEF FNLifeLayerCircularStaticPool__init_2(this%%, p_allbinaryLayerFactoryInterface%%, p_total%%)
-  LOCAL l_allbinaryLayerFactoryInterface%%, l_total%%
+  LOCAL l_allbinaryLayerFactoryInterface%%, l_total%%, jt_0%%, jt_1%%
   l_allbinaryLayerFactoryInterface%% = p_allbinaryLayerFactoryInterface%%
   l_total%% = p_total%%
   jv%% = FNAllBinaryLayerCircularPool__init_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNLifeLayerCircularStaticPool__initFields(this%%)
-  jv%% = FNAllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__hOI(this%%, l_allbinaryLayerFactoryInterface%%, l_total%%)
+  jt_1%% = this%%
+  jt_0%% = l_allbinaryLayerFactoryInterface%%
+  jv%% = FNAllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__hOI__xAllBinaryLayerFactoryInterface_int(jt_1%%, jt_0%%, l_total%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
@@ -37,7 +39,7 @@ DEF FNLifeLayerCircularStaticPool__m_visit_1__pO(this%%, p_sourceLayerInterface%
   l_lifeInterfaceCompositeInterface%% = l_sourceLayerInterface%%
   l_lifeInterface%% = FNjm_getLifeInterface_0(l_lifeInterfaceCompositeInterface%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_visit_1__hO(l_lifeLayer%%, l_lifeInterface%%)
+  jv%% = FNjm_visit_1__hO__xLife(l_lifeLayer%%, l_lifeInterface%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

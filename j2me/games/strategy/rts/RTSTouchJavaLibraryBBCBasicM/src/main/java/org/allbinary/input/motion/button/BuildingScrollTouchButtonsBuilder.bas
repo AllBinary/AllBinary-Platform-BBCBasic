@@ -73,9 +73,9 @@ DEF FNBuildingScrollTouchButtonsBuilder__m_getList_0(this%%)
     jt_22%% = FNjm_getRowsRemainderHalf_0(l_touchButtonLocationHelper%%)
     l_RIGHT%% = FNTouchButton__s_createButton_6__hUUUUII(jt_23%%, jt_24%%, jt_25%%, jt_26%%, jt_27%%, jt_22%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
-    jv%% = FNjm_add_1__hO(l_list%%, l_LEFT%%)
+    jv%% = FNjm_add_1__hO__xTouchButton(l_list%%, l_LEFT%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
-    jv%% = FNjm_add_1__hO(l_list%%, l_RIGHT%%)
+    jv%% = FNjm_add_1__hO__xTouchButton(l_list%%, l_RIGHT%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     = l_list%%
     EXIT REPEAT

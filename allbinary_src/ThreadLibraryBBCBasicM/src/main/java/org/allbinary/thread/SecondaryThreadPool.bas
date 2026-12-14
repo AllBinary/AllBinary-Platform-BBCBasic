@@ -49,7 +49,7 @@ DEF FNSecondaryThreadPool__m_runTask_1__pO(this%%, p_task%%)
   l_task%% = p_task%%
   jt_3%% = FNSecondaryThreadPool__uget_logUtil(this%%)
   jt_6%% = jt_3%%
-  jt_0%% = FNjm_append_1__hS(FNStringMaker__new_0, FNjm_toString_1__hO(FNStringUtil__s_getInstance_0, l_task%%))
+  jt_0%% = FNjm_append_1__hS(FNStringMaker__new_0, FNjm_toString_1__hO__xRunnable(FNStringUtil__s_getInstance_0, l_task%%))
   jt_2%% = jt_0%%
   jt_1%% = FNSystem__s_currentTimeMillis_0
   jt_4%% = FNjm_toString_0(FNjm_appendlong_1__hL(jt_2%%, jt_1%%))
@@ -58,7 +58,7 @@ DEF FNSecondaryThreadPool__m_runTask_1__pO(this%%, p_task%%)
   jt_5%% = FNjgetf_ADD_TASK(FNSecondaryThreadPool__uget_threadPoolStrings(this%%))
   jv%% = FNjm_putF_3__hSOS(jt_6%%, jt_7%%, jt_8%%, jt_5%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNThreadPool__m_runTask_1__hO(this%%, l_task%%)
+  jv%% = FNThreadPool__m_runTask_1__hO__xRunnable(this%%, l_task%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
@@ -69,7 +69,7 @@ DEF FNSecondaryThreadPool__m_startTask_1__pO(this%%, p_task%%)
   jt_6%% = jt_3%%
   jt_0%% = FNjm_append_1__hS(FNStringMaker__new_0, FNjgetf_START_TASK(FNSecondaryThreadPool__uget_threadPoolStrings(this%%)))
   jt_2%% = jt_0%%
-  jt_1%% = FNjm_toString_1__hO(FNStringUtil__s_getInstance_0, l_task%%)
+  jt_1%% = FNjm_toString_1__hO__xRunnable(FNStringUtil__s_getInstance_0, l_task%%)
   jt_4%% = FNjm_toString_0(FNjm_appendlong_1__hL(FNjm_append_1__hS(jt_2%%, jt_1%%), FNSystem__s_currentTimeMillis_0))
   jt_7%% = jt_4%%
   jt_8%% = this%%
@@ -85,7 +85,7 @@ DEF FNSecondaryThreadPool__m_completedTask_1__pO(this%%, p_task%%)
   jt_6%% = jt_3%%
   jt_0%% = FNjm_append_1__hS(FNStringMaker__new_0, FNjgetf_COMPLETE_TASK(FNSecondaryThreadPool__uget_threadPoolStrings(this%%)))
   jt_2%% = jt_0%%
-  jt_1%% = FNjm_toString_1__hO(FNStringUtil__s_getInstance_0, l_task%%)
+  jt_1%% = FNjm_toString_1__hO__xRunnable(FNStringUtil__s_getInstance_0, l_task%%)
   jt_4%% = FNjm_toString_0(FNjm_appendlong_1__hL(FNjm_append_1__hS(jt_2%%, jt_1%%), FNSystem__s_currentTimeMillis_0))
   jt_7%% = jt_4%%
   jt_8%% = this%%

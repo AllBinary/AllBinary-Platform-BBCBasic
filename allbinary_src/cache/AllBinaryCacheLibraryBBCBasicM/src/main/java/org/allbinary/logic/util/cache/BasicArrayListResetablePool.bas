@@ -37,7 +37,7 @@ DEF FNBasicArrayListResetablePool__m_remove_1__pO(this%%, p_key%%)
   IF (l_size%% > 0) THEN
     = FNjm_removeAt_1__hI(FNBasicArrayListResetablePool__uget_buffers(this%%), FNji((l_size%% - 1)))
   ELSE
-    = FNjm_getInstance_1__hO(FNBasicArrayListResetablePool__uget_cacheableInterfaceFactoryInterface(this%%), l_key%%)
+    = FNjm_getInstance_1__hO__xAny(FNBasicArrayListResetablePool__uget_cacheableInterfaceFactoryInterface(this%%), l_key%%)
   ENDIF
   = 0
 = 0

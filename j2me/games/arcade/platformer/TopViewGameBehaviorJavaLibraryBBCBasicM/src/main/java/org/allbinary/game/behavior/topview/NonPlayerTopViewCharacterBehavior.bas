@@ -82,7 +82,7 @@ DEF FNNonPlayerTopViewCharacterBehavior__m_terrainEvent_7__pOOIIAAO(this%%, p_la
     IF ((((l_hasSolidBlock%% <> 0) = 0) AND 1) <> 0) THEN
       l_terrainEvent%% = FNjm_getNext_1__hO(FNTerrainEventCircularStaticPool__s_getInstance_0, FNNonPlayerTopViewCharacterBehavior__uget_CLIFF(this%%))
       IF (jexc%% <> 0) THEN = 0
-      jv%% = FNjm_fireEvent_1__hO(FNTerrainEventHandler__s_getInstance_1__hO(l_layer%%), l_terrainEvent%%)
+      jv%% = FNjm_fireEvent_1__hO__xTerrainEvent(FNTerrainEventHandler__s_getInstance_1__hO__xAllBinaryLayer(l_layer%%), l_terrainEvent%%)
       IF (jexc%% <> 0) THEN = 0
     ENDIF
   ENDIF

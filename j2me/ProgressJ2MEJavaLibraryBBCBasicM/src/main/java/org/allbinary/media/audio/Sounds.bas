@@ -36,7 +36,7 @@ DEF FNSounds__new_1(p_soundsFactoryInterface%%)
 = 0
 DEF FNSounds__m_init_0(this%%)
   LOCAL jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, l_commonLabels%%, l_progressCanvas%%, l_soundInterfaceArray%%, l_smallIntegerSingletonFactory%%, l_indexInteger%%
-  LOCAL l_indexString%%, l_stringBuffer%%, l_i%%, jfirst_N82500%%, l_soundInterface%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%, jt_12%%, jt_13%%
+  LOCAL l_indexString%%, l_stringBuffer%%, l_i%%, jfirst_N82586%%, l_soundInterface%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%, jt_12%%, jt_13%%
   jt_0%% = FNSounds__uget_logUtil(this%%)
   jt_3%% = jt_0%%
   jt_1%% = FNjgetf_START(FNSounds__uget_commonStrings(this%%))
@@ -60,12 +60,12 @@ DEF FNSounds__m_init_0(this%%)
   l_stringBuffer%% = FNStringMaker__new_0
   IF (jexc%% <> 0) THEN = 0
   l_i%% = 0
-  jfirst_N82500%% = TRUE
+  jfirst_N82586%% = TRUE
   REPEAT
-    IF (NOT jfirst_N82500%%) THEN
+    IF (NOT jfirst_N82586%%) THEN
       l_i%% = FNji((l_i%% + 1))
     ENDIF
-    jfirst_N82500%% = FALSE
+    jfirst_N82586%% = FALSE
     IF (NOT (l_i%% < FNjr_alen(l_soundInterfaceArray%%))) THEN EXIT REPEAT
     l_soundInterface%% = FNjr_aget(l_soundInterfaceArray%%, l_i%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -108,7 +108,7 @@ DEF FNSounds__m_init_0(this%%)
   = 0
 = 0
 DEF FNSounds__m_stopAll_0(this%%)
-  LOCAL jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, l_soundInterfaceArray%%, l_progressCanvas%%, l_player%%, l_index%%, jfirst_N83457%%
+  LOCAL jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, l_soundInterfaceArray%%, l_progressCanvas%%, l_player%%, l_index%%, jfirst_N83543%%
   jt_0%% = FNSounds__uget_logUtil(this%%)
   jt_3%% = jt_0%%
   jt_1%% = FNjgetf_START(FNSounds__uget_commonStrings(this%%))
@@ -123,12 +123,12 @@ DEF FNSounds__m_stopAll_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   l_player%% = 0
   l_index%% = 0
-  jfirst_N83457%% = TRUE
+  jfirst_N83543%% = TRUE
   REPEAT
-    IF (NOT jfirst_N83457%%) THEN
+    IF (NOT jfirst_N83543%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N83457%% = FALSE
+    jfirst_N83543%% = FALSE
     IF (NOT (l_index%% < FNjr_alen(l_soundInterfaceArray%%))) THEN EXIT REPEAT
     IF (FNjr_aget(l_soundInterfaceArray%%, l_index%%) <> 0) THEN
       l_player%% = FNjm_getPlayerP_0(FNjr_aget(l_soundInterfaceArray%%, l_index%%))
@@ -145,7 +145,7 @@ DEF FNSounds__m_stopAll_0(this%%)
   = 0
 = 0
 DEF FNSounds__m_closeAll_0(this%%)
-  LOCAL jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, l_soundInterfaceArray%%, l_progressCanvas%%, l_player%%, l_index%%, jfirst_N83962%%
+  LOCAL jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, l_soundInterfaceArray%%, l_progressCanvas%%, l_player%%, l_index%%, jfirst_N84048%%
   jt_0%% = FNSounds__uget_logUtil(this%%)
   jt_3%% = jt_0%%
   jt_1%% = FNjgetf_START(FNSounds__uget_commonStrings(this%%))
@@ -160,12 +160,12 @@ DEF FNSounds__m_closeAll_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   l_player%% = 0
   l_index%% = 0
-  jfirst_N83962%% = TRUE
+  jfirst_N84048%% = TRUE
   REPEAT
-    IF (NOT jfirst_N83962%%) THEN
+    IF (NOT jfirst_N84048%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N83962%% = FALSE
+    jfirst_N84048%% = FALSE
     IF (NOT (l_index%% < FNjr_alen(l_soundInterfaceArray%%))) THEN EXIT REPEAT
     IF (FNjr_aget(l_soundInterfaceArray%%, l_index%%) <> 0) THEN
       l_player%% = FNjm_getPlayerP_0(FNjr_aget(l_soundInterfaceArray%%, l_index%%))

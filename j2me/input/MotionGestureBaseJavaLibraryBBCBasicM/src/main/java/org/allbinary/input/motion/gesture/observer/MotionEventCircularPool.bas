@@ -34,7 +34,7 @@ DEF FNMotionEventCircularPool__init_1(this%%, p_id%%)
   jt_0%% = FNMotionEventCircularPool__uget_eventPool(this%%)
   jt_2%% = jt_0%%
   jt_1%% = FNMotionEventFactory__new_2(FNMotionEventCircularPool__uget_eventPool(this%%), l_id%%)
-  jv%% = FNjm_initAllBinaryEventCircularPool_1__hO(jt_2%%, jt_1%%)
+  jv%% = FNjm_initAllBinaryEventCircularPool_1__hO__xMotionEventFactory(jt_2%%, jt_1%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

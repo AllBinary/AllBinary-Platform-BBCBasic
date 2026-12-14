@@ -45,7 +45,7 @@ DEF FNTechRTSFormInput__new_1(p_groupInterface%%)
 DEF FNTechRTSFormInput__m_setAllBinaryGameLayerManager_1__pO(this%%, p_allBinaryGameLayerManager%%)
   LOCAL l_allBinaryGameLayerManager%%, l_geographicMapCompositeInterface%%, l_geographicMapInterface%%
   l_allBinaryGameLayerManager%% = p_allBinaryGameLayerManager%%
-  jv%% = FNRTSFormInput__m_setAllBinaryGameLayerManager_1__hO(this%%, l_allBinaryGameLayerManager%%)
+  jv%% = FNRTSFormInput__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(this%%, l_allBinaryGameLayerManager%%)
   IF (jexc%% <> 0) THEN = 0
   l_geographicMapCompositeInterface%% = l_allBinaryGameLayerManager%%
   l_geographicMapInterface%% = FNjr_aget(FNjm_getGeographicMapInterface_0(l_geographicMapCompositeInterface%%), 0)
@@ -62,7 +62,7 @@ DEF FNTechRTSFormInput__m_processGameSpecific_5__pOOOOI(this%%, p_associatedRtsL
   l_layerManager%% = p_layerManager%%
   l_item%% = p_item%%
   l_itemIndex%% = p_itemIndex%%
-  jv%% = FNRTSFormInput__m_process_1__hO(this%%, l_layerManager%%)
+  jv%% = FNRTSFormInput__m_process_1__hO__xAllBinaryLayerManager(this%%, l_layerManager%%)
   IF (jexc%% <> 0) THEN = 0
   l_commonStrings%% = FNCommonStrings__s_getInstance_0
   IF (jexc%% <> 0) THEN = 0

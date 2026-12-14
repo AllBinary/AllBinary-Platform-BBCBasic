@@ -33,7 +33,7 @@ DEF FNPrimitiveLongUtil__s_createPowerOfTen_1__pI(p_powerOfTen%%)
     jt_1%% = FNjgetf_CONSTRUCTOR(l_commonStrings%%)
     jt_6%% = jt_1%%
     jt_2%% = FNException__new_1(FNjr_str(jls_92c0befb64306f00%%))
-    jv%% = FNjm_put_4__hSOSO(jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_2%%)
+    jv%% = FNjm_put_4__hSOSO__xString_PrimitiveLongUtil_String_Exception(jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_2%%)
     IF (jexc%% <> 0) THEN = 0
   ENDIF
   = l_primitiveLongUtil%%

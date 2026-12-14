@@ -94,7 +94,7 @@ DEF FNSimultaneousCompoundIndexAnimation__m_getSequence_0(this%%)
   = 0
 = 0
 DEF FNSimultaneousCompoundIndexAnimation__m_paintXY_3__pOII(this%%, p_graphics%%, p_x%%, p_y%%)
-  LOCAL l_graphics%%, l_x%%, l_y%%, l_index%%, jfirst_N68965%%
+  LOCAL l_graphics%%, l_x%%, l_y%%, l_index%%, jfirst_N68965%%, jt_0%%
   l_graphics%% = p_graphics%%
   l_x%% = p_x%%
   l_y%% = p_y%%
@@ -104,7 +104,8 @@ DEF FNSimultaneousCompoundIndexAnimation__m_paintXY_3__pOII(this%%, p_graphics%%
     jfirst_N68965%% = FALSE
     l_index%% = FNji(l_index%% - 1)
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
-    jv%% = FNjm_paintXY_3__hOII(FNjr_aget(FNSimultaneousCompoundIndexAnimation__uget_animationInterfaceArray(this%%), l_index%%), l_graphics%%, l_x%%, l_y%%)
+    jt_0%% = FNjr_aget(FNSimultaneousCompoundIndexAnimation__uget_animationInterfaceArray(this%%), l_index%%)
+    jv%% = FNjm_paintXY_3__hOII__xGraphics_int_int(jt_0%%, l_graphics%%, l_x%%, l_y%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
   UNTIL FALSE
   IF (jexc%% <> 0) THEN = 0
@@ -123,7 +124,7 @@ DEF FNSimultaneousCompoundIndexAnimation__m_paintThreedXYZ_4__pOIII(this%%, p_gr
     l_index%% = FNji(l_index%% - 1)
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
     jt_0%% = FNjr_aget(FNSimultaneousCompoundIndexAnimation__uget_animationInterfaceArray(this%%), l_index%%)
-    jv%% = FNjm_paintThreedXYZ_4__hOIII(jt_0%%, l_graphics%%, l_x%%, l_y%%, l_z%%)
+    jv%% = FNjm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(jt_0%%, l_graphics%%, l_x%%, l_y%%, l_z%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
   UNTIL FALSE
   IF (jexc%% <> 0) THEN = 0
@@ -138,7 +139,7 @@ DEF FNSimultaneousCompoundIndexAnimation__m_set_1__pO(this%%, p_gl%%)
     jfirst_N69471%% = FALSE
     l_index%% = FNji(l_index%% - 1)
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
-    jv%% = FNjm_set_1__hO(FNjr_aget(FNSimultaneousCompoundIndexAnimation__uget_animationInterfaceArray(this%%), l_index%%), l_gl%%)
+    jv%% = FNjm_set_1__hO__xGL(FNjr_aget(FNSimultaneousCompoundIndexAnimation__uget_animationInterfaceArray(this%%), l_index%%), l_gl%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
   UNTIL FALSE
   IF (jexc%% <> 0) THEN = 0

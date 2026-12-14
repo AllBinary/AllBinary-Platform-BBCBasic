@@ -24,7 +24,7 @@ DEF FNVectorRotationAnimationInterfaceFactory__init_3(this%%, p_currentPoints%%,
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNVectorRotationAnimationInterfaceFactory__initFields(this%%)
   jv%% = FNVectorRotationAnimationInterfaceFactory__uset_currentPoints(this%%, l_currentPoints%%)
-  jv%% = FNjm_setBasicColorP_1__hO(this%%, l_basicColor%%)
+  jv%% = FNjm_setBasicColorP_1__hO__xBasicColor(this%%, l_basicColor%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNVectorRotationAnimationInterfaceFactory__uset_animationBehaviorFactory(this%%, l_animationBehaviorFactory%%)
   = 0

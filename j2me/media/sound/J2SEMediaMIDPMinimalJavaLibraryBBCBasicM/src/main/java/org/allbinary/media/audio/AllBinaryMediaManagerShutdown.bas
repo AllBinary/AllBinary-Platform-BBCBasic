@@ -48,9 +48,9 @@ DEF FNAllBinaryMediaManagerShutdown__s_shutdown_1__pO(p_soundsFactoryInterface%%
   jt_1%% = FNAllBinaryMediaManagerShutdown__uget_instance(0)
   jt_5%% = jt_1%%
   jt_2%% = FNjr_str(jls_5924f03a95ee6f72%%)
-  jv%% = FNjm_putF_3__hSOS(jt_3%%, jt_4%%, jt_5%%, jt_2%%)
+  jv%% = FNjm_putF_3__hSOS__xString_AllBinaryMediaManagerShutdown_String(jt_3%%, jt_4%%, jt_5%%, jt_2%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNAllBinaryMediaManager__s_shutdown_1__hO(l_soundsFactoryInterface%%)
+  jv%% = FNAllBinaryMediaManager__s_shutdown_1__hO__xSoundsFactoryInterface(l_soundsFactoryInterface%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

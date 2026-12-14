@@ -45,9 +45,9 @@ DEF FNGameLevelDisplayChangeEventListenersFactory__s_getInstance_0
 DEF FNGameLevelDisplayChangeEventListenersFactory__m_add_1__pO(this%%, p_displayChangeEventListener%%)
   LOCAL l_displayChangeEventListener%%
   l_displayChangeEventListener%% = p_displayChangeEventListener%%
-  jv%% = FNjm_add_1__hO(FNGameLevelDisplayChangeEventListenersFactory__uget_list(this%%), l_displayChangeEventListener%%)
+  jv%% = FNjm_add_1__hO__xDisplayChangeEventListener(FNGameLevelDisplayChangeEventListenersFactory__uget_list(this%%), l_displayChangeEventListener%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_addListenerInterface_1__hO(FNDisplayChangeEventHandler__s_getInstance_0, l_displayChangeEventListener%%)
+  jv%% = FNjm_addListenerInterface_1__hO__xDisplayChangeEventListener(FNDisplayChangeEventHandler__s_getInstance_0, l_displayChangeEventListener%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
@@ -64,7 +64,7 @@ DEF FNGameLevelDisplayChangeEventListenersFactory__m_clear_0(this%%)
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
     l_displayChangeEventListener%% = FNjr_aget(FNjgetf_objectArray(FNGameLevelDisplayChangeEventListenersFactory__uget_list(this%%)), l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
-    jv%% = FNjm_removeListener_1__hO(l_displayChangeEventHandler%%, l_displayChangeEventListener%%)
+    jv%% = FNjm_removeListener_1__hO__xDisplayChangeEventListener(l_displayChangeEventHandler%%, l_displayChangeEventListener%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
   UNTIL FALSE
   IF (jexc%% <> 0) THEN = 0

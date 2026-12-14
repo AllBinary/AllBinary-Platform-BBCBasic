@@ -24,7 +24,7 @@ DEF FNGameInputMapping__init_2(this%%, p_name%%, p_gameKey%%)
   jv%% = FNGameInputMapping__initFields(this%%)
   jv%% = FNjm_setName_1__hS(this%%, l_name%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_setGameKey_1__hO(this%%, l_gameKey%%)
+  jv%% = FNjm_setGameKey_1__hO__xGameKey(this%%, l_gameKey%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

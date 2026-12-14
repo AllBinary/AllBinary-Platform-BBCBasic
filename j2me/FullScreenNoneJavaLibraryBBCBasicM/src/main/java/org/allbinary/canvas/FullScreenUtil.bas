@@ -44,7 +44,7 @@ DEF FNFullScreenUtil__m_initOnRun_2__pOO(this%%, p_fullScreenInterface%%, p_comm
   l_fullScreenInterface%% = p_fullScreenInterface%%
   l_commandListener%% = p_commandListener%%
   IF (l_commandListener%% <> 0) THEN
-    jv%% = FNjm_init_1__hO(this%%, l_fullScreenInterface%%)
+    jv%% = FNjm_init_1__hO__xCanvas(this%%, l_fullScreenInterface%%)
     IF (jexc%% <> 0) THEN = 0
   ENDIF
   = 0

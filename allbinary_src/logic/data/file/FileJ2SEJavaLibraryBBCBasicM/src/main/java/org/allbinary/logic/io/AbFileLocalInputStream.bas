@@ -13,7 +13,7 @@ DEF FNAbFileLocalInputStream__initFields(this%%)
 DEF FNAbFileLocalInputStream__init_1(this%%, p_file%%)
   LOCAL l_file%%
   l_file%% = p_file%%
-  jv%% = FNAbFileInputStream__init_1(this%%, FNjm_getPath_0(FNAbFileNativeUtil__s_get_1__hO(l_file%%)))
+  jv%% = FNAbFileInputStream__init_1(this%%, FNjm_getPath_0(FNAbFileNativeUtil__s_get_1__hO__xAbFile(l_file%%)))
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNAbFileLocalInputStream__initFields(this%%)
   = 0

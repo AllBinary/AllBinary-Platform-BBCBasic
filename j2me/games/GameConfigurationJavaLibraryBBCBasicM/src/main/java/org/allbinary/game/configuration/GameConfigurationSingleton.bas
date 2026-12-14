@@ -58,7 +58,7 @@ DEF FNGameConfigurationSingleton__m_getOptionsBasicArrayList_0(this%%)
 DEF FNGameConfigurationSingleton__m_add_1__pO(this%%, p_gameConfiguration%%)
   LOCAL l_gameConfiguration%%
   l_gameConfiguration%% = p_gameConfiguration%%
-  jv%% = FNjm_add_1__hO(FNGameConfigurationSingleton__uget_list(this%%), l_gameConfiguration%%)
+  jv%% = FNjm_add_1__hO__xGameConfiguration(FNGameConfigurationSingleton__uget_list(this%%), l_gameConfiguration%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

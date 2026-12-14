@@ -63,7 +63,7 @@ DEF FNCanvasDrawLineString__m_paint_3__pOSI(this%%, p_graphics%%, p_string%%, p_
   l_graphics%% = p_graphics%%
   l_string%% = p_string%%
   l_line%% = p_line%%
-  jv%% = FNjm_process_1__hO(FNCanvasDrawLineString__uget_myFontProcessor(this%%), l_graphics%%)
+  jv%% = FNjm_process_1__hO__xGraphics(FNCanvasDrawLineString__uget_myFontProcessor(this%%), l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   jt_0%% = FNCanvasDrawLineString__uget_drawStringUtil(this%%)
   jt_4%% = jt_0%%
@@ -74,7 +74,7 @@ DEF FNCanvasDrawLineString__m_paint_3__pOSI(this%%, p_graphics%%, p_string%%, p_
   jt_2%% = FNCanvasDrawLineString__uget_x(this%%)
   jt_8%% = jt_2%%
   jt_3%% = FNji((FNCanvasDrawLineString__uget_y(this%%) + FNji((l_line%% * FNCanvasDrawLineString__uget_fontHeight(this%%)))))
-  jv%% = FNjm_drawCenterString_6__hOSIIII(jt_4%%, jt_5%%, jt_6%%, 0, jt_7%%, jt_8%%, jt_3%%)
+  jv%% = FNjm_drawCenterString_6__hOSIIII__xGraphics_String_int_int_int_int(jt_4%%, jt_5%%, jt_6%%, 0, jt_7%%, jt_8%%, jt_3%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

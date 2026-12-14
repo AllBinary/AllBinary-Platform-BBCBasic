@@ -22,7 +22,7 @@ DEF FNNoZBasicConstantVelocityMovement__init_2(this%%, p_basicDecimal%%, p_veloc
   jv%% = FNMovement__init_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNNoZBasicConstantVelocityMovement__initFields(this%%)
-  jv%% = FNjm_setSpeedBasicDecimal_1__hO(this%%, l_basicDecimal%%)
+  jv%% = FNjm_setSpeedBasicDecimal_1__hO__xBasicDecimal(this%%, l_basicDecimal%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNNoZBasicConstantVelocityMovement__uset_velocityProperties(this%%, l_velocityProperties%%)
   = 0

@@ -35,7 +35,7 @@ DEF FNFlockingAI__new_3(p_hashtable%%, p_ownerLayerInterface%%, p_gameInput%%)
 = 0
 DEF FNFlockingAI__m_processAI_1__pO(this%%, p_allBinaryLayerManager%%)
   LOCAL l_allBinaryLayerManager%%, l_maxDistance%%, l_farAllbinaryLayer%%, l_groupLayerManagerListener%%, l_list%%, l_size%%, l_allBinaryLayer%%, l_ownerLayerInterface%%
-  LOCAL l_index%%, jfirst_N80771%%, l_distance%%
+  LOCAL l_index%%, jfirst_N80907%%, l_distance%%
   l_allBinaryLayerManager%% = p_allBinaryLayerManager%%
   l_maxDistance%% = 0
   l_farAllbinaryLayer%% = FNAllBinaryLayer__sget_NULL_ALLBINARY_LAYER
@@ -48,17 +48,17 @@ DEF FNFlockingAI__m_processAI_1__pO(this%%, p_allBinaryLayerManager%%)
   l_allBinaryLayer%% = 0
   l_ownerLayerInterface%% = 0
   l_index%% = 0
-  jfirst_N80771%% = TRUE
+  jfirst_N80907%% = TRUE
   REPEAT
-    IF (NOT jfirst_N80771%%) THEN
+    IF (NOT jfirst_N80907%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N80771%% = FALSE
+    jfirst_N80907%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     l_allBinaryLayer%% = FNjm_get_1__hI(l_list%%, l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     IF (FNjm_getType_0(l_allBinaryLayer%%) <> FNWeaponLayer__s_getStaticType_0) THEN
-      l_distance%% = FNjm_getXYDistance_1__hO(this%%, l_allBinaryLayer%%)
+      l_distance%% = FNjm_getXYDistance_1__hO__xAllBinaryLayer(this%%, l_allBinaryLayer%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
       IF (l_distance%% > l_maxDistance%%) THEN
         l_maxDistance%% = l_distance%%

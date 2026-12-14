@@ -75,7 +75,7 @@ DEF FNImageScaleUtil__m_createImage2_7__pOODDDDZ(this%%, p_imageCache%%, p_origi
   jt_4%% = l_scaleNominatorY%%
   jt_11%% = jt_4%%
   jt_5%% = l_scaleDenominatorY%%
-  = FNjm_createImage3_8__hOODDDDZZ(jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%, jt_5%%, l_cached%%, 1)
+  = FNjm_createImage3_8__hOODDDDZZ__xImageCache_Image_float_float_float_float_boolean_boolean(jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%, jt_5%%, l_cached%%, 1)
   = 0
 = 0
 DEF FNImageScaleUtil__m_createImage3_8__pOODDDDZZ(this%%, p_imageCache%%, p_originalImage%%, p_scaleNominatorX%%, p_scaleDenominatorX%%, p_scaleNominatorY%%, p_scaleDenominatorY%%, p_cached%%, p_mutable%%)
@@ -115,7 +115,7 @@ DEF FNImageScaleUtil__m_createImage3_8__pOODDDDZZ(this%%, p_imageCache%%, p_orig
   jt_10%% = FNjr_d2i(FNjd2f(FNjd((FNjf(l_scaleX%%) * FNjf(FNjd2f(FNjl2d(l_width%%)))))))
   jt_14%% = jt_10%%
   jt_11%% = FNjr_d2i(FNjd2f(FNjd((FNjf(l_scaleY%%) * FNjf(FNjd2f(FNjl2d(l_height%%)))))))
-  l_scaledImage%% = FNjm_createImageWH_4__hOIIZ(jt_12%%, jt_13%%, jt_14%%, jt_11%%, l_mutable%%)
+  l_scaledImage%% = FNjm_createImageWH_4__hOIIZ__xImage_int_int_boolean(jt_12%%, jt_13%%, jt_14%%, jt_11%%, l_mutable%%)
   IF (jexc%% <> 0) THEN = 0
   = l_scaledImage%%
   = 0
@@ -170,7 +170,7 @@ DEF FNImageScaleUtil__m_scale_9__pOAAIDDDDZ(this%%, p_originalImage%%, p_origina
   jt_1%% = FNjr_d2i(FNjd2f(FNjd((FNjf(l_scaleX%%) * FNjf(FNjd2f(FNjl2d(l_width%%)))))))
   jt_5%% = jt_1%%
   jt_2%% = FNjr_d2i(FNjd2f(FNjd((FNjf(l_scaleY%%) * FNjf(FNjd2f(FNjl2d(l_height%%)))))))
-  l_scaledImage%% = FNjm_createImageWH_4__hOIIZ(jt_3%%, jt_4%%, jt_5%%, jt_2%%, l_mutable%%)
+  l_scaledImage%% = FNjm_createImageWH_4__hOIIZ__xImage_int_int_boolean(jt_3%%, jt_4%%, jt_5%%, jt_2%%, l_mutable%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjr_aset(l_originalImageArray%%, 0, l_scaledImage%%)
   IF (jexc%% <> 0) THEN = 0

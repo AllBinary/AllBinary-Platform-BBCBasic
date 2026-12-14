@@ -87,7 +87,7 @@ DEF FNStreamUtil__m_getByteArray_3__pOOA(this%%, p_inputStream%%, p_outputStream
   ENDIF
   jsave_N69233%% = jexc%%
   jexc%% = 0
-  jv%% = FNjm_close_1__hO(this%%, l_outputStream%%)
+  jv%% = FNjm_close_1__hO__xByteArrayOutputStream(this%%, l_outputStream%%)
   IF (jexc%% <> 0) THEN = 0
   IF (jexc%% = 0) THEN
     jexc%% = jsave_N69233%%

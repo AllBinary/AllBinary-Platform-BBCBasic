@@ -30,7 +30,7 @@ DEF FNRTSPlayerFireGameInputProcessor__m_processEvent_2__pOO(this%%, p_allbinary
   LOCAL l_allbinaryLayerManager%%, l_gameKeyEvent%%
   l_allbinaryLayerManager%% = p_allbinaryLayerManager%%
   l_gameKeyEvent%% = p_gameKeyEvent%%
-  jv%% = FNjm_addForRemoval_1__hO(FNRTSPlayerFireGameInputProcessor__uget_rtsPlayerGameInput(this%%), l_gameKeyEvent%%)
+  jv%% = FNjm_addForRemoval_1__hO__xGameKeyEvent(FNRTSPlayerFireGameInputProcessor__uget_rtsPlayerGameInput(this%%), l_gameKeyEvent%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

@@ -63,24 +63,24 @@ DEF FNLayerInterfaceFactory__m_getNexInstance_4__pOIII(this%%, p_hashtable%%, p_
   jt_6%% = jt_3%%
   jt_0%% = FNjm_append_1__hS(FNStringMaker__new_0, FNLayerInterfaceFactory__uget_HASHTABLE_LABEL(this%%))
   jt_2%% = jt_0%%
-  jt_1%% = FNjm_toString_1__hO(FNStringUtil__s_getInstance_0, l_hashtable%%)
+  jt_1%% = FNjm_toString_1__hO__xABHashtable(FNStringUtil__s_getInstance_0, l_hashtable%%)
   jt_4%% = FNjm_toString_0(FNjm_append_1__hS(jt_2%%, jt_1%%))
   jt_7%% = jt_4%%
   jt_8%% = this%%
   jt_5%% = FNjgetf_GET_INSTANCE(l_commonStrings%%)
   jv%% = FNjm_putF_3__hSOS(jt_6%%, jt_7%%, jt_8%%, jt_5%%)
   IF (jexc%% <> 0) THEN = 0
-  l_typeInteger%% = FNjm_get_1__hO(l_hashtable%%, FNLayer__sget_ID)
+  l_typeInteger%% = FNjm_get_1__hO__xAny(l_hashtable%%, FNLayer__sget_ID)
   IF (jexc%% <> 0) THEN = 0
   l_layerInterfaceFactoryInterface%% = FNjr_aget(FNjgetf_objectArray(FNLayerInterfaceFactory__uget_list(this%%)), FNji((FNjm_intValue_0(l_typeInteger%%) - 1)))
   IF (jexc%% <> 0) THEN = 0
-  = FNjm_getNextInstance_4__hOIII(l_layerInterfaceFactoryInterface%%, l_hashtable%%, l_x%%, l_y%%, l_z%%)
+  = FNjm_getNextInstance_4__hOIII__xABHashtable_int_int_int(l_layerInterfaceFactoryInterface%%, l_hashtable%%, l_x%%, l_y%%, l_z%%)
   = 0
 = 0
 DEF FNLayerInterfaceFactory__m_add_1__pO(this%%, p_layerInterfaceFactoryInterface%%)
   LOCAL l_layerInterfaceFactoryInterface%%
   l_layerInterfaceFactoryInterface%% = p_layerInterfaceFactoryInterface%%
-  jv%% = FNjm_add_1__hO(FNLayerInterfaceFactory__uget_list(this%%), l_layerInterfaceFactoryInterface%%)
+  jv%% = FNjm_add_1__hO__xLayerInterfaceFactoryInterface(FNLayerInterfaceFactory__uget_list(this%%), l_layerInterfaceFactoryInterface%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

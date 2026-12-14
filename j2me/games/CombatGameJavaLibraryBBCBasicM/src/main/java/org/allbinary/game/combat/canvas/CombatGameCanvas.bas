@@ -66,7 +66,7 @@ DEF FNCombatGameCanvas__m_initApp_1__pO(this%%, p_abeClientInformation%%)
   l_abeClientInformation%% = p_abeClientInformation%%
   jv%% = FNjm_CombatGameCanvas_init_0(this%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNAllBinaryGameCanvas__m_initApp_1__hO(this%%, l_abeClientInformation%%)
+  jv%% = FNAllBinaryGameCanvas__m_initApp_1__hO__xAbeClientInformationInterface(this%%, l_abeClientInformation%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
@@ -101,13 +101,13 @@ DEF FNCombatGameCanvas__m_initConfigurablePortion_1__pI(this%%, p_portion%%)
   = 0
 = 0
 DEF FNCombatGameCanvas__m_processPlayingGame_0(this%%)
-  LOCAL l_index%%, jfirst_N84425%%
+  LOCAL l_index%%, jfirst_N84503%%
   jv%% = FNAllBinaryGameCanvas__m_processPlayingGame_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   l_index%% = FNjr_alen(FNCombatGameCanvas__sget_basicLayerProcessor)
-  jfirst_N84425%% = TRUE
+  jfirst_N84503%% = TRUE
   REPEAT
-    jfirst_N84425%% = FALSE
+    jfirst_N84503%% = FALSE
     l_index%% = FNji(l_index%% - 1)
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
     jv%% = FNjm_process_1__hU(FNjr_aget(FNCombatGameCanvas__sget_basicLayerProcessor, l_index%%), FNCombatGameCanvas__uget_gameLayerManager(this%%))
@@ -117,13 +117,13 @@ DEF FNCombatGameCanvas__m_processPlayingGame_0(this%%)
   = 0
 = 0
 DEF FNCombatGameCanvas__m_cleanupGame_0(this%%)
-  LOCAL l_index%%, jfirst_N84620%%
+  LOCAL l_index%%, jfirst_N84698%%
   jv%% = FNAllBinaryGameCanvas__m_cleanupGame_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   l_index%% = FNjr_alen(FNCombatGameCanvas__sget_basicLayerProcessor)
-  jfirst_N84620%% = TRUE
+  jfirst_N84698%% = TRUE
   REPEAT
-    jfirst_N84620%% = FALSE
+    jfirst_N84698%% = FALSE
     l_index%% = FNji(l_index%% - 1)
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
     jv%% = FNjm_clear_0(FNjm_getList_0(FNjr_aget(FNCombatGameCanvas__sget_basicLayerProcessor, l_index%%)))

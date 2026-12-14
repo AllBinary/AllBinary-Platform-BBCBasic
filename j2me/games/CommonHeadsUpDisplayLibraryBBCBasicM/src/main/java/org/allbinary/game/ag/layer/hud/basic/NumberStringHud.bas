@@ -51,10 +51,10 @@ DEF FNNumberStringHud__m_updateMeasurement_1__pO(this%%, p_graphics%%)
   l_font%% = FNjm_getFont_0(l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   jt_1%% = this%%
-  jt_0%% = FNji((FNjm_stringWidth_1__hS(l_font%%, FNNumberStringHud__uget_prependString(this%%)) + FNMyFontProcessor__s_defaultCharWidth_1__hO(l_font%%)))
-  jv%% = FNNumberStringHud__uset_offset(jt_1%%, jt_0%%)
+  jt_0%% = (FNjm_stringWidth_1__hS(l_font%%, FNNumberStringHud__uget_prependString(this%%)) + FNMyFontProcessor__s_defaultCharWidth_1__hO__xFont(l_font%%))
+  jv%% = FNNumberStringHud__uset_offset(jt_1%%, FNji(jt_0%%))
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNBasicHud__m_updateMeasurement_1__hO(this%%, l_graphics%%)
+  jv%% = FNBasicHud__m_updateMeasurement_1__hO__xGraphics(this%%, l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
@@ -114,7 +114,7 @@ DEF FNNumberStringHud__m_paintXY_3__pOII(this%%, p_graphics%%, p_x%%, p_y%%)
   l_graphics%% = p_graphics%%
   l_x%% = p_x%%
   l_y%% = p_y%%
-  jv%% = FNjm_process_1__hO(FNNumberStringHud__uget_myFontProcessor(this%%), l_graphics%%)
+  jv%% = FNjm_process_1__hO__xGraphics(FNNumberStringHud__uget_myFontProcessor(this%%), l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   l_charArray%% = FNNumberStringHud__uget_PREPEND_STRING(this%%)
   l_len%% = FNjr_alen(FNNumberStringHud__uget_PREPEND_STRING(this%%))

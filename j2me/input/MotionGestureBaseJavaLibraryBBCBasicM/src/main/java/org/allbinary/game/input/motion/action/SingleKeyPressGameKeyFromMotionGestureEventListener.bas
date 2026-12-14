@@ -41,7 +41,7 @@ DEF FNSingleKeyPressGameKeyFromMotionGestureEventListener__m_onCompleteMotionGes
     l_gameKeyCompleteMotionGestureInputEvent%% = l_completeMotionGestureInputEvent%%
     l_gameKeyEvent%% = FNjm_getGameKeyEvent_0(l_gameKeyCompleteMotionGestureInputEvent%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
-    jv%% = FNjm_fireEvent_1__hO(FNPressGameKeyEventHandler__s_getInstance_0, l_gameKeyEvent%%)
+    jv%% = FNjm_fireEvent_1__hO__xGameKeyEvent(FNPressGameKeyEventHandler__s_getInstance_0, l_gameKeyEvent%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     EXIT REPEAT
   UNTIL FALSE

@@ -47,7 +47,7 @@ DEF FNHackRotationSpriteIndexedAnimation__m_paintFrame_4__pOIII(this%%, p_g%%, p
   l_y%% = p_y%%
   jv%% = FNjm_setFrame_1__hI(this%%, l_frame%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_paintXY_3__hOII(this%%, l_g%%, l_x%%, l_y%%)
+  jv%% = FNjm_paintXY_3__hOII__xGraphics_int_int(this%%, l_g%%, l_x%%, l_y%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
@@ -58,14 +58,14 @@ DEF FNHackRotationSpriteIndexedAnimation__m_paintXY_3__pOII(this%%, p_g%%, p_x%%
   l_y%% = p_y%%
   jv%% = FNjm_setPosition_2__hII(FNHackRotationSpriteIndexedAnimation__uget_sprite(this%%), l_x%%, l_y%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_paint_1__hO(this%%, l_g%%)
+  jv%% = FNjm_paint_1__hO__xGraphics(this%%, l_g%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
 DEF FNHackRotationSpriteIndexedAnimation__m_paint_1__pO(this%%, p_g%%)
   LOCAL l_g%%
   l_g%% = p_g%%
-  jv%% = FNjm_paint_1__hO(FNHackRotationSpriteIndexedAnimation__uget_sprite(this%%), l_g%%)
+  jv%% = FNjm_paint_1__hO__xGraphics(FNHackRotationSpriteIndexedAnimation__uget_sprite(this%%), l_g%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

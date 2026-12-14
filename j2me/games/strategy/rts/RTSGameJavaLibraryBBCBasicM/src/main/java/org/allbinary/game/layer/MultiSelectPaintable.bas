@@ -38,7 +38,7 @@ DEF FNMultiSelectPaintable__new_0
 DEF FNMultiSelectPaintable__m_updateMeasurement_1__pO(this%%, p_graphics%%)
   LOCAL l_graphics%%, l_font%%
   l_graphics%% = p_graphics%%
-  jv%% = FNSelectionHudPaintable__m_updateMeasurement_1__hO(this%%, l_graphics%%)
+  jv%% = FNSelectionHudPaintable__m_updateMeasurement_1__hO__xGraphics(this%%, l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   l_font%% = FNjm_getFont_0(l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
@@ -49,7 +49,7 @@ DEF FNMultiSelectPaintable__m_updateMeasurement_1__pO(this%%, p_graphics%%)
   = 0
 = 0
 DEF FNMultiSelectPaintable__m_update_1__pO(this%%, p_list%%)
-  LOCAL l_list%%, l_size%%, l_index%%, jfirst_N77804%%, l_rtsLayer%%, l_COMMA_SEP%%, l_stringBuffer%%, jfirst_N78161%%, l_rootName%%
+  LOCAL l_list%%, l_size%%, l_index%%, jfirst_N77819%%, l_rtsLayer%%, l_COMMA_SEP%%, l_stringBuffer%%, jfirst_N78176%%, l_rootName%%
   l_list%% = p_list%%
   jv%% = FNjm_clear_0(this%%)
   IF (jexc%% <> 0) THEN = 0
@@ -58,12 +58,12 @@ DEF FNMultiSelectPaintable__m_update_1__pO(this%%, p_list%%)
   jv%% = FNMultiSelectPaintable__uset_totalCharArray(this%%, FNjm_getCharArray_1__hI(FNjm_getPrimitiveLongUtil_0(this%%), l_size%%))
   IF (jexc%% <> 0) THEN = 0
   l_index%% = FNji((FNjm_size_0(l_list%%) - 1))
-  jfirst_N77804%% = TRUE
+  jfirst_N77819%% = TRUE
   REPEAT
-    IF (NOT jfirst_N77804%%) THEN
+    IF (NOT jfirst_N77819%%) THEN
       l_index%% = FNji((l_index%% - 1))
     ENDIF
-    jfirst_N77804%% = FALSE
+    jfirst_N77819%% = FALSE
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
     l_rtsLayer%% = FNjm_get_1__hI(l_list%%, l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -78,12 +78,12 @@ DEF FNMultiSelectPaintable__m_update_1__pO(this%%, p_list%%)
   l_stringBuffer%% = FNStringMaker__new_0
   IF (jexc%% <> 0) THEN = 0
   l_index%% = FNji((FNjm_size_0(FNMultiSelectPaintable__uget_rootNameList(this%%)) - 1))
-  jfirst_N78161%% = TRUE
+  jfirst_N78176%% = TRUE
   REPEAT
-    IF (NOT jfirst_N78161%%) THEN
+    IF (NOT jfirst_N78176%%) THEN
       l_index%% = FNji((l_index%% - 1))
     ENDIF
-    jfirst_N78161%% = FALSE
+    jfirst_N78176%% = FALSE
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
     l_rootName%% = FNjm_get_1__hI(FNMultiSelectPaintable__uget_rootNameList(this%%), l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT

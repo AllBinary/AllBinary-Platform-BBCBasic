@@ -66,7 +66,7 @@ DEF FNGeographicMapTopViewGameLayerBehavior1__m_gravity_4__pOAAO(this%%, p_veloc
       jt_9%% = jt_7%%
       jt_10%% = l_velocityProperties%%
       jt_8%% = FNjgetf_GAME_GRAVITY_VELOCITY(FNGeographicMapTopViewGameLayerBehavior1__uget_gravityUtil(this%%))
-      jv%% = FNjm_process_2__hOI(jt_9%%, jt_10%%, jt_8%%)
+      jv%% = FNjm_process_2__hOI__xVelocityProperties_int(jt_9%%, jt_10%%, jt_8%%)
       IF (jexc%% <> 0) THEN = 0
       jv%% = FNjm_limitXYToForwardAndReverseMaxVelocity_0(l_velocityProperties%%)
       IF (jexc%% <> 0) THEN = 0

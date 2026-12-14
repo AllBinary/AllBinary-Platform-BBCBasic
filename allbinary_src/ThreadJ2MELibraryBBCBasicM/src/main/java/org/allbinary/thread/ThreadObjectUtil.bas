@@ -60,7 +60,7 @@ DEF FNThreadObjectUtil__m_waitObjectFor_2__pOL(this%%, p_anyType%%, p_delay%%)
   LOCAL l_anyType%%, l_delay%%
   l_anyType%% = p_anyType%%
   l_delay%% = p_delay%%
-  jv%% = FNjm_waitFor_2__hOL(FNTsUtil__s_getInstance_0, l_anyType%%, l_delay%%)
+  jv%% = FNjm_waitFor_2__hOL__xAny_long(FNTsUtil__s_getInstance_0, l_anyType%%, l_delay%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

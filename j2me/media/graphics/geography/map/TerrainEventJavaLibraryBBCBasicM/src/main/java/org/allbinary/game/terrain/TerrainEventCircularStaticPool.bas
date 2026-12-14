@@ -43,7 +43,11 @@ DEF FNTerrainEventCircularStaticPool__s_getInstance_0
   = 0
 = 0
 DEF FNTerrainEventCircularStaticPool__m_init_0(this%%)
-  jv%% = FNjm_initAllBinaryEventCircularPool_1__hO(FNTerrainEventCircularStaticPool__uget_EVENT_POOL(this%%), FNTerrainEventFactory__new_0)
+  LOCAL jt_0%%, jt_1%%, jt_2%%
+  jt_0%% = FNTerrainEventCircularStaticPool__uget_EVENT_POOL(this%%)
+  jt_2%% = jt_0%%
+  jt_1%% = FNTerrainEventFactory__new_0
+  jv%% = FNjm_initAllBinaryEventCircularPool_1__hO__xTerrainEventFactory(jt_2%%, jt_1%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
@@ -52,7 +56,7 @@ DEF FNTerrainEventCircularStaticPool__m_getNext_1__pO(this%%, p_basicTerrainInfo
   l_basicTerrainInfo%% = p_basicTerrainInfo%%
   l_trackingEvent%% = FNjm_getNextInstance_0(FNTerrainEventCircularStaticPool__uget_EVENT_POOL(this%%))
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_setBasicTerrainInfoForCircularStaticPool_1__hO(l_trackingEvent%%, l_basicTerrainInfo%%)
+  jv%% = FNjm_setBasicTerrainInfoForCircularStaticPool_1__hO__xBasicTerrainInfo(l_trackingEvent%%, l_basicTerrainInfo%%)
   IF (jexc%% <> 0) THEN = 0
   = l_trackingEvent%%
   = 0

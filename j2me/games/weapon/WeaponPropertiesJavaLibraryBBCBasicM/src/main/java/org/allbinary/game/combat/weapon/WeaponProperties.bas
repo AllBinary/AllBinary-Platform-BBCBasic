@@ -107,7 +107,7 @@ DEF FNWeaponProperties__init_5(this%%, p_reloadTime%%, p_targetingTime%%, p_spee
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_setDissipation_1__hI(this%%, l_dissipation%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_setSpeed_1__hO(this%%, FNBasicDecimal__new_1(l_speed%%))
+  jv%% = FNjm_setSpeed_1__hO__xBasicDecimal(this%%, FNBasicDecimal__new_1(l_speed%%))
   IF (jexc%% <> 0) THEN = 0
   IF (l_dissipation%% <> FNWeaponProperties__uget_ZERO(this%%)) THEN
     l_unscaledDamage%% = FNjlmul(FNjm_getUnscaled_0(FNWeaponProperties__uget_speed(this%%)), l_damage%%)

@@ -46,8 +46,8 @@ DEF FNViewPositionEventHandler__new_0
 DEF FNViewPositionEventHandler__m_addListener_1__pO(this%%, p_layerInterface%%)
   LOCAL l_layerInterface%%
   l_layerInterface%% = p_layerInterface%%
-  IF ((((FNjm_contains_1__hO(FNViewPositionEventHandler__uget_list(this%%), l_layerInterface%%) <> 0) = 0) AND 1) <> 0) THEN
-    jv%% = FNjm_add_1__hO(FNViewPositionEventHandler__uget_list(this%%), l_layerInterface%%)
+  IF ((((FNjm_contains_1__hO__xAllBinaryLayer(FNViewPositionEventHandler__uget_list(this%%), l_layerInterface%%) <> 0) = 0) AND 1) <> 0) THEN
+    jv%% = FNjm_add_1__hO__xAllBinaryLayer(FNViewPositionEventHandler__uget_list(this%%), l_layerInterface%%)
     IF (jexc%% <> 0) THEN = 0
   ENDIF
   = 0
@@ -62,25 +62,25 @@ DEF FNViewPositionEventHandler__m_removeAllListeners_0(this%%)
 DEF FNViewPositionEventHandler__m_removeListener_1__pO(this%%, p_eventListenerInterface%%)
   LOCAL l_eventListenerInterface%%
   l_eventListenerInterface%% = p_eventListenerInterface%%
-  jv%% = FNjm_remove_1__hO(FNViewPositionEventHandler__uget_list(this%%), l_eventListenerInterface%%)
+  jv%% = FNjm_remove_1__hO__xEventListenerInterface(FNViewPositionEventHandler__uget_list(this%%), l_eventListenerInterface%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNBasicEventHandler__m_removeListener_1__hO(this%%, l_eventListenerInterface%%)
+  jv%% = FNBasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(this%%, l_eventListenerInterface%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
 DEF FNViewPositionEventHandler__m_fireEvent_1__pO(this%%, p_eventObject%%)
-  LOCAL l_eventObject%%, l_index%%, jfirst_N69686%%, l_layerInterface%%, jt_0%%, l_e%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%
+  LOCAL l_eventObject%%, l_index%%, jfirst_N69701%%, l_layerInterface%%, jt_0%%, l_e%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%
   l_eventObject%% = p_eventObject%%
   l_index%% = FNjm_size_0(FNViewPositionEventHandler__uget_list(this%%))
-  jfirst_N69686%% = TRUE
+  jfirst_N69701%% = TRUE
   REPEAT
-    jfirst_N69686%% = FALSE
+    jfirst_N69701%% = FALSE
     l_index%% = FNji(l_index%% - 1)
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
     REPEAT
       l_layerInterface%% = FNjr_aget(FNjgetf_objectArray(FNViewPositionEventHandler__uget_list(this%%)), l_index%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
-      jv%% = FNjm_onChangeEvent_1__hO(l_layerInterface%%, l_eventObject%%)
+      jv%% = FNjm_onChangeEvent_1__hO__xViewPositionEvent(l_layerInterface%%, l_eventObject%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
       EXIT REPEAT
     UNTIL FALSE
@@ -103,7 +103,7 @@ DEF FNViewPositionEventHandler__m_fireEvent_1__pO(this%%, p_eventObject%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
   UNTIL FALSE
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNBasicEventHandler__m_fireEvent_1__hO(this%%, l_eventObject%%)
+  jv%% = FNBasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject(this%%, l_eventObject%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
@@ -112,7 +112,7 @@ DEF FNViewPositionEventHandler__m_process_2__pOO(this%%, p_eventObject%%, p_even
   l_eventObject%% = p_eventObject%%
   l_eventListenerInterface%% = p_eventListenerInterface%%
   l_viewPositionEventListenerInterface%% = l_eventListenerInterface%%
-  jv%% = FNjm_onChangeEvent_1__hO(l_viewPositionEventListenerInterface%%, l_eventObject%%)
+  jv%% = FNjm_onChangeEvent_1__hO__xViewPositionEvent(l_viewPositionEventListenerInterface%%, l_eventObject%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

@@ -39,7 +39,7 @@ DEF FNPopupCommandFormInputProcessor__m_processInput_1__pI(this%%, p_key%%)
 DEF FNPopupCommandFormInputProcessor__m_processMotionInput_1__pO(this%%, p_motionGestureEvent%%)
   LOCAL l_motionGestureEvent%%
   l_motionGestureEvent%% = p_motionGestureEvent%%
-  jv%% = FNCommandFormInputProcessor__m_processMotionInput_1__hO(this%%, l_motionGestureEvent%%)
+  jv%% = FNCommandFormInputProcessor__m_processMotionInput_1__hO__xMotionGestureEvent(this%%, l_motionGestureEvent%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

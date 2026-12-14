@@ -60,7 +60,7 @@ DEF FNLicenseInitInfoUtil__m_setFilePath_1__pS(this%%, p_filePath%%)
 = 0
 DEF FNLicenseInitInfoUtil__m_write_1__pO(this%%, p_initData%%)
   LOCAL l_initData%%, l_tsUtil%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, l_dataOutputStream%%, l_licenseIdCrypted%%, l_numberOfLicenseServers%%, l_licenseServerCrypted%%
-  LOCAL l_index%%, jfirst_N71528%%, jt_5%%, l_e%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%, jt_12%%, jt_13%%, jt_14%%, jt_15%%, jt_16%%
+  LOCAL l_index%%, jfirst_N71648%%, jt_5%%, l_e%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%, jt_12%%, jt_13%%, jt_14%%, jt_15%%, jt_16%%
   l_initData%% = p_initData%%
   IF (FNLicenseInitInfoUtil__uget_filePath(this%%) = FNjgetf_EMPTY_STRING(FNLicenseInitInfoUtil__uget_stringUtil(this%%))) THEN
     jv%% = FNLicenseInitInfoUtil__uset_filePath(this%%, FNjr_concat(FNURLGLOBALS__s_getMainPath_0, FNjgetf_INIT_PATH(FNPATH_GLOBALS__s_getInstance_0)))
@@ -86,12 +86,12 @@ DEF FNLicenseInitInfoUtil__m_write_1__pO(this%%, p_initData%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     l_licenseServerCrypted%% = 0
     l_index%% = 0
-    jfirst_N71528%% = TRUE
+    jfirst_N71648%% = TRUE
     REPEAT
-      IF (NOT jfirst_N71528%%) THEN
+      IF (NOT jfirst_N71648%%) THEN
         l_index%% = FNji((l_index%% + 1))
       ENDIF
-      jfirst_N71528%% = FALSE
+      jfirst_N71648%% = FALSE
       IF (NOT (l_index%% < l_numberOfLicenseServers%%)) THEN EXIT REPEAT
       l_licenseServerCrypted%% = FNjm_getByteArray_1__hU(l_tsUtil%%, FNjm_encrypt_1__hS(FNWeakCrypt__new_1(3), FNjm_getServer_1__hI(l_initData%%, l_index%%)))
       IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -135,7 +135,7 @@ DEF FNLicenseInitInfoUtil__m_read_0(this%%)
 = 0
 DEF FNLicenseInitInfoUtil__m_readAgain_1__pI(this%%, p_initializeCounter%%)
   LOCAL l_initializeCounter%%, l_METHOD_NAME%%, jt_0%%, jt_1%%, jt_2%%, l_fileStreamFactory%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, l_iFile%%, l_iData%%, l_initInfo%%, l_decodedByteArray%%
-  LOCAL l_licenseIdDecoded%%, l_numberOfLicenseServers%%, jt_7%%, l_NEXT_FILE%%, l_licenseServerDecoded%%, l_index%%, jfirst_N72911%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%, l_e%%
+  LOCAL l_licenseIdDecoded%%, l_numberOfLicenseServers%%, jt_7%%, l_NEXT_FILE%%, l_licenseServerDecoded%%, l_index%%, jfirst_N73031%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%, l_e%%
   LOCAL jt_12%%, jt_13%%, jt_14%%, jt_15%%, l_e2%%, jt_16%%, jt_17%%, jt_18%%, jt_19%%, jt_20%%, jt_21%%
   l_initializeCounter%% = p_initializeCounter%%
   l_METHOD_NAME%% = FNjr_str(jls_133fd712f4ec75a6%%)
@@ -175,12 +175,12 @@ DEF FNLicenseInitInfoUtil__m_readAgain_1__pI(this%%, p_initializeCounter%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
       l_licenseServerDecoded%% = 0
       l_index%% = 0
-      jfirst_N72911%% = TRUE
+      jfirst_N73031%% = TRUE
       REPEAT
-        IF (NOT jfirst_N72911%%) THEN
+        IF (NOT jfirst_N73031%%) THEN
           l_index%% = FNji((l_index%% + 1))
         ENDIF
-        jfirst_N72911%% = FALSE
+        jfirst_N73031%% = FALSE
         IF (NOT (l_index%% < l_numberOfLicenseServers%%)) THEN EXIT REPEAT
         l_decodedByteArray%% = FNDatabaseEncoder__s_decode_1__hS(FNjm_readUTF_0(l_iData%%))
         IF (jexc%% <> 0) THEN EXIT REPEAT

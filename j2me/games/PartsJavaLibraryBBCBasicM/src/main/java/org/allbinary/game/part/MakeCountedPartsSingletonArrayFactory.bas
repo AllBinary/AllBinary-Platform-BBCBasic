@@ -80,7 +80,7 @@ DEF FNMakeCountedPartsSingletonArrayFactory__m_getUpdated_1__pA(this%%, p_partIn
     jt_0%% = FNMakeCountedPartsSingletonArrayFactory__uget_list(this%%)
     jt_2%% = jt_0%%
     jt_1%% = FNCountedLayerInterfaceFactoryPart__new_2(0, l_layerInterfaceFactoryInterface%%)
-    jv%% = FNjm_add_1__hO(jt_2%%, jt_1%%)
+    jv%% = FNjm_add_1__hO__xCountedLayerInterfaceFactoryPart(jt_2%%, jt_1%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
   UNTIL FALSE
   IF (jexc%% <> 0) THEN = 0

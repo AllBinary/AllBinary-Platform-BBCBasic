@@ -124,7 +124,7 @@ DEF FNCompoundRotationAnimation__m_paintXY_3__pOII(this%%, p_graphics%%, p_x%%, 
   jt_0%% = FNCompoundRotationAnimation__uget_animationInterfaceArray(this%%)
   jt_2%% = jt_0%%
   jt_1%% = FNjm_getIndex_0(FNCompoundRotationAnimation__uget_circularIndexUtil(this%%))
-  jv%% = FNjm_paintXY_3__hOII(FNjr_aget(jt_2%%, jt_1%%), l_graphics%%, l_x%%, l_y%%)
+  jv%% = FNjm_paintXY_3__hOII__xGraphics_int_int(FNjr_aget(jt_2%%, jt_1%%), l_graphics%%, l_x%%, l_y%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
@@ -137,7 +137,7 @@ DEF FNCompoundRotationAnimation__m_paintThreedXYZ_4__pOIII(this%%, p_graphics%%,
   jt_0%% = FNCompoundRotationAnimation__uget_animationInterfaceArray(this%%)
   jt_2%% = jt_0%%
   jt_1%% = FNjm_getIndex_0(FNCompoundRotationAnimation__uget_circularIndexUtil(this%%))
-  jv%% = FNjm_paintThreedXYZ_4__hOIII(FNjr_aget(jt_2%%, jt_1%%), l_graphics%%, l_x%%, l_y%%, l_z%%)
+  jv%% = FNjm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(FNjr_aget(jt_2%%, jt_1%%), l_graphics%%, l_x%%, l_y%%, l_z%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
@@ -186,7 +186,7 @@ DEF FNCompoundRotationAnimation__m_setFrameByDirection_1__pO(this%%, p_direction
   jt_0%% = FNCompoundRotationAnimation__uget_animationInterfaceArray(this%%)
   jt_2%% = jt_0%%
   jt_1%% = FNjm_getIndex_0(FNCompoundRotationAnimation__uget_circularIndexUtil(this%%))
-  jv%% = FNjm_setFrameByDirection_1__hO(FNjr_aget(jt_2%%, jt_1%%), l_direction%%)
+  jv%% = FNjm_setFrameByDirection_1__hO__xDirection(FNjr_aget(jt_2%%, jt_1%%), l_direction%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
@@ -196,7 +196,7 @@ DEF FNCompoundRotationAnimation__m_setFrameToAngle_1__pO(this%%, p_angle%%)
   jt_0%% = FNCompoundRotationAnimation__uget_animationInterfaceArray(this%%)
   jt_2%% = jt_0%%
   jt_1%% = FNjm_getIndex_0(FNCompoundRotationAnimation__uget_circularIndexUtil(this%%))
-  jv%% = FNjm_setFrameToAngle_1__hO(FNjr_aget(jt_2%%, jt_1%%), l_angle%%)
+  jv%% = FNjm_setFrameToAngle_1__hO__xAngle(FNjr_aget(jt_2%%, jt_1%%), l_angle%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
@@ -244,7 +244,7 @@ DEF FNCompoundRotationAnimation__m_set_1__pO(this%%, p_gl%%)
     jfirst_N71590%% = FALSE
     l_index%% = FNji(l_index%% - 1)
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
-    jv%% = FNjm_set_1__hO(FNjr_aget(FNCompoundRotationAnimation__uget_animationInterfaceArray(this%%), l_index%%), l_gl%%)
+    jv%% = FNjm_set_1__hO__xGL(FNjr_aget(FNCompoundRotationAnimation__uget_animationInterfaceArray(this%%), l_index%%), l_gl%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
   UNTIL FALSE
   IF (jexc%% <> 0) THEN = 0

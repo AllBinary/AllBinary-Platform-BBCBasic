@@ -129,7 +129,7 @@ DEF FNCustomTextBox__m_keyPressedByDevice_2__pII(this%%, p_keyCode%%, p_deviceId
     IF (jexc%% <> 0) THEN EXIT REPEAT
     l_input%% = FNjm_getInstanceById_1__hI(FNCustomTextBox__uget_inputFactory(this%%), l_keyCode%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
-    IF (FNjm_isSubmission_1__hO(l_platformKeyFactory%%, l_input%%) <> 0) THEN
+    IF (FNjm_isSubmission_1__hO__xInput(l_platformKeyFactory%%, l_input%%) <> 0) THEN
       jv%% = FNjm_submit_0(this%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
     ELSE
@@ -180,9 +180,9 @@ DEF FNCustomTextBox__m_paint_1__pO(this%%, p_graphics%%)
     jv%% = FNjm_drawString_4__hUIII(l_graphics%%, FNjm_getTitle_0(this%%), 8, 1, 0)
     IF (jexc%% <> 0) THEN = 0
   ENDIF
-  jv%% = FNjm_paintXY_3__hOII(this%%, l_graphics%%, 8, FNji((FNjm_getHeight_0(FNjm_getFont_0(l_graphics%%)) + 2)))
+  jv%% = FNjm_paintXY_3__hOII__xGraphics_int_int(this%%, l_graphics%%, 8, FNji((FNjm_getHeight_0(FNjm_getFont_0(l_graphics%%)) + 2)))
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNGameCommandCanvas__m_paint_1__hO(this%%, l_graphics%%)
+  jv%% = FNGameCommandCanvas__m_paint_1__hO__xGraphics(this%%, l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
@@ -191,7 +191,7 @@ DEF FNCustomTextBox__m_paintXY_3__pOII(this%%, p_graphics%%, p_x%%, p_y%%)
   l_graphics%% = p_graphics%%
   l_x%% = p_x%%
   l_y%% = p_y%%
-  jv%% = FNjm_paintXY_3__hOII(FNCustomTextBox__uget_textFieldItem(this%%), l_graphics%%, l_x%%, l_y%%)
+  jv%% = FNjm_paintXY_3__hOII__xGraphics_int_int(FNCustomTextBox__uget_textFieldItem(this%%), l_graphics%%, l_x%%, l_y%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

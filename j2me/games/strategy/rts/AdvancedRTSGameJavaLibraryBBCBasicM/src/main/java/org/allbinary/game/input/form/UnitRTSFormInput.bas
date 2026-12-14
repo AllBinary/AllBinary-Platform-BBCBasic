@@ -70,7 +70,7 @@ DEF FNUnitRTSFormInput__new_1(p_groupInterface%%)
 DEF FNUnitRTSFormInput__m_setAllBinaryGameLayerManager_1__pO(this%%, p_allBinaryGameLayerManager%%)
   LOCAL l_allBinaryGameLayerManager%%, l_geographicMapCompositeInterface%%, l_geographicMapInterface%%
   l_allBinaryGameLayerManager%% = p_allBinaryGameLayerManager%%
-  jv%% = FNRTSFormInput__m_setAllBinaryGameLayerManager_1__hO(this%%, l_allBinaryGameLayerManager%%)
+  jv%% = FNRTSFormInput__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(this%%, l_allBinaryGameLayerManager%%)
   IF (jexc%% <> 0) THEN = 0
   l_geographicMapCompositeInterface%% = l_allBinaryGameLayerManager%%
   l_geographicMapInterface%% = FNjr_aget(FNjm_getGeographicMapInterface_0(l_geographicMapCompositeInterface%%), 0)
@@ -83,14 +83,15 @@ DEF FNUnitRTSFormInput__m_setAllBinaryGameLayerManager_1__pO(this%%, p_allBinary
 = 0
 DEF FNUnitRTSFormInput__m_processGameSpecific_5__pOOOOI(this%%, p_associatedRtsLayer%%, p_rtsPlayerLayerInterface%%, p_layerManager%%, p_item%%, p_itemIndex%%)
   LOCAL l_associatedRtsLayer%%, l_rtsPlayerLayerInterface%%, l_layerManager%%, l_item%%, l_itemIndex%%, l_associatedRtsLayer2%%, l_geographicMapCellPositionArea%%, l_geographicMapCellPosition%%
-  LOCAL jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, l_selectedCellPoint%%, l_positionedLayer%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%, jt_12%%, l_geographicMapCompositeInterface%%
-  LOCAL l_geographicMapInterface%%, l_cellPoint%%, l_rtsLayer%%, jt_13%%, jt_14%%, jt_15%%, jt_16%%, jt_17%%, jt_18%%
+  LOCAL jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, l_selectedCellPoint%%, l_positionedLayer%%, jt_11%%, jt_12%%, jt_13%%, jt_14%%
+  LOCAL jt_15%%, jt_16%%, l_geographicMapCompositeInterface%%, l_geographicMapInterface%%, l_cellPoint%%, l_rtsLayer%%, jt_17%%, jt_18%%, jt_19%%, jt_20%%, jt_21%%, jt_22%%
+  LOCAL jt_23%%, jt_24%%, jt_25%%, jt_26%%, jt_27%%, jt_28%%, jt_29%%, jt_30%%, jt_31%%, jt_32%%
   l_associatedRtsLayer%% = p_associatedRtsLayer%%
   l_rtsPlayerLayerInterface%% = p_rtsPlayerLayerInterface%%
   l_layerManager%% = p_layerManager%%
   l_item%% = p_item%%
   l_itemIndex%% = p_itemIndex%%
-  jv%% = FNRTSFormInput__m_process_1__hO(this%%, l_layerManager%%)
+  jv%% = FNRTSFormInput__m_process_1__hO__xAllBinaryLayerManager(this%%, l_layerManager%%)
   IF (jexc%% <> 0) THEN = 0
   l_associatedRtsLayer2%% = l_associatedRtsLayer%%
   l_geographicMapCellPositionArea%% = FNjgetf_geographicMapCellPositionAreaBase(l_associatedRtsLayer2%%)
@@ -104,44 +105,58 @@ DEF FNUnitRTSFormInput__m_processGameSpecific_5__pOOOOI(this%%, p_associatedRtsL
   jt_2%% = jt_0%%
   jt_1%% = FNCollidableDestroyableDamageableLayer__s_getNullInstance_0
   IF (jt_2%% = jt_1%%) THEN
-    jt_3%% = FNUnitRTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray(this%%)
-    jt_5%% = jt_3%%
-    jt_6%% = l_itemIndex%%
-    jt_4%% = FNjm_getInstance_3__hOOO(this%%, l_layerManager%%, l_item%%, l_geographicMapCellPosition%%)
-    jv%% = FNjr_aset(jt_5%%, jt_6%%, jt_4%%)
+    jt_7%% = FNUnitRTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray(this%%)
+    jt_9%% = jt_7%%
+    jt_10%% = l_itemIndex%%
+    jt_4%% = this%%
+    jt_5%% = l_layerManager%%
+    jt_6%% = l_item%%
+    jt_3%% = l_geographicMapCellPosition%%
+    jt_8%% = FNjm_getInstance_3__hOOO__xAllBinaryLayerManager_ABCustomItem_GeographicMapCellPosition(jt_4%%, jt_5%%, jt_6%%, jt_3%%)
+    jv%% = FNjr_aset(jt_9%%, jt_10%%, jt_8%%)
     IF (jexc%% <> 0) THEN = 0
   ELSE
     l_selectedCellPoint%% = FNjm_getPoint_0(l_geographicMapCellPosition%%)
     IF (jexc%% <> 0) THEN = 0
     l_positionedLayer%% = FNjr_aget(FNUnitRTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray(this%%), l_itemIndex%%)
     IF (jexc%% <> 0) THEN = 0
-    jt_10%% = l_positionedLayer%%
-    jt_7%% = FNjm_getX_0(l_selectedCellPoint%%)
-    jt_11%% = jt_7%%
-    jt_8%% = FNjm_getY_0(l_selectedCellPoint%%)
-    jt_12%% = jt_8%%
-    jt_9%% = FNjm_getZP_0(l_positionedLayer%%)
-    jv%% = FNjm_setPosition_3__hIII(jt_10%%, jt_11%%, jt_12%%, jt_9%%)
+    jt_14%% = l_positionedLayer%%
+    jt_11%% = FNjm_getX_0(l_selectedCellPoint%%)
+    jt_15%% = jt_11%%
+    jt_12%% = FNjm_getY_0(l_selectedCellPoint%%)
+    jt_16%% = jt_12%%
+    jt_13%% = FNjm_getZP_0(l_positionedLayer%%)
+    jv%% = FNjm_setPosition_3__hIII(jt_14%%, jt_15%%, jt_16%%, jt_13%%)
     IF (jexc%% <> 0) THEN = 0
     l_geographicMapCompositeInterface%% = FNjgetf_allBinaryGameLayerManagerP(l_positionedLayer%%)
     l_geographicMapInterface%% = FNjr_aget(FNjm_getGeographicMapInterface_0(l_geographicMapCompositeInterface%%), 0)
     IF (jexc%% <> 0) THEN = 0
-    jv%% = FNjm_update_1__hO(FNjgetf_geographicMapCellPositionAreaBase(l_positionedLayer%%), l_geographicMapInterface%%)
+    jv%% = FNjm_update_1__hO__xBasicGeographicMap(FNjgetf_geographicMapCellPositionAreaBase(l_positionedLayer%%), l_geographicMapInterface%%)
     IF (jexc%% <> 0) THEN = 0
   ENDIF
   l_cellPoint%% = FNjm_getMidPoint_0(l_geographicMapCellPosition%%)
   IF (jexc%% <> 0) THEN = 0
   l_rtsLayer%% = FNjr_aget(FNUnitRTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray(this%%), l_itemIndex%%)
   IF (jexc%% <> 0) THEN = 0
-  jt_16%% = l_rtsLayer%%
-  jt_13%% = FNji((FNjm_getX_0(l_cellPoint%%) - FNjm_getHalfWidth_0(l_rtsLayer%%)))
-  jt_17%% = jt_13%%
-  jt_14%% = FNji((FNjm_getY_0(l_cellPoint%%) - FNjm_getHalfHeight_0(l_rtsLayer%%)))
-  jt_18%% = jt_14%%
-  jt_15%% = FNjm_getZP_0(l_rtsLayer%%)
-  jv%% = FNjm_setPosition_3__hIII(jt_16%%, jt_17%%, jt_18%%, jt_15%%)
+  jt_20%% = l_rtsLayer%%
+  jt_17%% = FNji((FNjm_getX_0(l_cellPoint%%) - FNjm_getHalfWidth_0(l_rtsLayer%%)))
+  jt_21%% = jt_17%%
+  jt_18%% = FNji((FNjm_getY_0(l_cellPoint%%) - FNjm_getHalfHeight_0(l_rtsLayer%%)))
+  jt_22%% = jt_18%%
+  jt_19%% = FNjm_getZP_0(l_rtsLayer%%)
+  jv%% = FNjm_setPosition_3__hIII(jt_20%%, jt_21%%, jt_22%%, jt_19%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_attemptBuild_5__hOOOOI(this%%, l_associatedRtsLayer2%%, l_rtsPlayerLayerInterface%%, l_layerManager%%, l_rtsLayer%%, l_itemIndex%%)
+  jt_28%% = this%%
+  jt_24%% = l_associatedRtsLayer2%%
+  jt_29%% = jt_24%%
+  jt_23%% = l_rtsPlayerLayerInterface%%
+  jt_30%% = jt_23%%
+  jt_25%% = l_layerManager%%
+  jt_31%% = jt_25%%
+  jt_26%% = l_rtsLayer%%
+  jt_32%% = jt_26%%
+  jt_27%% = l_itemIndex%%
+  jv%% = FNjm_attemptBuild_5__hOOOOI__xRTSLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer_int(jt_28%%, jt_29%%, jt_30%%, jt_31%%, jt_32%%, jt_27%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
@@ -174,7 +189,7 @@ DEF FNUnitRTSFormInput__m_attemptBuild_5__pOOOOI(this%%, p_associatedRtsLayer%%,
   jv%% = FNjm_putF_3__hSOS(FNUnitRTSFormInput__uget_logUtil(this%%), FNjm_toString_0(l_stringBuffer%%), this%%, FNjr_str(jls_b1c97f4c998b2824%%))
   IF (jexc%% <> 0) THEN = 0
   IF (l_cost%% <= FNjm_getTotalMoney_0(l_capital%%)) THEN
-    jv%% = FNjm_construct_1__hO(l_layerInterface%%, l_rtsPlayerLayerInterface%%)
+    jv%% = FNjm_construct_1__hO__xRTSPlayerLayerInterface(l_layerInterface%%, l_rtsPlayerLayerInterface%%)
     IF (jexc%% <> 0) THEN = 0
     jt_0%% = FNUnitRTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray(this%%)
     jt_2%% = jt_0%%
@@ -186,14 +201,14 @@ DEF FNUnitRTSFormInput__m_attemptBuild_5__pOOOOI(this%%, p_associatedRtsLayer%%,
     IF (jexc%% <> 0) THEN = 0
     jv%% = FNjm_removeMoney_1__hI(l_capital%%, l_cost%%)
     IF (jexc%% <> 0) THEN = 0
-    jv%% = FNjm_set_2__hOO(FNAssignWaypointsUtil__s_getInstance_0, l_layerInterface%%, l_associatedRtsLayer%%)
+    jv%% = FNjm_set_2__hOO__xUnitLayer_AdvancedRTSGameLayer(FNAssignWaypointsUtil__s_getInstance_0, l_layerInterface%%, l_associatedRtsLayer%%)
     IF (jexc%% <> 0) THEN = 0
-    jv%% = FNjm_appendAt_2__hOI(l_layerManager%%, l_layerInterface%%, FNPlayersSingletonFactory__sget_total)
+    jv%% = FNjm_appendAt_2__hOI__xRTSLayer_int(l_layerManager%%, l_layerInterface%%, FNPlayersSingletonFactory__sget_total)
     IF (jexc%% <> 0) THEN = 0
     l_advancedRTSPlayerLayerInterface%% = l_rtsPlayerLayerInterface%%
     l_advancedPlayerOwnedRTSLayers%% = FNjm_getAdvancedPlayerOwnedRTSLayers_0(l_advancedRTSPlayerLayerInterface%%)
     IF (jexc%% <> 0) THEN = 0
-    jv%% = FNjm_addUnit_1__hO(l_advancedPlayerOwnedRTSLayers%%, l_layerInterface%%)
+    jv%% = FNjm_addUnit_1__hO__xRTSLayer(l_advancedPlayerOwnedRTSLayers%%, l_layerInterface%%)
     IF (jexc%% <> 0) THEN = 0
     IF ((((FNjm_implmentsArtificialIntelligenceCompositeInterface_0(l_rtsPlayerLayerInterface%%) <> 0) = 0) AND 1) <> 0) THEN
       jv%% = FNjm_fireEvent_1__hO(FNGameNotificationEventHandler__s_getInstance_0, FNUnitRTSFormInput__uget_newUnitGameNotificationEvent(this%%))

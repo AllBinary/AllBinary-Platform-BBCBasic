@@ -91,7 +91,7 @@ DEF FNSimpleFileUtil__m_loadFileAsListReturnLine_4__pOIAI(this%%, p_inputStream%
     IF (jexc%% <> 0) THEN EXIT REPEAT
     l_byteArray%% = FNjm_getByteArray_3__hOOA(FNSimpleFileUtil__uget_streamUtil(this%%), l_inputStream%%, l_outputStream2%%, l_byteArray1%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
-    jv%% = FNjm_close_1__hO(FNSimpleFileUtil__uget_streamUtil(this%%), l_inputStream%%)
+    jv%% = FNjm_close_1__hO__xInputStream(FNSimpleFileUtil__uget_streamUtil(this%%), l_inputStream%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     EXIT REPEAT
   UNTIL FALSE
@@ -102,7 +102,7 @@ DEF FNSimpleFileUtil__m_loadFileAsListReturnLine_4__pOIAI(this%%, p_inputStream%
   IF jt_0%% THEN
     l_e%% = jexc%%
     jexc%% = 0
-    jv%% = FNjm_close_1__hO(FNSimpleFileUtil__uget_streamUtil(this%%), l_inputStream%%)
+    jv%% = FNjm_close_1__hO__xInputStream(FNSimpleFileUtil__uget_streamUtil(this%%), l_inputStream%%)
     IF (jexc%% <> 0) THEN = 0
     jt_1%% = FNSimpleFileUtil__uget_logUtil(this%%)
     jt_4%% = jt_1%%
@@ -152,18 +152,18 @@ DEF FNSimpleFileUtil__m_loadFileAsListReturnLine_4__pOIAI(this%%, p_inputStream%
   = 0
 = 0
 DEF FNSimpleFileUtil__m_createStringFromArrayOfStrings_1__pA(this%%, p_stringArray%%)
-  LOCAL l_stringArray%%, l_stringMaker%%, l_size%%, l_index%%, jfirst_N71858%%
+  LOCAL l_stringArray%%, l_stringMaker%%, l_size%%, l_index%%, jfirst_N73413%%
   l_stringArray%% = p_stringArray%%
   l_stringMaker%% = FNStringMaker__new_0
   IF (jexc%% <> 0) THEN = 0
   l_size%% = FNjr_alen(l_stringArray%%)
   l_index%% = 0
-  jfirst_N71858%% = TRUE
+  jfirst_N73413%% = TRUE
   REPEAT
-    IF (NOT jfirst_N71858%%) THEN
+    IF (NOT jfirst_N73413%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N71858%% = FALSE
+    jfirst_N73413%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     jv%% = FNjm_append_1__hS(l_stringMaker%%, FNjr_aget(l_stringArray%%, l_index%%))
     IF (jexc%% <> 0) THEN EXIT REPEAT

@@ -61,7 +61,7 @@ DEF FNBasicInputMappingHelpPaintable__m_update_2__pOO(this%%, p_selectedGameKey%
     IF (jexc%% <> 0) THEN EXIT REPEAT
     l_gameKey%% = FNjm_getGameKey_0(l_gameInputMapping%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
-    l_list%% = FNjm_getMappedInput_1__hO(FNjm_getInputMapping_0(l_gameKeyMapping%%), l_gameKey%%)
+    l_list%% = FNjm_getMappedInput_1__hO__xGameKey(FNjm_getInputMapping_0(l_gameKeyMapping%%), l_gameKey%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     jv%% = FNjm_delete_2__hII(l_stringMaker%%, 0, FNjm_length_0(l_stringMaker%%))
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -69,7 +69,7 @@ DEF FNBasicInputMappingHelpPaintable__m_update_2__pOO(this%%, p_selectedGameKey%
     jt_4%% = l_index%%
     jt_0%% = FNjm_append_1__hS(FNjm_append_1__hS(l_stringMaker%%, FNjm_getName_0(l_gameInputMapping%%)), l_EQUAL%%)
     jt_2%% = jt_0%%
-    jt_1%% = FNjr_strOf(FNjm_get_1__hO(this%%, l_list%%))
+    jt_1%% = FNjr_strOf(FNjm_get_1__hO__xBasicArrayList(this%%, l_list%%))
     jv%% = FNjr_aset(jt_3%%, jt_4%%, FNjm_toString_0(FNjm_append_1(jt_2%%, jt_1%%)))
     IF (jexc%% <> 0) THEN EXIT REPEAT
   UNTIL FALSE

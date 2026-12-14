@@ -28,13 +28,13 @@ DEF FNBasicRandomAIFactory__m_getInstance_3__pOOO(this%%, p_hashtable%%, p_owner
   l_hashtable%% = p_hashtable%%
   l_ownerLayerInterface%% = p_ownerLayerInterface%%
   l_gameInput%% = p_gameInput%%
-  l_visitor%% = FNjm_get_1__hO(l_hashtable%%, FNBasicAI__sget_AI_VISITOR)
+  l_visitor%% = FNjm_get_1__hO__xAny(l_hashtable%%, FNBasicAI__sget_AI_VISITOR)
   IF (jexc%% <> 0) THEN = 0
   IF (l_visitor%% = 0) THEN
     jv%% = FNjthrow(FNException__new_1(FNjr_str(jls_cc7d01830aa37496%%)))
     IF (jexc%% <> 0) THEN = 0
   ENDIF
-  l_inputProbability%% = FNjm_get_1__hO(l_hashtable%%, FNInputProbability__sget_INPUT_PROBABILITY)
+  l_inputProbability%% = FNjm_get_1__hO__xAny(l_hashtable%%, FNInputProbability__sget_INPUT_PROBABILITY)
   IF (jexc%% <> 0) THEN = 0
   = FNBasicRandomAI__new_4(l_ownerLayerInterface%%, l_gameInput%%, l_inputProbability%%, l_visitor%%)
   = 0

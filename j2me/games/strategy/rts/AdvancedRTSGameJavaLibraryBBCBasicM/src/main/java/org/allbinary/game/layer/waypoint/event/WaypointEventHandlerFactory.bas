@@ -56,15 +56,15 @@ DEF FNWaypointEventHandlerFactory__s_getInstance_1__pO(p_groupInterface%%)
   = 0
 = 0
 DEF FNWaypointEventHandlerFactory__s_removeAll_0
-  LOCAL l_index%%, jfirst_N67895%%
+  LOCAL l_index%%, jfirst_N69105%%
   jv%% = FNWaypointEventHandlerFactory__clinit
   l_index%% = FNji((FNjr_alen(FNWaypointEventHandlerFactory__sget_eventHandlerArray) - 1))
-  jfirst_N67895%% = TRUE
+  jfirst_N69105%% = TRUE
   REPEAT
-    IF (NOT jfirst_N67895%%) THEN
+    IF (NOT jfirst_N69105%%) THEN
       l_index%% = FNji((l_index%% - 1))
     ENDIF
-    jfirst_N67895%% = FALSE
+    jfirst_N69105%% = FALSE
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
     jv%% = FNjm_removeAllListeners_0(FNjr_aget(FNWaypointEventHandlerFactory__sget_eventHandlerArray, l_index%%))
     IF (jexc%% <> 0) THEN EXIT REPEAT

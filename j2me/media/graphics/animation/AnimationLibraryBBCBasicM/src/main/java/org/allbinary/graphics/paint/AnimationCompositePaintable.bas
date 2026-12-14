@@ -31,14 +31,14 @@ DEF FNAnimationCompositePaintable__new_1(p_animationInterface%%)
 DEF FNAnimationCompositePaintable__m_paint_1__pO(this%%, p_graphics%%)
   LOCAL l_graphics%%
   l_graphics%% = p_graphics%%
-  jv%% = FNjm_paintXY_3__hOII(FNAnimationCompositePaintable__uget_animationInterface(this%%), l_graphics%%, 0, 0)
+  jv%% = FNjm_paintXY_3__hOII__xGraphics_int_int(FNAnimationCompositePaintable__uget_animationInterface(this%%), l_graphics%%, 0, 0)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
 DEF FNAnimationCompositePaintable__m_paintThreed_1__pO(this%%, p_graphics%%)
   LOCAL l_graphics%%
   l_graphics%% = p_graphics%%
-  jv%% = FNjm_paintThreedXYZ_4__hOIII(FNAnimationCompositePaintable__uget_animationInterface(this%%), l_graphics%%, 0, 0, 0)
+  jv%% = FNjm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(FNAnimationCompositePaintable__uget_animationInterface(this%%), l_graphics%%, 0, 0, 0)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

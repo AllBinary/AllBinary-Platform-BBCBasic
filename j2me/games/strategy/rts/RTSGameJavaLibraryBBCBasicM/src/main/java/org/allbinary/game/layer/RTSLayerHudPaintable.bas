@@ -48,7 +48,7 @@ DEF FNRTSLayerHudPaintable__new_0
 DEF FNRTSLayerHudPaintable__m_updateMeasurement_1__pO(this%%, p_graphics%%)
   LOCAL l_graphics%%, l_font%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%
   l_graphics%% = p_graphics%%
-  jv%% = FNSelectionHudPaintable__m_updateMeasurement_1__hO(this%%, l_graphics%%)
+  jv%% = FNSelectionHudPaintable__m_updateMeasurement_1__hO__xGraphics(this%%, l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   l_font%% = FNjm_getFont_0(l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
@@ -82,18 +82,18 @@ DEF FNRTSLayerHudPaintable__m_updateSelectionInfo_0(this%%)
   = 0
 = 0
 DEF FNRTSLayerHudPaintable__m_paint_1__pO(this%%, p_graphics%%)
-  LOCAL l_graphics%%, l_size%%, l_index%%, jfirst_N77858%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%
+  LOCAL l_graphics%%, l_size%%, l_index%%, jfirst_N77873%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%
   l_graphics%% = p_graphics%%
-  jv%% = FNSelectionHudPaintable__m_paint_1__hO(this%%, l_graphics%%)
+  jv%% = FNSelectionHudPaintable__m_paint_1__hO__xGraphics(this%%, l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   l_size%% = FNjr_alen(FNRTSLayerHudPaintable__uget_weaponProperties(this%%))
   l_index%% = 0
-  jfirst_N77858%% = TRUE
+  jfirst_N77873%% = TRUE
   REPEAT
-    IF (NOT jfirst_N77858%%) THEN
+    IF (NOT jfirst_N77873%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N77858%% = FALSE
+    jfirst_N77873%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     jt_3%% = l_graphics%%
     jt_0%% = FNjr_aget(FNRTSLayerHudPaintable__uget_weaponProperties(this%%), l_index%%)

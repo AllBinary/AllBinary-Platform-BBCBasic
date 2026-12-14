@@ -47,8 +47,8 @@ DEF FNPlayerQueue__m_add_1__pO(this%%, p_sound%%)
   LOCAL l_sound%%, jt_0%%, l_e%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%
   l_sound%% = p_sound%%
   REPEAT
-    IF ((((FNjm_contains_1__hO(FNPlayerQueue__uget_list(this%%), l_sound%%) <> 0) = 0) AND 1) <> 0) THEN
-      jv%% = FNjm_add_1__hO(FNPlayerQueue__uget_list(this%%), l_sound%%)
+    IF ((((FNjm_contains_1__hO__xSound(FNPlayerQueue__uget_list(this%%), l_sound%%) <> 0) = 0) AND 1) <> 0) THEN
+      jv%% = FNjm_add_1__hO__xSound(FNPlayerQueue__uget_list(this%%), l_sound%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
     ENDIF
     EXIT REPEAT

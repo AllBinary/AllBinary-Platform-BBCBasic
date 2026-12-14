@@ -77,7 +77,7 @@ DEF FNGameConfigurationTextInput__s_update_1__pO(p_textField%%)
   l_textField%% = p_textField%%
   l_anyType%% = FNjm_getLabel_0(l_textField%%)
   IF (jexc%% <> 0) THEN = 0
-  l_gameConfigurationTextInput%% = FNjm_get_1__hO(FNGameConfigurationTextInput__sget_hashtable, l_anyType%%)
+  l_gameConfigurationTextInput%% = FNjm_get_1__hO__xAny(FNGameConfigurationTextInput__sget_hashtable, l_anyType%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_setText_1__hS(l_gameConfigurationTextInput%%, FNjm_getString_0(l_textField%%))
   IF (jexc%% <> 0) THEN = 0

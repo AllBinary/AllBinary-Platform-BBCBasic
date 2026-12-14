@@ -12,18 +12,18 @@ DEF FNCapitalEventHandlerFactory__sset_capitalEventHandlerArray(v%%)
   = v%%
 = 0
 DEF FNCapitalEventHandlerFactory__clinit
-  LOCAL l_index%%, jfirst_N67645%%
+  LOCAL l_index%%, jfirst_N68855%%
   IF (o_CapitalEventHandlerFactory__sinit%% <> 0) THEN = 0
   o_CapitalEventHandlerFactory__sinit%% = 1
   jv%% = FNObject__clinit
   o_CapitalEventHandlerFactory__sv_capitalEventHandlerArray%% = FNjr_newArray(10)
   l_index%% = FNji((FNjr_alen(FNCapitalEventHandlerFactory__sget_capitalEventHandlerArray) - 1))
-  jfirst_N67645%% = TRUE
+  jfirst_N68855%% = TRUE
   REPEAT
-    IF (NOT jfirst_N67645%%) THEN
+    IF (NOT jfirst_N68855%%) THEN
       l_index%% = FNji((l_index%% - 1))
     ENDIF
-    jfirst_N67645%% = FALSE
+    jfirst_N68855%% = FALSE
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
     jv%% = FNjr_aset(FNCapitalEventHandlerFactory__sget_capitalEventHandlerArray, l_index%%, FNCapitalEventHandler__new_0)
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -57,15 +57,15 @@ DEF FNCapitalEventHandlerFactory__s_getInstance_1__pO(p_groupInterface%%)
   = 0
 = 0
 DEF FNCapitalEventHandlerFactory__s_removeAll_0
-  LOCAL l_index%%, jfirst_N67944%%
+  LOCAL l_index%%, jfirst_N69154%%
   jv%% = FNCapitalEventHandlerFactory__clinit
   l_index%% = FNji((FNjr_alen(FNCapitalEventHandlerFactory__sget_capitalEventHandlerArray) - 1))
-  jfirst_N67944%% = TRUE
+  jfirst_N69154%% = TRUE
   REPEAT
-    IF (NOT jfirst_N67944%%) THEN
+    IF (NOT jfirst_N69154%%) THEN
       l_index%% = FNji((l_index%% - 1))
     ENDIF
-    jfirst_N67944%% = FALSE
+    jfirst_N69154%% = FALSE
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
     jv%% = FNjm_removeAllListeners_0(FNjr_aget(FNCapitalEventHandlerFactory__sget_capitalEventHandlerArray, l_index%%))
     IF (jexc%% <> 0) THEN EXIT REPEAT

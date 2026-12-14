@@ -50,13 +50,13 @@ DEF FNUpgradableRTSLayerHudPaintable__new_0
 DEF FNUpgradableRTSLayerHudPaintable__m_updateMeasurement_1__pO(this%%, p_graphics%%)
   LOCAL l_graphics%%, l_font%%
   l_graphics%% = p_graphics%%
-  jv%% = FNSelectionHudPaintable__m_updateMeasurement_1__hO(this%%, l_graphics%%)
+  jv%% = FNSelectionHudPaintable__m_updateMeasurement_1__hO__xGraphics(this%%, l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   l_font%% = FNjm_getFont_0(l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNUpgradableRTSLayerHudPaintable__uset_charHeight(this%%, FNjm_getHeight_0(l_font%%))
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNUpgradableRTSLayerHudPaintable__uset_charWidth(this%%, FNMyFontProcessor__s_defaultCharWidth_1__hO(l_font%%))
+  jv%% = FNUpgradableRTSLayerHudPaintable__uset_charWidth(this%%, FNMyFontProcessor__s_defaultCharWidth_1__hO__xFont(l_font%%))
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
@@ -94,7 +94,7 @@ DEF FNUpgradableRTSLayerHudPaintable__m_updateSelectionInfo_0(this%%)
   LOCAL l_rtsLayer%%
   l_rtsLayer%% = FNjm_getRtsLayer_0(this%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_update_1__hO(FNUpgradableRTSLayerHudPaintable__uget_rtsLayerCompositePaintableLateInit(this%%), l_rtsLayer%%)
+  jv%% = FNjm_update_1__hO__xRTSLayer(FNUpgradableRTSLayerHudPaintable__uget_rtsLayerCompositePaintableLateInit(this%%), l_rtsLayer%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_setAnimationInterface_1__hU(this%%, FNjm_getVerticleBuildAnimationInterface_0(l_rtsLayer%%))
   IF (jexc%% <> 0) THEN = 0
@@ -129,9 +129,9 @@ DEF FNUpgradableRTSLayerHudPaintable__m_paint_1__pO(this%%, p_graphics%%)
   LOCAL l_graphics%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%, jt_12%%, jt_13%%, jt_14%%, jt_15%%, jt_16%%, jt_17%%
   LOCAL jt_18%%, jt_19%%
   l_graphics%% = p_graphics%%
-  jv%% = FNSelectionHudPaintable__m_paint_1__hO(this%%, l_graphics%%)
+  jv%% = FNSelectionHudPaintable__m_paint_1__hO__xGraphics(this%%, l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_paint_1__hO(FNUpgradableRTSLayerHudPaintable__uget_rtsLayerCompositePaintableLateInit(this%%), l_graphics%%)
+  jv%% = FNjm_paint_1__hO__xGraphics(FNUpgradableRTSLayerHudPaintable__uget_rtsLayerCompositePaintableLateInit(this%%), l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   jt_4%% = l_graphics%%
   jt_0%% = FNUpgradableRTSLayerHudPaintable__uget_percentCompleteArray(this%%)

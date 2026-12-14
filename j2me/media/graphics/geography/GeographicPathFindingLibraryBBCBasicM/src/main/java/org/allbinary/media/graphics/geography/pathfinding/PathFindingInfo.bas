@@ -66,14 +66,14 @@ DEF FNPathFindingInfo__m_getPathFinder_0(this%%)
 DEF FNPathFindingInfo__m_addStartPathFindingNode_1__pO(this%%, p_startPathFindingNode%%)
   LOCAL l_startPathFindingNode%%
   l_startPathFindingNode%% = p_startPathFindingNode%%
-  jv%% = FNjm_add_1__hO(FNPathFindingInfo__uget_startPathFindingNodeList(this%%), l_startPathFindingNode%%)
+  jv%% = FNjm_add_1__hO__xPathFindingNode(FNPathFindingInfo__uget_startPathFindingNodeList(this%%), l_startPathFindingNode%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
 DEF FNPathFindingInfo__m_addEndPathFindingNode_1__pO(this%%, p_endPathFindingNode%%)
   LOCAL l_endPathFindingNode%%
   l_endPathFindingNode%% = p_endPathFindingNode%%
-  jv%% = FNjm_add_1__hO(FNPathFindingInfo__uget_endPathFindingNodeList(this%%), l_endPathFindingNode%%)
+  jv%% = FNjm_add_1__hO__xPathFindingNode(FNPathFindingInfo__uget_endPathFindingNodeList(this%%), l_endPathFindingNode%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

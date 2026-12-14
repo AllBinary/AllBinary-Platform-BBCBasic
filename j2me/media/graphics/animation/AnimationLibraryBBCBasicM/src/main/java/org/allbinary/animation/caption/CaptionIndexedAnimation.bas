@@ -124,7 +124,7 @@ DEF FNCaptionIndexedAnimation__m_paintXY_3__pOII(this%%, p_graphics%%, p_x%%, p_
   jt_1%% = FNji((l_x%% + FNCaptionIndexedAnimation__uget_captionDx(this%%)))
   jt_5%% = jt_1%%
   jt_2%% = FNji((l_y%% + FNCaptionIndexedAnimation__uget_captionDy(this%%)))
-  jv%% = FNjm_paintXY_3__hOII(jt_3%%, jt_4%%, jt_5%%, jt_2%%)
+  jv%% = FNjm_paintXY_3__hOII__xGraphics_int_int(jt_3%%, jt_4%%, jt_5%%, jt_2%%)
   IF (jexc%% <> 0) THEN = 0
   jt_6%% = FNCaptionIndexedAnimation__uget_movieIndexedAnimationInterface(this%%)
   jt_9%% = jt_6%%
@@ -132,7 +132,7 @@ DEF FNCaptionIndexedAnimation__m_paintXY_3__pOII(this%%, p_graphics%%, p_x%%, p_
   jt_7%% = FNji((FNji((l_x%% + FNCaptionIndexedAnimation__uget_captionDx(this%%))) + FNCaptionIndexedAnimation__uget_dx(this%%)))
   jt_11%% = jt_7%%
   jt_8%% = FNji((FNji((l_y%% + FNCaptionIndexedAnimation__uget_captionDy(this%%))) + FNCaptionIndexedAnimation__uget_dy(this%%)))
-  jv%% = FNjm_paintXY_3__hOII(jt_9%%, jt_10%%, jt_11%%, jt_8%%)
+  jv%% = FNjm_paintXY_3__hOII__xGraphics_int_int(jt_9%%, jt_10%%, jt_11%%, jt_8%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
@@ -148,7 +148,7 @@ DEF FNCaptionIndexedAnimation__m_paintThreedXYZ_4__pOIII(this%%, p_graphics%%, p
   jt_1%% = FNji((l_x%% + FNCaptionIndexedAnimation__uget_captionDx(this%%)))
   jt_5%% = jt_1%%
   jt_2%% = FNji((l_y%% + FNCaptionIndexedAnimation__uget_captionDy(this%%)))
-  jv%% = FNjm_paintThreedXYZ_4__hOIII(jt_3%%, jt_4%%, jt_5%%, jt_2%%, l_z%%)
+  jv%% = FNjm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(jt_3%%, jt_4%%, jt_5%%, jt_2%%, l_z%%)
   IF (jexc%% <> 0) THEN = 0
   jt_6%% = FNCaptionIndexedAnimation__uget_movieIndexedAnimationInterface(this%%)
   jt_9%% = jt_6%%
@@ -156,7 +156,7 @@ DEF FNCaptionIndexedAnimation__m_paintThreedXYZ_4__pOIII(this%%, p_graphics%%, p
   jt_7%% = FNji((FNji((l_x%% + FNCaptionIndexedAnimation__uget_captionDx(this%%))) + FNCaptionIndexedAnimation__uget_dx(this%%)))
   jt_11%% = jt_7%%
   jt_8%% = FNji((FNji((l_y%% + FNCaptionIndexedAnimation__uget_captionDy(this%%))) + FNCaptionIndexedAnimation__uget_dy(this%%)))
-  jv%% = FNjm_paintThreedXYZ_4__hOIII(jt_9%%, jt_10%%, jt_11%%, jt_8%%, l_z%%)
+  jv%% = FNjm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(jt_9%%, jt_10%%, jt_11%%, jt_8%%, l_z%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

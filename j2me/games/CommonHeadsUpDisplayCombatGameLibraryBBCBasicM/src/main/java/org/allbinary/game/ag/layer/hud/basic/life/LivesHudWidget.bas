@@ -42,7 +42,7 @@ DEF FNLivesHudWidget__new_4(p_animationInterface%%, p_lifeInterface%%, p_locatio
 DEF FNLivesHudWidget__m_updateMeasurement_1__pO(this%%, p_graphics%%)
   LOCAL l_graphics%%, l_maxLives%%, l_index%%, jfirst_N69809%%
   l_graphics%% = p_graphics%%
-  jv%% = FNBasicHud__m_updateMeasurement_1__hO(this%%, l_graphics%%)
+  jv%% = FNBasicHud__m_updateMeasurement_1__hO__xGraphics(this%%, l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   l_maxLives%% = FNjm_getMaxlives_0(FNjm_getLifeInterface_0(this%%))
   IF (jexc%% <> 0) THEN = 0
@@ -63,7 +63,7 @@ DEF FNLivesHudWidget__m_updateMeasurement_1__pO(this%%, p_graphics%%)
 DEF FNLivesHudWidget__m_onDisplayChangeEvent_1__pO(this%%, p_displayChangeEvent%%)
   LOCAL l_displayChangeEvent%%
   l_displayChangeEvent%% = p_displayChangeEvent%%
-  jv%% = FNBasicHud__m_onDisplayChangeEvent_1__hO(this%%, l_displayChangeEvent%%)
+  jv%% = FNBasicHud__m_onDisplayChangeEvent_1__hO__xDisplayChangeEvent(this%%, l_displayChangeEvent%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNLivesHudWidget__uset_myFontProcessor(this%%, FNLivesHudWidget__uget_updateMyFontProcessor(this%%))
   = 0
@@ -79,7 +79,7 @@ DEF FNLivesHudWidget__m_setX_1__pI(this%%, p_x%%)
 DEF FNLivesHudWidget__m_paint_1__pO(this%%, p_graphics%%)
   LOCAL l_graphics%%, l_index%%, jfirst_N70275%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%
   l_graphics%% = p_graphics%%
-  jv%% = FNjm_process_1__hO(FNLivesHudWidget__uget_myFontProcessor(this%%), l_graphics%%)
+  jv%% = FNjm_process_1__hO__xGraphics(FNLivesHudWidget__uget_myFontProcessor(this%%), l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   l_index%% = FNjm_get_0(FNjm_getLifeInterface_0(this%%))
   jfirst_N70275%% = TRUE
@@ -91,7 +91,7 @@ DEF FNLivesHudWidget__m_paint_1__pO(this%%, p_graphics%%)
     jt_2%% = jt_0%%
     jt_3%% = l_graphics%%
     jt_1%% = FNjr_aget(FNLivesHudWidget__uget_xArray(this%%), l_index%%)
-    jv%% = FNjm_paintXY_3__hOII(jt_2%%, jt_3%%, jt_1%%, FNjm_getY_0(this%%))
+    jv%% = FNjm_paintXY_3__hOII__xGraphics_int_int(jt_2%%, jt_3%%, jt_1%%, FNjm_getY_0(this%%))
     IF (jexc%% <> 0) THEN EXIT REPEAT
   UNTIL FALSE
   IF (jexc%% <> 0) THEN = 0

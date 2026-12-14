@@ -188,7 +188,7 @@ DEF FNAllBinaryGameCanvas__init_5(this%%, p_commandListener%%, p_gameLayerManage
   jv%% = FNAllBinaryGameCanvas__uset_highScoresHelper(this%%, FNjm_createHighScoresHelper_0(l_highScoresFactoryInterface%%))
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNAllBinaryGameCanvas__uset_gameInitializationInterfaceFactoryInterface(this%%, l_gameInitializationInterfaceFactoryInterface%%)
-  jv%% = FNjm_init_2__hOZ(this%%, l_gameLayerManager%%, l_buffered%%)
+  jv%% = FNjm_init_2__hOZ__xAllBinaryGameLayerManager_boolean(this%%, l_gameLayerManager%%, l_buffered%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNAllBinaryGameCanvas__uset_highScoresFactoryInterface(this%%, l_highScoresFactoryInterface%%)
   jt_0%% = FNjm_getGameType_0(FNjm_getGameInfo_0(FNAllBinaryGameCanvas__uget_gameLayerManager(this%%)))
@@ -248,7 +248,7 @@ DEF FNAllBinaryGameCanvas__m_updateMeasurement_1__pO(this%%, p_graphics%%)
     jt_0%% = FNjm_append_1__hS(FNStringMaker__new_0, FNjgetf_START(FNAllBinaryGameCanvas__uget_commonStrings(this%%)))
     jt_2%% = jt_0%%
     jt_1%% = FNjgetf_FD_WIDTH(FNAllBinaryGameCanvas__uget_canvasStrings(this%%))
-    jt_3%% = FNjm_appendint_1__hI(FNjm_append_1__hS(jt_2%%, jt_1%%), FNMyFontProcessor__s_defaultCharWidth_1__hO(l_font%%))
+    jt_3%% = FNjm_appendint_1__hI(FNjm_append_1__hS(jt_2%%, jt_1%%), FNMyFontProcessor__s_defaultCharWidth_1__hO__xFont(l_font%%))
     jt_5%% = jt_3%%
     jt_4%% = FNjgetf_FD_HEIGHT(FNAllBinaryGameCanvas__uget_canvasStrings(this%%))
     jt_7%% = FNjm_toString_0(FNjm_appendint_1__hI(FNjm_append_1__hS(jt_5%%, jt_4%%), FNjm_getHeight_0(l_font%%)))
@@ -259,18 +259,18 @@ DEF FNAllBinaryGameCanvas__m_updateMeasurement_1__pO(this%%, p_graphics%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     jv%% = FNAllBinaryGameCanvas__uset_fontHeightP(this%%, FNjm_getHeight_0(l_font%%))
     IF (jexc%% <> 0) THEN EXIT REPEAT
-    jv%% = FNjm_updateMeasurement_1__hO(FNAllBinaryGameCanvas__uget_myFormUtil(this%%), l_graphics%%)
+    jv%% = FNjm_updateMeasurement_1__hO__xGraphics(FNAllBinaryGameCanvas__uget_myFormUtil(this%%), l_graphics%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     l_popupMenuRectangle%% = FNjm_getPopupMenuRectangle_0(FNAllBinaryGameCanvas__uget_myFormUtil(this%%))
     IF (jexc%% <> 0) THEN EXIT REPEAT
     l_basicPopupMenuPaintable%% = FNjm_getOpenMenuPaintable_0(this%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
-    jv%% = FNjm_init_1__hO(l_basicPopupMenuPaintable%%, l_popupMenuRectangle%%)
+    jv%% = FNjm_init_1__hO__xRectangle(l_basicPopupMenuPaintable%%, l_popupMenuRectangle%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     IF (FNjm_getPopupMenuInputProcessor_0(this%%) <> FNNoMenuInputProcessor__s_getInstance_0) THEN
       l_popupMenuInputProcessor%% = FNjm_getPopupMenuInputProcessor_0(this%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
-      jv%% = FNjm_init_1__hO(l_popupMenuInputProcessor%%, l_popupMenuRectangle%%)
+      jv%% = FNjm_init_1__hO__xRectangle(l_popupMenuInputProcessor%%, l_popupMenuRectangle%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
     ENDIF
     jv%% = FNAllBinaryGameCanvas__uset_myFontProcessor(this%%, FNMyFontProcessor__s_getInstance_0)
@@ -363,7 +363,7 @@ DEF FNAllBinaryGameCanvas__m_updateMenuFromEvent_1__pO(this%%, p_displayChangeEv
   IF (jexc%% <> 0) THEN = 0
   l_rectangle%% = FNjm_createFormRectangle_0(FNAllBinaryGameCanvas__uget_formUtil(this%%))
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_init_2__hOO(FNAllBinaryGameCanvas__uget_menuForm(this%%), l_rectangle%%, l_formType%%)
+  jv%% = FNjm_init_2__hOO__xRectangle_FormType(FNAllBinaryGameCanvas__uget_menuForm(this%%), l_rectangle%%, l_formType%%)
   IF (jexc%% <> 0) THEN = 0
   IF (FNAllBinaryGameCanvas__uget_currentTouchInputFactory(this%%) <> FNNoButtonsTouchInputFactory__s_getInstance_0) THEN
     jt_0%% = FNAllBinaryGameCanvas__uget_touchButtonFactory(this%%)
@@ -392,7 +392,7 @@ DEF FNAllBinaryGameCanvas__m_processSleep_0(this%%)
   = 0
 = 0
 DEF FNAllBinaryGameCanvas__m_initPopupMenu_0(this%%)
-  LOCAL l_features%%, l_popupMenuRectangle%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%
+  LOCAL l_features%%, l_popupMenuRectangle%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%
   IF (FNAllBinaryGameCanvas__uget_popupMenuInputProcessor(this%%) = FNNoMenuInputProcessor__s_getInstance_0) THEN
     l_features%% = FNFeatures__s_getInstance_0
     IF (jexc%% <> 0) THEN = 0
@@ -404,9 +404,11 @@ DEF FNAllBinaryGameCanvas__m_initPopupMenu_0(this%%)
       jt_0%% = FNjm_getBackgroundBasicColor_0(FNAllBinaryGameCanvas__uget_gameLayerManager(this%%))
       jt_3%% = jt_0%%
       jt_1%% = FNjm_getForegroundBasicColor_0(FNAllBinaryGameCanvas__uget_gameLayerManager(this%%))
-      jv%% = FNjm_setOpenMenuPaintable_1__hO(jt_4%%, FNBasicPopupMenuPaintable__new_3(jt_2%%, jt_3%%, jt_1%%))
+      jv%% = FNjm_setOpenMenuPaintable_1__hO__xBasicPopupMenuPaintable(jt_4%%, FNBasicPopupMenuPaintable__new_3(jt_2%%, jt_3%%, jt_1%%))
       IF (jexc%% <> 0) THEN = 0
-      jv%% = FNjm_setPopupMenuInputProcessor_1__hO(this%%, FNPopupMenuInputProcessor__new_4(FNBasicArrayListD__new_0, (-1), this%%, l_popupMenuRectangle%%))
+      jt_6%% = this%%
+      jt_5%% = FNPopupMenuInputProcessor__new_4(FNBasicArrayListD__new_0, (-1), this%%, l_popupMenuRectangle%%)
+      jv%% = FNjm_setPopupMenuInputProcessor_1__hO__xPopupMenuInputProcessor(jt_6%%, jt_5%%)
       IF (jexc%% <> 0) THEN = 0
     ENDIF
   ELSE
@@ -487,7 +489,7 @@ DEF FNAllBinaryGameCanvas__m_initMenu2_0(this%%)
   jv%% = FNjm_setMenuInputProcessor_1__hO(this%%, FNjm_getPopupMenuInputProcessor_0(this%%))
   IF (jexc%% <> 0) THEN = 0
   IF (l_scrollSelectionForm%% <> FNScrollSelectionFormNoneFactory__s_getInstance_0) THEN
-    jv%% = FNjm_setFormPaintable_1__hO(this%%, FNFormPaintable__new_1(l_scrollSelectionForm%%))
+    jv%% = FNjm_setFormPaintable_1__hO__xFormPaintable(this%%, FNFormPaintable__new_1(l_scrollSelectionForm%%))
     IF (jexc%% <> 0) THEN = 0
   ELSE
   ENDIF
@@ -523,7 +525,7 @@ DEF FNAllBinaryGameCanvas__m_updateMenu_0(this%%)
 = 0
 DEF FNAllBinaryGameCanvas__m_updateMenu2_0(this%%)
   LOCAL l_scrollSelectionForm%%, l_gameLimitedCommandTextItemArrayFactory%%, l_commandTextItemArrayFactory%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, l_items%%
-  LOCAL l_size%%, l_index%%, jfirst_N112075%%, l_formType%%, l_rectangle%%
+  LOCAL l_size%%, l_index%%, jfirst_N112531%%, l_formType%%, l_rectangle%%
   l_scrollSelectionForm%% = FNjm_getMenuForm_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_deleteAll_0(l_scrollSelectionForm%%)
@@ -543,12 +545,12 @@ DEF FNAllBinaryGameCanvas__m_updateMenu2_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   l_size%% = FNjr_alen(l_items%%)
   l_index%% = 0
-  jfirst_N112075%% = TRUE
+  jfirst_N112531%% = TRUE
   REPEAT
-    IF (NOT jfirst_N112075%%) THEN
+    IF (NOT jfirst_N112531%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N112075%% = FALSE
+    jfirst_N112531%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     jv%% = FNjm_append_1(l_scrollSelectionForm%%, FNjr_strOf(FNjr_aget(l_items%%, l_index%%)))
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -558,7 +560,7 @@ DEF FNAllBinaryGameCanvas__m_updateMenu2_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   l_rectangle%% = FNjm_createFormRectangle_0(FNAllBinaryGameCanvas__uget_formUtil(this%%))
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_init_2__hOO(l_scrollSelectionForm%%, l_rectangle%%, l_formType%%)
+  jv%% = FNjm_init_2__hOO__xRectangle_FormType(l_scrollSelectionForm%%, l_rectangle%%, l_formType%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
@@ -713,7 +715,7 @@ DEF FNAllBinaryGameCanvas__m_processorInit_0(this%%)
   = 0
 = 0
 DEF FNAllBinaryGameCanvas__m_setProcessGameProcessorInit_0(this%%)
-  jv%% = FNjm_setProcessGameProcessor_1__hO(this%%, FNGameProcessor__new_1(this%%))
+  jv%% = FNjm_setProcessGameProcessor_1__hO__xGameProcessor(this%%, FNGameProcessor__new_1(this%%))
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
@@ -730,7 +732,7 @@ DEF FNAllBinaryGameCanvas__m_init_2__pOZ(this%%, p_gameLayerManager%%, p_buffere
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_setHighScoreSubmitted_1__hZ(this%%, 0)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_setLayerManager_1__hO(this%%, l_gameLayerManager%%)
+  jv%% = FNjm_setLayerManager_1__hO__xAllBinaryGameLayerManager(this%%, l_gameLayerManager%%)
   IF (jexc%% <> 0) THEN = 0
   IF ((((l_buffered%% <> 0) = 0) AND 1) <> 0) THEN
     l_BUFF_MESSAGE%% = FNjr_str(jls_c32096199f6ed288%%)
@@ -768,7 +770,7 @@ DEF FNAllBinaryGameCanvas__m_init_2__pOZ(this%%, p_gameLayerManager%%, p_buffere
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNAllBinaryGameCanvas__uset_startIntermissionProcessor(this%%, FNProcessor__s_getInstance_0)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_setEndGameStatePaintable_1__hO(this%%, FNEndGamePaintable__new_1(this%%))
+  jv%% = FNjm_setEndGameStatePaintable_1__hO__xEndGamePaintable(this%%, FNEndGamePaintable__new_1(this%%))
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_setEndGamePaintable_1__hU(this%%, FNNullPaintable__s_getInstance_0)
   IF (jexc%% <> 0) THEN = 0
@@ -866,7 +868,7 @@ DEF FNAllBinaryGameCanvas__m_initConfigurable_1__pO(this%%, p_abeClientInformati
 DEF FNAllBinaryGameCanvas__m_initApp_1__pO(this%%, p_abeClientInformation%%)
   LOCAL l_abeClientInformation%%
   l_abeClientInformation%% = p_abeClientInformation%%
-  jv%% = FNjm_initConfigurable_1__hO(this%%, l_abeClientInformation%%)
+  jv%% = FNjm_initConfigurable_1__hO__xAbeClientInformationInterface(this%%, l_abeClientInformation%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_processorInit_0(this%%)
   IF (jexc%% <> 0) THEN = 0
@@ -886,7 +888,7 @@ DEF FNAllBinaryGameCanvas__m_initTouch_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_setResourceLoadingLevel_1__hU(l_gameInitializedEvent%%, FNjgetf_LOAD_TOUCH(l_resourceLoadingLevelFactory%%))
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_fireEvent_1__hO(FNGameInitializedEventHandler__s_getInstance_0, l_gameInitializedEvent%%)
+  jv%% = FNjm_fireEvent_1__hO__xGameInitializedEvent(FNGameInitializedEventHandler__s_getInstance_0, l_gameInitializedEvent%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_defaultList_0(FNAllBinaryGameCanvas__uget_touchButtonFactory(this%%))
   IF (jexc%% <> 0) THEN = 0
@@ -950,7 +952,7 @@ DEF FNAllBinaryGameCanvas__m_initCommands_1__pO(this%%, p_cmdListener%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_addCommands_0(this%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_setCommandListener_1__hO(this%%, l_cmdListener%%)
+  jv%% = FNjm_setCommandListener_1__hO__xCommandListener(this%%, l_cmdListener%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
@@ -1008,10 +1010,10 @@ DEF FNAllBinaryGameCanvas__m_itemStateChanged_1__pO(this%%, p_item%%)
       l_gameFeatureUtil%% = FNGameFeatureUtil__s_getInstance_0
       IF (jexc%% <> 0) THEN EXIT REPEAT
       IF (FNjm_isExclusive_1__hS(l_gameFeatureUtil%%, l_itemLabel%%) <> 0) THEN
-        jv%% = FNjm_updateExclusiveForChoiceGroup_1__hO(l_gameFeatureUtil%%, l_item%%)
+        jv%% = FNjm_updateExclusiveForChoiceGroup_1__hO__xChoiceGroup(l_gameFeatureUtil%%, l_item%%)
         IF (jexc%% <> 0) THEN EXIT REPEAT
       ELSE
-        jv%% = FNjm_updateMultiple_1__hO(l_gameFeatureUtil%%, l_item%%)
+        jv%% = FNjm_updateMultiple_1__hO__xChoiceGroup(l_gameFeatureUtil%%, l_item%%)
         IF (jexc%% <> 0) THEN EXIT REPEAT
       ENDIF
     ENDIF
@@ -1145,7 +1147,7 @@ DEF FNAllBinaryGameCanvas__m_setGameState_1__pO(this%%, p_gameState%%)
   jt_6%% = jt_3%%
   jt_0%% = FNjm_append_1__hS(FNStringMaker__new_0, FNjgetf_GAME_STATE(FNAllBinaryGameCanvas__uget_gameStrings(this%%)))
   jt_2%% = jt_0%%
-  jt_1%% = FNjm_toString_1__hO(FNAllBinaryGameCanvas__uget_stringUtil(this%%), l_gameState%%)
+  jt_1%% = FNjm_toString_1__hO__xGameState(FNAllBinaryGameCanvas__uget_stringUtil(this%%), l_gameState%%)
   jt_4%% = FNjm_toString_0(FNjm_append_1__hS(jt_2%%, jt_1%%))
   jt_7%% = jt_4%%
   jt_8%% = this%%
@@ -1201,20 +1203,20 @@ DEF FNAllBinaryGameCanvas__m_removeAllGameKeyInputListeners_0(this%%)
   = 0
 = 0
 DEF FNAllBinaryGameCanvas__m_removeAllGameKeyInputListeners2_0(this%%)
-  LOCAL l_index%%, jfirst_N120916%%, l_playerGameInput%%
+  LOCAL l_index%%, jfirst_N121372%%, l_playerGameInput%%
   jv%% = FNjm_putF_3__hSOS(FNAllBinaryGameCanvas__uget_logUtil(this%%), FNjr_str(jls_e6b76201bd8c0902%%), this%%, FNjr_str(jls_cedfdef87eae5664%%))
   IF (jexc%% <> 0) THEN = 0
   l_index%% = FNji((FNjm_size_0(FNAllBinaryGameCanvas__uget_localPlayerGameInputList(this%%)) - 1))
-  jfirst_N120916%% = TRUE
+  jfirst_N121372%% = TRUE
   REPEAT
-    IF (NOT jfirst_N120916%%) THEN
+    IF (NOT jfirst_N121372%%) THEN
       l_index%% = FNji((l_index%% - 1))
     ENDIF
-    jfirst_N120916%% = FALSE
+    jfirst_N121372%% = FALSE
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
     l_playerGameInput%% = FNjm_get_1__hI(FNAllBinaryGameCanvas__uget_localPlayerGameInputList(this%%), l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
-    jv%% = FNjm_removeKeyInputListener_1__hO(this%%, l_playerGameInput%%)
+    jv%% = FNjm_removeKeyInputListener_1__hO__xPlayerGameInput(this%%, l_playerGameInput%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     jv%% = FNjm_removeNonAIInputGameKeyEvents_0(l_playerGameInput%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -1225,7 +1227,7 @@ DEF FNAllBinaryGameCanvas__m_removeAllGameKeyInputListeners2_0(this%%)
 DEF FNAllBinaryGameCanvas__m_removeKeyInputListener_1__pO(this%%, p_playerGameInput%%)
   LOCAL l_playerGameInput%%
   l_playerGameInput%% = p_playerGameInput%%
-  jv%% = FNjm_removeListener_1__hO(FNAllBinaryGameCanvas__uget_gameKeyEventHandler(this%%), l_playerGameInput%%)
+  jv%% = FNjm_removeListener_1__hO__xPlayerGameInput(FNAllBinaryGameCanvas__uget_gameKeyEventHandler(this%%), l_playerGameInput%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
@@ -1281,9 +1283,9 @@ DEF FNAllBinaryGameCanvas__m_loadResourceLoadingLevel_1__pO(this%%, p_resourceLo
   l_resourceLoadingLevel%% = p_resourceLoadingLevel%%
   l_gameInitializedEvent%% = FNjgetf_EVENT(FNGameInitializationUtil__s_getInstance_0)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_setResourceLoadingLevel_1__hO(l_gameInitializedEvent%%, l_resourceLoadingLevel%%)
+  jv%% = FNjm_setResourceLoadingLevel_1__hO__xResourceLoadingLevel(l_gameInitializedEvent%%, l_resourceLoadingLevel%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_fireEvent_1__hO(FNGameInitializedEventHandler__s_getInstance_0, l_gameInitializedEvent%%)
+  jv%% = FNjm_fireEvent_1__hO__xGameInitializedEvent(FNGameInitializedEventHandler__s_getInstance_0, l_gameInitializedEvent%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
@@ -1294,7 +1296,7 @@ DEF FNAllBinaryGameCanvas__m_loadResources_1__pI(this%%, p_level%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_setLevel_1__hI(l_gameInitializedEvent%%, l_level%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_fireEvent_1__hO(FNGameInitializedEventHandler__s_getInstance_0, l_gameInitializedEvent%%)
+  jv%% = FNjm_fireEvent_1__hO__xGameInitializedEvent(FNGameInitializedEventHandler__s_getInstance_0, l_gameInitializedEvent%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
@@ -1397,7 +1399,7 @@ DEF FNAllBinaryGameCanvas__m_buildGame_1__pI(this%%, p_portion%%)
   = 0
 = 0
 DEF FNAllBinaryGameCanvas__m_buildGame2_0(this%%)
-  LOCAL jt_0%%, jt_1%%, jt_2%%, l_playerGameInput%%, l_index%%, jfirst_N123512%%, jt_3%%, jt_4%%, jt_5%%
+  LOCAL jt_0%%, jt_1%%, jt_2%%, l_playerGameInput%%, l_index%%, jfirst_N123968%%, jt_3%%, jt_4%%, jt_5%%
   jt_0%% = FNjm_append_1__hS(FNStringMaker__new_0, FNjgetf_ENABLE_PLAYER_GAME_INPUTS(FNAllBinaryGameCanvas__uget_gameInputStrings(this%%)))
   jt_2%% = jt_0%%
   jt_1%% = FNjm_size_0(FNAllBinaryGameCanvas__uget_localPlayerGameInputList(this%%))
@@ -1405,12 +1407,12 @@ DEF FNAllBinaryGameCanvas__m_buildGame2_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   l_playerGameInput%% = 0
   l_index%% = FNji((FNjm_size_0(FNAllBinaryGameCanvas__uget_localPlayerGameInputList(this%%)) - 1))
-  jfirst_N123512%% = TRUE
+  jfirst_N123968%% = TRUE
   REPEAT
-    IF (NOT jfirst_N123512%%) THEN
+    IF (NOT jfirst_N123968%%) THEN
       l_index%% = FNji((l_index%% - 1))
     ENDIF
-    jfirst_N123512%% = FALSE
+    jfirst_N123968%% = FALSE
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
     l_playerGameInput%% = FNjm_get_1__hI(FNAllBinaryGameCanvas__uget_localPlayerGameInputList(this%%), l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -1421,16 +1423,20 @@ DEF FNAllBinaryGameCanvas__m_buildGame2_0(this%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     jv%% = FNjm_removeNonAIInputGameKeyEvents_0(l_playerGameInput%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
-    jv%% = FNjm_addKeyInputListener_1__hO(this%%, l_playerGameInput%%)
+    jv%% = FNjm_addKeyInputListener_1__hO__xPlayerGameInput(this%%, l_playerGameInput%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
   UNTIL FALSE
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
 DEF FNAllBinaryGameCanvas__m_addKeyInputListener_1__pO(this%%, p_playerGameInput%%)
-  LOCAL l_playerGameInput%%
+  LOCAL l_playerGameInput%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%
   l_playerGameInput%% = p_playerGameInput%%
-  jv%% = FNjm_addListenerForPlayer_2__hOI(FNGameKeyEventHandler__s_getInstance_0, l_playerGameInput%%, FNjm_getPlayerInputId_0(l_playerGameInput%%))
+  jt_0%% = FNGameKeyEventHandler__s_getInstance_0
+  jt_2%% = jt_0%%
+  jt_3%% = l_playerGameInput%%
+  jt_1%% = FNjm_getPlayerInputId_0(l_playerGameInput%%)
+  jv%% = FNjm_addListenerForPlayer_2__hOI__xPlayerGameInput_int(jt_2%%, jt_3%%, jt_1%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
@@ -1457,7 +1463,7 @@ DEF FNAllBinaryGameCanvas__m_loadState_0(this%%)
     jt_6%% = (FNjm_size_0(l_hashtable%%) > 0)
   ENDIF
   IF jt_6%% THEN
-    l_levelAsString%% = FNjm_get_1__hO(l_hashtable%%, FNGameInfo__sget_LEVEL_NAME)
+    l_levelAsString%% = FNjm_get_1__hO__xAny(l_hashtable%%, FNGameInfo__sget_LEVEL_NAME)
     IF (jexc%% <> 0) THEN = 0
     l_level%% = FNjm_intValue_0(FNInteger__s_valueOfString_1(l_levelAsString%%))
     IF (jexc%% <> 0) THEN = 0
@@ -1491,7 +1497,7 @@ DEF FNAllBinaryGameCanvas__m_setLoadStateHashtable_1__pO(this%%, p_hashtable%%)
   jt_6%% = jt_3%%
   jt_0%% = FNjm_append_1__hS(FNStringMaker__new_0, FNjgetf_START_LABEL(FNAllBinaryGameCanvas__uget_commonLabels(this%%)))
   jt_2%% = jt_0%%
-  jt_1%% = FNjm_toString_1__hO(FNAllBinaryGameCanvas__uget_stringUtil(this%%), l_hashtable%%)
+  jt_1%% = FNjm_toString_1__hO__xABHashtable(FNAllBinaryGameCanvas__uget_stringUtil(this%%), l_hashtable%%)
   jt_4%% = FNjm_toString_0(FNjm_append_1__hS(jt_2%%, jt_1%%))
   jt_7%% = jt_4%%
   jt_8%% = this%%
@@ -1513,7 +1519,7 @@ DEF FNAllBinaryGameCanvas__m_getCurrentStateHashtable_0(this%%)
   jt_6%% = jt_3%%
   jt_0%% = FNjm_append_1__hS(FNStringMaker__new_0, FNjr_str(jls_aa3129515d500b83%%))
   jt_2%% = jt_0%%
-  jt_1%% = FNjm_toString_1__hO(FNAllBinaryGameCanvas__uget_stringUtil(this%%), l_hashtable%%)
+  jt_1%% = FNjm_toString_1__hO__xABHashtable(FNAllBinaryGameCanvas__uget_stringUtil(this%%), l_hashtable%%)
   jt_4%% = FNjm_toString_0(FNjm_append_1__hS(jt_2%%, jt_1%%))
   jt_7%% = jt_4%%
   jt_8%% = this%%
@@ -1533,7 +1539,7 @@ DEF FNAllBinaryGameCanvas__m_paintGameOver_1__pO(this%%, p_graphics%%)
 DEF FNAllBinaryGameCanvas__m_draw_1__pO(this%%, p_graphics%%)
   LOCAL l_graphics%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%
   l_graphics%% = p_graphics%%
-  jv%% = FNjm_paint_1__hO(FNAllBinaryGameCanvas__uget_colorFillPaintable(this%%), l_graphics%%)
+  jv%% = FNjm_paint_1__hO__xGraphics(FNAllBinaryGameCanvas__uget_colorFillPaintable(this%%), l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   jt_0%% = FNAllBinaryGameCanvas__uget_basicSetColorUtil(this%%)
   jt_2%% = jt_0%%
@@ -1541,29 +1547,29 @@ DEF FNAllBinaryGameCanvas__m_draw_1__pO(this%%, p_graphics%%)
   jt_1%% = FNjm_getForegroundBasicColor_0(FNAllBinaryGameCanvas__uget_gameLayerManager(this%%))
   jv%% = FNjm_setBasicColorP_2__hOU(jt_2%%, jt_3%%, jt_1%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_paint_1__hO(FNAllBinaryGameCanvas__uget_gameSpecificPaintable(this%%), l_graphics%%)
+  jv%% = FNjm_paint_1__hO__xGraphics(FNAllBinaryGameCanvas__uget_gameSpecificPaintable(this%%), l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
 DEF FNAllBinaryGameCanvas__m_clear_1__pO(this%%, p_graphics%%)
   LOCAL l_graphics%%
   l_graphics%% = p_graphics%%
-  jv%% = FNjm_paint_1__hO(FNAllBinaryGameCanvas__uget_colorFillPaintable(this%%), l_graphics%%)
+  jv%% = FNjm_paint_1__hO__xGraphics(FNAllBinaryGameCanvas__uget_colorFillPaintable(this%%), l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
 DEF FNAllBinaryGameCanvas__m_paint_1__pO(this%%, p_graphics%%)
   LOCAL l_graphics%%
   l_graphics%% = p_graphics%%
-  jv%% = FNjm_process_1__hO(FNAllBinaryGameCanvas__uget_myFontProcessor(this%%), l_graphics%%)
+  jv%% = FNjm_process_1__hO__xGraphics(FNAllBinaryGameCanvas__uget_myFontProcessor(this%%), l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_nextRefresh_0(FNAllBinaryGameCanvas__uget_baseGameStatistics(this%%))
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_draw_1__hO(this%%, l_graphics%%)
+  jv%% = FNjm_draw_1__hO__xGraphics(this%%, l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_paint_1__hO(FNAllBinaryGameCanvas__uget_menuPaintable(this%%), l_graphics%%)
+  jv%% = FNjm_paint_1__hO__xGraphics(FNAllBinaryGameCanvas__uget_menuPaintable(this%%), l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_paint_1__hO(FNAllBinaryGameCanvas__uget_progressPaintable(this%%), l_graphics%%)
+  jv%% = FNjm_paint_1__hO__xGraphics(FNAllBinaryGameCanvas__uget_progressPaintable(this%%), l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
@@ -1578,13 +1584,13 @@ DEF FNAllBinaryGameCanvas__m_processEndLevelIntermissionGameState_0(this%%)
 DEF FNAllBinaryGameCanvas__m_nonBotPaint_1__pO(this%%, p_graphics%%)
   LOCAL l_graphics%%
   l_graphics%% = p_graphics%%
-  jv%% = FNjm_paint_1__hO(FNAllBinaryGameCanvas__uget_endGamePaintable(this%%), l_graphics%%)
+  jv%% = FNjm_paint_1__hO__xGraphics(FNAllBinaryGameCanvas__uget_endGamePaintable(this%%), l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_paint_1__hO(FNAllBinaryGameCanvas__uget_intermissionPaintable(this%%), l_graphics%%)
+  jv%% = FNjm_paint_1__hO__xGraphics(FNAllBinaryGameCanvas__uget_intermissionPaintable(this%%), l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_paintIntermission_1__hO(this%%, l_graphics%%)
+  jv%% = FNjm_paintIntermission_1__hO__xGraphics(this%%, l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_paint_1__hO(FNAllBinaryGameCanvas__uget_touchPaintable(this%%), l_graphics%%)
+  jv%% = FNjm_paint_1__hO__xGraphics(FNAllBinaryGameCanvas__uget_touchPaintable(this%%), l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
@@ -2036,7 +2042,7 @@ DEF FNAllBinaryGameCanvas__m_setHighScore2_5__pOSLZZ(this%%, p_abeClientInformat
     IF (jexc%% <> 0) THEN = 0
   ENDIF
   IF (l_autoSubmit%% <> 0) THEN
-    jv%% = FNjm_runTask_1__hO(FNSecondaryThreadPool__s_getInstance_0, FNSaveHighScoreRunnable__new_2(l_isLast%%, l_textBox%%))
+    jv%% = FNjm_runTask_1__hO__xSaveHighScoreRunnable(FNSecondaryThreadPool__s_getInstance_0, FNSaveHighScoreRunnable__new_2(l_isLast%%, l_textBox%%))
     IF (jexc%% <> 0) THEN = 0
   ENDIF
   = 0
@@ -2122,19 +2128,19 @@ DEF FNAllBinaryGameCanvas__m_getRealHighScoresPaintable_0(this%%)
   = 0
 = 0
 DEF FNAllBinaryGameCanvas__m_clearPlayerGameInputList_0(this%%)
-  LOCAL l_playerGameInput%%, l_index%%, jfirst_N132911%%
+  LOCAL l_playerGameInput%%, l_index%%, jfirst_N133367%%
   l_playerGameInput%% = 0
   l_index%% = FNji((FNjm_size_0(FNAllBinaryGameCanvas__uget_localPlayerGameInputList(this%%)) - 1))
-  jfirst_N132911%% = TRUE
+  jfirst_N133367%% = TRUE
   REPEAT
-    IF (NOT jfirst_N132911%%) THEN
+    IF (NOT jfirst_N133367%%) THEN
       l_index%% = FNji((l_index%% - 1))
     ENDIF
-    jfirst_N132911%% = FALSE
+    jfirst_N133367%% = FALSE
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
     l_playerGameInput%% = FNjm_get_1__hI(FNAllBinaryGameCanvas__uget_localPlayerGameInputList(this%%), l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
-    jv%% = FNjm_removeListener_1__hO(FNAllBinaryGameCanvas__uget_gameKeyEventHandler(this%%), l_playerGameInput%%)
+    jv%% = FNjm_removeListener_1__hO__xPlayerGameInput(FNAllBinaryGameCanvas__uget_gameKeyEventHandler(this%%), l_playerGameInput%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
   UNTIL FALSE
   IF (jexc%% <> 0) THEN = 0
@@ -2145,7 +2151,7 @@ DEF FNAllBinaryGameCanvas__m_clearPlayerGameInputList_0(this%%)
 DEF FNAllBinaryGameCanvas__m_addPlayerGameInput_1__pO(this%%, p_playerGameInput%%)
   LOCAL l_playerGameInput%%
   l_playerGameInput%% = p_playerGameInput%%
-  jv%% = FNjm_add_1__hO(FNAllBinaryGameCanvas__uget_localPlayerGameInputList(this%%), l_playerGameInput%%)
+  jv%% = FNjm_add_1__hO__xPlayerGameInput(FNAllBinaryGameCanvas__uget_localPlayerGameInputList(this%%), l_playerGameInput%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

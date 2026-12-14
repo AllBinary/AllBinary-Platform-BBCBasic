@@ -92,12 +92,18 @@ DEF FNRTSPlayerGameInput__new_7(p_gameCanvas%%, p_inputList%%, p_playerInputId%%
   = this%%
 = 0
 DEF FNRTSPlayerGameInput__m_setAllBinaryGameLayerManager_1__pO(this%%, p_allBinaryGameLayerManager%%)
-  LOCAL l_allBinaryGameLayerManager%%
+  LOCAL l_allBinaryGameLayerManager%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%
   l_allBinaryGameLayerManager%% = p_allBinaryGameLayerManager%%
-  jv%% = FNjm_setAllBinaryGameLayerManager_1__hO(FNRTSPlayerGameInput__uget_selectedRTSLayerPlayerGameInput(this%%), l_allBinaryGameLayerManager%%)
+  jt_0%% = FNRTSPlayerGameInput__uget_selectedRTSLayerPlayerGameInput(this%%)
+  jt_2%% = jt_0%%
+  jt_1%% = l_allBinaryGameLayerManager%%
+  jv%% = FNjm_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(jt_2%%, jt_1%%)
   IF (jexc%% <> 0) THEN = 0
   IF (FNRTSPlayerGameInput__uget_selectedRtsFormInput(this%%) <> FNNullRTSFormInputFactory__s_getInstance_0) THEN
-    jv%% = FNjm_setAllBinaryGameLayerManager_1__hO(FNRTSPlayerGameInput__uget_selectedRtsFormInput(this%%), l_allBinaryGameLayerManager%%)
+    jt_3%% = FNRTSPlayerGameInput__uget_selectedRtsFormInput(this%%)
+    jt_5%% = jt_3%%
+    jt_4%% = l_allBinaryGameLayerManager%%
+    jv%% = FNjm_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(jt_5%%, jt_4%%)
     IF (jexc%% <> 0) THEN = 0
   ENDIF
   = 0
@@ -211,21 +217,21 @@ DEF FNRTSPlayerGameInput__m_initInputProcessors_0(this%%)
   = 0
 = 0
 DEF FNRTSPlayerGameInput__m_processInput_1__pO(this%%, p_layerManager%%)
-  LOCAL l_layerManager%%, l_size%%, l_key%%, l_index%%, jfirst_N97708%%, l_gameKeyEvent%%, jt_0%%, l_e%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%
+  LOCAL l_layerManager%%, l_size%%, l_key%%, l_index%%, jfirst_N97809%%, l_gameKeyEvent%%, jt_0%%, jt_1%%, jt_2%%, l_e%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%
   l_layerManager%% = p_layerManager%%
   REPEAT
-    jv%% = FNjm_processMotionInput_1__hO(this%%, l_layerManager%%)
+    jv%% = FNjm_processMotionInput_1__hO__xAllBinaryLayerManager(this%%, l_layerManager%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     l_size%% = FNjm_size_0(FNRTSPlayerGameInput__uget_inputList(this%%))
     IF (jexc%% <> 0) THEN EXIT REPEAT
     l_key%% = 0
     l_index%% = 0
-    jfirst_N97708%% = TRUE
+    jfirst_N97809%% = TRUE
     REPEAT
-      IF (NOT jfirst_N97708%%) THEN
+      IF (NOT jfirst_N97809%%) THEN
         l_index%% = FNji((l_index%% + 1))
       ENDIF
-      jfirst_N97708%% = FALSE
+      jfirst_N97809%% = FALSE
       IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
       l_gameKeyEvent%% = FNjm_get_1__hI(FNRTSPlayerGameInput__uget_inputList(this%%), l_index%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -235,9 +241,11 @@ DEF FNRTSPlayerGameInput__m_processInput_1__pO(this%%, p_layerManager%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
       jv%% = FNjm_processInputKey_1__hI(FNjm_getSelectedBuildingPlayerGameInput_0(this%%), l_key%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
-      jv%% = FNjm_processEvent_2__hOO(FNjr_aget(FNRTSPlayerGameInput__uget_inputProcessorArray(this%%), l_key%%), l_layerManager%%, l_gameKeyEvent%%)
+      jt_0%% = FNjr_aget(FNRTSPlayerGameInput__uget_inputProcessorArray(this%%), l_key%%)
+      jv%% = FNjm_processEvent_2__hOO__xAllBinaryLayerManager_GameKeyEvent(jt_0%%, l_layerManager%%, l_gameKeyEvent%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
-      jv%% = FNjm_processEvent_2__hOO(FNjr_aget(FNRTSPlayerGameInput__uget_removeInputProcessorArray(this%%), l_key%%), l_layerManager%%, l_gameKeyEvent%%)
+      jt_1%% = FNjr_aget(FNRTSPlayerGameInput__uget_removeInputProcessorArray(this%%), l_key%%)
+      jv%% = FNjm_processEvent_2__hOO__xAllBinaryLayerManager_GameKeyEvent(jt_1%%, l_layerManager%%, l_gameKeyEvent%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
     UNTIL FALSE
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -250,20 +258,20 @@ DEF FNRTSPlayerGameInput__m_processInput_1__pO(this%%, p_layerManager%%)
     ENDIF
     EXIT REPEAT
   UNTIL FALSE
-  jt_0%% = (jexc%% <> 0)
-  IF jt_0%% THEN
-    jt_0%% = FNjr_catch(jcid_Exception%%)
+  jt_2%% = (jexc%% <> 0)
+  IF jt_2%% THEN
+    jt_2%% = FNjr_catch(jcid_Exception%%)
   ENDIF
-  IF jt_0%% THEN
+  IF jt_2%% THEN
     l_e%% = jexc%%
     jexc%% = 0
-    jt_1%% = FNRTSPlayerGameInput__uget_logUtil(this%%)
-    jt_4%% = jt_1%%
-    jt_2%% = FNjgetf_EXCEPTION(FNRTSPlayerGameInput__uget_commonStrings(this%%))
-    jt_5%% = jt_2%%
-    jt_6%% = this%%
-    jt_3%% = FNjgetf_PROCESS_INPUT(FNRTSPlayerGameInput__uget_gameInputStrings(this%%))
-    jv%% = FNjm_put_4__hSOSU(jt_4%%, jt_5%%, jt_6%%, jt_3%%, l_e%%)
+    jt_3%% = FNRTSPlayerGameInput__uget_logUtil(this%%)
+    jt_6%% = jt_3%%
+    jt_4%% = FNjgetf_EXCEPTION(FNRTSPlayerGameInput__uget_commonStrings(this%%))
+    jt_7%% = jt_4%%
+    jt_8%% = this%%
+    jt_5%% = FNjgetf_PROCESS_INPUT(FNRTSPlayerGameInput__uget_gameInputStrings(this%%))
+    jv%% = FNjm_put_4__hSOSU(jt_6%%, jt_7%%, jt_8%%, jt_5%%, l_e%%)
     IF (jexc%% <> 0) THEN = 0
   ENDIF
   IF (jexc%% <> 0) THEN = 0
@@ -276,7 +284,8 @@ DEF FNRTSPlayerGameInput__m_processMotionInput_1__pO(this%%, p_layerManager%%)
 = 0
 DEF FNRTSPlayerGameInput__m_select_1__pO(this%%, p_motionGestureEvent%%)
   LOCAL l_motionGestureEvent%%, l_point%%, l_geographicMapCompositeInterface%%, l_geographicMapInterface%%, l_allBinaryTiledLayer%%, l_x%%, l_y%%, l_geographicMapCellPosition%%
-  LOCAL l_layer%%, l_foundRTSLayer%%, l_commonLabels%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%
+  LOCAL jt_0%%, jt_1%%, jt_2%%, l_layer%%, l_foundRTSLayer%%, jt_3%%, jt_4%%, jt_5%%, l_commonLabels%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%, jt_12%%, jt_13%%
+  LOCAL jt_14%%, jt_15%%, jt_16%%, jt_17%%
   l_motionGestureEvent%% = p_motionGestureEvent%%
   l_point%% = FNjm_getCurrentPoint_0(l_motionGestureEvent%%)
   IF (jexc%% <> 0) THEN = 0
@@ -295,7 +304,10 @@ DEF FNRTSPlayerGameInput__m_select_1__pO(this%%, p_motionGestureEvent%%)
   IF (l_geographicMapCellPosition%% <> FNSimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION) THEN
     jv%% = FNjm_add_1__hU(FNSecondaryPlayerQueueFactory__s_getInstance_0, FNSelectSound__s_getInstance_0)
     IF (jexc%% <> 0) THEN = 0
-    l_layer%% = FNjm_getLayerInterface_1__hO(FNRTSPlayerGameInput__uget_layerPositionFinderInterface(this%%), l_geographicMapCellPosition%%)
+    jt_0%% = FNRTSPlayerGameInput__uget_layerPositionFinderInterface(this%%)
+    jt_2%% = jt_0%%
+    jt_1%% = l_geographicMapCellPosition%%
+    l_layer%% = FNjm_getLayerInterface_1__hO__xGeographicMapCellPosition(jt_2%%, jt_1%%)
     IF (jexc%% <> 0) THEN = 0
     IF (l_layer%% = FNAllBinaryLayer__sget_NULL_ALLBINARY_LAYER) THEN
       l_layer%% = FNCollidableDestroyableDamageableLayer__s_getNullInstance_0
@@ -305,24 +317,27 @@ DEF FNRTSPlayerGameInput__m_select_1__pO(this%%, p_motionGestureEvent%%)
       IF (jexc%% <> 0) THEN = 0
     ENDIF
     l_foundRTSLayer%% = l_layer%%
-    jv%% = FNjm_setSelectedRTSLayer_2__hOO(this%%, l_foundRTSLayer%%, l_geographicMapCellPosition%%)
+    jt_4%% = this%%
+    jt_5%% = l_foundRTSLayer%%
+    jt_3%% = l_geographicMapCellPosition%%
+    jv%% = FNjm_setSelectedRTSLayer_2__hOO__xCollidableDestroyableDamageableLayer_GeographicMapCellPosition(jt_4%%, jt_5%%, jt_3%%)
     IF (jexc%% <> 0) THEN = 0
   ELSE
     l_commonLabels%% = FNCommonLabels__s_getInstance_0
     IF (jexc%% <> 0) THEN = 0
-    jt_6%% = FNRTSPlayerGameInput__uget_logUtil(this%%)
-    jt_9%% = jt_6%%
-    jt_0%% = FNjm_append_1__hS(FNjm_append_1__hS(FNStringMaker__new_0, FNjr_str(jls_292220e570c36cc3%%)), FNjgetf_WIDTH_LABEL(l_commonLabels%%))
-    jt_2%% = jt_0%%
-    jt_1%% = FNjm_getWidth_0(l_allBinaryTiledLayer%%)
-    jt_3%% = FNjm_append_1__hS(FNjm_appendint_1__hI(jt_2%%, jt_1%%), FNjgetf_HEIGHT_LABEL(l_commonLabels%%))
-    jt_5%% = jt_3%%
-    jt_4%% = FNjm_getHeight_0(l_allBinaryTiledLayer%%)
-    jt_7%% = FNjm_toString_0(FNjm_appendint_1__hI(jt_5%%, jt_4%%))
-    jt_10%% = jt_7%%
-    jt_11%% = this%%
-    jt_8%% = FNjr_str(jls_99938282f0407185%%)
-    jv%% = FNjm_putF_3__hSOS(jt_9%%, jt_10%%, jt_11%%, jt_8%%)
+    jt_12%% = FNRTSPlayerGameInput__uget_logUtil(this%%)
+    jt_15%% = jt_12%%
+    jt_6%% = FNjm_append_1__hS(FNjm_append_1__hS(FNStringMaker__new_0, FNjr_str(jls_292220e570c36cc3%%)), FNjgetf_WIDTH_LABEL(l_commonLabels%%))
+    jt_8%% = jt_6%%
+    jt_7%% = FNjm_getWidth_0(l_allBinaryTiledLayer%%)
+    jt_9%% = FNjm_append_1__hS(FNjm_appendint_1__hI(jt_8%%, jt_7%%), FNjgetf_HEIGHT_LABEL(l_commonLabels%%))
+    jt_11%% = jt_9%%
+    jt_10%% = FNjm_getHeight_0(l_allBinaryTiledLayer%%)
+    jt_13%% = FNjm_toString_0(FNjm_appendint_1__hI(jt_11%%, jt_10%%))
+    jt_16%% = jt_13%%
+    jt_17%% = this%%
+    jt_14%% = FNjr_str(jls_99938282f0407185%%)
+    jv%% = FNjm_putF_3__hSOS(jt_15%%, jt_16%%, jt_17%%, jt_14%%)
     IF (jexc%% <> 0) THEN = 0
   ENDIF
   = 0
@@ -331,13 +346,13 @@ DEF FNRTSPlayerGameInput__m_setSelectedRTSLayer_2__pOO(this%%, p_rtsLayer%%, p_g
   LOCAL l_rtsLayer%%, l_geographicMapCellPosition%%
   l_rtsLayer%% = p_rtsLayer%%
   l_geographicMapCellPosition%% = p_geographicMapCellPosition%%
-  jv%% = FNjm_setSelectedRTSLayer_1__hO(FNjm_getSelectedBuildingPlayerGameInput_0(this%%), l_rtsLayer%%)
+  jv%% = FNjm_setSelectedRTSLayer_1__hO__xCollidableDestroyableDamageableLayer(FNjm_getSelectedBuildingPlayerGameInput_0(this%%), l_rtsLayer%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
 DEF FNRTSPlayerGameInput__m_paint_1__pO(this%%, p_graphics%%)
   LOCAL l_graphics%%, l_geographicMapCellPosition%%, l_geographicMapCompositeInterface%%, l_geographicMapInterface%%, l_allBinaryTiledLayer%%, l_list%%, l_width%%, l_height%%
-  LOCAL l_index%%, jfirst_N100237%%, l_rtsLayer%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, l_point%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%
+  LOCAL l_index%%, jfirst_N100338%%, l_rtsLayer%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, l_point%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%
   l_graphics%% = p_graphics%%
   l_geographicMapCellPosition%% = FNjm_getSelectedGeographicCellPosition_0(FNjm_getSelectedRtsFormInput_0(this%%))
   IF (jexc%% <> 0) THEN = 0
@@ -355,12 +370,12 @@ DEF FNRTSPlayerGameInput__m_paint_1__pO(this%%, p_graphics%%)
   l_height%% = 0
   IF (FNjm_size_0(l_list%%) > 0) THEN
     l_index%% = FNji((FNjm_size_0(l_list%%) - 1))
-    jfirst_N100237%% = TRUE
+    jfirst_N100338%% = TRUE
     REPEAT
-      IF (NOT jfirst_N100237%%) THEN
+      IF (NOT jfirst_N100338%%) THEN
         l_index%% = FNji((l_index%% - 1))
       ENDIF
-      jfirst_N100237%% = FALSE
+      jfirst_N100338%% = FALSE
       IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
       l_rtsLayer%% = FNjm_get_1__hI(l_list%%, l_index%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -412,7 +427,7 @@ DEF FNRTSPlayerGameInput__m_setSelectedRtsFormInput_1__pO(this%%, p_selectedRtsF
   jt_6%% = jt_3%%
   jt_0%% = FNjm_append_1__hS(FNStringMaker__new_0, FNjr_str(jls_e710b21303f40ba2%%))
   jt_2%% = jt_0%%
-  jt_1%% = FNjm_toString_1__hO(FNStringUtil__s_getInstance_0, l_selectedRtsFormInput%%)
+  jt_1%% = FNjm_toString_1__hO__xRTSFormInput(FNStringUtil__s_getInstance_0, l_selectedRtsFormInput%%)
   jt_4%% = FNjm_toString_0(FNjm_append_1__hS(jt_2%%, jt_1%%))
   jt_7%% = jt_4%%
   jt_8%% = this%%

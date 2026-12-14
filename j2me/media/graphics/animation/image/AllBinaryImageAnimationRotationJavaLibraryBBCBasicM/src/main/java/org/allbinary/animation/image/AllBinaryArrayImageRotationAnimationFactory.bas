@@ -109,7 +109,7 @@ DEF FNAllBinaryArrayImageRotationAnimationFactory__m_initDXY_2__pII(this%%, p_dx
   = 0
 = 0
 DEF FNAllBinaryArrayImageRotationAnimationFactory__m_getInstance_1__pI(this%%, p_instanceId%%)
-  LOCAL l_instanceId%%, l_scaledImageArray%%, l_size%%, l_image%%, l_index%%, jfirst_N74391%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%
+  LOCAL l_instanceId%%, l_scaledImageArray%%, l_size%%, l_image%%, l_index%%, jfirst_N74418%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%
   LOCAL jt_10%%, jt_11%%, jt_12%%, jt_13%%, jt_14%%, jt_15%%, jt_16%%, jt_17%%, jt_18%%, jt_19%%, jt_20%%, jt_21%%, jt_22%%, jt_23%%, jt_24%%, jt_25%%, jt_26%%, jt_27%%, jt_28%%
   l_instanceId%% = p_instanceId%%
   l_scaledImageArray%% = FNjr_newArray(FNjr_alen(FNAllBinaryArrayImageRotationAnimationFactory__uget_imageArray(this%%)))
@@ -118,12 +118,12 @@ DEF FNAllBinaryArrayImageRotationAnimationFactory__m_getInstance_1__pI(this%%, p
   l_image%% = FNjm_getImage_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   l_index%% = 0
-  jfirst_N74391%% = TRUE
+  jfirst_N74418%% = TRUE
   REPEAT
-    IF (NOT jfirst_N74391%%) THEN
+    IF (NOT jfirst_N74418%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N74391%% = FALSE
+    jfirst_N74418%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     jt_10%% = l_scaledImageArray%%
     jt_11%% = l_index%%
@@ -137,7 +137,7 @@ DEF FNAllBinaryArrayImageRotationAnimationFactory__m_getInstance_1__pI(this%%, p
     jt_3%% = FNjgetf_scaleWidth(FNAllBinaryArrayImageRotationAnimationFactory__uget_scaleProperties(this%%))
     jt_9%% = jt_3%%
     jt_4%% = FNjgetf_scaleHeight(FNAllBinaryArrayImageRotationAnimationFactory__uget_scaleProperties(this%%))
-    jv%% = FNjr_aset(jt_10%%, jt_11%%, FNjm_createImage_5__hOIIII(jt_5%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_4%%))
+    jv%% = FNjr_aset(jt_10%%, jt_11%%, FNjm_createImage_5__hOIIII__xImage_int_int_int_int(jt_5%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_4%%))
     IF (jexc%% <> 0) THEN EXIT REPEAT
   UNTIL FALSE
   IF (jexc%% <> 0) THEN = 0

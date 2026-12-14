@@ -181,12 +181,12 @@ DEF FNTitleAnimation__m_paintFrameXY_4__pOIII(this%%, p_graphics%%, p_frame%%, p
   l_y%% = p_y%%
   jv%% = FNjm_setFrame_1__hI(this%%, l_frame%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_paintXY_3__hOII(this%%, l_graphics%%, l_x%%, l_y%%)
+  jv%% = FNjm_paintXY_3__hOII__xGraphics_int_int(this%%, l_graphics%%, l_x%%, l_y%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
 DEF FNTitleAnimation__m_paintXY_3__pOII(this%%, p_graphics%%, p_ax%%, p_ay%%)
-  LOCAL l_graphics%%, l_ax%%, l_ay%%, l_x%%, l_deltaX%%, l_deltaY%%, l_index%%, jfirst_N72338%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%
+  LOCAL l_graphics%%, l_ax%%, l_ay%%, l_x%%, l_deltaX%%, l_deltaY%%, l_index%%, jfirst_N72338%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%
   l_graphics%% = p_graphics%%
   l_ax%% = p_ax%%
   l_ay%% = p_ay%%
@@ -217,7 +217,8 @@ DEF FNTitleAnimation__m_paintXY_3__pOII(this%%, p_graphics%%, p_ax%%, p_ay%%)
       jv%% = FNjm_setBasicColorP_2__hOO(jt_2%%, jt_3%%, jt_1%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
     ENDIF
-    jv%% = FNjm_paintXY_3__hOII(FNjr_aget(FNTitleAnimation__uget_animationInterfaceArray(this%%), l_index%%), l_graphics%%, l_deltaX%%, l_deltaY%%)
+    jt_4%% = FNjr_aget(FNTitleAnimation__uget_animationInterfaceArray(this%%), l_index%%)
+    jv%% = FNjm_paintXY_3__hOII__xGraphics_int_int(jt_4%%, l_graphics%%, l_deltaX%%, l_deltaY%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
   UNTIL FALSE
   IF (jexc%% <> 0) THEN = 0

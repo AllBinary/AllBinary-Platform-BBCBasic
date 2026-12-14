@@ -43,7 +43,7 @@ DEF FNCamelCaseUtil__s_getInstance_0
   = 0
 = 0
 DEF FNCamelCaseUtil__m_getAsCamelCase_2__pSO(this%%, p_string%%, p_stringBuilder%%)
-  LOCAL l_string%%, l_stringBuilder%%, l_stringValidationUtil%%, l_list%%, l_tokenizer%%, l_size%%, l_word%%, l_i%%, jfirst_N68086%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%
+  LOCAL l_string%%, l_stringBuilder%%, l_stringValidationUtil%%, l_list%%, l_tokenizer%%, l_size%%, l_word%%, l_i%%, jfirst_N69269%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%
   l_string%% = p_string%%
   l_stringBuilder%% = p_stringBuilder%%
   l_stringValidationUtil%% = FNStringValidationUtil__s_getInstance_0
@@ -54,18 +54,18 @@ DEF FNCamelCaseUtil__m_getAsCamelCase_2__pSO(this%%, p_string%%, p_stringBuilder
   IF (jexc%% <> 0) THEN = 0
   l_tokenizer%% = FNTokenizer__new_1(FNjgetf_UNDERSCORE(FNCamelCaseUtil__uget_commonSeps(this%%)))
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_getTokensFromString_2__hSO(l_tokenizer%%, l_string%%, l_list%%)
+  jv%% = FNjm_getTokensFromString_2__hSO__xString_BasicArrayList(l_tokenizer%%, l_string%%, l_list%%)
   IF (jexc%% <> 0) THEN = 0
   l_size%% = FNjm_size_0(l_list%%)
   IF (jexc%% <> 0) THEN = 0
   l_word%% = 0
   l_i%% = 0
-  jfirst_N68086%% = TRUE
+  jfirst_N69269%% = TRUE
   REPEAT
-    IF (NOT jfirst_N68086%%) THEN
+    IF (NOT jfirst_N69269%%) THEN
       l_i%% = FNji((l_i%% + 1))
     ENDIF
-    jfirst_N68086%% = FALSE
+    jfirst_N69269%% = FALSE
     IF (NOT (l_i%% < l_size%%)) THEN EXIT REPEAT
     l_word%% = FNjm_get_1__hI(l_list%%, l_i%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT

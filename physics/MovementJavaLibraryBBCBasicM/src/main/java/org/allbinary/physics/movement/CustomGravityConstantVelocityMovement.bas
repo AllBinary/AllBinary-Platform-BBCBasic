@@ -37,7 +37,7 @@ DEF FNCustomGravityConstantVelocityMovement__new_2(p_speedBasicDecimal%%, p_cust
 DEF FNCustomGravityConstantVelocityMovement__m_process_1__pO(this%%, p_layer%%)
   LOCAL l_layer%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, l_velocityProperties%%
   l_layer%% = p_layer%%
-  jv%% = FNBasicConstantVelocityMovement__m_process_1__hO(this%%, l_layer%%)
+  jv%% = FNBasicConstantVelocityMovement__m_process_1__hO__xAllBinaryGameLayer(this%%, l_layer%%)
   IF (jexc%% <> 0) THEN = 0
   jt_0%% = FNCustomGravityConstantVelocityMovement__uget_gravityUtil(this%%)
   jt_3%% = jt_0%%

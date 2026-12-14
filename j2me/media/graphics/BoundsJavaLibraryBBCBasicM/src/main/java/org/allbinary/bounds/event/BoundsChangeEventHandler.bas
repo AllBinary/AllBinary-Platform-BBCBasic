@@ -45,7 +45,7 @@ DEF FNBoundsChangeEventHandler__m_process_2__pOO(this%%, p_eventObject%%, p_even
   l_eventObject%% = p_eventObject%%
   l_eventListenerInterface%% = p_eventListenerInterface%%
   l_boundsChangeEventListener%% = l_eventListenerInterface%%
-  jv%% = FNjm_onBoundsChangeEvent_1__hO(l_boundsChangeEventListener%%, l_eventObject%%)
+  jv%% = FNjm_onBoundsChangeEvent_1__hO__xBoundsChangeEvent(l_boundsChangeEventListener%%, l_eventObject%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

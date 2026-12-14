@@ -51,7 +51,7 @@ DEF FNSimpleWeaponLayer__init_8(this%%, p_name%%, p_remoteInfo%%, p_multiPlayerT
   jv%% = FNWeaponLayer__init_8(jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%, jt_12%%, jt_13%%, jt_14%%, jt_6%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNSimpleWeaponLayer__initFields(this%%)
-  jv%% = FNjm_setCollidableInferface_1__hO(this%%, FNCollidableWeaponBehavior__new_1(1))
+  jv%% = FNjm_setCollidableInferface_1__hO__xCollidableWeaponBehavior(this%%, FNCollidableWeaponBehavior__new_1(1))
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

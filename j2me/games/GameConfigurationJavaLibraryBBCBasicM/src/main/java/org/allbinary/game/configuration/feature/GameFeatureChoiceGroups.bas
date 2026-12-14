@@ -67,7 +67,7 @@ DEF FNGameFeatureChoiceGroups__m_add_2__pSO(this%%, p_name%%, p_list%%)
   LOCAL l_name%%, l_list%%
   l_name%% = p_name%%
   l_list%% = p_list%%
-  jv%% = FNjm_put_2__hSO(FNGameFeatureChoiceGroups__uget_hashtable(this%%), l_name%%, l_list%%)
+  jv%% = FNjm_put_2__hSO__xString_BasicArrayList(FNGameFeatureChoiceGroups__uget_hashtable(this%%), l_name%%, l_list%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

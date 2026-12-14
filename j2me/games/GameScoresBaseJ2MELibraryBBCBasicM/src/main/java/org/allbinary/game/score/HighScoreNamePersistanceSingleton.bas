@@ -75,7 +75,7 @@ DEF FNHighScoreNamePersistanceSingleton__m_deleteAll_2__pOO(this%%, p_abeClientI
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     l_integer%% = FNjr_aget(FNjgetf_objectArray(FNHighScoreNamePersistanceSingleton__uget_nameBasicArrayList(this%%)), l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
-    jv%% = FNjm_delete_3__hOOI(this%%, l_abeClientInformation%%, l_gameInfo%%, FNjm_intValue_0(l_integer%%))
+    jv%% = FNjm_delete_3__hOOI__xAbeClientInformationInterface_GameInfo_int(this%%, l_abeClientInformation%%, l_gameInfo%%, FNjm_intValue_0(l_integer%%))
     IF (jexc%% <> 0) THEN EXIT REPEAT
   UNTIL FALSE
   IF (jexc%% <> 0) THEN = 0
@@ -90,7 +90,7 @@ DEF FNHighScoreNamePersistanceSingleton__m_getRecordId_1__pO(this%%, p_abeClient
   jt_2%% = jt_0%%
   jt_3%% = l_abeClientInformation%%
   jt_1%% = FNHighScoreNamePersistanceSingleton__uget_RECORD_ID(this%%)
-  = FNjm_getRecordId_2__hOS(jt_2%%, jt_3%%, jt_1%%)
+  = FNjm_getRecordId_2__hOS__xAbeClientInformationInterface_String(jt_2%%, jt_3%%, jt_1%%)
   = 0
 = 0
 DEF FNHighScoreNamePersistanceSingleton__m_delete_3__pOOI(this%%, p_abeClientInformation%%, p_gameInfo%%, p_deleteId%%)
@@ -109,7 +109,7 @@ DEF FNHighScoreNamePersistanceSingleton__m_delete_3__pOOI(this%%, p_abeClientInf
     jt_2%% = FNjgetf_delete(FNHighScoreNamePersistanceSingleton__uget_commonStrings(this%%))
     jv%% = FNjm_putF_3__hSOS(jt_3%%, jt_4%%, jt_5%%, jt_2%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
-    l_recordStore%% = FNRecordStore__s_openRecordStore_2__hOZ(FNjm_getRecordId_1__hO(this%%, l_abeClientInformation%%), 1)
+    l_recordStore%% = FNRecordStore__s_openRecordStore_2__hOZ(FNjm_getRecordId_1__hO__xAbeClientInformationInterface(this%%, l_abeClientInformation%%), 1)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     jv%% = FNjm_deleteRecord_1__hI(l_recordStore%%, l_deleteId%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -150,14 +150,14 @@ DEF FNHighScoreNamePersistanceSingleton__m_getIds_0(this%%)
 DEF FNHighScoreNamePersistanceSingleton__m_load_2__pOO(this%%, p_abeClientInformation%%, p_gameInfo%%)
   LOCAL l_abeClientInformation%%, l_gameInfo%%, l_recordStore%%, l_LOADING_ID%%, l_recordEnum%%, l_smallIntegerSingletonFactory%%, l_recordAsBytes%%, l_byteArrayInputStream%%
   LOCAL l_inputStream%%, l_id%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, l_e%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%, jt_12%%, jt_13%%, jt_14%%, jt_15%%
-  LOCAL jsave_N73788%%, jt_16%%, jt_17%%, jt_18%%, jt_19%%, jt_20%%, jt_21%%, jt_22%%
+  LOCAL jt_16%%, jt_17%%, jt_18%%, jt_19%%, jsave_N73788%%, jt_20%%, jt_21%%, jt_22%%, jt_23%%, jt_24%%, jt_25%%, jt_26%%
   l_abeClientInformation%% = p_abeClientInformation%%
   l_gameInfo%% = p_gameInfo%%
   l_recordStore%% = FNNullRecordStore__sget_NULL_RECORD_STORE
   REPEAT
     IF (FNHighScoreNamePersistanceSingleton__uget_name(this%%) = FNjgetf_EMPTY_STRING(FNStringUtil__s_getInstance_0)) THEN
       l_LOADING_ID%% = FNjr_str(jls_abdba8b3292c7f9a%%)
-      l_recordStore%% = FNRecordStore__s_openRecordStore_2__hOZ(FNjm_getRecordId_1__hO(this%%, l_abeClientInformation%%), 1)
+      l_recordStore%% = FNRecordStore__s_openRecordStore_2__hOZ(FNjm_getRecordId_1__hO__xAbeClientInformationInterface(this%%, l_abeClientInformation%%), 1)
       IF (jexc%% <> 0) THEN EXIT REPEAT
       l_recordEnum%% = FNjm_enumerateRecords_3__hUUZ(l_recordStore%%, FNNullRecordFilter__sget_NULL_RECORD_FILTER, FNNullRecordComparator__sget_NULL_RECORD_COMPARATOR, 1)
       IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -177,7 +177,7 @@ DEF FNHighScoreNamePersistanceSingleton__m_load_2__pOO(this%%, p_abeClientInform
         jt_2%% = FNjgetf_LOAD(FNHighScoreNamePersistanceSingleton__uget_commonStrings(this%%))
         jv%% = FNjm_putF_3__hSOS(jt_3%%, jt_4%%, jt_5%%, jt_2%%)
         IF (jexc%% <> 0) THEN EXIT WHILE
-        l_recordAsBytes%% = FNjm_getRecord_2__hOI(FNHighScoreNamePersistanceSingleton__uget_tsUtil(this%%), l_recordStore%%, l_id%%)
+        l_recordAsBytes%% = FNjm_getRecord_2__hOI__xRecordStore_int(FNHighScoreNamePersistanceSingleton__uget_tsUtil(this%%), l_recordStore%%, l_id%%)
         IF (jexc%% <> 0) THEN EXIT WHILE
         l_byteArrayInputStream%% = FNByteArrayInputStream__new_1(l_recordAsBytes%%)
         IF (jexc%% <> 0) THEN EXIT WHILE
@@ -202,18 +202,22 @@ DEF FNHighScoreNamePersistanceSingleton__m_load_2__pOO(this%%, p_abeClientInform
   IF jt_6%% THEN
     l_e%% = jexc%%
     jexc%% = 0
-    jv%% = FNjm_save_3__hOOS(this%%, l_abeClientInformation%%, l_gameInfo%%, FNHighScoreNamePersistanceSingleton__uget_name(this%%))
+    jt_8%% = this%%
+    jt_9%% = l_abeClientInformation%%
+    jt_10%% = l_gameInfo%%
+    jt_7%% = FNHighScoreNamePersistanceSingleton__uget_name(this%%)
+    jv%% = FNjm_save_3__hOOS__xAbeClientInformationInterface_GameInfo_String(jt_8%%, jt_9%%, jt_10%%, jt_7%%)
     IF (jexc%% <> 0) THEN = 0
-    jt_10%% = FNHighScoreNamePersistanceSingleton__uget_logUtil(this%%)
-    jt_13%% = jt_10%%
-    jt_7%% = FNjm_append_1__hS(FNStringMaker__new_0, FNjgetf_EXCEPTION_LABEL(FNHighScoreNamePersistanceSingleton__uget_commonStrings(this%%)))
-    jt_9%% = jt_7%%
-    jt_8%% = FNjm_getStackTrace_1__hU(FNExceptionUtil__s_getInstance_0, l_e%%)
-    jt_11%% = FNjm_toString_0(FNjm_append_1__hS(jt_9%%, jt_8%%))
-    jt_14%% = jt_11%%
-    jt_15%% = this%%
-    jt_12%% = FNjgetf_LOAD(FNHighScoreNamePersistanceSingleton__uget_commonStrings(this%%))
-    jv%% = FNjm_putF_3__hSOS(jt_13%%, jt_14%%, jt_15%%, jt_12%%)
+    jt_14%% = FNHighScoreNamePersistanceSingleton__uget_logUtil(this%%)
+    jt_17%% = jt_14%%
+    jt_11%% = FNjm_append_1__hS(FNStringMaker__new_0, FNjgetf_EXCEPTION_LABEL(FNHighScoreNamePersistanceSingleton__uget_commonStrings(this%%)))
+    jt_13%% = jt_11%%
+    jt_12%% = FNjm_getStackTrace_1__hU(FNExceptionUtil__s_getInstance_0, l_e%%)
+    jt_15%% = FNjm_toString_0(FNjm_append_1__hS(jt_13%%, jt_12%%))
+    jt_18%% = jt_15%%
+    jt_19%% = this%%
+    jt_16%% = FNjgetf_LOAD(FNHighScoreNamePersistanceSingleton__uget_commonStrings(this%%))
+    jv%% = FNjm_putF_3__hSOS(jt_17%%, jt_18%%, jt_19%%, jt_16%%)
     IF (jexc%% <> 0) THEN = 0
   ENDIF
   jsave_N73788%% = jexc%%
@@ -227,20 +231,20 @@ DEF FNHighScoreNamePersistanceSingleton__m_load_2__pOO(this%%, p_abeClientInform
     ENDIF
     EXIT REPEAT
   UNTIL FALSE
-  jt_16%% = (jexc%% <> 0)
-  IF jt_16%% THEN
-    jt_16%% = FNjr_catch(jcid_RecordStoreException%%)
+  jt_20%% = (jexc%% <> 0)
+  IF jt_20%% THEN
+    jt_20%% = FNjr_catch(jcid_RecordStoreException%%)
   ENDIF
-  IF jt_16%% THEN
+  IF jt_20%% THEN
     l_e%% = jexc%%
     jexc%% = 0
-    jt_17%% = FNHighScoreNamePersistanceSingleton__uget_logUtil(this%%)
-    jt_20%% = jt_17%%
-    jt_18%% = FNjgetf_EXCEPTION(FNHighScoreNamePersistanceSingleton__uget_commonStrings(this%%))
-    jt_21%% = jt_18%%
-    jt_22%% = this%%
-    jt_19%% = FNjgetf_LOAD(FNHighScoreNamePersistanceSingleton__uget_commonStrings(this%%))
-    jv%% = FNjm_put_4__hSOSU(jt_20%%, jt_21%%, jt_22%%, jt_19%%, l_e%%)
+    jt_21%% = FNHighScoreNamePersistanceSingleton__uget_logUtil(this%%)
+    jt_24%% = jt_21%%
+    jt_22%% = FNjgetf_EXCEPTION(FNHighScoreNamePersistanceSingleton__uget_commonStrings(this%%))
+    jt_25%% = jt_22%%
+    jt_26%% = this%%
+    jt_23%% = FNjgetf_LOAD(FNHighScoreNamePersistanceSingleton__uget_commonStrings(this%%))
+    jv%% = FNjm_put_4__hSOSU(jt_24%%, jt_25%%, jt_26%%, jt_23%%, l_e%%)
     IF (jexc%% <> 0) THEN = 0
   ENDIF
   IF (jexc%% <> 0) THEN = 0
@@ -267,7 +271,7 @@ DEF FNHighScoreNamePersistanceSingleton__m_save_3__pOOS(this%%, p_abeClientInfor
     jt_2%% = FNjgetf_SAVE(FNHighScoreNamePersistanceSingleton__uget_commonStrings(this%%))
     jv%% = FNjm_putF_3__hSOS(jt_3%%, jt_4%%, jt_5%%, jt_2%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
-    l_recordStore%% = FNRecordStore__s_openRecordStore_2__hOZ(FNjm_getRecordId_1__hO(this%%, l_abeClientInformation%%), 1)
+    l_recordStore%% = FNRecordStore__s_openRecordStore_2__hOZ(FNjm_getRecordId_1__hO__xAbeClientInformationInterface(this%%, l_abeClientInformation%%), 1)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     l_byteArrayOutputStream%% = FNByteArrayOutputStream__new_0
     IF (jexc%% <> 0) THEN EXIT REPEAT

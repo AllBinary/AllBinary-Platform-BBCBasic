@@ -47,7 +47,7 @@ DEF FNScoreHudWidget__m_updateMeasurement_1__pO(this%%, p_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNScoreHudWidget__uset_updateMaxWidth(this%%, FNji((FNjm_getSize_0(l_font%%) * 5)))
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNNumberStringHud__m_updateMeasurement_1__hO(this%%, l_graphics%%)
+  jv%% = FNNumberStringHud__m_updateMeasurement_1__hO__xGraphics(this%%, l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

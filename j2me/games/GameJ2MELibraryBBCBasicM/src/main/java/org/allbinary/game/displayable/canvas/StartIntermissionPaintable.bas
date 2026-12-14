@@ -44,7 +44,7 @@ DEF FNStartIntermissionPaintable__init_4(this%%, p_gameCanvas%%, p_stringArray%%
   jv%% = FNStartIntermissionPaintable__uset_stringArray(this%%, l_stringArray%%)
   jv%% = FNStartIntermissionPaintable__uset_lastWidth(this%%, FNjr_newArray(FNjr_alen(FNStartIntermissionPaintable__uget_stringArray(this%%))))
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_setBasicColorP_1__hO(this%%, l_basicColor%%)
+  jv%% = FNjm_setBasicColorP_1__hO__xBasicColor(this%%, l_basicColor%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNStartIntermissionPaintable__uset_color(this%%, FNjm_intValue_0(l_basicColor%%))
   IF (jexc%% <> 0) THEN = 0
@@ -73,10 +73,10 @@ DEF FNStartIntermissionPaintable__m_updateMeasurement_1__pO(this%%, p_graphics%%
   = 0
 = 0
 DEF FNStartIntermissionPaintable__m_paint_1__pO(this%%, p_graphics%%)
-  LOCAL l_graphics%%, l_existingFont%%, l_displayInfo%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, l_beginWidth%%, l_index%%, jfirst_N83722%%, jt_6%%, jt_7%%, jt_8%%
+  LOCAL l_graphics%%, l_existingFont%%, l_displayInfo%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, l_beginWidth%%, l_index%%, jfirst_N83800%%, jt_6%%, jt_7%%, jt_8%%
   LOCAL jt_9%%, jt_10%%, jt_11%%, jt_12%%, jt_13%%, jt_14%%, jt_15%%, jt_16%%, jt_17%%
   l_graphics%% = p_graphics%%
-  jv%% = FNjm_process_1__hO(FNStartIntermissionPaintable__uget_myFontProcessor(this%%), l_graphics%%)
+  jv%% = FNjm_process_1__hO__xGraphics(FNStartIntermissionPaintable__uget_myFontProcessor(this%%), l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   l_existingFont%% = FNjm_getFont_0(l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
@@ -94,12 +94,12 @@ DEF FNStartIntermissionPaintable__m_paint_1__pO(this%%, p_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   l_beginWidth%% = 0
   l_index%% = FNji((FNjr_alen(FNStartIntermissionPaintable__uget_lineYOffsetArray(this%%)) - 1))
-  jfirst_N83722%% = TRUE
+  jfirst_N83800%% = TRUE
   REPEAT
-    IF (NOT jfirst_N83722%%) THEN
+    IF (NOT jfirst_N83800%%) THEN
       l_index%% = FNji((l_index%% - 1))
     ENDIF
-    jfirst_N83722%% = FALSE
+    jfirst_N83800%% = FALSE
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
     IF (FNStartIntermissionPaintable__uget_hasChanged(this%%) <> 0) THEN
       jt_6%% = FNStartIntermissionPaintable__uget_lastWidth(this%%)
@@ -124,12 +124,12 @@ DEF FNStartIntermissionPaintable__m_paint_1__pO(this%%, p_graphics%%)
   UNTIL FALSE
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNStartIntermissionPaintable__uset_hasChanged(this%%, 0)
-  jv%% = FNjm_setFont_2__hOO(FNStartIntermissionPaintable__uget_fontDebugFactory(this%%), l_existingFont%%, l_graphics%%)
+  jv%% = FNjm_setFont_2__hOO__xFont_Graphics(FNStartIntermissionPaintable__uget_fontDebugFactory(this%%), l_existingFont%%, l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
 DEF FNStartIntermissionPaintable__m_update_0(this%%)
-  LOCAL l_level%%, jt_0%%, jt_1%%, jt_2%%, l_index%%, jfirst_N84468%%
+  LOCAL l_level%%, jt_0%%, jt_1%%, jt_2%%, l_index%%, jfirst_N84546%%
   l_level%% = FNjm_getCurrentLevel_0(FNjm_getGameInfo_0(FNjm_getLayerManager_0(FNStartIntermissionPaintable__uget_gameCanvas(this%%))))
   IF (jexc%% <> 0) THEN = 0
   jt_0%% = FNStartIntermissionPaintable__uget_stringArray(this%%)
@@ -138,12 +138,12 @@ DEF FNStartIntermissionPaintable__m_update_0(this%%)
   jv%% = FNjr_aset(jt_2%%, 0, jt_1%%)
   IF (jexc%% <> 0) THEN = 0
   l_index%% = FNji((FNjr_alen(FNStartIntermissionPaintable__uget_stringArray(this%%)) - 1))
-  jfirst_N84468%% = TRUE
+  jfirst_N84546%% = TRUE
   REPEAT
-    IF (NOT jfirst_N84468%%) THEN
+    IF (NOT jfirst_N84546%%) THEN
       l_index%% = FNji((l_index%% - 1))
     ENDIF
-    jfirst_N84468%% = FALSE
+    jfirst_N84546%% = FALSE
     IF (NOT (l_index%% >= 1)) THEN EXIT REPEAT
     jv%% = FNjr_aset(FNStartIntermissionPaintable__uget_stringArray(this%%), l_index%%, FNStartIntermissionPaintable__uget_EMPTY_STRING(this%%))
     IF (jexc%% <> 0) THEN EXIT REPEAT

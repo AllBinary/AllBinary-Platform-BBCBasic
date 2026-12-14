@@ -47,7 +47,7 @@ DEF FNOpenGLGLUUtils__m_makeByteBuffer_2__pOZ(this%%, p_bmp%%, p_flip%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNOpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ(this%%, p_gl%%, p_glVersion%%, p_target%%, p_level%%, p_generateMipMap%%, p_openGLESImage%%, p_border%%, p_flip%%)
+DEF FNOpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ__xGL10_String_int_int_boolean_OpenGLESImage_int_boolean(this%%, p_gl%%, p_glVersion%%, p_target%%, p_level%%, p_generateMipMap%%, p_openGLESImage%%, p_border%%, p_flip%%)
   LOCAL l_gl%%, l_glVersion%%, l_target%%, l_level%%, l_generateMipMap%%, l_openGLESImage%%, l_border%%, l_flip%%
   l_gl%% = p_gl%%
   l_glVersion%% = p_glVersion%%
@@ -61,7 +61,7 @@ DEF FNOpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ(this%%, p_gl%%, p_glVersion%%, p
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNOpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ(this%%, p_gl%%, p_glVersion%%, p_target%%, p_level%%, p_generateMipMap%%, p_bitmap%%, p_border%%, p_flip%%)
+DEF FNOpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ__xGL10_String_int_int_boolean_OpenGLBitmap_int_boolean(this%%, p_gl%%, p_glVersion%%, p_target%%, p_level%%, p_generateMipMap%%, p_bitmap%%, p_border%%, p_flip%%)
   LOCAL l_gl%%, l_glVersion%%, l_target%%, l_level%%, l_generateMipMap%%, l_bitmap%%, l_border%%, l_flip%%
   l_gl%% = p_gl%%
   l_glVersion%% = p_glVersion%%

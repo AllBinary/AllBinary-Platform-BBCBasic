@@ -102,18 +102,18 @@ DEF FNPickupBehavior__m_doPickupLayer_1__pO(this%%, p_pickupLayerInterface%%)
       jt_2%% = (l_pickedUpLayerType%% = FNjgetf_ENHANCEMENT(l_pickedUpLayerTypeFactory%%))
     ENDIF
     IF jt_2%% THEN
-      jv%% = FNjm_add_1__hO(this%%, l_pickedUpLayerInterfaceFactoryInterface%%)
+      jv%% = FNjm_add_1__hO__xCountedPickedUpLayerInterfaceFactoryInterface(this%%, l_pickedUpLayerInterfaceFactoryInterface%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
     ELSE
       IF (FNjm_getPickedUpLayerType_0(l_pickedUpLayerInterfaceFactoryInterface%%) = FNjgetf_PART(l_pickedUpLayerTypeFactory%%)) THEN
         l_collidableDestroyableDamageableLayer%% = FNPickupBehavior__uget_ownerLayerInterface(this%%)
-        jv%% = FNjm_addPart_1__hO(l_collidableDestroyableDamageableLayer%%, l_pickedUpLayerInterfaceFactoryInterface%%)
+        jv%% = FNjm_addPart_1__hO__xPickedUpLayerInterfaceFactoryInterface(l_collidableDestroyableDamageableLayer%%, l_pickedUpLayerInterfaceFactoryInterface%%)
         IF (jexc%% <> 0) THEN EXIT REPEAT
       ELSE
         IF (l_pickedUpLayerType%% = FNjgetf_NONE(l_pickedUpLayerTypeFactory%%)) THEN
         ELSE
           l_pickupProcessorInterface%% = l_pickedUpLayerInterfaceFactoryInterface%%
-          jv%% = FNjm_doPickup_1__hO(this%%, l_pickupProcessorInterface%%)
+          jv%% = FNjm_doPickup_1__hO__xPickupProcessorInterface(this%%, l_pickupProcessorInterface%%)
           IF (jexc%% <> 0) THEN EXIT REPEAT
         ENDIF
       ENDIF
@@ -142,7 +142,7 @@ DEF FNPickupBehavior__m_add_1__pO(this%%, p_countedPickedUpLayerInterfaceFactory
   l_countedPickedUpLayerInterfaceFactoryInterface%% = p_countedPickedUpLayerInterfaceFactoryInterface%%
   l_partIndex%% = FNji((FNjm_getId_0(l_countedPickedUpLayerInterfaceFactoryInterface%%) + FNPickupBehavior__uget_countedIndex(this%%)))
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_addAt_2__hOI(this%%, l_countedPickedUpLayerInterfaceFactoryInterface%%, l_partIndex%%)
+  jv%% = FNjm_addAt_2__hOI__xCountedPickedUpLayerInterfaceFactoryInterface_int(this%%, l_countedPickedUpLayerInterfaceFactoryInterface%%, l_partIndex%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
@@ -162,7 +162,7 @@ DEF FNPickupBehavior__m_addAt_2__pOI(this%%, p_countedPickedUpLayerInterfaceFact
 = 0
 DEF FNPickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA(this%%, p_pickedUpLayerTypeArray%%)
   LOCAL l_pickedUpLayerTypeArray%%, l_collidableDestroyableDamageableLayer%%, l_partInterfaceArray%%, l_size%%, l_nextCountedLayerInterfaceFactory%%, l_countedPickedUpLayerInterfaceFactory%%
-  LOCAL l_index%%, jfirst_N74677%%, l_index2%%, jfirst_N74775%%
+  LOCAL l_index%%, jfirst_N74692%%, l_index2%%, jfirst_N74790%%
   l_pickedUpLayerTypeArray%% = p_pickedUpLayerTypeArray%%
   l_collidableDestroyableDamageableLayer%% = FNPickupBehavior__uget_ownerLayerInterface(this%%)
   l_partInterfaceArray%% = FNjm_getPartInterfaceArray_0(l_collidableDestroyableDamageableLayer%%)
@@ -171,21 +171,21 @@ DEF FNPickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA(this
   l_nextCountedLayerInterfaceFactory%% = 0
   l_countedPickedUpLayerInterfaceFactory%% = 0
   l_index%% = FNPickupBehavior__uget_countedIndex(this%%)
-  jfirst_N74677%% = TRUE
+  jfirst_N74692%% = TRUE
   REPEAT
-    IF (NOT jfirst_N74677%%) THEN
+    IF (NOT jfirst_N74692%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N74677%% = FALSE
+    jfirst_N74692%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     l_nextCountedLayerInterfaceFactory%% = FNjr_aget(FNjm_getPartInterfaceArray_0(l_collidableDestroyableDamageableLayer%%), l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     l_countedPickedUpLayerInterfaceFactory%% = FNjm_getCountedPickedUpLayerInterfaceFactory_0(l_nextCountedLayerInterfaceFactory%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     l_index2%% = FNjr_alen(l_pickedUpLayerTypeArray%%)
-    jfirst_N74775%% = TRUE
+    jfirst_N74790%% = TRUE
     REPEAT
-      jfirst_N74775%% = FALSE
+      jfirst_N74790%% = FALSE
       l_index2%% = FNji(l_index2%% - 1)
       IF (NOT (l_index2%% >= 0)) THEN EXIT REPEAT
       IF (FNjm_getPickedUpLayerType_0(l_countedPickedUpLayerInterfaceFactory%%) = FNjr_aget(l_pickedUpLayerTypeArray%%, l_index2%%)) THEN
@@ -199,7 +199,7 @@ DEF FNPickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA(this
   = 0
 = 0
 DEF FNPickupBehavior__m_getCountedLayerInterfaceFactoryForSlot_1__pI(this%%, p_slotIndex%%)
-  LOCAL l_slotIndex%%, l_currentSlot%%, l_collidableDestroyableDamageableLayer%%, l_partInterfaceArray%%, l_size%%, l_nextCountedLayerInterfaceFactory%%, l_index%%, jfirst_N75310%%
+  LOCAL l_slotIndex%%, l_currentSlot%%, l_collidableDestroyableDamageableLayer%%, l_partInterfaceArray%%, l_size%%, l_nextCountedLayerInterfaceFactory%%, l_index%%, jfirst_N75325%%
   l_slotIndex%% = p_slotIndex%%
   l_currentSlot%% = 0
   l_collidableDestroyableDamageableLayer%% = FNPickupBehavior__uget_ownerLayerInterface(this%%)
@@ -208,12 +208,12 @@ DEF FNPickupBehavior__m_getCountedLayerInterfaceFactoryForSlot_1__pI(this%%, p_s
   l_size%% = FNjr_alen(l_partInterfaceArray%%)
   l_nextCountedLayerInterfaceFactory%% = 0
   l_index%% = FNPickupBehavior__uget_countedIndex(this%%)
-  jfirst_N75310%% = TRUE
+  jfirst_N75325%% = TRUE
   REPEAT
-    IF (NOT jfirst_N75310%%) THEN
+    IF (NOT jfirst_N75325%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N75310%% = FALSE
+    jfirst_N75325%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     l_nextCountedLayerInterfaceFactory%% = FNjr_aget(FNjm_getPartInterfaceArray_0(l_collidableDestroyableDamageableLayer%%), l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT

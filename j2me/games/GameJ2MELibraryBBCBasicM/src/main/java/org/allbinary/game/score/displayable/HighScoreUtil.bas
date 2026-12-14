@@ -83,7 +83,7 @@ DEF FNHighScoreUtil__m_update_1__pS(this%%, p_name%%)
   = 0
 = 0
 DEF FNHighScoreUtil__m_saveHighScore_0(this%%)
-  LOCAL jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%, l_size%%, l_highScores%%, l_highScoresAsString%%, l_index%%, jfirst_N80081%%, jt_9%%, jt_10%%
+  LOCAL jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%, l_size%%, l_highScores%%, l_highScoresAsString%%, l_index%%, jfirst_N80167%%, jt_9%%, jt_10%%
   LOCAL jt_11%%, jt_12%%, jt_13%%, jt_14%%
   jt_3%% = FNHighScoreUtil__uget_logUtil(this%%)
   jt_6%% = jt_3%%
@@ -107,12 +107,12 @@ DEF FNHighScoreUtil__m_saveHighScore_0(this%%)
   l_highScores%% = 0
   l_highScoresAsString%% = 0
   l_index%% = 0
-  jfirst_N80081%% = TRUE
+  jfirst_N80167%% = TRUE
   REPEAT
-    IF (NOT jfirst_N80081%%) THEN
+    IF (NOT jfirst_N80167%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N80081%% = FALSE
+    jfirst_N80167%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     l_highScores%% = FNjr_aget(FNHighScoreUtil__uget_highScoresArray(this%%), l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT

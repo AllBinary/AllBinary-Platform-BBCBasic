@@ -14,7 +14,7 @@ DEF FNRaceTrackGeographicMap__initFields(this%%)
 DEF FNRaceTrackGeographicMap__init_7(this%%, p_raceTrackInfo%%, p_raceTrackData%%, p_tiledLayerFactoryInterface%%, p_geographicMapCellPositionFactoryInterface%%, p_geographicMapCellPositionBaseFactory%%, p_geographicMapCellTypeFactory%%, p_customMapGeneratorBaseFactory%%)
   LOCAL l_raceTrackInfo%%, l_raceTrackData%%, l_tiledLayerFactoryInterface%%, l_geographicMapCellPositionFactoryInterface%%, l_geographicMapCellPositionBaseFactory%%, l_geographicMapCellTypeFactory%%
   LOCAL l_customMapGeneratorBaseFactory%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%, jt_12%%, jt_13%%, jt_14%%, jt_15%%
-  LOCAL jt_16%%, jt_17%%, jt_18%%, jt_19%%, jt_20%%
+  LOCAL jt_16%%, jt_17%%, jt_18%%, jt_19%%, jt_20%%, jt_21%%, jt_22%%
   l_raceTrackInfo%% = p_raceTrackInfo%%
   l_raceTrackData%% = p_raceTrackData%%
   l_tiledLayerFactoryInterface%% = p_tiledLayerFactoryInterface%%
@@ -22,28 +22,30 @@ DEF FNRaceTrackGeographicMap__init_7(this%%, p_raceTrackInfo%%, p_raceTrackData%
   l_geographicMapCellPositionBaseFactory%% = p_geographicMapCellPositionBaseFactory%%
   l_geographicMapCellTypeFactory%% = p_geographicMapCellTypeFactory%%
   l_customMapGeneratorBaseFactory%% = p_customMapGeneratorBaseFactory%%
-  jt_14%% = this%%
-  jt_15%% = l_raceTrackInfo%%
-  jt_16%% = l_raceTrackData%%
-  jt_9%% = FNjm_getInstance_2__hOO(l_tiledLayerFactoryInterface%%, l_raceTrackInfo%%, l_raceTrackData%%)
-  jt_17%% = jt_9%%
-  jt_0%% = FNBasicGeographicMapFactory__new_0
-  jt_4%% = jt_0%%
-  jt_5%% = l_raceTrackInfo%%
-  jt_6%% = l_raceTrackData%%
-  jt_1%% = l_tiledLayerFactoryInterface%%
-  jt_7%% = jt_1%%
-  jt_2%% = l_geographicMapCellPositionFactoryInterface%%
-  jt_8%% = jt_2%%
-  jt_3%% = l_geographicMapCellTypeFactory%%
-  jt_10%% = FNjm_getInstance_5__hOOOOO(jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%, jt_3%%)
-  jt_18%% = jt_10%%
-  jt_11%% = l_geographicMapCellPositionFactoryInterface%%
+  jt_16%% = this%%
+  jt_17%% = l_raceTrackInfo%%
+  jt_18%% = l_raceTrackData%%
+  jt_11%% = FNjm_getInstance_2__hOO__xRaceTrackInfo_RaceTrackData(l_tiledLayerFactoryInterface%%, l_raceTrackInfo%%, l_raceTrackData%%)
   jt_19%% = jt_11%%
-  jt_12%% = l_geographicMapCellPositionBaseFactory%%
+  jt_0%% = FNBasicGeographicMapFactory__new_0
+  jt_6%% = jt_0%%
+  jt_4%% = l_raceTrackInfo%%
+  jt_7%% = jt_4%%
+  jt_5%% = l_raceTrackData%%
+  jt_8%% = jt_5%%
+  jt_1%% = l_tiledLayerFactoryInterface%%
+  jt_9%% = jt_1%%
+  jt_2%% = l_geographicMapCellPositionFactoryInterface%%
+  jt_10%% = jt_2%%
+  jt_3%% = l_geographicMapCellTypeFactory%%
+  jt_12%% = FNjm_getInstance_5__hOOOOO__xRaceTrackInfo_RaceTrackData_AllBinaryTiledLayerFactoryInterface_GeographicMapCellPositionFactoryInterface_GeographicMapCellTypeFactory(jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_3%%)
   jt_20%% = jt_12%%
-  jt_13%% = l_geographicMapCellTypeFactory%%
-  jv%% = FNBaseRaceTrackGeographicMap__init_7(jt_14%%, jt_15%%, jt_16%%, jt_17%%, jt_18%%, jt_19%%, jt_20%%, jt_13%%)
+  jt_13%% = l_geographicMapCellPositionFactoryInterface%%
+  jt_21%% = jt_13%%
+  jt_14%% = l_geographicMapCellPositionBaseFactory%%
+  jt_22%% = jt_14%%
+  jt_15%% = l_geographicMapCellTypeFactory%%
+  jv%% = FNBaseRaceTrackGeographicMap__init_7(jt_16%%, jt_17%%, jt_18%%, jt_19%%, jt_20%%, jt_21%%, jt_22%%, jt_15%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNRaceTrackGeographicMap__initFields(this%%)
   jv%% = FNRaceTrackGeographicMap__uset_customMapGenerator(this%%, FNjm_create_1__hO(l_customMapGeneratorBaseFactory%%, this%%))

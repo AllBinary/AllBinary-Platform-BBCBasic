@@ -57,7 +57,7 @@ DEF FNImageMiniMapLayer__m_paint_1__pO(this%%, p_graphics%%)
   jt_3%% = FNImageMiniMapLayer__uget_anchor(this%%)
   jv%% = FNjm_drawImage_4__hOUUI(jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_3%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_paintDots_1__hO(this%%, l_graphics%%)
+  jv%% = FNjm_paintDots_1__hO__xGraphics(this%%, l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

@@ -46,19 +46,19 @@ DEF FNImageCache__m_addListener_1__pO(this%%, p_renderer%%)
   = 0
 = 0
 DEF FNImageCache__m_getIndex_1__pO(this%%, p_key%%)
-  LOCAL l_key%%, l_gdResources%%, l_resourceStringArray%%, l_size%%, l_index%%, jfirst_N75331%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%
+  LOCAL l_key%%, l_gdResources%%, l_resourceStringArray%%, l_size%%, l_index%%, jfirst_N75556%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%
   l_key%% = p_key%%
   l_gdResources%% = FNGDResources__s_getInstance_0
   IF (jexc%% <> 0) THEN = 0
   l_resourceStringArray%% = FNjgetf_resourceStringArray(l_gdResources%%)
   l_size%% = FNjr_alen(l_resourceStringArray%%)
   l_index%% = 0
-  jfirst_N75331%% = TRUE
+  jfirst_N75556%% = TRUE
   REPEAT
-    IF (NOT jfirst_N75331%%) THEN
+    IF (NOT jfirst_N75556%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N75331%% = FALSE
+    jfirst_N75556%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     IF (FNjr_aget(l_resourceStringArray%%, l_index%%) = l_key%%) THEN = l_index%%
   UNTIL FALSE
@@ -67,7 +67,7 @@ DEF FNImageCache__m_getIndex_1__pO(this%%, p_key%%)
   jt_6%% = jt_3%%
   jt_0%% = FNjm_append_1__hS(FNStringMaker__new_0, FNjr_str(jls_7f09477b7a02e6f5%%))
   jt_2%% = jt_0%%
-  jt_1%% = FNjm_toString_1__hO(FNStringUtil__s_getInstance_0, l_key%%)
+  jt_1%% = FNjm_toString_1__hO__xAny(FNStringUtil__s_getInstance_0, l_key%%)
   jt_4%% = FNjm_toString_0(FNjm_append_1__hS(jt_2%%, jt_1%%))
   jt_7%% = jt_4%%
   jt_8%% = this%%
@@ -106,7 +106,7 @@ DEF FNImageCache__m_get_3__pSII(this%%, p_caller%%, p_width%%, p_height%%)
         IF (jexc%% <> 0) THEN = 0
         jv%% = FNImageCache__uset_nextIndex(this%%, FNji((FNImageCache__uget_nextIndex(this%%) + 1)))
       ENDIF
-      jv%% = FNjm_add_1__hO(FNjr_aget(FNImageCache__uget_listOfList(this%%), l_foundIndex%%), l_image%%)
+      jv%% = FNjm_add_1__hO__xImage(FNjr_aget(FNImageCache__uget_listOfList(this%%), l_foundIndex%%), l_image%%)
       IF (jexc%% <> 0) THEN = 0
     ENDIF
   ENDIF
@@ -117,22 +117,22 @@ DEF FNImageCache__m_getWithKey_1__pO(this%%, p_key%%)
   LOCAL l_key%%, l_image%%, l_resourceUtil%%, l_resourceInputStream%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, l_e%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%
   LOCAL jt_12%%, jt_13%%, jt_14%%, jt_15%%, jt_16%%, jt_17%%, jt_18%%
   l_key%% = p_key%%
-  l_image%% = FNjm_getImage_1__hO(this%%, l_key%%)
+  l_image%% = FNjm_getImage_1__hO__xAny(this%%, l_key%%)
   IF (jexc%% <> 0) THEN = 0
   IF (l_image%% = FNNullImage__sget_NULL_IMAGE) THEN
     l_resourceUtil%% = FNResourceUtil__s_getInstance_0
     IF (jexc%% <> 0) THEN = 0
-    l_resourceInputStream%% = FNjm_getResourceAsStream_1__hO(l_resourceUtil%%, l_key%%)
+    l_resourceInputStream%% = FNjm_getResourceAsStream_1__hO__xString(l_resourceUtil%%, l_key%%)
     IF (jexc%% <> 0) THEN = 0
     IF (l_resourceInputStream%% = 0) THEN
       jt_0%% = FNjm_append_1__hS(FNStringMaker__new_0, FNjr_str(jls_bb796730d8e2dc15%%))
       jt_2%% = jt_0%%
-      jt_1%% = FNjm_toString_1__hO(FNStringUtil__s_getInstance_0, l_key%%)
+      jt_1%% = FNjm_toString_1__hO__xAny(FNStringUtil__s_getInstance_0, l_key%%)
       jv%% = FNjthrow(FNRuntimeException__new_1(FNjm_toString_0(FNjm_append_1__hS(jt_2%%, jt_1%%))))
       IF (jexc%% <> 0) THEN = 0
     ENDIF
     REPEAT
-      l_image%% = FNjm_createImageFromInputStream_2__hOO(this%%, l_key%%, l_resourceInputStream%%)
+      l_image%% = FNjm_createImageFromInputStream_2__hOO__xAny_InputStream(this%%, l_key%%, l_resourceInputStream%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
       EXIT REPEAT
     UNTIL FALSE
@@ -155,7 +155,7 @@ DEF FNImageCache__m_getWithKey_1__pO(this%%, p_key%%)
       jt_16%% = jt_13%%
       jt_10%% = FNjm_append_1__hS(FNStringMaker__new_0, FNjr_str(jls_8f93719c01c8bab8%%))
       jt_12%% = jt_10%%
-      jt_11%% = FNjm_toString_1__hO(FNStringUtil__s_getInstance_0, l_resourceInputStream%%)
+      jt_11%% = FNjm_toString_1__hO__xInputStream(FNStringUtil__s_getInstance_0, l_resourceInputStream%%)
       jt_14%% = FNjm_toString_0(FNjm_append_1__hS(jt_12%%, jt_11%%))
       jt_17%% = jt_14%%
       jt_18%% = this%%
@@ -170,7 +170,7 @@ DEF FNImageCache__m_getWithKey_1__pO(this%%, p_key%%)
       IF (jexc%% <> 0) THEN = 0
       jv%% = FNThread__s_sleep_1__hI(100)
       IF (jexc%% <> 0) THEN = 0
-      l_image%% = FNjm_createImageFromInputStream_2__hOO(this%%, l_key%%, l_resourceInputStream%%)
+      l_image%% = FNjm_createImageFromInputStream_2__hOO__xAny_InputStream(this%%, l_key%%, l_resourceInputStream%%)
       IF (jexc%% <> 0) THEN = 0
     ENDIF
     IF (jexc%% <> 0) THEN = 0
@@ -179,7 +179,7 @@ DEF FNImageCache__m_getWithKey_1__pO(this%%, p_key%%)
       jv%% = FNjm_close_0(l_resourceInputStream%%)
       IF (jexc%% <> 0) THEN = 0
     ENDIF
-    jv%% = FNjm_put_2__hOO(FNImageCache__uget_hashtable(this%%), l_key%%, l_image%%)
+    jv%% = FNjm_put_2__hOO__xAny_Image(FNImageCache__uget_hashtable(this%%), l_key%%, l_image%%)
     IF (jexc%% <> 0) THEN = 0
   ENDIF
   = l_image%%

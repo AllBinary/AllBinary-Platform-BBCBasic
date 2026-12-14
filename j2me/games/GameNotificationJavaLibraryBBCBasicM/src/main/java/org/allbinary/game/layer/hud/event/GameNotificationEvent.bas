@@ -28,7 +28,7 @@ DEF FNGameNotificationEvent__init_5(this%%, p_anyType%%, p_string%%, p_seconds%%
   jv%% = FNjm_setString_1__hS(this%%, l_string%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNGameNotificationEvent__uset_seconds(this%%, l_seconds%%)
-  jv%% = FNjm_setBasicColorP_1__hO(this%%, l_basicColor%%)
+  jv%% = FNjm_setBasicColorP_1__hO__xBasicColor(this%%, l_basicColor%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNGameNotificationEvent__uset_removeable(this%%, l_permanent%%)
   = 0

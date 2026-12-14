@@ -55,11 +55,12 @@ DEF FNBaseGameInitialization__m_initKey_1__pI(this%%, p_portion%%)
   = 0
 = 0
 DEF FNBaseGameInitialization__m_initKeyMapping_2__pOI(this%%, p_abeClientInformation%%, p_portion%%)
-  LOCAL l_abeClientInformation%%, l_portion%%
+  LOCAL l_abeClientInformation%%, l_portion%%, jt_0%%
   l_abeClientInformation%% = p_abeClientInformation%%
   l_portion%% = p_portion%%
   IF (FNjm_isChangedFeature_1__hU(FNChangedGameFeatureListener__s_getInstance_0, FNjgetf_INPUT_MAPPING(FNInputFeatureFactory__s_getInstance_0)) <> 0) THEN
-    jv%% = FNjm_init_1__hO(FNjm_getPersistentInputMappingInstance_0(FNPlatformInputMappingFactory__s_getInstance_0), l_abeClientInformation%%)
+    jt_0%% = FNjm_getPersistentInputMappingInstance_0(FNPlatformInputMappingFactory__s_getInstance_0)
+    jv%% = FNjm_init_1__hO__xAbeClientInformationInterface(jt_0%%, l_abeClientInformation%%)
     IF (jexc%% <> 0) THEN = 0
     jv%% = FNjm_addNormalPortion_2__hIS(FNProgressCanvasFactory__s_getInstance_0, 50, FNjr_str(jls_49b2129680e9e9bf%%))
     IF (jexc%% <> 0) THEN = 0
@@ -92,7 +93,7 @@ DEF FNBaseGameInitialization__m_init_3__pOOI(this%%, p_abeClientInformation%%, p
     IF (jexc%% <> 0) THEN = 0
     jv%% = FNjm_initKey_1__hI(this%%, FNjm_getPortion_0(this%%))
     IF (jexc%% <> 0) THEN = 0
-    jv%% = FNjm_initKeyMapping_2__hOI(this%%, l_abeClientInformation%%, FNjm_getPortion_0(this%%))
+    jv%% = FNjm_initKeyMapping_2__hOI__xAbeClientInformationInterface_int(this%%, l_abeClientInformation%%, FNjm_getPortion_0(this%%))
     IF (jexc%% <> 0) THEN = 0
     jv%% = FNjm_init_0(FNGameKeyEventFactory__s_getInstance_0)
     IF (jexc%% <> 0) THEN = 0

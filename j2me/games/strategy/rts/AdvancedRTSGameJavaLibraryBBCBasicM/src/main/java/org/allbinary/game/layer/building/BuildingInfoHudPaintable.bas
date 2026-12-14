@@ -116,7 +116,7 @@ DEF FNBuildingInfoHudPaintable__m_updateMeasurement_1__pO(this%%, p_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   jt_3%% = FNBuildingInfoHudPaintable__uget_maxHealthHud(this%%)
   jt_5%% = jt_3%%
-  jt_4%% = FNji((FNBuildingInfoHudPaintable__uget_textX(this%%) + FNMyFontProcessor__s_defaultStringWidth_2__hOI(l_font%%, l_totalLength%%)))
+  jt_4%% = FNji((FNBuildingInfoHudPaintable__uget_textX(this%%) + FNMyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int(l_font%%, l_totalLength%%)))
   jv%% = FNjm_setX_1__hU(jt_5%%, jt_4%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNBuildingInfoHudPaintable__uset_myFontProcessor(this%%, FNMyFontProcessor__s_getInstance_0)
@@ -126,32 +126,32 @@ DEF FNBuildingInfoHudPaintable__m_updateMeasurement_1__pO(this%%, p_graphics%%)
 DEF FNBuildingInfoHudPaintable__m_setBasicColorP_1__pO(this%%, p_basicColor%%)
   LOCAL l_basicColor%%
   l_basicColor%% = p_basicColor%%
-  jv%% = FNSelectionHudPaintable__m_setBasicColorP_1__hO(this%%, l_basicColor%%)
+  jv%% = FNSelectionHudPaintable__m_setBasicColorP_1__hO__xBasicColor(this%%, l_basicColor%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_setBasicColorP_1__hO(FNBuildingInfoHudPaintable__uget_productivityHud(this%%), l_basicColor%%)
+  jv%% = FNjm_setBasicColorP_1__hO__xBasicColor(FNBuildingInfoHudPaintable__uget_productivityHud(this%%), l_basicColor%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_setBasicColorP_1__hO(FNBuildingInfoHudPaintable__uget_efficiencyHud(this%%), l_basicColor%%)
+  jv%% = FNjm_setBasicColorP_1__hO__xBasicColor(FNBuildingInfoHudPaintable__uget_efficiencyHud(this%%), l_basicColor%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_setBasicColorP_1__hO(FNBuildingInfoHudPaintable__uget_healthHud(this%%), l_basicColor%%)
+  jv%% = FNjm_setBasicColorP_1__hO__xBasicColor(FNBuildingInfoHudPaintable__uget_healthHud(this%%), l_basicColor%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_setBasicColorP_1__hO(FNBuildingInfoHudPaintable__uget_maxHealthHud(this%%), l_basicColor%%)
+  jv%% = FNjm_setBasicColorP_1__hO__xBasicColor(FNBuildingInfoHudPaintable__uget_maxHealthHud(this%%), l_basicColor%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
 DEF FNBuildingInfoHudPaintable__m_paint_1__pO(this%%, p_graphics%%)
   LOCAL l_graphics%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%
   l_graphics%% = p_graphics%%
-  jv%% = FNSelectionHudPaintable__m_paint_1__hO(this%%, l_graphics%%)
+  jv%% = FNSelectionHudPaintable__m_paint_1__hO__xGraphics(this%%, l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_process_1__hO(FNBuildingInfoHudPaintable__uget_myFontProcessor(this%%), l_graphics%%)
+  jv%% = FNjm_process_1__hO__xGraphics(FNBuildingInfoHudPaintable__uget_myFontProcessor(this%%), l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_paint_1__hO(FNBuildingInfoHudPaintable__uget_productivityHud(this%%), l_graphics%%)
+  jv%% = FNjm_paint_1__hO__xGraphics(FNBuildingInfoHudPaintable__uget_productivityHud(this%%), l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_paint_1__hO(FNBuildingInfoHudPaintable__uget_efficiencyHud(this%%), l_graphics%%)
+  jv%% = FNjm_paint_1__hO__xGraphics(FNBuildingInfoHudPaintable__uget_efficiencyHud(this%%), l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_paint_1__hO(FNBuildingInfoHudPaintable__uget_healthHud(this%%), l_graphics%%)
+  jv%% = FNjm_paint_1__hO__xGraphics(FNBuildingInfoHudPaintable__uget_healthHud(this%%), l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_paint_1__hO(FNBuildingInfoHudPaintable__uget_maxHealthHud(this%%), l_graphics%%)
+  jv%% = FNjm_paint_1__hO__xGraphics(FNBuildingInfoHudPaintable__uget_maxHealthHud(this%%), l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   jt_0%% = FNjm_getAnimationInterface_0(this%%)
   jt_3%% = jt_0%%
@@ -189,20 +189,20 @@ DEF FNBuildingInfoHudPaintable__m_setRtsLayer_1__pO(this%%, p_rtsLayer%%)
   jv%% = FNBuildingInfoHudPaintable__uset_rtsLayer(this%%, l_rtsLayer%%)
   = 0
 = 0
-REM jclass BuildingNumberHud extends SelectionHudPaintable
+REM jclass BuildingNumberHud extends NumberStringHud
 REM jfield BuildingNumberHud baseTextX baseY row prefixLength positionBeforeMeasurement
 REM jouter BuildingNumberHud BuildingInfoHudPaintable
 REM jglobal o_BuildingNumberHud__sinit%% 0
 DEF FNBuildingNumberHud__clinit
   IF (o_BuildingNumberHud__sinit%% <> 0) THEN = 0
   o_BuildingNumberHud__sinit%% = 1
-  jv%% = FNSelectionHudPaintable__clinit
+  jv%% = FNNumberStringHud__clinit
   = 0
 = 0
 DEF FNBuildingNumberHud__initFields(this%%)
   = 0
 = 0
-DEF FNBuildingInfoHudPaintable__init_9(this%%, p_label%%, p_maximum%%, p_basicHudFactory%%, p_basicColor%%, p_baseTextX%%, p_baseY%%, p_row%%, p_prefixLength%%, p_positionBeforeMeasurement%%)
+DEF FNBuildingNumberHud__init_9(this%%, p_label%%, p_maximum%%, p_basicHudFactory%%, p_basicColor%%, p_baseTextX%%, p_baseY%%, p_row%%, p_prefixLength%%, p_positionBeforeMeasurement%%)
   LOCAL l_label%%, l_maximum%%, l_basicHudFactory%%, l_basicColor%%, l_baseTextX%%, l_baseY%%, l_row%%, l_prefixLength%%, l_positionBeforeMeasurement%%, jt_0%%, jt_1%%, jt_2%%
   LOCAL jt_3%%, jt_4%%, jt_5%%
   l_label%% = p_label%%
@@ -220,20 +220,20 @@ DEF FNBuildingInfoHudPaintable__init_9(this%%, p_label%%, p_maximum%%, p_basicHu
   jt_0%% = FNjgetf_ABSOLUTE(l_basicHudFactory%%)
   jt_5%% = jt_0%%
   jt_1%% = FNjgetf_HORIZONTAL(l_basicHudFactory%%)
-  jv%% = FNSelectionHudPaintable__init_6(jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_1%%, 0, l_basicColor%%)
+  jv%% = FNNumberStringHud__init_6(jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_1%%, 0, l_basicColor%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNBuildingInfoHudPaintable__initFields(this%%)
-  jv%% = FNBuildingInfoHudPaintable__uset_baseTextX(this%%, l_baseTextX%%)
-  jv%% = FNBuildingInfoHudPaintable__uset_baseY(this%%, l_baseY%%)
-  jv%% = FNBuildingInfoHudPaintable__uset_row(this%%, l_row%%)
-  jv%% = FNBuildingInfoHudPaintable__uset_prefixLength(this%%, l_prefixLength%%)
-  jv%% = FNBuildingInfoHudPaintable__uset_positionBeforeMeasurement(this%%, l_positionBeforeMeasurement%%)
+  jv%% = FNBuildingNumberHud__initFields(this%%)
+  jv%% = FNBuildingNumberHud__uset_baseTextX(this%%, l_baseTextX%%)
+  jv%% = FNBuildingNumberHud__uset_baseY(this%%, l_baseY%%)
+  jv%% = FNBuildingNumberHud__uset_row(this%%, l_row%%)
+  jv%% = FNBuildingNumberHud__uset_prefixLength(this%%, l_prefixLength%%)
+  jv%% = FNBuildingNumberHud__uset_positionBeforeMeasurement(this%%, l_positionBeforeMeasurement%%)
   = 0
 = 0
-DEF FNBuildingInfoHudPaintable__new_9(p_label%%, p_maximum%%, p_basicHudFactory%%, p_basicColor%%, p_baseTextX%%, p_baseY%%, p_row%%, p_prefixLength%%, p_positionBeforeMeasurement%%)
+DEF FNBuildingNumberHud__new_9(p_label%%, p_maximum%%, p_basicHudFactory%%, p_basicColor%%, p_baseTextX%%, p_baseY%%, p_row%%, p_prefixLength%%, p_positionBeforeMeasurement%%)
   LOCAL this%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%, jt_12%%, jt_13%%, jt_14%%
-  jv%% = FNBuildingInfoHudPaintable__clinit
-  this%% = FNjnew(jcid_BuildingInfoHudPaintable%%, jsize_BuildingInfoHudPaintable%%)
+  jv%% = FNBuildingNumberHud__clinit
+  this%% = FNjnew(jcid_BuildingNumberHud%%, jsize_BuildingNumberHud%%)
   jt_6%% = this%%
   jt_7%% = p_label%%
   jt_1%% = p_maximum%%
@@ -249,29 +249,29 @@ DEF FNBuildingInfoHudPaintable__new_9(p_label%%, p_maximum%%, p_basicHudFactory%
   jt_5%% = p_prefixLength%%
   jt_14%% = jt_5%%
   jt_0%% = p_positionBeforeMeasurement%%
-  jv%% = FNBuildingInfoHudPaintable__init_9(jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%, jt_12%%, jt_13%%, jt_14%%, jt_0%%)
+  jv%% = FNBuildingNumberHud__init_9(jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%, jt_12%%, jt_13%%, jt_14%%, jt_0%%)
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNBuildingInfoHudPaintable__m_updateMeasurement_1__pO(this%%, p_graphics%%)
+DEF FNBuildingNumberHud__m_updateMeasurement_1__pO(this%%, p_graphics%%)
   LOCAL l_graphics%%, l_font%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%
   l_graphics%% = p_graphics%%
-  IF ((((FNBuildingInfoHudPaintable__uget_positionBeforeMeasurement(this%%) <> 0) = 0) AND 1) <> 0) THEN
-    jv%% = FNSelectionHudPaintable__m_updateMeasurement_1__hO(this%%, l_graphics%%)
+  IF ((((FNBuildingNumberHud__uget_positionBeforeMeasurement(this%%) <> 0) = 0) AND 1) <> 0) THEN
+    jv%% = FNNumberStringHud__m_updateMeasurement_1__hO__xGraphics(this%%, l_graphics%%)
     IF (jexc%% <> 0) THEN = 0
   ENDIF
   l_font%% = FNjm_getFont_0(l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   jt_1%% = this%%
-  jt_0%% = (FNBuildingInfoHudPaintable__uget_baseTextX(this%%) + FNji((FNBuildingInfoHudPaintable__uget_prefixLength(this%%) * FNjm_getHeight_0(l_font%%))))
-  jv%% = FNBuildingInfoHudPaintable__uset_updateMaxWidth(jt_1%%, FNji(jt_0%%))
+  jt_0%% = FNji((FNBuildingNumberHud__uget_baseTextX(this%%) + FNji((FNBuildingNumberHud__uget_prefixLength(this%%) * FNjm_getHeight_0(l_font%%)))))
+  jv%% = FNBuildingNumberHud__uset_updateMaxWidth(jt_1%%, jt_0%%)
   IF (jexc%% <> 0) THEN = 0
   jt_3%% = this%%
-  jt_2%% = FNji((FNBuildingInfoHudPaintable__uget_baseY(this%%) + FNji((FNBuildingInfoHudPaintable__uget_row(this%%) * FNjm_getHeight_0(l_font%%)))))
-  jv%% = FNBuildingInfoHudPaintable__uset_updateMaxHeight(jt_3%%, jt_2%%)
+  jt_2%% = FNji((FNBuildingNumberHud__uget_baseY(this%%) + FNji((FNBuildingNumberHud__uget_row(this%%) * FNjm_getHeight_0(l_font%%)))))
+  jv%% = FNBuildingNumberHud__uset_updateMaxHeight(jt_3%%, jt_2%%)
   IF (jexc%% <> 0) THEN = 0
-  IF (FNBuildingInfoHudPaintable__uget_positionBeforeMeasurement(this%%) <> 0) THEN
-    jv%% = FNSelectionHudPaintable__m_updateMeasurement_1__hO(this%%, l_graphics%%)
+  IF (FNBuildingNumberHud__uget_positionBeforeMeasurement(this%%) <> 0) THEN
+    jv%% = FNNumberStringHud__m_updateMeasurement_1__hO__xGraphics(this%%, l_graphics%%)
     IF (jexc%% <> 0) THEN = 0
   ENDIF
   = 0

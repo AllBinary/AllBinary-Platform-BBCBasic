@@ -64,7 +64,7 @@ DEF FNLockedFeatureNotificationUtil__m_fireWithColor_1__pO(this%%, p_basicColor%
   l_basicColor%% = p_basicColor%%
   jv%% = FNjm_add_1__hU(FNPrimaryPlayerQueueFactory__s_getInstance_0, FNErrorSound__s_getInstance_0)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_setBasicColorP_1__hO(FNLockedFeatureNotificationUtil__uget_gameNotificationEvent(this%%), l_basicColor%%)
+  jv%% = FNjm_setBasicColorP_1__hO__xBasicColor(FNLockedFeatureNotificationUtil__uget_gameNotificationEvent(this%%), l_basicColor%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_fireEvent_1__hO(FNGameNotificationEventHandler__s_getInstance_0, FNLockedFeatureNotificationUtil__uget_gameNotificationEvent(this%%))
   IF (jexc%% <> 0) THEN = 0

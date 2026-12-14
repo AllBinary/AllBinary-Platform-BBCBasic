@@ -25,10 +25,15 @@ DEF FNFrictionProperties__new_0
   = this%%
 = 0
 DEF FNFrictionProperties__m_friction_2__pOI(this%%, p_velocityProperties%%, p_nominator%%)
-  LOCAL l_velocityProperties%%, l_nominator%%
+  LOCAL l_velocityProperties%%, l_nominator%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%
   l_velocityProperties%% = p_velocityProperties%%
   l_nominator%% = p_nominator%%
-  jv%% = FNjm_reduce_3__hOII(FNDragVelocityBehavior__sget_instance, l_velocityProperties%%, l_nominator%%, FNFrictionData__s_getFrictionDenominator_0)
+  jt_0%% = FNDragVelocityBehavior__sget_instance
+  jt_2%% = jt_0%%
+  jt_3%% = l_velocityProperties%%
+  jt_4%% = l_nominator%%
+  jt_1%% = FNFrictionData__s_getFrictionDenominator_0
+  jv%% = FNjm_reduce_3__hOII__xVelocityProperties_int_int(jt_2%%, jt_3%%, jt_4%%, jt_1%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

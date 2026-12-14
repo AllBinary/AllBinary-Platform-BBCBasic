@@ -76,9 +76,9 @@ DEF FNTextAnimation__m_paintXY_3__pOII(this%%, p_graphics%%, p_x%%, p_y%%)
   l_graphics%% = p_graphics%%
   l_x%% = p_x%%
   l_y%% = p_y%%
-  jv%% = FNjm_process_1__hO(FNTextAnimation__uget_myFontProcessor(this%%), l_graphics%%)
+  jv%% = FNjm_process_1__hO__xGraphics(FNTextAnimation__uget_myFontProcessor(this%%), l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_paintXYNoUpdate_3__hOII(this%%, l_graphics%%, l_x%%, l_y%%)
+  jv%% = FNjm_paintXYNoUpdate_3__hOII__xGraphics_int_int(this%%, l_graphics%%, l_x%%, l_y%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

@@ -238,7 +238,7 @@ DEF FNOpenGLCapabilities__m_initCapabilities_1__pO(this%%, p_gl%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     IF (FNjm_isDefault_1__hU(l_features%%, FNjgetf_OPENGL_AUTO_SELECT(l_openGLFeatureFactory%%)) <> 0) THEN
       IF (FNOpenGLCapabilities__uget_vertexBufferObjectSupport(this%%) <> 0) THEN
-        jv%% = FNjm_setImageFactory_1__hO(l_openGLImageSpecificFactory%%, FNOpenGLESGL11VBOImageFactory__new_0)
+        jv%% = FNjm_setImageFactory_1__hO__xOpenGLESGL11VBOImageFactory(l_openGLImageSpecificFactory%%, FNOpenGLESGL11VBOImageFactory__new_0)
         IF (jexc%% <> 0) THEN EXIT REPEAT
       ELSE
         jv%% = FNjm_append_1__hS(l_stringBuffer%%, FNjr_str(jls_d58a4cfaebf57f80%%))
@@ -249,7 +249,7 @@ DEF FNOpenGLCapabilities__m_initCapabilities_1__pO(this%%, p_gl%%)
         IF (jexc%% <> 0) THEN EXIT REPEAT
         jv%% = FNPreLogUtil__s_put_3__hSOS(FNjm_toString_0(l_stringBuffer%%), this%%, l_METHOD_NAME%%)
         IF (jexc%% <> 0) THEN EXIT REPEAT
-        jv%% = FNjm_setImageFactory_1__hO(l_openGLImageSpecificFactory%%, FNOpenGLESGL10ImageFactory__new_0)
+        jv%% = FNjm_setImageFactory_1__hO__xOpenGLESGL10ImageFactory(l_openGLImageSpecificFactory%%, FNOpenGLESGL10ImageFactory__new_0)
         IF (jexc%% <> 0) THEN EXIT REPEAT
       ENDIF
     ELSE
@@ -259,7 +259,7 @@ DEF FNOpenGLCapabilities__m_initCapabilities_1__pO(this%%, p_gl%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
       jv%% = FNPreLogUtil__s_put_3__hSOS(FNjm_toString_0(l_stringBuffer%%), this%%, l_METHOD_NAME%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
-      jv%% = FNjm_setImageFactory_1__hO(l_openGLImageSpecificFactory%%, FNOpenGLESGL10ImageFactory__new_0)
+      jv%% = FNjm_setImageFactory_1__hO__xOpenGLESGL10ImageFactory(l_openGLImageSpecificFactory%%, FNOpenGLESGL10ImageFactory__new_0)
       IF (jexc%% <> 0) THEN EXIT REPEAT
     ENDIF
     l_maxTextureSizeArray%% = FNjr_newArray(1)
@@ -360,7 +360,7 @@ DEF FNOpenGLCapabilities__m_isTextureSizeValid_1__pI(this%%, p_widthAndHeight%%)
   = 0
 = 0
 DEF FNOpenGLCapabilities__m_toString_0(this%%)
-  LOCAL l_commonSeps%%, l_stringBuffer%%, l_tokenizer%%, l_list%%, l_size%%, l_index%%, jfirst_N79144%%, jt_0%%, jt_1%%, jt_2%%, l_e%%, l_commonStrings%%
+  LOCAL l_commonSeps%%, l_stringBuffer%%, l_tokenizer%%, l_list%%, l_size%%, l_index%%, jfirst_N80327%%, jt_0%%, jt_1%%, jt_2%%, l_e%%, l_commonStrings%%
   l_commonSeps%% = FNCommonSeps__s_getInstance_0
   IF (jexc%% <> 0) THEN = 0
   l_stringBuffer%% = FNStringMaker__new_0
@@ -406,17 +406,17 @@ DEF FNOpenGLCapabilities__m_toString_0(this%%)
   REPEAT
     l_tokenizer%% = FNTokenizer__new_1(FNjgetf_SPACE(l_commonSeps%%))
     IF (jexc%% <> 0) THEN EXIT REPEAT
-    l_list%% = FNjm_getTokensFromString_2__hSO(l_tokenizer%%, FNOpenGLCapabilities__uget_glExtensions(this%%), FNBasicArrayListD__new_0)
+    l_list%% = FNjm_getTokensFromString_2__hSO__xString_BasicArrayListD(l_tokenizer%%, FNOpenGLCapabilities__uget_glExtensions(this%%), FNBasicArrayListD__new_0)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     l_size%% = FNjm_size_0(l_list%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     l_index%% = 0
-    jfirst_N79144%% = TRUE
+    jfirst_N80327%% = TRUE
     REPEAT
-      IF (NOT jfirst_N79144%%) THEN
+      IF (NOT jfirst_N80327%%) THEN
         l_index%% = FNji((l_index%% + 1))
       ENDIF
-      jfirst_N79144%% = FALSE
+      jfirst_N80327%% = FALSE
       IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
       jv%% = FNjm_append_1__hS(l_stringBuffer%%, FNjgetf_NEW_LINE(l_commonSeps%%))
       IF (jexc%% <> 0) THEN EXIT REPEAT

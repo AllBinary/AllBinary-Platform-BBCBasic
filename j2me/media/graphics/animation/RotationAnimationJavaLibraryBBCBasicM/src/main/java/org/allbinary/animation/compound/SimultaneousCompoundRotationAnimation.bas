@@ -137,7 +137,7 @@ DEF FNSimultaneousCompoundRotationAnimation__m_paintXY_3__pOII(this%%, p_graphic
     l_index%% = FNji(l_index%% - 1)
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
     jt_0%% = FNjr_aget(FNSimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this%%), l_index%%)
-    jv%% = FNjm_paintXY_3__hOII(jt_0%%, l_graphics%%, l_x%%, l_y%%)
+    jv%% = FNjm_paintXY_3__hOII__xGraphics_int_int(jt_0%%, l_graphics%%, l_x%%, l_y%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
   UNTIL FALSE
   IF (jexc%% <> 0) THEN = 0
@@ -156,14 +156,14 @@ DEF FNSimultaneousCompoundRotationAnimation__m_paintThreedXYZ_4__pOIII(this%%, p
     l_index%% = FNji(l_index%% - 1)
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
     jt_0%% = FNjr_aget(FNSimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this%%), l_index%%)
-    jv%% = FNjm_paintThreedXYZ_4__hOIII(jt_0%%, l_graphics%%, l_x%%, l_y%%, l_z%%)
+    jv%% = FNjm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(jt_0%%, l_graphics%%, l_x%%, l_y%%, l_z%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
   UNTIL FALSE
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
 DEF FNSimultaneousCompoundRotationAnimation__m_setFrameByDirection_1__pO(this%%, p_direction%%)
-  LOCAL l_direction%%, l_index%%, jfirst_N70690%%
+  LOCAL l_direction%%, l_index%%, jfirst_N70690%%, jt_0%%
   l_direction%% = p_direction%%
   l_index%% = FNjr_alen(FNSimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this%%))
   jfirst_N70690%% = TRUE
@@ -171,7 +171,8 @@ DEF FNSimultaneousCompoundRotationAnimation__m_setFrameByDirection_1__pO(this%%,
     jfirst_N70690%% = FALSE
     l_index%% = FNji(l_index%% - 1)
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
-    jv%% = FNjm_setFrameByDirection_1__hO(FNjr_aget(FNSimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this%%), l_index%%), l_direction%%)
+    jt_0%% = FNjr_aget(FNSimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this%%), l_index%%)
+    jv%% = FNjm_setFrameByDirection_1__hO__xDirection(jt_0%%, l_direction%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
   UNTIL FALSE
   IF (jexc%% <> 0) THEN = 0
@@ -186,7 +187,7 @@ DEF FNSimultaneousCompoundRotationAnimation__m_setFrameToAngle_1__pO(this%%, p_a
     jfirst_N70873%% = FALSE
     l_index%% = FNji(l_index%% - 1)
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
-    jv%% = FNjm_setFrameToAngle_1__hO(FNjr_aget(FNSimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this%%), l_index%%), l_angle%%)
+    jv%% = FNjm_setFrameToAngle_1__hO__xAngle(FNjr_aget(FNSimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this%%), l_index%%), l_angle%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
   UNTIL FALSE
   IF (jexc%% <> 0) THEN = 0
@@ -237,7 +238,7 @@ DEF FNSimultaneousCompoundRotationAnimation__m_set_1__pO(this%%, p_gl%%)
     jfirst_N71547%% = FALSE
     l_index%% = FNji(l_index%% - 1)
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
-    jv%% = FNjm_set_1__hO(FNjr_aget(FNSimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this%%), l_index%%), l_gl%%)
+    jv%% = FNjm_set_1__hO__xGL(FNjr_aget(FNSimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this%%), l_index%%), l_gl%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
   UNTIL FALSE
   IF (jexc%% <> 0) THEN = 0

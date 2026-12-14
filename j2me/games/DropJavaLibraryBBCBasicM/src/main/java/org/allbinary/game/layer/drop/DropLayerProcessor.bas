@@ -41,7 +41,7 @@ DEF FNDropLayerProcessor__s_getInstance_0
   = 0
 = 0
 DEF FNDropLayerProcessor__m_process_1__pO(this%%, p_allBinaryLayerManager%%)
-  LOCAL l_allBinaryLayerManager%%, l_list%%, l_size%%, l_layerInterface%%, l_dropLayerInterface%%, l_index%%, jfirst_N70131%%
+  LOCAL l_allBinaryLayerManager%%, l_list%%, l_size%%, l_layerInterface%%, l_dropLayerInterface%%, l_index%%, jfirst_N70146%%
   l_allBinaryLayerManager%% = p_allBinaryLayerManager%%
   l_list%% = FNjm_getList_0(this%%)
   IF (jexc%% <> 0) THEN = 0
@@ -50,12 +50,12 @@ DEF FNDropLayerProcessor__m_process_1__pO(this%%, p_allBinaryLayerManager%%)
   l_layerInterface%% = 0
   l_dropLayerInterface%% = 0
   l_index%% = 0
-  jfirst_N70131%% = TRUE
+  jfirst_N70146%% = TRUE
   REPEAT
-    IF (NOT jfirst_N70131%%) THEN
+    IF (NOT jfirst_N70146%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N70131%% = FALSE
+    jfirst_N70146%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     l_layerInterface%% = FNjr_aget(FNjgetf_objectArray(l_list%%), l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT

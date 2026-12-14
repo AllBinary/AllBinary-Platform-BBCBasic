@@ -53,7 +53,7 @@ DEF FNBasicHighScoresFactory__m_fetchHighScores_2__pOO(this%%, p_gameInfo%%, p_h
   jt_2%% = FNBasicHighScoresFactory__uget_FETCH(this%%)
   jv%% = FNjm_putF_3__hSOS(jt_3%%, jt_4%%, jt_5%%, jt_2%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_fetchHighScoresPreload_3__hOOZ(this%%, l_gameInfo%%, l_highScoresResultsListener%%, 1)
+  jv%% = FNjm_fetchHighScoresPreload_3__hOOZ__xGameInfo_HighScoresResultsListener_boolean(this%%, l_gameInfo%%, l_highScoresResultsListener%%, 1)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

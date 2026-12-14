@@ -48,25 +48,25 @@ DEF FNWaypointCellPositionHistory__m_add_2__pOO(this%%, p_cellPosition%%, p_laye
   LOCAL l_cellPosition%%, l_layerInterface%%
   l_cellPosition%% = p_cellPosition%%
   l_layerInterface%% = p_layerInterface%%
-  jv%% = FNjm_add_1__hO(FNWaypointCellPositionHistory__uget_positionList(this%%), l_cellPosition%%)
+  jv%% = FNjm_add_1__hO__xCellPosition(FNWaypointCellPositionHistory__uget_positionList(this%%), l_cellPosition%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_add_1__hO(FNWaypointCellPositionHistory__uget_layerList(this%%), l_layerInterface%%)
+  jv%% = FNjm_add_1__hO__xAllBinaryLayer(FNWaypointCellPositionHistory__uget_layerList(this%%), l_layerInterface%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
 DEF FNWaypointCellPositionHistory__m_addList_2__pOO(this%%, p_list%%, p_layerInterface%%)
-  LOCAL l_list%%, l_layerInterface%%, l_index%%, jfirst_N68961%%
+  LOCAL l_list%%, l_layerInterface%%, l_index%%, jfirst_N68976%%
   l_list%% = p_list%%
   l_layerInterface%% = p_layerInterface%%
   l_index%% = FNji((FNjm_size_0(l_list%%) - 1))
-  jfirst_N68961%% = TRUE
+  jfirst_N68976%% = TRUE
   REPEAT
-    IF (NOT jfirst_N68961%%) THEN
+    IF (NOT jfirst_N68976%%) THEN
       l_index%% = FNji((l_index%% - 1))
     ENDIF
-    jfirst_N68961%% = FALSE
+    jfirst_N68976%% = FALSE
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
-    jv%% = FNjm_add_2__hOO(this%%, FNjm_get_1__hI(l_list%%, l_index%%), l_layerInterface%%)
+    jv%% = FNjm_add_2__hOO__xCellPosition_AllBinaryLayer(this%%, FNjm_get_1__hI(l_list%%, l_index%%), l_layerInterface%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
   UNTIL FALSE
   IF (jexc%% <> 0) THEN = 0
@@ -75,7 +75,7 @@ DEF FNWaypointCellPositionHistory__m_addList_2__pOO(this%%, p_list%%, p_layerInt
 DEF FNWaypointCellPositionHistory__m_remove_1__pO(this%%, p_cellPosition%%)
   LOCAL l_cellPosition%%, l_index%%
   l_cellPosition%% = p_cellPosition%%
-  l_index%% = FNjm_indexOf_1__hO(FNWaypointCellPositionHistory__uget_positionList(this%%), l_cellPosition%%)
+  l_index%% = FNjm_indexOf_1__hO__xCellPosition(FNWaypointCellPositionHistory__uget_positionList(this%%), l_cellPosition%%)
   IF (jexc%% <> 0) THEN = 0
   IF (l_index%% >= 0) THEN
     jv%% = FNjm_removeAt_1__hI(FNWaypointCellPositionHistory__uget_positionList(this%%), l_index%%)
@@ -90,7 +90,7 @@ DEF FNWaypointCellPositionHistory__m_removeLayer_1__pO(this%%, p_layerInterface%
   l_layerInterface%% = p_layerInterface%%
   l_index%% = 0
   WHILE (l_index%% <> (-1))
-    l_index%% = FNjm_indexOf_1__hO(FNWaypointCellPositionHistory__uget_layerList(this%%), l_layerInterface%%)
+    l_index%% = FNjm_indexOf_1__hO__xAllBinaryLayer(FNWaypointCellPositionHistory__uget_layerList(this%%), l_layerInterface%%)
     IF (jexc%% <> 0) THEN EXIT WHILE
     IF (l_index%% >= 0) THEN
       jv%% = FNjm_removeAt_1__hI(FNWaypointCellPositionHistory__uget_positionList(this%%), l_index%%)
@@ -112,21 +112,21 @@ DEF FNWaypointCellPositionHistory__m_clear_0(this%%)
 DEF FNWaypointCellPositionHistory__m_isCellPositionWithDrop_1__pO(this%%, p_cellPosition%%)
   LOCAL l_cellPosition%%
   l_cellPosition%% = p_cellPosition%%
-  = FNjm_contains_1__hO(FNWaypointCellPositionHistory__uget_positionList(this%%), l_cellPosition%%)
+  = FNjm_contains_1__hO__xCellPosition(FNWaypointCellPositionHistory__uget_positionList(this%%), l_cellPosition%%)
   = 0
 = 0
 DEF FNWaypointCellPositionHistory__m_anyCellPositionWithDrop_1__pO(this%%, p_list%%)
-  LOCAL l_list%%, l_index%%, jfirst_N69772%%
+  LOCAL l_list%%, l_index%%, jfirst_N69787%%
   l_list%% = p_list%%
   l_index%% = FNji((FNjm_size_0(l_list%%) - 1))
-  jfirst_N69772%% = TRUE
+  jfirst_N69787%% = TRUE
   REPEAT
-    IF (NOT jfirst_N69772%%) THEN
+    IF (NOT jfirst_N69787%%) THEN
       l_index%% = FNji((l_index%% - 1))
     ENDIF
-    jfirst_N69772%% = FALSE
+    jfirst_N69787%% = FALSE
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
-    IF (FNjm_isCellPositionWithDrop_1__hO(this%%, FNjm_get_1__hI(l_list%%, l_index%%)) <> 0) THEN = 1
+    IF (FNjm_isCellPositionWithDrop_1__hO__xCellPosition(this%%, FNjm_get_1__hI(l_list%%, l_index%%)) <> 0) THEN = 1
   UNTIL FALSE
   IF (jexc%% <> 0) THEN = 0
   = 0
@@ -135,7 +135,7 @@ DEF FNWaypointCellPositionHistory__m_anyCellPositionWithDrop_1__pO(this%%, p_lis
 DEF FNWaypointCellPositionHistory__m_getLayerInterface_1__pO(this%%, p_cellPosition%%)
   LOCAL l_cellPosition%%, l_index%%
   l_cellPosition%% = p_cellPosition%%
-  l_index%% = FNjm_indexOf_1__hO(FNWaypointCellPositionHistory__uget_positionList(this%%), l_cellPosition%%)
+  l_index%% = FNjm_indexOf_1__hO__xCellPosition(FNWaypointCellPositionHistory__uget_positionList(this%%), l_cellPosition%%)
   IF (jexc%% <> 0) THEN = 0
   IF (l_index%% >= 0) THEN
     = FNjm_get_1__hI(FNWaypointCellPositionHistory__uget_layerList(this%%), l_index%%)

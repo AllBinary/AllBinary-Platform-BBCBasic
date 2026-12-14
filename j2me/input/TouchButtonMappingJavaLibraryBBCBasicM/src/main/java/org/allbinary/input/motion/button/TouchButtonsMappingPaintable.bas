@@ -66,7 +66,7 @@ DEF FNTouchButtonsMappingPaintable__m_init_0(this%%)
   = 0
 = 0
 DEF FNTouchButtonsMappingPaintable__m_createPaintableTable_0(this%%)
-  LOCAL l_totalColumns%%, l_totalRows%%, l_paintableTable%%, l_cellPositionFactory%%, l_commonButtons%%, l_index%%, jfirst_N70377%%, l_rowIndex%%, jfirst_N70385%%, jt_0%%
+  LOCAL l_totalColumns%%, l_totalRows%%, l_paintableTable%%, l_cellPositionFactory%%, l_commonButtons%%, l_index%%, jfirst_N70404%%, l_rowIndex%%, jfirst_N70412%%, jt_0%%
   LOCAL jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%, jt_12%%, jt_13%%, jt_14%%
   l_totalColumns%% = FNjm_getTotalColumns_0(FNTouchButtonsMappingPaintable__uget_touchButtonLocationHelper(this%%))
   IF (jexc%% <> 0) THEN = 0
@@ -79,20 +79,20 @@ DEF FNTouchButtonsMappingPaintable__m_createPaintableTable_0(this%%)
   l_commonButtons%% = FNCommonButtons__s_getInstance_0
   IF (jexc%% <> 0) THEN = 0
   l_index%% = FNji((l_totalColumns%% - 1))
-  jfirst_N70377%% = TRUE
+  jfirst_N70404%% = TRUE
   REPEAT
-    IF (NOT jfirst_N70377%%) THEN
+    IF (NOT jfirst_N70404%%) THEN
       l_index%% = FNji((l_index%% - 1))
     ENDIF
-    jfirst_N70377%% = FALSE
+    jfirst_N70404%% = FALSE
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
     l_rowIndex%% = FNji((l_totalRows%% - 1))
-    jfirst_N70385%% = TRUE
+    jfirst_N70412%% = TRUE
     REPEAT
-      IF (NOT jfirst_N70385%%) THEN
+      IF (NOT jfirst_N70412%%) THEN
         l_rowIndex%% = FNji((l_rowIndex%% - 1))
       ENDIF
-      jfirst_N70385%% = FALSE
+      jfirst_N70412%% = FALSE
       IF (NOT (l_rowIndex%% >= 0)) THEN EXIT REPEAT
       jt_11%% = FNjr_aget(FNTouchButtonsMappingPaintable__uget_paintableTable(this%%), l_index%%)
       jt_13%% = jt_11%%
@@ -119,29 +119,30 @@ DEF FNTouchButtonsMappingPaintable__m_createPaintableTable_0(this%%)
   = 0
 = 0
 DEF FNTouchButtonsMappingPaintable__m_paint_1__pO(this%%, p_graphics%%)
-  LOCAL l_graphics%%, l_totalColumns%%, l_totalRows%%, l_index%%, jfirst_N70882%%, l_rowIndex%%, jfirst_N70890%%
+  LOCAL l_graphics%%, l_totalColumns%%, l_totalRows%%, l_index%%, jfirst_N70909%%, l_rowIndex%%, jfirst_N70917%%, jt_0%%
   l_graphics%% = p_graphics%%
   l_totalColumns%% = FNjm_getTotalColumns_0(FNTouchButtonsMappingPaintable__uget_touchButtonLocationHelper(this%%))
   IF (jexc%% <> 0) THEN = 0
   l_totalRows%% = FNjm_getTotalRows_0(FNTouchButtonsMappingPaintable__uget_touchButtonLocationHelper(this%%))
   IF (jexc%% <> 0) THEN = 0
   l_index%% = FNji((l_totalColumns%% - 1))
-  jfirst_N70882%% = TRUE
+  jfirst_N70909%% = TRUE
   REPEAT
-    IF (NOT jfirst_N70882%%) THEN
+    IF (NOT jfirst_N70909%%) THEN
       l_index%% = FNji((l_index%% - 1))
     ENDIF
-    jfirst_N70882%% = FALSE
+    jfirst_N70909%% = FALSE
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
     l_rowIndex%% = FNji((l_totalRows%% - 1))
-    jfirst_N70890%% = TRUE
+    jfirst_N70917%% = TRUE
     REPEAT
-      IF (NOT jfirst_N70890%%) THEN
+      IF (NOT jfirst_N70917%%) THEN
         l_rowIndex%% = FNji((l_rowIndex%% - 1))
       ENDIF
-      jfirst_N70890%% = FALSE
+      jfirst_N70917%% = FALSE
       IF (NOT (l_rowIndex%% >= 0)) THEN EXIT REPEAT
-      jv%% = FNjm_paint_1__hO(FNjr_aget(FNjr_aget(FNTouchButtonsMappingPaintable__uget_paintableTable(this%%), l_index%%), l_rowIndex%%), l_graphics%%)
+      jt_0%% = FNjr_aget(FNjr_aget(FNTouchButtonsMappingPaintable__uget_paintableTable(this%%), l_index%%), l_rowIndex%%)
+      jv%% = FNjm_paint_1__hO__xGraphics(jt_0%%, l_graphics%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
     UNTIL FALSE
     IF (jexc%% <> 0) THEN EXIT REPEAT

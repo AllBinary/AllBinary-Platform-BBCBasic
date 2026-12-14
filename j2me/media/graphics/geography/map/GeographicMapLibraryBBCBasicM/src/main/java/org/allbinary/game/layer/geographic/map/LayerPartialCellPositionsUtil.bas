@@ -67,30 +67,30 @@ DEF FNLayerPartialCellPositionsUtil__m_getAll_3__pOOO(this%%, p_geographicMapInt
   l_bottomRightGeographicMapCellPosition%% = FNjm_getCellPositionAtXYNoThrow_2__hII(jt_13%%, jt_14%%, jt_12%%)
   IF (jexc%% <> 0) THEN = 0
   IF (l_topLeftGeographicMapCellPosition%% <> FNSimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION) THEN
-    jv%% = FNjm_add_1__hO(l_reusableList%%, l_topLeftGeographicMapCellPosition%%)
+    jv%% = FNjm_add_1__hO__xGeographicMapCellPosition(l_reusableList%%, l_topLeftGeographicMapCellPosition%%)
     IF (jexc%% <> 0) THEN = 0
   ENDIF
   jt_15%% = (l_topRightGeographicMapCellPosition%% <> FNSimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION)
   jt_17%% = jt_15%%
   jt_16%% = (l_topLeftGeographicMapCellPosition%% <> l_topRightGeographicMapCellPosition%%)
   IF (jt_17%% AND jt_16%%) THEN
-    jv%% = FNjm_add_1__hO(l_reusableList%%, l_topRightGeographicMapCellPosition%%)
+    jv%% = FNjm_add_1__hO__xGeographicMapCellPosition(l_reusableList%%, l_topRightGeographicMapCellPosition%%)
     IF (jexc%% <> 0) THEN = 0
   ENDIF
   jt_18%% = (l_bottomLeftGeographicMapCellPosition%% <> FNSimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION)
   IF jt_18%% THEN
-    jt_18%% = ((((FNjm_contains_1__hO(l_reusableList%%, l_bottomLeftGeographicMapCellPosition%%) <> 0) = 0) AND 1) <> 0)
+    jt_18%% = ((((FNjm_contains_1__hO__xGeographicMapCellPosition(l_reusableList%%, l_bottomLeftGeographicMapCellPosition%%) <> 0) = 0) AND 1) <> 0)
   ENDIF
   IF jt_18%% THEN
-    jv%% = FNjm_add_1__hO(l_reusableList%%, l_bottomLeftGeographicMapCellPosition%%)
+    jv%% = FNjm_add_1__hO__xGeographicMapCellPosition(l_reusableList%%, l_bottomLeftGeographicMapCellPosition%%)
     IF (jexc%% <> 0) THEN = 0
   ENDIF
   jt_19%% = (l_bottomRightGeographicMapCellPosition%% <> FNSimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION)
   IF jt_19%% THEN
-    jt_19%% = ((((FNjm_contains_1__hO(l_reusableList%%, l_bottomRightGeographicMapCellPosition%%) <> 0) = 0) AND 1) <> 0)
+    jt_19%% = ((((FNjm_contains_1__hO__xGeographicMapCellPosition(l_reusableList%%, l_bottomRightGeographicMapCellPosition%%) <> 0) = 0) AND 1) <> 0)
   ENDIF
   IF jt_19%% THEN
-    jv%% = FNjm_add_1__hO(l_reusableList%%, l_bottomRightGeographicMapCellPosition%%)
+    jv%% = FNjm_add_1__hO__xGeographicMapCellPosition(l_reusableList%%, l_bottomRightGeographicMapCellPosition%%)
     IF (jexc%% <> 0) THEN = 0
   ENDIF
   = l_reusableList%%
@@ -136,30 +136,30 @@ DEF FNLayerPartialCellPositionsUtil__m_getAllDXY_5__pOOIIO(this%%, p_geographicM
   l_bottomRightGeographicMapCellPosition%% = FNjm_getCellPositionAtXYNoThrow_2__hII(jt_18%%, jt_19%%, jt_17%%)
   IF (jexc%% <> 0) THEN = 0
   IF (l_topLeftGeographicMapCellPosition%% <> FNSimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION) THEN
-    jv%% = FNjm_add_1__hO(l_reusableList%%, l_topLeftGeographicMapCellPosition%%)
+    jv%% = FNjm_add_1__hO__xGeographicMapCellPosition(l_reusableList%%, l_topLeftGeographicMapCellPosition%%)
     IF (jexc%% <> 0) THEN = 0
   ENDIF
   jt_20%% = (l_topRightGeographicMapCellPosition%% <> FNSimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION)
   jt_22%% = jt_20%%
   jt_21%% = (l_topLeftGeographicMapCellPosition%% <> l_topRightGeographicMapCellPosition%%)
   IF (jt_22%% AND jt_21%%) THEN
-    jv%% = FNjm_add_1__hO(l_reusableList%%, l_topRightGeographicMapCellPosition%%)
+    jv%% = FNjm_add_1__hO__xGeographicMapCellPosition(l_reusableList%%, l_topRightGeographicMapCellPosition%%)
     IF (jexc%% <> 0) THEN = 0
   ENDIF
   jt_23%% = (l_bottomLeftGeographicMapCellPosition%% <> FNSimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION)
   IF jt_23%% THEN
-    jt_23%% = ((((FNjm_contains_1__hO(l_reusableList%%, l_bottomLeftGeographicMapCellPosition%%) <> 0) = 0) AND 1) <> 0)
+    jt_23%% = ((((FNjm_contains_1__hO__xGeographicMapCellPosition(l_reusableList%%, l_bottomLeftGeographicMapCellPosition%%) <> 0) = 0) AND 1) <> 0)
   ENDIF
   IF jt_23%% THEN
-    jv%% = FNjm_add_1__hO(l_reusableList%%, l_bottomLeftGeographicMapCellPosition%%)
+    jv%% = FNjm_add_1__hO__xGeographicMapCellPosition(l_reusableList%%, l_bottomLeftGeographicMapCellPosition%%)
     IF (jexc%% <> 0) THEN = 0
   ENDIF
   jt_24%% = (l_bottomRightGeographicMapCellPosition%% <> FNSimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION)
   IF jt_24%% THEN
-    jt_24%% = ((((FNjm_contains_1__hO(l_reusableList%%, l_bottomRightGeographicMapCellPosition%%) <> 0) = 0) AND 1) <> 0)
+    jt_24%% = ((((FNjm_contains_1__hO__xGeographicMapCellPosition(l_reusableList%%, l_bottomRightGeographicMapCellPosition%%) <> 0) = 0) AND 1) <> 0)
   ENDIF
   IF jt_24%% THEN
-    jv%% = FNjm_add_1__hO(l_reusableList%%, l_bottomRightGeographicMapCellPosition%%)
+    jv%% = FNjm_add_1__hO__xGeographicMapCellPosition(l_reusableList%%, l_bottomRightGeographicMapCellPosition%%)
     IF (jexc%% <> 0) THEN = 0
   ENDIF
   = l_reusableList%%

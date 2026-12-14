@@ -130,7 +130,7 @@ DEF FNHumanRTSPlayerGameInput__m_processDraggingMotionInput_1__pO(this%%, p_laye
   IF (l_motionGestureInput%% = FNHumanRTSPlayerGameInput__uget_PRESSED(this%%)) THEN
     l_point%% = FNjm_getCurrentPoint_0(l_motionGestureEvent%%)
     IF (jexc%% <> 0) THEN = 0
-    IF (FNjm_isInForm_1__hO(FNjm_getCurrentScrollSelectionForm_0(FNjm_getRtsPlayerLayerInterface_0(this%%)), l_point%%) <> 0) THEN
+    IF (FNjm_isInForm_1__hO__xGPoint(FNjm_getCurrentScrollSelectionForm_0(FNjm_getRtsPlayerLayerInterface_0(this%%)), l_point%%) <> 0) THEN
       jt_4%% = this%%
       jt_2%% = l_rtsFormInput%%
       jt_0%% = FNjm_getSelectedRtsLayer_0(this%%)
@@ -143,7 +143,7 @@ DEF FNHumanRTSPlayerGameInput__m_processDraggingMotionInput_1__pO(this%%, p_laye
     IF (l_motionGestureInput%% = FNHumanRTSPlayerGameInput__uget_RELEASED(this%%)) THEN
       l_point%% = FNjm_getCurrentPoint_0(l_motionGestureEvent%%)
       IF (jexc%% <> 0) THEN = 0
-      IF (FNjm_isInForm_1__hO(FNjm_getCurrentScrollSelectionForm_0(FNjm_getRtsPlayerLayerInterface_0(this%%)), l_point%%) <> 0) THEN
+      IF (FNjm_isInForm_1__hO__xGPoint(FNjm_getCurrentScrollSelectionForm_0(FNjm_getRtsPlayerLayerInterface_0(this%%)), l_point%%) <> 0) THEN
         jt_7%% = l_rtsFormInput%%
         jt_5%% = FNjm_getSelectedRtsLayer_0(this%%)
         jt_8%% = jt_5%%
@@ -153,7 +153,7 @@ DEF FNHumanRTSPlayerGameInput__m_processDraggingMotionInput_1__pO(this%%, p_laye
       ELSE
         IF (FNjm_isStickyItemSelected_0(l_rtsFormInput%%) <> 0) THEN
           l_previousRtsFormInput%% = l_rtsFormInput%%
-          jv%% = FNjm_select_1__hO(this%%, l_motionGestureEvent%%)
+          jv%% = FNjm_select_1__hO__xMotionGestureEvent(this%%, l_motionGestureEvent%%)
           IF (jexc%% <> 0) THEN = 0
           jv%% = FNjm_selectAllPreselected_0(FNjm_getSelectedBuildingPlayerGameInput_0(this%%))
           IF (jexc%% <> 0) THEN = 0
@@ -166,7 +166,7 @@ DEF FNHumanRTSPlayerGameInput__m_processDraggingMotionInput_1__pO(this%%, p_laye
           jv%% = FNjm_deselectAllPreselected_0(FNjm_getSelectedBuildingPlayerGameInput_0(this%%))
           IF (jexc%% <> 0) THEN = 0
         ELSE
-          jv%% = FNjm_select_1__hO(this%%, l_motionGestureEvent%%)
+          jv%% = FNjm_select_1__hO__xMotionGestureEvent(this%%, l_motionGestureEvent%%)
           IF (jexc%% <> 0) THEN = 0
         ENDIF
       ENDIF
@@ -183,7 +183,7 @@ DEF FNHumanRTSPlayerGameInput__m_processDraggingMotionInput_1__pO(this%%, p_laye
   = 0
 = 0
 DEF FNHumanRTSPlayerGameInput__m_makeSelection_0(this%%)
-  LOCAL l_rtsLayerList%%, l_rectX1%%, l_rectY1%%, l_rectX2%%, l_rectY2%%, l_stringBuffer%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, l_rtsLayer%%, l_index%%, jfirst_N100889%%
+  LOCAL l_rtsLayerList%%, l_rectX1%%, l_rectY1%%, l_rectX2%%, l_rectY2%%, l_stringBuffer%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, l_rtsLayer%%, l_index%%, jfirst_N101017%%
   LOCAL l_viewPosition%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%, jt_12%%, jt_13%%, jt_14%%, jt_15%%, jt_16%%, jt_17%%, jt_18%%, jt_19%%, jt_20%%, jt_21%%, jt_22%%
   LOCAL l_gameLayer%%, l_lastRTSLayer%%
   l_rtsLayerList%% = FNjgetf_rtsLayerList(FNjm_getPlayerOwnedRTSLayers_0(FNjm_getRtsPlayerLayerInterface_0(this%%)))
@@ -234,12 +234,12 @@ DEF FNHumanRTSPlayerGameInput__m_makeSelection_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   l_rtsLayer%% = 0
   l_index%% = FNji((FNjm_size_0(l_rtsLayerList%%) - 1))
-  jfirst_N100889%% = TRUE
+  jfirst_N101017%% = TRUE
   REPEAT
-    IF (NOT jfirst_N100889%%) THEN
+    IF (NOT jfirst_N101017%%) THEN
       l_index%% = FNji((l_index%% - 1))
     ENDIF
-    jfirst_N100889%% = FALSE
+    jfirst_N101017%% = FALSE
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
     l_rtsLayer%% = FNjm_get_1__hI(l_rtsLayerList%%, l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -285,7 +285,7 @@ DEF FNHumanRTSPlayerGameInput__m_makeSelection_0(this%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
       jv%% = FNjm_select_0(l_rtsLayer%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
-      jv%% = FNjm_addSelectedRTSLayer_1__hO(FNjm_getSelectedBuildingPlayerGameInput_0(this%%), l_rtsLayer%%)
+      jv%% = FNjm_addSelectedRTSLayer_1__hO__xRTSLayer(FNjm_getSelectedBuildingPlayerGameInput_0(this%%), l_rtsLayer%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
     ENDIF
   UNTIL FALSE
@@ -297,7 +297,7 @@ DEF FNHumanRTSPlayerGameInput__m_makeSelection_0(this%%)
     IF (FNjm_getScrollSelectionForm_0(l_lastRTSLayer%%) <> FNScrollSelectionForm__s_getNullScrollSelectionForm_0) THEN
       jv%% = FNjm_updateForm_2__hUU(this%%, FNjm_getScrollSelectionForm_0(l_lastRTSLayer%%), FNjm_getRTSFormInput_0(l_lastRTSLayer%%))
       IF (jexc%% <> 0) THEN = 0
-      jv%% = FNjm_setSelectedRtsLayer_1__hO(this%%, l_lastRTSLayer%%)
+      jv%% = FNjm_setSelectedRtsLayer_1__hO__xRTSLayer(this%%, l_lastRTSLayer%%)
       IF (jexc%% <> 0) THEN = 0
     ENDIF
   ENDIF
@@ -306,15 +306,15 @@ DEF FNHumanRTSPlayerGameInput__m_makeSelection_0(this%%)
   = 0
 = 0
 DEF FNHumanRTSPlayerGameInput__m_processSelectionBoxMotionInput_1__pO(this%%, p_layerManager%%)
-  LOCAL l_layerManager%%, l_index%%, jfirst_N102105%%, l_motionGestureEvent%%, l_motionGestureInput%%, l_point%%
+  LOCAL l_layerManager%%, l_index%%, jfirst_N102233%%, l_motionGestureEvent%%, l_motionGestureInput%%, l_point%%
   l_layerManager%% = p_layerManager%%
   l_index%% = FNji((FNjm_size_0(FNjm_getMotionGestureInputList_0(this%%)) - 1))
-  jfirst_N102105%% = TRUE
+  jfirst_N102233%% = TRUE
   REPEAT
-    IF (NOT jfirst_N102105%%) THEN
+    IF (NOT jfirst_N102233%%) THEN
       l_index%% = FNji((l_index%% - 1))
     ENDIF
-    jfirst_N102105%% = FALSE
+    jfirst_N102233%% = FALSE
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
     l_motionGestureEvent%% = FNjm_get_1__hI(FNjm_getMotionGestureInputList_0(this%%), l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -346,10 +346,10 @@ DEF FNHumanRTSPlayerGameInput__m_processMotionInput_1__pO(this%%, p_layerManager
   LOCAL l_layerManager%%, l_endDrag%%
   l_layerManager%% = p_layerManager%%
   IF (FNjm_size_0(FNjm_getMotionGestureInputList_0(this%%)) > 0) THEN
-    l_endDrag%% = FNjm_processDraggingMotionInput_1__hO(this%%, l_layerManager%%)
+    l_endDrag%% = FNjm_processDraggingMotionInput_1__hO__xAllBinaryLayerManager(this%%, l_layerManager%%)
     IF (jexc%% <> 0) THEN = 0
     IF ((((FNHumanRTSPlayerGameInput__uget_isDragging(this%%) <> 0) = 0) AND 1) <> 0) THEN
-      jv%% = FNjm_processSelectionBoxMotionInput_1__hO(this%%, l_layerManager%%)
+      jv%% = FNjm_processSelectionBoxMotionInput_1__hO__xAllBinaryLayerManager(this%%, l_layerManager%%)
       IF (jexc%% <> 0) THEN = 0
     ENDIF
     IF (l_endDrag%% <> 0) THEN
@@ -369,14 +369,14 @@ DEF FNHumanRTSPlayerGameInput__m_setSelectedRtsFormInput_1__pO(this%%, p_selecte
   jt_6%% = jt_3%%
   jt_0%% = FNjm_append_1__hS(FNStringMaker__new_0, FNjgetf_START(FNCommonLabels__s_getInstance_0))
   jt_2%% = jt_0%%
-  jt_1%% = FNjm_toString_1__hO(FNStringUtil__s_getInstance_0, l_selectedRtsFormInput%%)
+  jt_1%% = FNjm_toString_1__hO__xRTSFormInput(FNStringUtil__s_getInstance_0, l_selectedRtsFormInput%%)
   jt_4%% = FNjm_toString_0(FNjm_append_1__hS(jt_2%%, jt_1%%))
   jt_7%% = jt_4%%
   jt_8%% = this%%
   jt_5%% = FNjr_str(jls_ae4ab42f0c3f40be%%)
   jv%% = FNjm_putF_3__hSOS(jt_6%%, jt_7%%, jt_8%%, jt_5%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNRTSPlayerGameInput__m_setSelectedRtsFormInput_1__hO(this%%, l_selectedRtsFormInput%%)
+  jv%% = FNRTSPlayerGameInput__m_setSelectedRtsFormInput_1__hO__xRTSFormInput(this%%, l_selectedRtsFormInput%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_setSelectedRtsLayer_1__hU(this%%, FNCollidableDestroyableDamageableLayer__s_getNullInstance_0)
   IF (jexc%% <> 0) THEN = 0
@@ -396,7 +396,7 @@ DEF FNHumanRTSPlayerGameInput__m_updateFormForLayer_1__pO(this%%, p_rtsLayer%%)
     IF (jexc%% <> 0) THEN = 0
     jv%% = FNjm_setSelectedRTSLayer_1__hU(FNjm_getSelectedBuildingPlayerGameInput_0(this%%), FNCollidableDestroyableDamageableLayer__s_getNullInstance_0)
     IF (jexc%% <> 0) THEN = 0
-    jv%% = FNjm_setSelectedRtsLayer_1__hO(this%%, l_rtsLayer%%)
+    jv%% = FNjm_setSelectedRtsLayer_1__hO__xRTSLayer(this%%, l_rtsLayer%%)
     IF (jexc%% <> 0) THEN = 0
   ELSE
     jt_1%% = FNjm_getRtsPlayerLayerInterface_0(this%%)
@@ -415,15 +415,15 @@ DEF FNHumanRTSPlayerGameInput__m_updateForm_2__pOO(this%%, p_scrollSelectionForm
   LOCAL l_scrollSelectionForm%%, l_rtfFormInput%%
   l_scrollSelectionForm%% = p_scrollSelectionForm%%
   l_rtfFormInput%% = p_rtfFormInput%%
-  jv%% = FNjm_setCurrentScrollSelectionForm_1__hO(FNjm_getRtsPlayerLayerInterface_0(this%%), l_scrollSelectionForm%%)
+  jv%% = FNjm_setCurrentScrollSelectionForm_1__hO__xScrollSelectionForm(FNjm_getRtsPlayerLayerInterface_0(this%%), l_scrollSelectionForm%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_setSelectedRtsFormInput_1__hO(this%%, l_rtfFormInput%%)
+  jv%% = FNjm_setSelectedRtsFormInput_1__hO__xRTSFormInput(this%%, l_rtfFormInput%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
 DEF FNHumanRTSPlayerGameInput__m_setSelectedRTSLayer_2__pOO(this%%, p_rtSLayer%%, p_geographicMapCellPosition%%)
   LOCAL l_rtSLayer%%, l_geographicMapCellPosition%%, jt_0%%, l_gameCanvas%%, l_rtsLayer%%, l_endLevelTouchButtonsBuilder%%, jt_1%%, jt_2%%, jt_3%%, l_endLevelNoBuildingSelectedTouchButtonsBuilder%%
-  LOCAL jt_4%%, jt_5%%, jt_6%%
+  LOCAL jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%
   l_rtSLayer%% = p_rtSLayer%%
   l_geographicMapCellPosition%% = p_geographicMapCellPosition%%
   jt_0%% = (l_rtSLayer%% <> FNCollidableDestroyableDamageableLayer__s_getNullInstance_0)
@@ -445,14 +445,14 @@ DEF FNHumanRTSPlayerGameInput__m_setSelectedRTSLayer_2__pOO(this%%, p_rtSLayer%%
     l_rtsLayer%% = l_rtSLayer%%
     jv%% = FNjm_select_0(l_rtsLayer%%)
     IF (jexc%% <> 0) THEN = 0
-    jv%% = FNjm_updateFormForLayer_1__hO(this%%, l_rtsLayer%%)
+    jv%% = FNjm_updateFormForLayer_1__hO__xRTSLayer(this%%, l_rtsLayer%%)
     IF (jexc%% <> 0) THEN = 0
     IF (FNjm_getGameState_0(l_gameCanvas%%) = FNjgetf_PLAYING_GAME_STATE(FNHumanRTSPlayerGameInput__uget_gameStateFactory(this%%))) THEN
       IF (FNjm_isSelfUpgradeable_0(l_rtsLayer%%) <> 0) THEN
-        jv%% = FNjm_updateCurrentTouchInputFactory_1__hO(l_gameCanvas%%, FNRTSTouchButtonsBuilder__new_0)
+        jv%% = FNjm_updateCurrentTouchInputFactory_1__hO__xRTSTouchButtonsBuilder(l_gameCanvas%%, FNRTSTouchButtonsBuilder__new_0)
         IF (jexc%% <> 0) THEN = 0
       ELSE
-        jv%% = FNjm_updateCurrentTouchInputFactory_1__hO(l_gameCanvas%%, FNNoBuildingSelectedTouchButtonsBuilder__new_0)
+        jv%% = FNjm_updateCurrentTouchInputFactory_1__hO__xNoBuildingSelectedTouchButtonsBuilder(l_gameCanvas%%, FNNoBuildingSelectedTouchButtonsBuilder__new_0)
         IF (jexc%% <> 0) THEN = 0
       ENDIF
     ELSE
@@ -462,7 +462,7 @@ DEF FNHumanRTSPlayerGameInput__m_setSelectedRTSLayer_2__pOO(this%%, p_rtSLayer%%
         jv%% = FNjm_add_1__hU(l_endLevelTouchButtonsBuilder%%, FNjm_getInstance_0(FNHumanRTSPlayerGameInput__uget_touchButtonsBuilderFactory(this%%)))
         IF (jexc%% <> 0) THEN = 0
       ENDIF
-      jv%% = FNjm_updateCurrentTouchInputFactory_1__hO(l_gameCanvas%%, l_endLevelTouchButtonsBuilder%%)
+      jv%% = FNjm_updateCurrentTouchInputFactory_1__hO__xEndLevelTouchButtonsBuilder(l_gameCanvas%%, l_endLevelTouchButtonsBuilder%%)
       IF (jexc%% <> 0) THEN = 0
     ENDIF
   ELSE
@@ -478,7 +478,7 @@ DEF FNHumanRTSPlayerGameInput__m_setSelectedRTSLayer_2__pOO(this%%, p_rtSLayer%%
     jv%% = FNjm_setSelectedRTSLayer_1__hU(FNjm_getSelectedBuildingPlayerGameInput_0(this%%), FNCollidableDestroyableDamageableLayer__s_getNullInstance_0)
     IF (jexc%% <> 0) THEN = 0
     IF (FNjm_getGameState_0(l_gameCanvas%%) = FNjgetf_PLAYING_GAME_STATE(FNHumanRTSPlayerGameInput__uget_gameStateFactory(this%%))) THEN
-      jv%% = FNjm_updateCurrentTouchInputFactory_1__hO(l_gameCanvas%%, FNNoBuildingSelectedTouchButtonsBuilder__new_0)
+      jv%% = FNjm_updateCurrentTouchInputFactory_1__hO__xNoBuildingSelectedTouchButtonsBuilder(l_gameCanvas%%, FNNoBuildingSelectedTouchButtonsBuilder__new_0)
       IF (jexc%% <> 0) THEN = 0
     ELSE
       l_endLevelNoBuildingSelectedTouchButtonsBuilder%% = FNEndLevelNoBuildingSelectedTouchButtonsBuilder__new_0
@@ -490,13 +490,15 @@ DEF FNHumanRTSPlayerGameInput__m_setSelectedRTSLayer_2__pOO(this%%, p_rtSLayer%%
         jv%% = FNjm_add_1__hU(jt_6%%, jt_5%%)
         IF (jexc%% <> 0) THEN = 0
       ENDIF
-      jv%% = FNjm_updateCurrentTouchInputFactory_1__hO(l_gameCanvas%%, l_endLevelNoBuildingSelectedTouchButtonsBuilder%%)
+      jt_8%% = l_gameCanvas%%
+      jt_7%% = l_endLevelNoBuildingSelectedTouchButtonsBuilder%%
+      jv%% = FNjm_updateCurrentTouchInputFactory_1__hO__xEndLevelNoBuildingSelectedTouchButtonsBuilder(jt_8%%, jt_7%%)
       IF (jexc%% <> 0) THEN = 0
     ENDIF
   ENDIF
-  jv%% = FNjm_setSelectedGeographicCellPosition_1__hO(FNjm_getSelectedRtsFormInput_0(this%%), l_geographicMapCellPosition%%)
+  jv%% = FNjm_setSelectedGeographicCellPosition_1__hO__xGeographicMapCellPosition(FNjm_getSelectedRtsFormInput_0(this%%), l_geographicMapCellPosition%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_setSelectedRTSLayer_1__hO(FNjm_getSelectedBuildingPlayerGameInput_0(this%%), l_rtSLayer%%)
+  jv%% = FNjm_setSelectedRTSLayer_1__hO__xCollidableDestroyableDamageableLayer(FNjm_getSelectedBuildingPlayerGameInput_0(this%%), l_rtSLayer%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_updatePaintable_0(this%%)
   IF (jexc%% <> 0) THEN = 0
@@ -513,7 +515,7 @@ DEF FNHumanRTSPlayerGameInput__m_updatePaintable_0(this%%)
     IF (jexc%% <> 0) THEN = 0
     jv%% = FNjm_setBasicColorP_1__hU(FNHumanRTSPlayerGameInput__uget_multiSelectPaintable(this%%), FNjm_getForegroundBasicColor_0(l_geographicMapInterface%%))
     IF (jexc%% <> 0) THEN = 0
-    jv%% = FNjm_update_1__hO(FNHumanRTSPlayerGameInput__uget_multiSelectPaintable(this%%), l_list%%)
+    jv%% = FNjm_update_1__hO__xBasicArrayList(FNHumanRTSPlayerGameInput__uget_multiSelectPaintable(this%%), l_list%%)
     IF (jexc%% <> 0) THEN = 0
     jv%% = FNjm_updateRTSLayerInfoSelection_1__hO(FNjm_getRTSLayerInfoPaintable_0(this%%), FNHumanRTSPlayerGameInput__uget_multiSelectPaintable(this%%))
     IF (jexc%% <> 0) THEN = 0
@@ -533,7 +535,7 @@ DEF FNHumanRTSPlayerGameInput__m_updatePaintable_0(this%%)
 DEF FNHumanRTSPlayerGameInput__m_paint_1__pO(this%%, p_graphics%%)
   LOCAL l_graphics%%, jt_0%%, l_rectX1%%, l_rectY1%%, l_rectX2%%, l_rectY2%%
   l_graphics%% = p_graphics%%
-  jv%% = FNRTSPlayerGameInput__m_paint_1__hO(this%%, l_graphics%%)
+  jv%% = FNRTSPlayerGameInput__m_paint_1__hO__xGraphics(this%%, l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   jt_0%% = (FNHumanRTSPlayerGameInput__uget_startPoint(this%%) <> FNjgetf_ZERO_ZERO(FNPointFactory__s_getInstance_0))
   IF jt_0%% THEN
@@ -568,7 +570,7 @@ DEF FNHumanRTSPlayerGameInput__m_paint_1__pO(this%%, p_graphics%%)
 DEF FNHumanRTSPlayerGameInput__m_onMotionGestureEvent_1__pO(this%%, p_motionGestureEvent%%)
   LOCAL l_motionGestureEvent%%
   l_motionGestureEvent%% = p_motionGestureEvent%%
-  jv%% = FNjm_add_1__hO(FNjm_getMotionGestureInputList_0(this%%), l_motionGestureEvent%%)
+  jv%% = FNjm_add_1__hO__xMotionGestureEvent(FNjm_getMotionGestureInputList_0(this%%), l_motionGestureEvent%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

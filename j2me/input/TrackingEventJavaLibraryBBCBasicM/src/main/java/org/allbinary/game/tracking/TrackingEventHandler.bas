@@ -45,7 +45,7 @@ DEF FNTrackingEventHandler__m_process_2__pOO(this%%, p_eventObject%%, p_eventLis
   l_eventObject%% = p_eventObject%%
   l_eventListenerInterface%% = p_eventListenerInterface%%
   l_trackingEventListenerInterface%% = l_eventListenerInterface%%
-  jv%% = FNjm_onMovement_1__hO(l_trackingEventListenerInterface%%, l_eventObject%%)
+  jv%% = FNjm_onMovement_1__hO__xTrackingEvent(l_trackingEventListenerInterface%%, l_eventObject%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

@@ -43,8 +43,8 @@ DEF FNBasicLayerProcessor__new_0
 DEF FNBasicLayerProcessor__m_add_1__pO(this%%, p_layerInterface%%)
   LOCAL l_layerInterface%%
   l_layerInterface%% = p_layerInterface%%
-  IF ((((FNjm_contains_1__hO(FNBasicLayerProcessor__uget_list(this%%), l_layerInterface%%) <> 0) = 0) AND 1) <> 0) THEN
-    jv%% = FNjm_add_1__hO(FNBasicLayerProcessor__uget_list(this%%), l_layerInterface%%)
+  IF ((((FNjm_contains_1__hO__xAllBinaryLayer(FNBasicLayerProcessor__uget_list(this%%), l_layerInterface%%) <> 0) = 0) AND 1) <> 0) THEN
+    jv%% = FNjm_add_1__hO__xAllBinaryLayer(FNBasicLayerProcessor__uget_list(this%%), l_layerInterface%%)
     IF (jexc%% <> 0) THEN = 0
   ENDIF
   = 0

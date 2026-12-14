@@ -54,56 +54,56 @@ DEF FNGameMotionGestureListener__m_onEvent_1__pO(this%%, p_eventObject%%)
 DEF FNGameMotionGestureListener__m_onUpMotionGestureEvent_1__pO(this%%, p_ev%%)
   LOCAL l_ev%%
   l_ev%% = p_ev%%
-  jv%% = FNjm_onMotionGestureEvent_1__hO(this%%, l_ev%%)
+  jv%% = FNjm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this%%, l_ev%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
 DEF FNGameMotionGestureListener__m_onDownMotionGestureEvent_1__pO(this%%, p_ev%%)
   LOCAL l_ev%%
   l_ev%% = p_ev%%
-  jv%% = FNjm_onMotionGestureEvent_1__hO(this%%, l_ev%%)
+  jv%% = FNjm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this%%, l_ev%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
 DEF FNGameMotionGestureListener__m_onLeftMotionGestureEvent_1__pO(this%%, p_ev%%)
   LOCAL l_ev%%
   l_ev%% = p_ev%%
-  jv%% = FNjm_onMotionGestureEvent_1__hO(this%%, l_ev%%)
+  jv%% = FNjm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this%%, l_ev%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
 DEF FNGameMotionGestureListener__m_onRightMotionGestureEvent_1__pO(this%%, p_ev%%)
   LOCAL l_ev%%
   l_ev%% = p_ev%%
-  jv%% = FNjm_onMotionGestureEvent_1__hO(this%%, l_ev%%)
+  jv%% = FNjm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this%%, l_ev%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
 DEF FNGameMotionGestureListener__m_onDiagonalDownRightMotionGestureEvent_1__pO(this%%, p_ev%%)
   LOCAL l_ev%%
   l_ev%% = p_ev%%
-  jv%% = FNjm_onMotionGestureEvent_1__hO(this%%, l_ev%%)
+  jv%% = FNjm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this%%, l_ev%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
 DEF FNGameMotionGestureListener__m_onDiagonalDownLeftMotionGestureEvent_1__pO(this%%, p_ev%%)
   LOCAL l_ev%%
   l_ev%% = p_ev%%
-  jv%% = FNjm_onMotionGestureEvent_1__hO(this%%, l_ev%%)
+  jv%% = FNjm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this%%, l_ev%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
 DEF FNGameMotionGestureListener__m_onDiagonalUpRightMotionGestureEvent_1__pO(this%%, p_ev%%)
   LOCAL l_ev%%
   l_ev%% = p_ev%%
-  jv%% = FNjm_onMotionGestureEvent_1__hO(this%%, l_ev%%)
+  jv%% = FNjm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this%%, l_ev%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
 DEF FNGameMotionGestureListener__m_onDiagonalUpLeftMotionGestureEvent_1__pO(this%%, p_ev%%)
   LOCAL l_ev%%
   l_ev%% = p_ev%%
-  jv%% = FNjm_onMotionGestureEvent_1__hO(this%%, l_ev%%)
+  jv%% = FNjm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this%%, l_ev%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
@@ -166,14 +166,14 @@ DEF FNGameMotionGestureListener__m_onMotionGestureEvent_1__pO(this%%, p_ev%%)
     l_motionGestureInput%% = FNjm_getMotionGesture_0(l_ev%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     IF (l_motionGestureInput%% = FNjgetf_PRESSED(FNTouchMotionGestureFactory__s_getInstance_0)) THEN
-      jv%% = FNjm_onPressedMotionGestureEvent_1__hO(this%%, l_ev%%)
+      jv%% = FNjm_onPressedMotionGestureEvent_1__hO__xMotionGestureEvent(this%%, l_ev%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
     ELSE
       IF (l_motionGestureInput%% = FNjgetf_RELEASED(FNTouchMotionGestureFactory__s_getInstance_0)) THEN
-        jv%% = FNjm_released_1__hO(this%%, l_ev%%)
+        jv%% = FNjm_released_1__hO__xMotionGestureEvent(this%%, l_ev%%)
         IF (jexc%% <> 0) THEN EXIT REPEAT
       ELSE
-        jv%% = FNjm_add_1__hO(FNGameMotionGestureListener__uget_motionGestureCollection(this%%), l_motionGestureInput%%)
+        jv%% = FNjm_add_1__hO__xMotionGestureInput(FNGameMotionGestureListener__uget_motionGestureCollection(this%%), l_motionGestureInput%%)
         IF (jexc%% <> 0) THEN EXIT REPEAT
         jt_0%% = FNGameMotionGestureListener__uget_signed(this%%)
         jt_2%% = jt_0%%

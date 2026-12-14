@@ -41,9 +41,9 @@ DEF FNPathFindingNodeCostInfoFactory__m_getTotalCost_3__pOOO(this%%, p_geographi
   l_geographicMapInterface%% = p_geographicMapInterface%%
   l_comingFromGeographicMapCellPosition%% = p_comingFromGeographicMapCellPosition%%
   l_geographicMapCellPosition%% = p_geographicMapCellPosition%%
-  l_geographicMapCellType%% = FNjm_getCellTypeAt_1__hO(l_geographicMapInterface%%, l_comingFromGeographicMapCellPosition%%)
+  l_geographicMapCellType%% = FNjm_getCellTypeAt_1__hO__xGeographicMapCellPosition(l_geographicMapInterface%%, l_comingFromGeographicMapCellPosition%%)
   IF (jexc%% <> 0) THEN = 0
-  l_geographicMapCellType2%% = FNjm_getCellTypeAt_1__hO(l_geographicMapInterface%%, l_geographicMapCellPosition%%)
+  l_geographicMapCellType2%% = FNjm_getCellTypeAt_1__hO__xGeographicMapCellPosition(l_geographicMapInterface%%, l_geographicMapCellPosition%%)
   IF (jexc%% <> 0) THEN = 0
   l_raceTrackGeographicMapCellType%% = l_geographicMapCellType%%
   l_raceTrackGeographicMapCellType2%% = l_geographicMapCellType2%%

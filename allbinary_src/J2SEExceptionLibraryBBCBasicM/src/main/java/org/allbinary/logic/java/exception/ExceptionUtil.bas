@@ -62,7 +62,7 @@ DEF FNExceptionUtil__m_getStackTrace_1__pO(this%%, p_e%%)
     IF (jexc%% <> 0) THEN = 0
     l_printStream%% = FNPrintStream__new_1(l_byteArrayOutputStream%%)
     IF (jexc%% <> 0) THEN = 0
-    jv%% = FNjm_printStackTrace_1__hO(l_e%%, l_printStream%%)
+    jv%% = FNjm_printStackTrace_1__hO__xPrintStream(l_e%%, l_printStream%%)
     IF (jexc%% <> 0) THEN = 0
     l_output%% = FNjm_toString_0(l_byteArrayOutputStream%%)
     IF (jexc%% <> 0) THEN = 0

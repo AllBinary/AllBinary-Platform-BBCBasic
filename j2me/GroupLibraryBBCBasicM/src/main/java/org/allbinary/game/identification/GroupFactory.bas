@@ -92,7 +92,7 @@ DEF FNGroupFactory__m_init_2__pIA(this%%, p_groups%%, p_nameArray%%)
       l_name%% = FNjm_toString_0(FNjm_appendint_1__hI(FNjm_append_1__hS(l_stringMaker%%, l_TEAM%%), l_size%%))
       IF (jexc%% <> 0) THEN EXIT WHILE
     ENDIF
-    jv%% = FNjm_add_1__hO(FNGroupFactory__uget_list(this%%), FNGroup__new_2(l_name%%, FNjr_i16(FNji((l_size%% + 3)))))
+    jv%% = FNjm_add_1__hO__xGroup(FNGroupFactory__uget_list(this%%), FNGroup__new_2(l_name%%, FNjr_i16(FNji((l_size%% + 3)))))
     IF (jexc%% <> 0) THEN EXIT WHILE
     l_size%% = FNji((l_size%% + 1))
   ENDWHILE

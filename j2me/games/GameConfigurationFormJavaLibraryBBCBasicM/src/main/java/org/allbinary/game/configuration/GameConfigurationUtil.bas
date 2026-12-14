@@ -56,13 +56,13 @@ DEF FNGameConfigurationUtil__m_change_2__pOO(this%%, p_gameOptionsForm%%, p_gaug
   LOCAL l_gameOptionsForm%%, l_gauge%%, l_gameConfigurationSingleton%%, l_gameConfiguration%%
   l_gameOptionsForm%% = p_gameOptionsForm%%
   l_gauge%% = p_gauge%%
-  jv%% = FNjm_update_1__hO(this%%, l_gauge%%)
+  jv%% = FNjm_update_1__hO__xGameConfigurationGauge(this%%, l_gauge%%)
   IF (jexc%% <> 0) THEN = 0
   l_gameConfigurationSingleton%% = FNGameConfigurationSingleton__s_getInstance_0
   IF (jexc%% <> 0) THEN = 0
   l_gameConfiguration%% = FNjm_getInstanceByName_1__hS(l_gameConfigurationSingleton%%, FNjm_getLabel_0(l_gauge%%))
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_updateChallange_2__hOO(this%%, l_gameOptionsForm%%, l_gameConfiguration%%)
+  jv%% = FNjm_updateChallange_2__hOO__xGameOptionsForm_GameConfiguration(this%%, l_gameOptionsForm%%, l_gameConfiguration%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
@@ -100,7 +100,7 @@ DEF FNGameConfigurationUtil__m_update_1__pO(this%%, p_gauge%%)
   jt_2%% = FNjgetf_UPDATE(FNGameConfigurationUtil__uget_commonStrings(this%%))
   jv%% = FNjm_putF_3__hSOS(jt_3%%, jt_4%%, jt_5%%, jt_2%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_setValue_1__hO(l_gameConfiguration%%, l_value%%)
+  jv%% = FNjm_setValue_1__hO__xInteger(l_gameConfiguration%%, l_value%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
@@ -133,7 +133,7 @@ DEF FNGameConfigurationUtil__m_setDefault_1__pO(this%%, p_gauge%%)
 = 0
 DEF FNGameConfigurationUtil__m_updateChallange_2__pOO(this%%, p_gameOptionsForm%%, p_gameConfiguration%%)
   LOCAL l_gameOptionsForm%%, l_gameConfiguration%%, l_gameConfigurationSingleton%%, l_gameConfigurationCentral%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, l_size%%
-  LOCAL l_index%%, jfirst_N79827%%, l_item%%, l_gauge%%, l_name%%, l_nextGameConfiguration%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%, jt_12%%, jt_13%%, jt_14%%
+  LOCAL l_index%%, jfirst_N81035%%, l_item%%, l_gauge%%, l_name%%, l_nextGameConfiguration%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%, jt_12%%, jt_13%%, jt_14%%
   LOCAL jt_15%%, jt_16%%, jt_17%%, jt_18%%, jt_19%%, jt_20%%, jt_21%%
   l_gameOptionsForm%% = p_gameOptionsForm%%
   l_gameConfiguration%% = p_gameConfiguration%%
@@ -161,12 +161,12 @@ DEF FNGameConfigurationUtil__m_updateChallange_2__pOO(this%%, p_gameOptionsForm%
     l_size%% = FNjm_size_0(l_gameOptionsForm%%)
     IF (jexc%% <> 0) THEN = 0
     l_index%% = 0
-    jfirst_N79827%% = TRUE
+    jfirst_N81035%% = TRUE
     REPEAT
-      IF (NOT jfirst_N79827%%) THEN
+      IF (NOT jfirst_N81035%%) THEN
         l_index%% = FNji((l_index%% + 1))
       ENDIF
-      jfirst_N79827%% = FALSE
+      jfirst_N81035%% = FALSE
       IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
       l_item%% = FNjm_get_1__hI(l_gameOptionsForm%%, l_index%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT

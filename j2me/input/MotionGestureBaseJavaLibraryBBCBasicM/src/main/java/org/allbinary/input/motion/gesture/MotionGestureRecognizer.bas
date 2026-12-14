@@ -94,9 +94,9 @@ DEF FNMotionGestureRecognizer__m_processPressedMotionEvent_3__pOII(this%%, p_cur
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_setPreviousPoint_1__hO(l_event%%, FNMotionGestureRecognizer__uget_previous(this%%))
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_setCurrentPoint_1__hO(l_event%%, l_current%%)
+  jv%% = FNjm_setCurrentPoint_1__hO__xGPoint(l_event%%, l_current%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_fireEvent_1__hO(FNMotionGestureRecognizer__uget_motionGesturesHandler(this%%), l_event%%)
+  jv%% = FNjm_fireEvent_1__hO__xMotionGestureEvent(FNMotionGestureRecognizer__uget_motionGesturesHandler(this%%), l_event%%)
   IF (jexc%% <> 0) THEN = 0
   = 1
   = 0
@@ -113,9 +113,9 @@ DEF FNMotionGestureRecognizer__m_processReleasedMotionEvent_3__pOII(this%%, p_cu
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_setPreviousPoint_1__hO(l_event%%, FNMotionGestureRecognizer__uget_previous(this%%))
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_setCurrentPoint_1__hO(l_event%%, l_current%%)
+  jv%% = FNjm_setCurrentPoint_1__hO__xGPoint(l_event%%, l_current%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_fireEvent_1__hO(FNMotionGestureRecognizer__uget_motionGesturesHandler(this%%), l_event%%)
+  jv%% = FNjm_fireEvent_1__hO__xMotionGestureEvent(FNMotionGestureRecognizer__uget_motionGesturesHandler(this%%), l_event%%)
   IF (jexc%% <> 0) THEN = 0
   = 1
   = 0
@@ -137,7 +137,7 @@ DEF FNMotionGestureRecognizer__m_processDraggedMotionEvent_3__pOII(this%%, p_cur
   ENDIF
   jv%% = FNjm_setP1_1__hO(FNMotionGestureRecognizer__uget_line(this%%), FNMotionGestureRecognizer__uget_previous(this%%))
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_setP2_1__hO(FNMotionGestureRecognizer__uget_line(this%%), l_current%%)
+  jv%% = FNjm_setP2_1__hO__xGPoint(FNMotionGestureRecognizer__uget_line(this%%), l_current%%)
   IF (jexc%% <> 0) THEN = 0
   l_minimumMotionGesture%% = FNjm_getMinimumMotionGesture_0(FNMotionGestureConfigurationFactory__s_getInstance_0)
   IF (jexc%% <> 0) THEN = 0
@@ -199,13 +199,13 @@ DEF FNMotionGestureRecognizer__m_processDraggedMotionEvent_3__pOII(this%%, p_cur
   ENDIF
   jv%% = FNMotionGestureRecognizer__uset_previous(this%%, l_current%%)
   jv%% = FNMotionGestureRecognizer__uset_intermediate(this%%, l_current%%)
-  l_event%% = FNjm_getInstance_1__hO(FNMotionGestureRecognizer__uget_motionEventCircularPool(this%%), l_newMotionGesture%%)
+  l_event%% = FNjm_getInstance_1__hO__xMotionGestureInput(FNMotionGestureRecognizer__uget_motionEventCircularPool(this%%), l_newMotionGesture%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_setPreviousPoint_1__hO(l_event%%, FNMotionGestureRecognizer__uget_previous(this%%))
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_setCurrentPoint_1__hO(l_event%%, l_current%%)
+  jv%% = FNjm_setCurrentPoint_1__hO__xGPoint(l_event%%, l_current%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_fireEvent_1__hO(FNMotionGestureRecognizer__uget_motionGesturesHandler(this%%), l_event%%)
+  jv%% = FNjm_fireEvent_1__hO__xMotionGestureEvent(FNMotionGestureRecognizer__uget_motionGesturesHandler(this%%), l_event%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
   = 0
@@ -222,9 +222,9 @@ DEF FNMotionGestureRecognizer__m_processMovedMotionEvent_3__pOII(this%%, p_curre
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_setPreviousPoint_1__hO(l_event%%, FNMotionGestureRecognizer__uget_previous(this%%))
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_setCurrentPoint_1__hO(l_event%%, l_current%%)
+  jv%% = FNjm_setCurrentPoint_1__hO__xGPoint(l_event%%, l_current%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_fireEvent_1__hO(FNMotionGestureRecognizer__uget_movedMotionGesturesHandler(this%%), l_event%%)
+  jv%% = FNjm_fireEvent_1__hO__xMotionGestureEvent(FNMotionGestureRecognizer__uget_movedMotionGesturesHandler(this%%), l_event%%)
   IF (jexc%% <> 0) THEN = 0
   = 1
   = 0
@@ -244,13 +244,13 @@ DEF FNMotionGestureRecognizer__m_processScrolledMotionEvent_3__pOII(this%%, p_cu
       l_newMotionGesture%% = FNjgetf_SCROLL_DOWN(l_touchMotionGestureFactory%%)
     ENDIF
   ENDIF
-  l_event%% = FNjm_getInstance_1__hO(FNMotionGestureRecognizer__uget_motionEventCircularPool(this%%), l_newMotionGesture%%)
+  l_event%% = FNjm_getInstance_1__hO__xMotionGestureInput(FNMotionGestureRecognizer__uget_motionEventCircularPool(this%%), l_newMotionGesture%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_setPreviousPoint_1__hO(l_event%%, FNMotionGestureRecognizer__uget_previous(this%%))
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_setCurrentPoint_1__hO(l_event%%, l_current%%)
+  jv%% = FNjm_setCurrentPoint_1__hO__xGPoint(l_event%%, l_current%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_fireEvent_1__hO(FNMotionGestureRecognizer__uget_scrolledMotionGesturesHandler(this%%), l_event%%)
+  jv%% = FNjm_fireEvent_1__hO__xMotionGestureEvent(FNMotionGestureRecognizer__uget_scrolledMotionGesturesHandler(this%%), l_event%%)
   IF (jexc%% <> 0) THEN = 0
   = 1
   = 0

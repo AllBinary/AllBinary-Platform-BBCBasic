@@ -68,7 +68,7 @@ DEF FNBaseGameBehavior__m_unPause_1__pO(this%%, p_allBinaryGameCanvas%%)
     IF (jexc%% <> 0) THEN = 0
     jv%% = FNjm_setRunnable_1__hU(l_currentDisplayableFactory%%, FNjgetf_gameRunnable(l_allBinaryGameCanvas%%))
     IF (jexc%% <> 0) THEN = 0
-    jv%% = FNjm_setDisplayable_1__hO(l_currentDisplayableFactory%%, l_allBinaryGameCanvas%%)
+    jv%% = FNjm_setDisplayable_1__hO__xAllBinaryGameCanvas(l_currentDisplayableFactory%%, l_allBinaryGameCanvas%%)
     IF (jexc%% <> 0) THEN = 0
   ENDIF
   = 0
@@ -123,14 +123,21 @@ DEF FNBaseGameBehavior__m_run_1__pO(this%%, p_allBinaryGameCanvas%%)
   = 0
 = 0
 DEF FNBaseGameBehavior__m_setHighScore_6__pOOSLZZ(this%%, p_abeClientInformation%%, p_allBinaryGameCanvas%%, p_name%%, p_score%%, p_autoSubmit%%, p_isLast%%)
-  LOCAL l_abeClientInformation%%, l_allBinaryGameCanvas%%, l_name%%, l_score%%, l_autoSubmit%%, l_isLast%%
+  LOCAL l_abeClientInformation%%, l_allBinaryGameCanvas%%, l_name%%, l_score%%, l_autoSubmit%%, l_isLast%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%
   l_abeClientInformation%% = p_abeClientInformation%%
   l_allBinaryGameCanvas%% = p_allBinaryGameCanvas%%
   l_name%% = p_name%%
   l_score%% = p_score%%
   l_autoSubmit%% = p_autoSubmit%%
   l_isLast%% = p_isLast%%
-  jv%% = FNjm_setHighScore2_5__hOSLZZ(l_allBinaryGameCanvas%%, l_abeClientInformation%%, l_name%%, l_score%%, l_autoSubmit%%, l_isLast%%)
+  jt_0%% = l_allBinaryGameCanvas%%
+  jt_3%% = jt_0%%
+  jt_1%% = l_abeClientInformation%%
+  jt_4%% = jt_1%%
+  jt_5%% = l_name%%
+  jt_6%% = l_score%%
+  jt_2%% = l_autoSubmit%%
+  jv%% = FNjm_setHighScore2_5__hOSLZZ__xAbeClientInformationInterface_String_long_boolean_boolean(jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_2%%, l_isLast%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

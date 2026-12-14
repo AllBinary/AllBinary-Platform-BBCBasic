@@ -45,7 +45,7 @@ DEF FNImageArrayRotationAnimationPool__s_getInstance_0
 DEF FNImageArrayRotationAnimationPool__m_remove_1__pO(this%%, p_key%%)
   LOCAL l_key%%, l_cacheableInterface%%, l_allBinaryImageRotationAnimationInfo%%, l_imageArrayRotationAnimationCacheable%%
   l_key%% = p_key%%
-  l_cacheableInterface%% = FNBasicArrayListResetablePool__m_remove_1__hO(this%%, l_key%%)
+  l_cacheableInterface%% = FNBasicArrayListResetablePool__m_remove_1__hO__xAny(this%%, l_key%%)
   IF (jexc%% <> 0) THEN = 0
   l_allBinaryImageRotationAnimationInfo%% = l_key%%
   l_imageArrayRotationAnimationCacheable%% = l_cacheableInterface%%

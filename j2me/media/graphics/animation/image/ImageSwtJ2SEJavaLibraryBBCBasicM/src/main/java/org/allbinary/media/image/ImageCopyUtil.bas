@@ -72,7 +72,7 @@ DEF FNImageCopyUtil__m_createImageForRotation_1__pO(this%%, p_originalImage%%)
     IF (jexc%% <> 0) THEN = 0
     = l_image%%
   ELSE
-    = FNjm_createImage_1__hO(this%%, l_originalImage%%)
+    = FNjm_createImage_1__hO__xImage(this%%, l_originalImage%%)
   ENDIF
   = 0
 = 0
@@ -97,9 +97,9 @@ DEF FNImageCopyUtil__m_createImage_1__pO(this%%, p_originalImage%%)
   l_originalImage2%% = l_originalImage%%
   IF (FNjm_isFeature_1__hU(FNImageCopyUtil__uget_features(this%%), FNjgetf_OPENGL(FNImageCopyUtil__uget_openGLFeatureFactory(this%%))) <> 0) THEN
     IF (FNjm_getType_0(l_originalImage%%) >= FNOpenGLESImage__sget_TYPE) THEN
-      l_openGLESImage%% = FNSwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO(l_originalImage%%)
+      l_openGLESImage%% = FNSwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage(l_originalImage%%)
       IF (jexc%% <> 0) THEN = 0
-      l_originalImage2%% = FNSwtOpenGLESImageBridge__s_getBitmapImage_1__hO(l_openGLESImage%%)
+      l_originalImage2%% = FNSwtOpenGLESImageBridge__s_getBitmapImage_1__hO__xOpenGLESImage(l_openGLESImage%%)
       IF (jexc%% <> 0) THEN = 0
     ENDIF
   ENDIF
@@ -142,12 +142,12 @@ DEF FNImageCopyUtil__m_createImageWH_4__pOIIZ(this%%, p_originalImage%%, p_width
   ENDIF
   IF (FNjm_isFeature_1__hU(FNImageCopyUtil__uget_features(this%%), FNjgetf_OPENGL(FNImageCopyUtil__uget_openGLFeatureFactory(this%%))) <> 0) THEN
     IF (FNSwtOpenGLESImageBridge__s_isCustomScaling_2__hOO(FNImageCopyUtil__uget_openGLESImageExclusionUtil(this%%), l_originalImage%%) <> 0) THEN
-      = FNjm_createImage2_4__hOIIZ(this%%, l_originalImage%%, l_width%%, l_height%%, l_mutable%%)
+      = FNjm_createImage2_4__hOIIZ__xImage_int_int_boolean(this%%, l_originalImage%%, l_width%%, l_height%%, l_mutable%%)
     ENDIF
     IF (FNjm_getType_0(l_originalImage%%) >= FNOpenGLESImage__sget_TYPE) THEN
-      l_openGLESImage%% = FNSwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO(l_originalImage%%)
+      l_openGLESImage%% = FNSwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage(l_originalImage%%)
       IF (jexc%% <> 0) THEN = 0
-      l_originalImage2%% = FNSwtOpenGLESImageBridge__s_getBitmapImage_1__hO(l_openGLESImage%%)
+      l_originalImage2%% = FNSwtOpenGLESImageBridge__s_getBitmapImage_1__hO__xOpenGLESImage(l_openGLESImage%%)
       IF (jexc%% <> 0) THEN = 0
     ENDIF
   ENDIF
@@ -159,7 +159,7 @@ DEF FNImageCopyUtil__m_createImageWH_4__pOIIZ(this%%, p_originalImage%%, p_width
       IF (jexc%% <> 0) THEN = 0
       l_imageData%% = FNjm_scaledTo_2__hII(l_imageData2%%, l_width%%, l_height%%)
       IF (jexc%% <> 0) THEN = 0
-      l_image%% = FNSwtMutableImage__new_1(FNSwtDeviceComponent__s_createImage_1__hO(l_imageData%%))
+      l_image%% = FNSwtMutableImage__new_1(FNSwtDeviceComponent__s_createImage_1__hO__xImageData(l_imageData%%))
       IF (jexc%% <> 0) THEN = 0
     ELSE
       l_image%% = FNSwtMutableImage__new_2(FNjm_getName_0(l_originalMutableImage%%), FNPostLoadSwtMutableImageProcessor__new_1(l_originalMutableImage%%))
@@ -173,7 +173,7 @@ DEF FNImageCopyUtil__m_createImageWH_4__pOIIZ(this%%, p_originalImage%%, p_width
       IF ((l_width%% > 0) AND (l_height%% > 0)) THEN
         l_imageData%% = FNjm_scaledTo_2__hII(l_imageData2%%, l_width%%, l_height%%)
         IF (jexc%% <> 0) THEN = 0
-        l_image%% = FNSwtImmutableImage__new_2(FNjm_getName_0(l_originalImage%%), FNSwtDeviceComponent__s_createImage_1__hO(l_imageData%%))
+        l_image%% = FNSwtImmutableImage__new_2(FNjm_getName_0(l_originalImage%%), FNSwtDeviceComponent__s_createImage_1__hO__xImageData(l_imageData%%))
         IF (jexc%% <> 0) THEN = 0
       ELSE
         jt_9%% = FNImageCopyUtil__uget_logUtil(this%%)
@@ -226,7 +226,7 @@ DEF FNImageCopyUtil__m_createImage2_4__pOIIZ(this%%, p_originalImage%%, p_width%
     l_displayInfoSingleton%% = FNDisplayInfoSingleton__s_getInstance_0
     IF (jexc%% <> 0) THEN = 0
     IF (FNjm_getType_0(l_originalImage%%) >= FNOpenGLESImage__sget_TYPE) THEN
-      l_openGLESImage%% = FNSwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO(l_originalImage%%)
+      l_openGLESImage%% = FNSwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage(l_originalImage%%)
       IF (jexc%% <> 0) THEN = 0
       l_openGLESImageProperties%% = FNjgetf_openGLESImageProperties(l_openGLESImage%%)
       l_openGLWidth%% = FNjm_getWidth_0(FNjgetf_openGLBitmap(l_openGLESImage%%))
@@ -251,7 +251,7 @@ DEF FNImageCopyUtil__m_createImage2_4__pOIIZ(this%%, p_originalImage%%, p_width%
         jt_14# = FNjf(FNjd2f(FNjd(FNjr_ddiv(FNjf(4607182418800017408), FNjf(FNjd2f(FNjl2d(l_openGLHeight%%)))))))
         jv%% = FNjsetf_scaleY2(jt_16%%, FNjd2f(FNjd((jt_15# + jt_14#))))
       ENDIF
-      l_image%% = FNSwtOpenGLESImageBridge__s_asImage_1__hO(l_openGLESImage%%)
+      l_image%% = FNSwtOpenGLESImageBridge__s_asImage_1__hO__xOpenGLESImage(l_openGLESImage%%)
       IF (jexc%% <> 0) THEN = 0
     ELSE
       l_image%% = l_originalImage%%
@@ -306,7 +306,7 @@ DEF FNImageCopyUtil__m_createImage2_4__pOIIZ(this%%, p_originalImage%%, p_width%
           jv%% = FNjsetf_scaleY(l_openGLESImageProperties%%, 4607182418800017408)
         ENDIF
       ENDIF
-      l_image%% = FNSwtOpenGLESImageBridge__s_asImage_1__hO(l_openGLESImage%%)
+      l_image%% = FNSwtOpenGLESImageBridge__s_asImage_1__hO__xOpenGLESImage(l_openGLESImage%%)
       IF (jexc%% <> 0) THEN = 0
     ENDIF
   ELSE
@@ -317,7 +317,7 @@ DEF FNImageCopyUtil__m_createImage2_4__pOIIZ(this%%, p_originalImage%%, p_width%
         IF (jexc%% <> 0) THEN = 0
         l_imageData%% = FNjm_scaledTo_2__hII(l_imageData2%%, l_width%%, l_height%%)
         IF (jexc%% <> 0) THEN = 0
-        l_image%% = FNSwtMutableImage__new_1(FNSwtDeviceComponent__s_createImage_1__hO(l_imageData%%))
+        l_image%% = FNSwtMutableImage__new_1(FNSwtDeviceComponent__s_createImage_1__hO__xImageData(l_imageData%%))
         IF (jexc%% <> 0) THEN = 0
       ELSE
         l_image%% = FNSwtMutableImage__new_2(FNjm_getName_0(l_originalMutableImage%%), FNPostLoadSwtMutableImageProcessor__new_1(l_originalMutableImage%%))
@@ -330,7 +330,7 @@ DEF FNImageCopyUtil__m_createImage2_4__pOIIZ(this%%, p_originalImage%%, p_width%
         IF (jexc%% <> 0) THEN = 0
         l_imageData%% = FNjm_scaledTo_2__hII(l_imageData2%%, l_width%%, l_height%%)
         IF (jexc%% <> 0) THEN = 0
-        l_image%% = FNSwtImmutableImage__new_2(FNjm_getName_0(l_originalImage%%), FNSwtDeviceComponent__s_createImage_1__hO(l_imageData%%))
+        l_image%% = FNSwtImmutableImage__new_2(FNjm_getName_0(l_originalImage%%), FNSwtDeviceComponent__s_createImage_1__hO__xImageData(l_imageData%%))
         IF (jexc%% <> 0) THEN = 0
       ELSE
         l_image%% = FNSwtImmutableImage__new_2(FNjm_getName_0(l_originalImmutableImage%%), FNPostLoadSwtImmutableImageProcessor__new_1(l_originalImmutableImage%%))
@@ -345,8 +345,8 @@ DEF FNImageCopyUtil__m_createImage2_4__pOIIZ(this%%, p_originalImage%%, p_width%
 = 0
 DEF FNImageCopyUtil__m_createImageScale_3__pODZ(this%%, p_originalImage%%, p_canvasScale%%, p_resize%%)
   LOCAL l_originalImage%%, l_canvasScale%%, l_resize%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%, l_newWidth%%, l_newHeight%%, l_image%%, l_originalImageData%%
-  LOCAL l_mutableImage2%%, l_halfWidthDelta%%, l_halfHeightDelta%%, l_originalPixelArray%%, l_newPixelArray%%, l_width%%, l_height%%, l_i%%, jfirst_N91548%%, l_index%%, jfirst_N91698%%
-  LOCAL l_index2%%, jfirst_N91706%%, jt_9%%, jt_10%%, jt_11%%, jt_12%%, l_originalImmutableImage%%, jfirst_N90394%%, jfirst_N90544%%, jfirst_N90552%%, jt_13%%, jt_14%%, jt_15%%
+  LOCAL l_mutableImage2%%, l_halfWidthDelta%%, l_halfHeightDelta%%, l_originalPixelArray%%, l_newPixelArray%%, l_width%%, l_height%%, l_i%%, jfirst_N91888%%, l_index%%, jfirst_N92038%%
+  LOCAL l_index2%%, jfirst_N92046%%, jt_9%%, jt_10%%, jt_11%%, jt_12%%, l_originalImmutableImage%%, jfirst_N90734%%, jfirst_N90884%%, jfirst_N90892%%, jt_13%%, jt_14%%, jt_15%%
   LOCAL jt_16%%
   l_originalImage%% = p_originalImage%%
   l_canvasScale%% = p_canvasScale%%
@@ -377,7 +377,7 @@ DEF FNImageCopyUtil__m_createImageScale_3__pODZ(this%%, p_originalImage%%, p_can
       l_newHeight%% = l_newWidth%%
     ENDIF
   ENDIF
-  l_image%% = FNjm_createImageWH_4__hOIIZ(this%%, l_originalImage%%, l_newWidth%%, l_newHeight%%, 1)
+  l_image%% = FNjm_createImageWH_4__hOIIZ__xImage_int_int_boolean(this%%, l_originalImage%%, l_newWidth%%, l_newHeight%%, 1)
   IF (jexc%% <> 0) THEN = 0
   IF (FNjm_isMutable_0(l_image%%) <> 0) THEN
     l_originalImageData%% = FNjm_getImageData_0(FNjm_getImage_0(l_originalImage%%))
@@ -396,32 +396,32 @@ DEF FNImageCopyUtil__m_createImageScale_3__pODZ(this%%, p_originalImage%%, p_can
     l_height%% = FNjm_getHeight_0(l_originalImage%%)
     IF (jexc%% <> 0) THEN = 0
     l_i%% = 0
-    jfirst_N91548%% = TRUE
+    jfirst_N91888%% = TRUE
     REPEAT
-      IF (NOT jfirst_N91548%%) THEN
+      IF (NOT jfirst_N91888%%) THEN
         l_i%% = FNji((l_i%% + 1))
       ENDIF
-      jfirst_N91548%% = FALSE
+      jfirst_N91888%% = FALSE
       IF (NOT (l_i%% < l_height%%)) THEN EXIT REPEAT
       jv%% = FNjm_getPixels_5__hIIIAI(l_originalImageData%%, 0, l_i%%, l_width%%, l_originalPixelArray%%, FNji((l_i%% * l_width%%)))
       IF (jexc%% <> 0) THEN EXIT REPEAT
     UNTIL FALSE
     IF (jexc%% <> 0) THEN = 0
     l_index%% = l_halfWidthDelta%%
-    jfirst_N91698%% = TRUE
+    jfirst_N92038%% = TRUE
     REPEAT
-      IF (NOT jfirst_N91698%%) THEN
+      IF (NOT jfirst_N92038%%) THEN
         l_index%% = FNji((l_index%% + 1))
       ENDIF
-      jfirst_N91698%% = FALSE
+      jfirst_N92038%% = FALSE
       IF (NOT (l_index%% < l_width%%)) THEN EXIT REPEAT
       l_index2%% = l_halfHeightDelta%%
-      jfirst_N91706%% = TRUE
+      jfirst_N92046%% = TRUE
       REPEAT
-        IF (NOT jfirst_N91706%%) THEN
+        IF (NOT jfirst_N92046%%) THEN
           l_index2%% = FNji((l_index2%% + 1))
         ENDIF
-        jfirst_N91706%% = FALSE
+        jfirst_N92046%% = FALSE
         IF (NOT (l_index2%% < l_height%%)) THEN EXIT REPEAT
         jt_11%% = l_newPixelArray%%
         jt_9%% = FNji((l_index%% + FNji((l_index2%% * l_width%%))))
@@ -453,32 +453,32 @@ DEF FNImageCopyUtil__m_createImageScale_3__pODZ(this%%, p_originalImage%%, p_can
     l_height%% = FNjm_getHeight_0(l_originalImage%%)
     IF (jexc%% <> 0) THEN = 0
     l_i%% = 0
-    jfirst_N90394%% = TRUE
+    jfirst_N90734%% = TRUE
     REPEAT
-      IF (NOT jfirst_N90394%%) THEN
+      IF (NOT jfirst_N90734%%) THEN
         l_i%% = FNji((l_i%% + 1))
       ENDIF
-      jfirst_N90394%% = FALSE
+      jfirst_N90734%% = FALSE
       IF (NOT (l_i%% < l_height%%)) THEN EXIT REPEAT
       jv%% = FNjm_getPixels_5__hIIIAI(l_originalImageData%%, 0, l_i%%, l_width%%, l_originalPixelArray%%, FNji((l_i%% * l_width%%)))
       IF (jexc%% <> 0) THEN EXIT REPEAT
     UNTIL FALSE
     IF (jexc%% <> 0) THEN = 0
     l_index%% = l_halfWidthDelta%%
-    jfirst_N90544%% = TRUE
+    jfirst_N90884%% = TRUE
     REPEAT
-      IF (NOT jfirst_N90544%%) THEN
+      IF (NOT jfirst_N90884%%) THEN
         l_index%% = FNji((l_index%% + 1))
       ENDIF
-      jfirst_N90544%% = FALSE
+      jfirst_N90884%% = FALSE
       IF (NOT (l_index%% < l_width%%)) THEN EXIT REPEAT
       l_index2%% = l_halfHeightDelta%%
-      jfirst_N90552%% = TRUE
+      jfirst_N90892%% = TRUE
       REPEAT
-        IF (NOT jfirst_N90552%%) THEN
+        IF (NOT jfirst_N90892%%) THEN
           l_index2%% = FNji((l_index2%% + 1))
         ENDIF
-        jfirst_N90552%% = FALSE
+        jfirst_N90892%% = FALSE
         IF (NOT (l_index2%% < l_height%%)) THEN EXIT REPEAT
         jt_15%% = l_newPixelArray%%
         jt_13%% = FNji((l_index%% + FNji((l_index2%% * l_width%%))))

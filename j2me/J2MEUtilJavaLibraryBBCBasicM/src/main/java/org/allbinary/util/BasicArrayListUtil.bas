@@ -49,7 +49,7 @@ DEF FNBasicArrayListUtil__s_getInstance_0
 DEF FNBasicArrayListUtil__m_getRandom_1__pO(this%%, p_list%%)
   LOCAL l_list%%, l_i_random%%
   l_list%% = p_list%%
-  l_i_random%% = FNjm_getRandomIndex_1__hO(this%%, l_list%%)
+  l_i_random%% = FNjm_getRandomIndex_1__hO__xBasicArrayList(this%%, l_list%%)
   IF (jexc%% <> 0) THEN = 0
   = FNjr_aget(FNjgetf_objectArray(l_list%%), l_i_random%%)
   = 0
@@ -61,7 +61,7 @@ DEF FNBasicArrayListUtil__m_getRandomIndex_1__pO(this%%, p_list%%)
   = 0
 = 0
 DEF FNBasicArrayListUtil__m_reverse_1__pO(this%%, p_list%%)
-  LOCAL l_list%%, l_lastMinusOneIndex%%, l_temp%%, l_size%%, l_secondSwapIndex%%, l_index%%, jfirst_N68128%%
+  LOCAL l_list%%, l_lastMinusOneIndex%%, l_temp%%, l_size%%, l_secondSwapIndex%%, l_index%%, jfirst_N68114%%
   l_list%% = p_list%%
   l_lastMinusOneIndex%% = FNji((FNjm_size_0(l_list%%) - 2))
   IF (jexc%% <> 0) THEN = 0
@@ -69,26 +69,26 @@ DEF FNBasicArrayListUtil__m_reverse_1__pO(this%%, p_list%%)
   l_size%% = FNjidiv(l_lastMinusOneIndex%%, 2)
   l_secondSwapIndex%% = 0
   l_index%% = 0
-  jfirst_N68128%% = TRUE
+  jfirst_N68114%% = TRUE
   REPEAT
-    IF (NOT jfirst_N68128%%) THEN
+    IF (NOT jfirst_N68114%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N68128%% = FALSE
+    jfirst_N68114%% = FALSE
     IF (NOT (l_index%% <= l_size%%)) THEN EXIT REPEAT
     l_secondSwapIndex%% = FNji((l_lastMinusOneIndex%% - l_index%%))
     l_temp%% = FNjm_removeAt_1__hI(l_list%%, l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     jv%% = FNjm_addAt_2__hIU(l_list%%, l_index%%, FNjm_removeAt_1__hI(l_list%%, l_secondSwapIndex%%))
     IF (jexc%% <> 0) THEN EXIT REPEAT
-    jv%% = FNjm_addAt_2__hIO(l_list%%, FNji((l_secondSwapIndex%% + 1)), l_temp%%)
+    jv%% = FNjm_addAt_2__hIO__xint_Any(l_list%%, FNji((l_secondSwapIndex%% + 1)), l_temp%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
   UNTIL FALSE
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
 DEF FNBasicArrayListUtil__m_log_1__pO(this%%, p_list%%)
-  LOCAL l_list%%, l_S_LABEL%%, l_size%%, l_stringBuffer%%, l_index%%, jfirst_N68654%%, l_usedList%%
+  LOCAL l_list%%, l_S_LABEL%%, l_size%%, l_stringBuffer%%, l_index%%, jfirst_N68640%%, l_usedList%%
   l_list%% = p_list%%
   l_S_LABEL%% = FNjr_str(jls_4c456cc99bc5edac%%)
   l_size%% = FNjm_size_0(l_list%%)
@@ -100,12 +100,12 @@ DEF FNBasicArrayListUtil__m_log_1__pO(this%%, p_list%%)
   jv%% = FNjm_appendint_1__hI(l_stringBuffer%%, l_size%%)
   IF (jexc%% <> 0) THEN = 0
   l_index%% = FNji((l_size%% - 1))
-  jfirst_N68654%% = TRUE
+  jfirst_N68640%% = TRUE
   REPEAT
-    IF (NOT jfirst_N68654%%) THEN
+    IF (NOT jfirst_N68640%%) THEN
       l_index%% = FNji((l_index%% - 1))
     ENDIF
-    jfirst_N68654%% = FALSE
+    jfirst_N68640%% = FALSE
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
     l_usedList%% = FNjr_aget(FNjgetf_objectArray(l_list%%), l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -148,7 +148,7 @@ DEF FNBasicArrayListUtil__s_main_1__pA(p_args%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_add_1__hS(l_list%%, FNjgetf_NINE(l_commonPhoneStrings%%))
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_reverse_1__hO(FNBasicArrayListUtil__s_getInstance_0, l_list%%)
+  jv%% = FNjm_reverse_1__hO__xBasicArrayList(FNBasicArrayListUtil__s_getInstance_0, l_list%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjr_println(FNjm_toString_0(l_list%%))
   IF (jexc%% <> 0) THEN = 0

@@ -88,16 +88,16 @@ DEF FNMyCanvas__m_getCommandStack_0(this%%)
 DEF FNMyCanvas__m_isCommand_1__pO(this%%, p_command%%)
   LOCAL l_command%%
   l_command%% = p_command%%
-  = FNjm_contains_1__hO(FNMyCanvas__uget_commandStack(this%%), l_command%%)
+  = FNjm_contains_1__hO__xCommand(FNMyCanvas__uget_commandStack(this%%), l_command%%)
   = 0
 = 0
 DEF FNMyCanvas__m_addCommand_1__pO(this%%, p_command%%)
   LOCAL l_command%%
   l_command%% = p_command%%
-  IF ((((FNjm_contains_1__hO(FNMyCanvas__uget_commandStack(this%%), l_command%%) <> 0) = 0) AND 1) <> 0) THEN
-    jv%% = FNjm_push_1__hO(FNMyCanvas__uget_commandStack(this%%), l_command%%)
+  IF ((((FNjm_contains_1__hO__xCommand(FNMyCanvas__uget_commandStack(this%%), l_command%%) <> 0) = 0) AND 1) <> 0) THEN
+    jv%% = FNjm_push_1__hO__xCommand(FNMyCanvas__uget_commandStack(this%%), l_command%%)
     IF (jexc%% <> 0) THEN = 0
-    jv%% = FNCanvas__m_addCommand_1__hO(this%%, l_command%%)
+    jv%% = FNCanvas__m_addCommand_1__hO__xCommand(this%%, l_command%%)
     IF (jexc%% <> 0) THEN = 0
   ENDIF
   = 0
@@ -105,25 +105,25 @@ DEF FNMyCanvas__m_addCommand_1__pO(this%%, p_command%%)
 DEF FNMyCanvas__m_removeCommand_1__pO(this%%, p_command%%)
   LOCAL l_command%%
   l_command%% = p_command%%
-  jv%% = FNjm_removeElement_1__hO(FNMyCanvas__uget_commandStack(this%%), l_command%%)
+  jv%% = FNjm_removeElement_1__hO__xCommand(FNMyCanvas__uget_commandStack(this%%), l_command%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNCanvas__m_removeCommand_1__hO(this%%, l_command%%)
+  jv%% = FNCanvas__m_removeCommand_1__hO__xCommand(this%%, l_command%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
 DEF FNMyCanvas__m_removeAllCommands_0(this%%)
-  LOCAL l_size%%, l_index%%, jfirst_N80596%%
+  LOCAL l_size%%, l_index%%, jfirst_N80708%%
   l_size%% = FNjm_size_0(FNMyCanvas__uget_commandStack(this%%))
   IF (jexc%% <> 0) THEN = 0
   l_index%% = 0
-  jfirst_N80596%% = TRUE
+  jfirst_N80708%% = TRUE
   REPEAT
-    IF (NOT jfirst_N80596%%) THEN
+    IF (NOT jfirst_N80708%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N80596%% = FALSE
+    jfirst_N80708%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
-    jv%% = FNCanvas__m_removeCommand_1__hO(this%%, FNjm_pop_0(FNMyCanvas__uget_commandStack(this%%)))
+    jv%% = FNCanvas__m_removeCommand_1__hO__xCommand(this%%, FNjm_pop_0(FNMyCanvas__uget_commandStack(this%%)))
     IF (jexc%% <> 0) THEN EXIT REPEAT
   UNTIL FALSE
   IF (jexc%% <> 0) THEN = 0
@@ -132,7 +132,7 @@ DEF FNMyCanvas__m_removeAllCommands_0(this%%)
 DEF FNMyCanvas__m_setCommandListener_1__pO(this%%, p_l%%)
   LOCAL l_l%%
   l_l%% = p_l%%
-  jv%% = FNCanvas__m_setCommandListener_1__hO(this%%, l_l%%)
+  jv%% = FNCanvas__m_setCommandListener_1__hO__xCommandListener(this%%, l_l%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNMyCanvas__uset_commandListener(this%%, l_l%%)
   = 0

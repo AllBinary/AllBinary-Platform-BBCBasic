@@ -65,7 +65,7 @@ DEF FNMyFormUtil__m_updateMeasurement_1__pO(this%%, p_graphics%%)
   ENDIF
   l_TOTAL_CHAR_WIDTH%% = jt_0%%
   IF (jexc%% <> 0) THEN = 0
-  l_width%% = FNMyFontProcessor__s_defaultStringWidth_2__hOI(l_font%%, l_TOTAL_CHAR_WIDTH%%)
+  l_width%% = FNMyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int(l_font%%, l_TOTAL_CHAR_WIDTH%%)
   IF (jexc%% <> 0) THEN = 0
   l_pointFactory%% = FNPointFactory__s_getInstance_0
   IF (jexc%% <> 0) THEN = 0

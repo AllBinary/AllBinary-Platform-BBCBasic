@@ -104,18 +104,18 @@ DEF FNGeographicMapTopViewLayerBehavior__m_right_4__pAAOO(this%%, p_geographicMa
   = 0
 = 0
 DEF FNGeographicMapTopViewLayerBehavior__m_hasSolidBlock_2__pAA(this%%, p_geographicMapInterfaceArray%%, p_geographicMapCellTypeArray%%)
-  LOCAL l_geographicMapInterfaceArray%%, l_geographicMapCellTypeArray%%, l_size%%, l_basicTopViewGeographicMapCellTypeFactory%%, l_index%%, jfirst_N72557%%
+  LOCAL l_geographicMapInterfaceArray%%, l_geographicMapCellTypeArray%%, l_size%%, l_basicTopViewGeographicMapCellTypeFactory%%, l_index%%, jfirst_N72572%%
   l_geographicMapInterfaceArray%% = p_geographicMapInterfaceArray%%
   l_geographicMapCellTypeArray%% = p_geographicMapCellTypeArray%%
   l_size%% = FNjr_alen(l_geographicMapInterfaceArray%%)
   l_basicTopViewGeographicMapCellTypeFactory%% = 0
   l_index%% = 0
-  jfirst_N72557%% = TRUE
+  jfirst_N72572%% = TRUE
   REPEAT
-    IF (NOT jfirst_N72557%%) THEN
+    IF (NOT jfirst_N72572%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N72557%% = FALSE
+    jfirst_N72572%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     l_basicTopViewGeographicMapCellTypeFactory%% = FNjm_getGeographicMapCellTypeFactory_0(FNjr_aget(l_geographicMapInterfaceArray%%, l_index%%))
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -126,18 +126,18 @@ DEF FNGeographicMapTopViewLayerBehavior__m_hasSolidBlock_2__pAA(this%%, p_geogra
   = 0
 = 0
 DEF FNGeographicMapTopViewLayerBehavior__m_isOffMap_2__pAA(this%%, p_geographicMapInterfaceArray%%, p_geographicMapCellTypeArray%%)
-  LOCAL l_geographicMapInterfaceArray%%, l_geographicMapCellTypeArray%%, l_size%%, l_basicTopViewGeographicMapCellTypeFactory%%, l_index%%, jfirst_N72922%%
+  LOCAL l_geographicMapInterfaceArray%%, l_geographicMapCellTypeArray%%, l_size%%, l_basicTopViewGeographicMapCellTypeFactory%%, l_index%%, jfirst_N72937%%
   l_geographicMapInterfaceArray%% = p_geographicMapInterfaceArray%%
   l_geographicMapCellTypeArray%% = p_geographicMapCellTypeArray%%
   l_size%% = FNjr_alen(l_geographicMapInterfaceArray%%)
   l_basicTopViewGeographicMapCellTypeFactory%% = 0
   l_index%% = 0
-  jfirst_N72922%% = TRUE
+  jfirst_N72937%% = TRUE
   REPEAT
-    IF (NOT jfirst_N72922%%) THEN
+    IF (NOT jfirst_N72937%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N72922%% = FALSE
+    jfirst_N72937%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     l_basicTopViewGeographicMapCellTypeFactory%% = FNjm_getGeographicMapCellTypeFactory_0(FNjr_aget(l_geographicMapInterfaceArray%%, l_index%%))
     IF (jexc%% <> 0) THEN EXIT REPEAT

@@ -341,7 +341,7 @@ DEF FNGameMidlet__m_commandAction_2__pOO(this%%, p_command%%, p_displayable%%)
         jt_7%% = (FNjm_getType_0(l_allbinaryGameCanvasRunnableInterface%%) <> FNjm_getType_0(FNNullGameCanvasRunnable__sget_NULL_GAME_CANVAS_RUNNABLE))
       ENDIF
       IF jt_7%% THEN
-        jv%% = FNjm_setDisplay_1__hO(this%%, l_gameCanvasRunnableInterface%%)
+        jv%% = FNjm_setDisplay_1__hO__xDisplayable(this%%, l_gameCanvasRunnableInterface%%)
         IF (jexc%% <> 0) THEN EXIT REPEAT
       ENDIF
       jv%% = FNjm_unPauseAppBackground_1__hZ(this%%, 0)
@@ -351,7 +351,7 @@ DEF FNGameMidlet__m_commandAction_2__pOO(this%%, p_command%%, p_displayable%%)
         l_menuListener%% = l_displayable%%
         jv%% = FNjm_close_0(l_menuListener%%)
         IF (jexc%% <> 0) THEN EXIT REPEAT
-        jv%% = FNjm_setDisplay_1__hO(this%%, l_gameCanvasRunnableInterface%%)
+        jv%% = FNjm_setDisplay_1__hO__xDisplayable(this%%, l_gameCanvasRunnableInterface%%)
         IF (jexc%% <> 0) THEN EXIT REPEAT
         jv%% = FNjm_unPauseAppBackground_1__hZ(this%%, 0)
         IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -364,7 +364,7 @@ DEF FNGameMidlet__m_commandAction_2__pOO(this%%, p_command%%, p_displayable%%)
           jt_8%% = FNGameMidletEventHandler__s_getInstance_0
           jt_10%% = jt_8%%
           jt_9%% = FNDemoGameMidletEvent__new_2(this%%, FNjgetf_NONE(FNDemoGameMidletStateFactory__s_getInstance_0))
-          jv%% = FNjm_fireEvent_1__hO(jt_10%%, jt_9%%)
+          jv%% = FNjm_fireEvent_1__hO__xDemoGameMidletEvent(jt_10%%, jt_9%%)
           IF (jexc%% <> 0) THEN EXIT REPEAT
         ELSE
           IF (l_command%% = FNjgetf_EXIT_WITHOUT_PROGRESS_COMMAND(l_gameCommandsFactory%%)) THEN
@@ -436,10 +436,10 @@ DEF FNGameMidlet__m_commandAction_2__pOO(this%%, p_command%%, p_displayable%%)
                 IF (jexc%% <> 0) THEN EXIT REPEAT
                 jt_33%% = (FNjm_size_0(l_list%%) > 0)
                 IF jt_33%% THEN
-                  jt_33%% = ((((FNjm_isPurchased_1__hO(l_inApplicationPurchaseFactory%%, l_lockableFeature%%) <> 0) = 0) AND 1) <> 0)
+                  jt_33%% = ((((FNjm_isPurchased_1__hO__xLockableFeature(l_inApplicationPurchaseFactory%%, l_lockableFeature%%) <> 0) = 0) AND 1) <> 0)
                 ENDIF
                 IF jt_33%% THEN
-                  jv%% = FNjm_purchase_1__hO(l_inApplicationPurchaseFactory%%, l_lockableFeature%%)
+                  jv%% = FNjm_purchase_1__hO__xLockableFeature(l_inApplicationPurchaseFactory%%, l_lockableFeature%%)
                   IF (jexc%% <> 0) THEN EXIT REPEAT
                 ELSE
                   jv%% = FNjm_fireSuccess_1__hS(FNTextNotificationUtil__s_getInstance_0, FNjr_str(jls_ad539ac16fc87f1d%%))
@@ -475,7 +475,7 @@ DEF FNGameMidlet__m_commandAction_2__pOO(this%%, p_command%%, p_displayable%%)
                       IF (l_command%% = FNjgetf_SET_DISPLAYABLE(FNGameMidlet__uget_myCommandsFactory(this%%))) THEN
                         jv%% = FNjm_pauseAppBackground_1__hZ(this%%, 0)
                         IF (jexc%% <> 0) THEN EXIT REPEAT
-                        jv%% = FNjm_setDisplay_1__hO(this%%, l_displayable%%)
+                        jv%% = FNjm_setDisplay_1__hO__xDisplayable(this%%, l_displayable%%)
                         IF (jexc%% <> 0) THEN EXIT REPEAT
                       ELSE
                         IF (l_command%% = FNjgetf_SET_MENU_DISPLAYABLE(l_gameCommandsFactory%%)) THEN
@@ -484,7 +484,7 @@ DEF FNGameMidlet__m_commandAction_2__pOO(this%%, p_command%%, p_displayable%%)
                           l_menuListener%% = l_displayable%%
                           jv%% = FNjm_open_0(l_menuListener%%)
                           IF (jexc%% <> 0) THEN EXIT REPEAT
-                          jv%% = FNjm_setDisplay_1__hO(this%%, l_displayable%%)
+                          jv%% = FNjm_setDisplay_1__hO__xDisplayable(this%%, l_displayable%%)
                           IF (jexc%% <> 0) THEN EXIT REPEAT
                         ELSE
                           IF (l_command%% = FNjgetf_START_TRACE(l_gameCommandsFactory%%)) THEN
@@ -512,7 +512,7 @@ DEF FNGameMidlet__m_commandAction_2__pOO(this%%, p_command%%, p_displayable%%)
                               IF (l_command%% = FNjgetf_DEFAULT_OPTIONS(l_gameCommandsFactory%%)) THEN
                                 l_tempDisplayable%% = l_displayable%%
                                 IF FNjisa(FNjclass(l_tempDisplayable%%), jcid_GameOptionsForm%%) THEN
-                                  jv%% = FNjm_setDefault_1__hO(FNGameFeatureFormUtil__s_getInstance_0, l_tempDisplayable%%)
+                                  jv%% = FNjm_setDefault_1__hO__xCommandForm(FNGameFeatureFormUtil__s_getInstance_0, l_tempDisplayable%%)
                                   IF (jexc%% <> 0) THEN EXIT REPEAT
                                 ENDIF
                               ELSE
@@ -526,11 +526,11 @@ DEF FNGameMidlet__m_commandAction_2__pOO(this%%, p_command%%, p_displayable%%)
                                   jv%% = FNjm_commandAction_2__hUO(this%%, FNjgetf_SET_MENU_DISPLAYABLE(l_gameCommandsFactory%%), FNjm_getInputMappingInstructionsCanvas_0(this%%))
                                   IF (jexc%% <> 0) THEN EXIT REPEAT
                                 ELSE
-                                  IF (FNjm_isHighScoreCommand_1__hO(FNHighScoreCommandsFactory__s_getInstance_0, l_command%%) <> 0) THEN
+                                  IF (FNjm_isHighScoreCommand_1__hO__xCommand(FNHighScoreCommandsFactory__s_getInstance_0, l_command%%) <> 0) THEN
                                     l_tempDisplayable%% = l_displayable%%
                                     IF FNjisa(FNjclass(l_tempDisplayable%%), jcid_HighScoresCanvas%%) THEN
                                       l_highScoresCanvas%% = l_tempDisplayable%%
-                                      jv%% = FNjm_updateCommand_1__hO(l_highScoresCanvas%%, l_command%%)
+                                      jv%% = FNjm_updateCommand_1__hO__xCommand(l_highScoresCanvas%%, l_command%%)
                                       IF (jexc%% <> 0) THEN EXIT REPEAT
                                     ENDIF
                                   ELSE
@@ -585,7 +585,7 @@ DEF FNGameMidlet__m_commandAction_2__pOO(this%%, p_command%%, p_displayable%%)
                                               IF (jexc%% <> 0) THEN EXIT REPEAT
                                               l_inGameOptionsForm%% = FNjm_get_0(l_inGameOptionsFormFactory%%)
                                               IF (jexc%% <> 0) THEN EXIT REPEAT
-                                              jv%% = FNjm_setItemStateListener_1__hO(l_inGameOptionsForm%%, l_allbinaryGameCanvasRunnableInterface%%)
+                                              jv%% = FNjm_setItemStateListener_1__hO__xGameCanvasRunnableInterface(l_inGameOptionsForm%%, l_allbinaryGameCanvasRunnableInterface%%)
                                               IF (jexc%% <> 0) THEN EXIT REPEAT
                                               jv%% = FNjm_commandAction_2__hUO(this%%, FNjgetf_SET_MENU_DISPLAYABLE(l_gameCommandsFactory%%), l_inGameOptionsForm%%)
                                               IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -593,7 +593,7 @@ DEF FNGameMidlet__m_commandAction_2__pOO(this%%, p_command%%, p_displayable%%)
                                               IF (l_command%% = FNInGameOptionsForm__sget_DEFAULT) THEN
                                                 l_inGameOptionsForm%% = FNjm_get_0(FNInGameOptionsFormFactory__s_getInstance_0)
                                                 IF (jexc%% <> 0) THEN EXIT REPEAT
-                                                jv%% = FNjm_setDefault_1__hO(FNGameFeatureFormUtil__s_getInstance_0, l_inGameOptionsForm%%)
+                                                jv%% = FNjm_setDefault_1__hO__xInGameOptionsForm(FNGameFeatureFormUtil__s_getInstance_0, l_inGameOptionsForm%%)
                                                 IF (jexc%% <> 0) THEN EXIT REPEAT
                                               ELSE
                                                 IF (l_command%% = FNjgetf_DISPLAY_OPTIONS(l_gameCommandsFactory%%)) THEN
@@ -663,7 +663,7 @@ DEF FNGameMidlet__m_commandAction_2__pOO(this%%, p_command%%, p_displayable%%)
                                                         jt_50%% = FNjm_getBackgroundBasicColor_0(l_layerManager%%)
                                                         jt_54%% = jt_50%%
                                                         jt_51%% = FNjm_getForegroundBasicColor_0(l_layerManager%%)
-                                                        jv%% = FNjm_setLoadGameForm_1__hO(jt_55%%, FNLoadGameForm__new_4(jt_52%%, jt_53%%, jt_54%%, jt_51%%))
+                                                        jv%% = FNjm_setLoadGameForm_1__hO__xLoadGameForm(jt_55%%, FNLoadGameForm__new_4(jt_52%%, jt_53%%, jt_54%%, jt_51%%))
                                                         IF (jexc%% <> 0) THEN EXIT REPEAT
                                                       ELSE
                                                         jv%% = FNjm_update_0(FNjm_getLoadGameForm_0(this%%))
@@ -1056,10 +1056,10 @@ DEF FNGameMidlet__m_getCurrentStateHashtable_0(this%%)
     l_enumeration%% = FNjm_keys_0(l_currentHashtable%%)
     IF (jexc%% <> 0) THEN = 0
     l_key%% = 0
-    WHILE (FNjm_hasMoreElements_1__hO(FNGameMidlet__uget_enumerationUtil(this%%), l_enumeration%%) <> 0)
-      l_key%% = FNjm_nextElement_1__hO(FNGameMidlet__uget_enumerationUtil(this%%), l_enumeration%%)
+    WHILE (FNjm_hasMoreElements_1__hO__xEnumeration(FNGameMidlet__uget_enumerationUtil(this%%), l_enumeration%%) <> 0)
+      l_key%% = FNjm_nextElement_1__hO__xEnumeration(FNGameMidlet__uget_enumerationUtil(this%%), l_enumeration%%)
       IF (jexc%% <> 0) THEN EXIT WHILE
-      jv%% = FNjm_put_2__hOU(l_hashtable%%, l_key%%, FNjm_get_1__hO(l_currentHashtable%%, l_key%%))
+      jv%% = FNjm_put_2__hOU(l_hashtable%%, l_key%%, FNjm_get_1__hO__xAny(l_currentHashtable%%, l_key%%))
       IF (jexc%% <> 0) THEN EXIT WHILE
     ENDWHILE
     IF (jexc%% <> 0) THEN = 0

@@ -29,7 +29,7 @@ DEF FNSwtOpenGLESImageBridge__s_addImage_2__pOO(p_util%%, p_image%%)
   jv%% = FNSwtOpenGLESImageBridge__clinit
   l_util%% = p_util%%
   l_image%% = p_image%%
-  = FNjm_addImage_1__hO(l_util%%, l_image%%)
+  = FNjm_addImage_1__hO__xImage(l_util%%, l_image%%)
   = 0
 = 0
 DEF FNSwtOpenGLESImageBridge__s_isCustomScaling_2__pOO(p_util%%, p_image%%)
@@ -37,7 +37,7 @@ DEF FNSwtOpenGLESImageBridge__s_isCustomScaling_2__pOO(p_util%%, p_image%%)
   jv%% = FNSwtOpenGLESImageBridge__clinit
   l_util%% = p_util%%
   l_image%% = p_image%%
-  = FNjm_isCustomScaling_1__hO(l_util%%, l_image%%)
+  = FNjm_isCustomScaling_1__hO__xImage(l_util%%, l_image%%)
   = 0
 = 0
 DEF FNSwtOpenGLESImageBridge__s_getOpenGLESImage_1__pO(p_image%%)

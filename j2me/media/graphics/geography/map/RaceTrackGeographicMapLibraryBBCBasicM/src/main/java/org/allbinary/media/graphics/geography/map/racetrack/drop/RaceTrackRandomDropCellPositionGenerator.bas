@@ -63,20 +63,24 @@ DEF FNRaceTrackRandomDropCellPositionGenerator__new_0
   = this%%
 = 0
 DEF FNRaceTrackRandomDropCellPositionGenerator__m_update_2__pOO(this%%, p_allBinaryGameLayerManager%%, p_geographicMapInterface%%)
-  LOCAL l_allBinaryGameLayerManager%%, l_geographicMapInterface%%, l_tiledLayer%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%
+  LOCAL l_allBinaryGameLayerManager%%, l_geographicMapInterface%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, l_tiledLayer%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%
   l_allBinaryGameLayerManager%% = p_allBinaryGameLayerManager%%
   l_geographicMapInterface%% = p_geographicMapInterface%%
-  jv%% = FNRaceTrackDropCellPositionGenerator__m_update_2__hOO(this%%, l_allBinaryGameLayerManager%%, l_geographicMapInterface%%)
+  jt_2%% = this%%
+  jt_0%% = l_allBinaryGameLayerManager%%
+  jt_3%% = jt_0%%
+  jt_1%% = l_geographicMapInterface%%
+  jv%% = FNRaceTrackDropCellPositionGenerator__m_update_2__hOO__xAllBinaryGameLayerManager_BasicGeographicMap(jt_2%%, jt_3%%, jt_1%%)
   IF (jexc%% <> 0) THEN = 0
   l_tiledLayer%% = FNjm_getAllBinaryTiledLayer_0(l_geographicMapInterface%%)
   IF (jexc%% <> 0) THEN = 0
-  jt_1%% = this%%
-  jt_0%% = FNjidiv(FNjm_getCellWidth_0(l_tiledLayer%%), FNRaceTrackRandomDropCellPositionGenerator__uget_cellsPerRowOrColumn(this%%))
-  jv%% = FNRaceTrackRandomDropCellPositionGenerator__uset_cellWidth(jt_1%%, jt_0%%)
+  jt_5%% = this%%
+  jt_4%% = FNjidiv(FNjm_getCellWidth_0(l_tiledLayer%%), FNRaceTrackRandomDropCellPositionGenerator__uget_cellsPerRowOrColumn(this%%))
+  jv%% = FNRaceTrackRandomDropCellPositionGenerator__uset_cellWidth(jt_5%%, jt_4%%)
   IF (jexc%% <> 0) THEN = 0
-  jt_3%% = this%%
-  jt_2%% = FNjidiv(FNjm_getCellHeight_0(l_tiledLayer%%), FNRaceTrackRandomDropCellPositionGenerator__uget_cellsPerRowOrColumn(this%%))
-  jv%% = FNRaceTrackRandomDropCellPositionGenerator__uset_cellHeight(jt_3%%, jt_2%%)
+  jt_7%% = this%%
+  jt_6%% = FNjidiv(FNjm_getCellHeight_0(l_tiledLayer%%), FNRaceTrackRandomDropCellPositionGenerator__uget_cellsPerRowOrColumn(this%%))
+  jv%% = FNRaceTrackRandomDropCellPositionGenerator__uset_cellHeight(jt_7%%, jt_6%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
@@ -113,9 +117,9 @@ DEF FNRaceTrackRandomDropCellPositionGenerator__m_drop_2__pOI(this%%, p_allBinar
   jt_8%% = l_x%%
   jt_9%% = l_y%%
   jt_5%% = FNji((FNjm_getZP_0(l_tiledLayer%%) + 3))
-  l_pickupLayer%% = FNjm_getInstanceXYZ_4__hOIII(jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_5%%)
+  l_pickupLayer%% = FNjm_getInstanceXYZ_4__hOIII__xPickedUpLayerInterfaceFactoryInterface_int_int_int(jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_5%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_setTiledLayer_1__hO(l_pickupLayer%%, l_tiledLayer%%)
+  jv%% = FNjm_setTiledLayer_1__hO__xAllBinaryTiledLayer(l_pickupLayer%%, l_tiledLayer%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_append_1(l_allBinaryLayerManager%%, FNjr_strOf(l_pickupLayer%%))
   IF (jexc%% <> 0) THEN = 0

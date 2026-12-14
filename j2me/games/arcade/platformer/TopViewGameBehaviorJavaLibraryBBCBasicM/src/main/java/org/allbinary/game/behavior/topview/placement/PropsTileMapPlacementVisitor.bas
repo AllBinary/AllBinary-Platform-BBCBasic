@@ -29,7 +29,7 @@ DEF FNPropsTileMapPlacementVisitor__new_0
   = this%%
 = 0
 DEF FNPropsTileMapPlacementVisitor__m_visit_2__pOA(this%%, p_lastMap%%, p_mapData%%)
-  LOCAL l_lastMap%%, l_mapData%%, l_layerIndex%%, l_tileLayer%%, l_mapArray%%, l_size%%, l_size2%%, l_index%%, jfirst_N70340%%, l_index2%%, jfirst_N70348%%, l_randomInt%%
+  LOCAL l_lastMap%%, l_mapData%%, l_layerIndex%%, l_tileLayer%%, l_mapArray%%, l_size%%, l_size2%%, l_index%%, jfirst_N70367%%, l_index2%%, jfirst_N70375%%, l_randomInt%%
   l_lastMap%% = p_lastMap%%
   l_mapData%% = p_mapData%%
   l_layerIndex%% = 0
@@ -41,20 +41,20 @@ DEF FNPropsTileMapPlacementVisitor__m_visit_2__pOA(this%%, p_lastMap%%, p_mapDat
   l_size2%% = FNjr_alen(FNjr_aget(l_mapData%%, 0))
   IF (jexc%% <> 0) THEN = 0
   l_index%% = 0
-  jfirst_N70340%% = TRUE
+  jfirst_N70367%% = TRUE
   REPEAT
-    IF (NOT jfirst_N70340%%) THEN
+    IF (NOT jfirst_N70367%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N70340%% = FALSE
+    jfirst_N70367%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     l_index2%% = 0
-    jfirst_N70348%% = TRUE
+    jfirst_N70375%% = TRUE
     REPEAT
-      IF (NOT jfirst_N70348%%) THEN
+      IF (NOT jfirst_N70375%%) THEN
         l_index2%% = FNji((l_index2%% + 1))
       ENDIF
-      jfirst_N70348%% = FALSE
+      jfirst_N70375%% = FALSE
       IF (NOT (l_index2%% < l_size2%%)) THEN EXIT REPEAT
       IF (FNjr_aget(FNjr_aget(l_mapArray%%, l_index%%), l_index2%%) = 14) THEN
       ELSE
@@ -132,8 +132,8 @@ DEF FNPropsTileMapPlacementVisitor__m_visit_2__pOA(this%%, p_lastMap%%, p_mapDat
   = 0
 = 0
 DEF FNPropsTileMapPlacementVisitor__m_visit2_4__pAAII(this%%, p_mapArray%%, p_mapData%%, p_index%%, p_index2%%)
-  LOCAL l_mapArray%%, l_mapData%%, l_index%%, l_index2%%, l_commonStrings%%, l_countX%%, l_countY%%, l_index3%%, l_index4%%, jfirst_N71962%%, jt_0%%, l_index5%%, jfirst_N72182%%
-  LOCAL l_index6%%, jfirst_N72190%%, jt_1%%, l_x%%, l_y%%, jt_2%%, jt_3%%
+  LOCAL l_mapArray%%, l_mapData%%, l_index%%, l_index2%%, l_commonStrings%%, l_countX%%, l_countY%%, l_index3%%, l_index4%%, jfirst_N71989%%, jt_0%%, l_index5%%, jfirst_N72209%%
+  LOCAL l_index6%%, jfirst_N72217%%, jt_1%%, l_x%%, l_y%%, jt_2%%, jt_3%%
   l_mapArray%% = p_mapArray%%
   l_mapData%% = p_mapData%%
   l_index%% = p_index%%
@@ -144,12 +144,12 @@ DEF FNPropsTileMapPlacementVisitor__m_visit2_4__pAAII(this%%, p_mapArray%%, p_ma
   l_countY%% = 0
   l_index3%% = FNji((l_index%% - 1))
   l_index4%% = FNji((l_index2%% - 1))
-  jfirst_N71962%% = TRUE
+  jfirst_N71989%% = TRUE
   REPEAT
-    IF (NOT jfirst_N71962%%) THEN
+    IF (NOT jfirst_N71989%%) THEN
       l_index4%% = FNji((l_index4%% - 1))
     ENDIF
-    jfirst_N71962%% = FALSE
+    jfirst_N71989%% = FALSE
     IF (NOT (l_index4%% > 0)) THEN EXIT REPEAT
     l_index3%% = FNji((l_index3%% - 1))
     IF ((l_index3%% < 0) OR (l_index4%% < 0)) THEN = 0
@@ -160,20 +160,20 @@ DEF FNPropsTileMapPlacementVisitor__m_visit2_4__pAAII(this%%, p_mapArray%%, p_ma
     IF jt_0%% THEN
       IF ((l_countX%% > 10) AND (l_countY%% > 10)) THEN
         l_index5%% = FNji((l_index3%% + 1))
-        jfirst_N72182%% = TRUE
+        jfirst_N72209%% = TRUE
         REPEAT
-          IF (NOT jfirst_N72182%%) THEN
+          IF (NOT jfirst_N72209%%) THEN
             l_index5%% = FNji((l_index5%% + 1))
           ENDIF
-          jfirst_N72182%% = FALSE
+          jfirst_N72209%% = FALSE
           IF (NOT (l_index5%% < FNji((l_index%% - 1)))) THEN EXIT REPEAT
           l_index6%% = FNji((l_index4%% + 1))
-          jfirst_N72190%% = TRUE
+          jfirst_N72217%% = TRUE
           REPEAT
-            IF (NOT jfirst_N72190%%) THEN
+            IF (NOT jfirst_N72217%%) THEN
               l_index6%% = FNji((l_index6%% + 1))
             ENDIF
-            jfirst_N72190%% = FALSE
+            jfirst_N72217%% = FALSE
             IF (NOT (l_index6%% < FNji((l_index2%% - 1)))) THEN EXIT REPEAT
             jt_1%% = (FNjr_aget(FNjr_aget(l_mapArray%%, l_index5%%), l_index6%%) <> 14)
             IF NOT jt_1%% THEN

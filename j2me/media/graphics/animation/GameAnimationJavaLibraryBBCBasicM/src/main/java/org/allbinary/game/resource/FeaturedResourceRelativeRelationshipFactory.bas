@@ -44,7 +44,7 @@ DEF FNFeaturedResourceRelativeRelationshipFactory__s_getInstance_0
   = 0
 = 0
 DEF FNFeaturedResourceRelativeRelationshipFactory__m_getRelativeRelationshipList_2__pSO(this%%, p_resource%%, p_layer%%)
-  LOCAL l_resource%%, l_layer%%, l_featureReleaseList%%, l_size%%, l_index%%, jfirst_N69844%%, l_featureInterface%%, l_list%%, jt_0%%
+  LOCAL l_resource%%, l_layer%%, l_featureReleaseList%%, l_size%%, l_index%%, jfirst_N69859%%, l_featureInterface%%, l_list%%, jt_0%%
   l_resource%% = p_resource%%
   l_layer%% = p_layer%%
   l_featureReleaseList%% = FNjm_getList_0(this%%)
@@ -52,19 +52,21 @@ DEF FNFeaturedResourceRelativeRelationshipFactory__m_getRelativeRelationshipList
   l_size%% = FNjm_size_0(FNjm_getList_0(this%%))
   IF (jexc%% <> 0) THEN = 0
   l_index%% = 0
-  jfirst_N69844%% = TRUE
+  jfirst_N69859%% = TRUE
   REPEAT
-    IF (NOT jfirst_N69844%%) THEN
+    IF (NOT jfirst_N69859%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N69844%% = FALSE
+    jfirst_N69859%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     l_featureInterface%% = FNjr_aget(FNjgetf_objectArray(l_featureReleaseList%%), l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     IF (FNjm_isFeature_0(l_featureInterface%%) <> 0) THEN
       l_list%% = FNjm_getResourceRelativeRelationshipList_1__hS(l_featureInterface%%, l_resource%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
-      IF (l_list%% <> FNjm_getImmutableInstance_0(FNFeaturedResourceRelativeRelationshipFactory__uget_basicArrayListUtil(this%%))) THEN = FNjm_duplicate_2__hOO(this%%, l_list%%, l_layer%%)
+      IF (l_list%% <> FNjm_getImmutableInstance_0(FNFeaturedResourceRelativeRelationshipFactory__uget_basicArrayListUtil(this%%))) THEN
+        = FNjm_duplicate_2__hOO__xBasicArrayList_AllBinaryLayer(this%%, l_list%%, l_layer%%)
+      ENDIF
     ENDIF
   UNTIL FALSE
   IF (jexc%% <> 0) THEN = 0
@@ -74,7 +76,7 @@ DEF FNFeaturedResourceRelativeRelationshipFactory__m_getRelativeRelationshipList
   = 0
 = 0
 DEF FNFeaturedResourceRelativeRelationshipFactory__m_duplicate_2__pOO(this%%, p_list%%, p_layer%%)
-  LOCAL l_list%%, l_layer%%, l_pointFactory%%, l_newList%%, l_size%%, l_index%%, jfirst_N70436%%, l_relativeRelationship%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%
+  LOCAL l_list%%, l_layer%%, l_pointFactory%%, l_newList%%, l_size%%, l_index%%, jfirst_N70451%%, l_relativeRelationship%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%
   l_list%% = p_list%%
   l_layer%% = p_layer%%
   l_pointFactory%% = FNPointFactory__s_getInstance_0
@@ -84,12 +86,12 @@ DEF FNFeaturedResourceRelativeRelationshipFactory__m_duplicate_2__pOO(this%%, p_
   l_size%% = FNjm_size_0(l_list%%)
   IF (jexc%% <> 0) THEN = 0
   l_index%% = 0
-  jfirst_N70436%% = TRUE
+  jfirst_N70451%% = TRUE
   REPEAT
-    IF (NOT jfirst_N70436%%) THEN
+    IF (NOT jfirst_N70451%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N70436%% = FALSE
+    jfirst_N70451%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     l_relativeRelationship%% = FNjr_aget(FNjgetf_objectArray(l_list%%), l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -98,7 +100,7 @@ DEF FNFeaturedResourceRelativeRelationshipFactory__m_duplicate_2__pOO(this%%, p_
     jt_0%% = FNjm_createXY_2__hII(l_pointFactory%%, FNjm_getX_0(l_relativeRelationship%%), FNjm_getY_0(l_relativeRelationship%%))
     jt_3%% = jt_0%%
     jt_1%% = FNjm_getImmutableInstance_0(FNBasicArrayListUtil__s_getInstance_0)
-    jv%% = FNjm_add_1__hO(jt_4%%, FNRelativeLayerRelationship__new_3(jt_2%%, jt_3%%, jt_1%%))
+    jv%% = FNjm_add_1__hO__xRelativeLayerRelationship(jt_4%%, FNRelativeLayerRelationship__new_3(jt_2%%, jt_3%%, jt_1%%))
     IF (jexc%% <> 0) THEN EXIT REPEAT
   UNTIL FALSE
   IF (jexc%% <> 0) THEN = 0

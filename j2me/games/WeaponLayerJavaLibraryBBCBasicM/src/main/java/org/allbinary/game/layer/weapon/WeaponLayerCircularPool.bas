@@ -25,7 +25,8 @@ DEF FNWeaponLayerCircularPool__new_0
   = this%%
 = 0
 DEF FNWeaponLayerCircularPool__m_getInstanceWeaponLayer_8__pOIIIIIOO(this%%, p_sourceLayerInterface%%, p_x%%, p_y%%, p_z%%, p_angle%%, p_otherAngle%%, p_weaponProperties%%, p_scoreable%%)
-  LOCAL l_sourceLayerInterface%%, l_x%%, l_y%%, l_z%%, l_angle%%, l_otherAngle%%, l_weaponProperties%%, l_scoreable%%, l_weaponLayer%%
+  LOCAL l_sourceLayerInterface%%, l_x%%, l_y%%, l_z%%, l_angle%%, l_otherAngle%%, l_weaponProperties%%, l_scoreable%%, l_weaponLayer%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%
+  LOCAL jt_5%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%
   l_sourceLayerInterface%% = p_sourceLayerInterface%%
   l_x%% = p_x%%
   l_y%% = p_y%%
@@ -38,7 +39,17 @@ DEF FNWeaponLayerCircularPool__m_getInstanceWeaponLayer_8__pOIIIIIOO(this%%, p_s
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_initXYZ_3__hIII(l_weaponLayer%%, l_x%%, l_y%%, l_z%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_init_5__hOIIOO(l_weaponLayer%%, l_sourceLayerInterface%%, l_angle%%, l_otherAngle%%, l_weaponProperties%%, l_scoreable%%)
+  jt_0%% = l_weaponLayer%%
+  jt_5%% = jt_0%%
+  jt_1%% = l_sourceLayerInterface%%
+  jt_6%% = jt_1%%
+  jt_7%% = l_angle%%
+  jt_2%% = l_otherAngle%%
+  jt_8%% = jt_2%%
+  jt_3%% = l_weaponProperties%%
+  jt_9%% = jt_3%%
+  jt_4%% = l_scoreable%%
+  jv%% = FNjm_init_5__hOIIOO__xAllBinaryLayer_int_int_WeaponProperties_ScoreableInterface(jt_5%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_4%%)
   IF (jexc%% <> 0) THEN = 0
   = l_weaponLayer%%
   = 0

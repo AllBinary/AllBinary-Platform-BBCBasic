@@ -43,10 +43,10 @@ DEF FNAdvancedRTSGameLayerPositionFinder__new_0
 DEF FNAdvancedRTSGameLayerPositionFinder__m_getLayerInterface_1__pO(this%%, p_geographicMapCellPosition%%)
   LOCAL l_geographicMapCellPosition%%, l_layerInterface%%
   l_geographicMapCellPosition%% = p_geographicMapCellPosition%%
-  l_layerInterface%% = FNjm_getLayerInterface_1__hO(FNDropCellPositionHistory__s_getInstance_0, l_geographicMapCellPosition%%)
+  l_layerInterface%% = FNjm_getLayerInterface_1__hO__xGeographicMapCellPosition(FNDropCellPositionHistory__s_getInstance_0, l_geographicMapCellPosition%%)
   IF (jexc%% <> 0) THEN = 0
   IF (l_layerInterface%% = FNAllBinaryLayer__sget_NULL_ALLBINARY_LAYER) THEN
-    l_layerInterface%% = FNjm_getLayerInterface_1__hO(FNWaypointCellPositionHistory__s_getInstance_0, l_geographicMapCellPosition%%)
+    l_layerInterface%% = FNjm_getLayerInterface_1__hO__xGeographicMapCellPosition(FNWaypointCellPositionHistory__s_getInstance_0, l_geographicMapCellPosition%%)
     IF (jexc%% <> 0) THEN = 0
   ENDIF
   = l_layerInterface%%

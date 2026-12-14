@@ -35,16 +35,18 @@ DEF FNCustomTextBoxIndexedAnimation__new_1(p_customTextBox%%)
   = this%%
 = 0
 DEF FNCustomTextBoxIndexedAnimation__m_setBasicColorP_1__pO(this%%, p_basicColor%%)
-  LOCAL l_basicColor%%
+  LOCAL l_basicColor%%, jt_0%%
   l_basicColor%% = p_basicColor%%
-  jv%% = FNjm_setForegroundBasicColorP_1__hO(FNjm_getTextFieldItem_0(FNCustomTextBoxIndexedAnimation__uget_customTextBox(this%%)), l_basicColor%%)
+  jt_0%% = FNjm_getTextFieldItem_0(FNCustomTextBoxIndexedAnimation__uget_customTextBox(this%%))
+  jv%% = FNjm_setForegroundBasicColorP_1__hO__xBasicColor(jt_0%%, l_basicColor%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
 DEF FNCustomTextBoxIndexedAnimation__m_setBackgroundBasicColorP_1__pO(this%%, p_basicColor%%)
-  LOCAL l_basicColor%%
+  LOCAL l_basicColor%%, jt_0%%
   l_basicColor%% = p_basicColor%%
-  jv%% = FNjm_setBackgroundBasicColorP_1__hO(FNjm_getTextFieldItem_0(FNCustomTextBoxIndexedAnimation__uget_customTextBox(this%%)), l_basicColor%%)
+  jt_0%% = FNjm_getTextFieldItem_0(FNCustomTextBoxIndexedAnimation__uget_customTextBox(this%%))
+  jv%% = FNjm_setBackgroundBasicColorP_1__hO__xBasicColor(jt_0%%, l_basicColor%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
@@ -101,7 +103,7 @@ DEF FNCustomTextBoxIndexedAnimation__m_paintXY_3__pOII(this%%, p_graphics%%, p_x
   l_graphics%% = p_graphics%%
   l_x%% = p_x%%
   l_y%% = p_y%%
-  jv%% = FNjm_paintXY_3__hOII(FNCustomTextBoxIndexedAnimation__uget_customTextBox(this%%), l_graphics%%, l_x%%, l_y%%)
+  jv%% = FNjm_paintXY_3__hOII__xGraphics_int_int(FNCustomTextBoxIndexedAnimation__uget_customTextBox(this%%), l_graphics%%, l_x%%, l_y%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

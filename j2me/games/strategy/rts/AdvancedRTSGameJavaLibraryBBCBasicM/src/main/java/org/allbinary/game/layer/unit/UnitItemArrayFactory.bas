@@ -44,7 +44,7 @@ DEF FNUnitItemArrayFactory__new_1(p_resources%%)
   = this%%
 = 0
 DEF FNUnitItemArrayFactory__m_createFlagItem_2__pOO(this%%, p_flagResources%%, p_layerInterfaceFactoryInterface%%)
-  LOCAL l_flagResources%%, l_layerInterfaceFactoryInterface%%, l_name%%, l_index%%
+  LOCAL l_flagResources%%, l_layerInterfaceFactoryInterface%%, l_name%%, l_index%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%
   l_flagResources%% = p_flagResources%%
   l_layerInterfaceFactoryInterface%% = p_layerInterfaceFactoryInterface%%
   l_name%% = FNjgetf_NAME(l_flagResources%%)
@@ -54,7 +54,11 @@ DEF FNUnitItemArrayFactory__m_createFlagItem_2__pOO(this%%, p_flagResources%%, p
     l_name%% = FNjm_substring_1__hI(l_name%%, l_index%%)
     IF (jexc%% <> 0) THEN = 0
   ENDIF
-  = FNjm_createNamedFlagItem_3__hOSO(this%%, l_flagResources%%, l_name%%, l_layerInterfaceFactoryInterface%%)
+  jt_1%% = this%%
+  jt_2%% = l_flagResources%%
+  jt_3%% = l_name%%
+  jt_0%% = l_layerInterfaceFactoryInterface%%
+  = FNjm_createNamedFlagItem_3__hOSO__xFlagGameResources_String_LayerInterfaceFactoryInterface(jt_1%%, jt_2%%, jt_3%%, jt_0%%)
   = 0
 = 0
 DEF FNUnitItemArrayFactory__m_createNamedFlagItem_3__pOSO(this%%, p_flagResources%%, p_name%%, p_layerInterfaceFactoryInterface%%)
@@ -93,15 +97,15 @@ DEF FNUnitItemArrayFactory__m_getResources_0(this%%)
   = 0
 = 0
 DEF FNUnitItemArrayFactory__m_indexOf_1__pO(this%%, p_basicGameResources%%)
-  LOCAL l_basicGameResources%%, l_index%%, jfirst_N78789%%
+  LOCAL l_basicGameResources%%, l_index%%, jfirst_N79033%%
   l_basicGameResources%% = p_basicGameResources%%
   l_index%% = FNji((FNjr_alen(FNUnitItemArrayFactory__uget_resources(this%%)) - 1))
-  jfirst_N78789%% = TRUE
+  jfirst_N79033%% = TRUE
   REPEAT
-    IF (NOT jfirst_N78789%%) THEN
+    IF (NOT jfirst_N79033%%) THEN
       l_index%% = FNji((l_index%% - 1))
     ENDIF
-    jfirst_N78789%% = FALSE
+    jfirst_N79033%% = FALSE
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
     IF (FNjr_aget(FNUnitItemArrayFactory__uget_resources(this%%), l_index%%) = l_basicGameResources%%) THEN = l_index%%
   UNTIL FALSE

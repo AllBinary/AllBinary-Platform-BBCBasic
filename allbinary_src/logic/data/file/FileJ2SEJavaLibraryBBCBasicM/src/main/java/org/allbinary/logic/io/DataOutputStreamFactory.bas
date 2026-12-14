@@ -42,7 +42,7 @@ DEF FNDataOutputStreamFactory__s_getInstance_0
 DEF FNDataOutputStreamFactory__m_getInstanceForAbFile_1__pO(this%%, p_file%%)
   LOCAL l_file%%, l_idFileOutputStream%%, l_idOutData%%
   l_file%% = p_file%%
-  l_idFileOutputStream%% = FNAbFileOutputStream__s_createFromAbFile_1__hO(l_file%%)
+  l_idFileOutputStream%% = FNAbFileOutputStream__s_createFromAbFile_1__hO__xAbFile(l_file%%)
   IF (jexc%% <> 0) THEN = 0
   l_idOutData%% = FNAbDataOutputStream__new_1(l_idFileOutputStream%%)
   IF (jexc%% <> 0) THEN = 0

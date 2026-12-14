@@ -51,7 +51,7 @@ DEF FNVectorAnimation__init_3(this%%, p_currentPoints%%, p_basicColor%%, p_anima
   jv%% = FNVectorAnimation__initFields(this%%)
   jv%% = FNjm_setPoints_1__hA(this%%, l_currentPoints%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_setBasicColorP_1__hO(this%%, l_basicColor%%)
+  jv%% = FNjm_setBasicColorP_1__hO__xBasicColor(this%%, l_basicColor%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
@@ -74,7 +74,7 @@ DEF FNVectorAnimation__m_setBasicColorP_1__pO(this%%, p_basicColor%%)
   IF jt_0%% THEN
     l_changed%% = 1
   ENDIF
-  jv%% = FNIndexedAnimation__m_setBasicColorP_1__hO(this%%, l_basicColor%%)
+  jv%% = FNIndexedAnimation__m_setBasicColorP_1__hO__xBasicColor(this%%, l_basicColor%%)
   IF (jexc%% <> 0) THEN = 0
   IF (l_changed%% <> 0) THEN
     jv%% = FNjm_updateModifiers_0(this%%)
@@ -93,7 +93,7 @@ DEF FNVectorAnimation__m_changeBasicColor_1__pO(this%%, p_basicColor%%)
   IF jt_0%% THEN
     l_changed%% = 1
   ENDIF
-  jv%% = FNIndexedAnimation__m_changeBasicColor_1__hO(this%%, l_basicColor%%)
+  jv%% = FNIndexedAnimation__m_changeBasicColor_1__hO__xBasicColor(this%%, l_basicColor%%)
   IF (jexc%% <> 0) THEN = 0
   IF (l_changed%% <> 0) THEN
     jv%% = FNjm_updateModifiers_0(this%%)
@@ -228,7 +228,7 @@ DEF FNVectorAnimation__m_paintXY_3__pOII(this%%, p_graphics%%, p_x%%, p_y%%)
   l_y%% = p_y%%
   jv%% = FNjm_setBasicColorP_2__hOU(FNVectorAnimation__uget_basicSetColorUtil(this%%), l_graphics%%, FNVectorAnimation__uget_basicColor(this%%))
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_paintVectors_3__hOII(this%%, l_graphics%%, l_x%%, l_y%%)
+  jv%% = FNjm_paintVectors_3__hOII__xGraphics_int_int(this%%, l_graphics%%, l_x%%, l_y%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

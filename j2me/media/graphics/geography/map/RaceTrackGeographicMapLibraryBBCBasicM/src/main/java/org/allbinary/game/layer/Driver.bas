@@ -45,9 +45,9 @@ DEF FNDriver__init_3(this%%, p_turnSpeed%%, p_trackPathSelectionSkill%%, p_aggre
   jv%% = FNObject__init_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNDriver__initFields(this%%)
-  jv%% = FNjm_setTurnSpeed_1__hO(this%%, l_turnSpeed%%)
+  jv%% = FNjm_setTurnSpeed_1__hO__xInteger(this%%, l_turnSpeed%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_setTrackPathSelectionSkill_1__hO(this%%, l_trackPathSelectionSkill%%)
+  jv%% = FNjm_setTrackPathSelectionSkill_1__hO__xInteger(this%%, l_trackPathSelectionSkill%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNDriver__uset_aggression(this%%, l_aggression%%)
   = 0

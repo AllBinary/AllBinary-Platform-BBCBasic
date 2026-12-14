@@ -56,8 +56,8 @@ DEF FNEnumerationUtil__m_getAsArray_1__pO(this%%, p_enumeration%%)
   l_enumeration%% = p_enumeration%%
   l_basicArrayList%% = FNBasicArrayListD__new_0
   IF (jexc%% <> 0) THEN = 0
-  WHILE (FNjm_hasMoreElements_1__hO(this%%, l_enumeration%%) <> 0)
-    jv%% = FNjm_add_1__hO(l_basicArrayList%%, FNjm_nextElement_1__hO(this%%, l_enumeration%%))
+  WHILE (FNjm_hasMoreElements_1__hO__xEnumeration(this%%, l_enumeration%%) <> 0)
+    jv%% = FNjm_add_1__hO(l_basicArrayList%%, FNjm_nextElement_1__hO__xEnumeration(this%%, l_enumeration%%))
     IF (jexc%% <> 0) THEN EXIT WHILE
   ENDWHILE
   IF (jexc%% <> 0) THEN = 0

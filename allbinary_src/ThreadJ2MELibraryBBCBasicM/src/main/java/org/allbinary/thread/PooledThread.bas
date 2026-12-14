@@ -54,7 +54,7 @@ DEF FNPooledThread__m_run_0(this%%)
       l_task2%% = FNjm_getTask_0(FNPooledThread__uget_threadPool(this%%))
       IF (jexc%% <> 0) THEN EXIT REPEAT
       jv%% = FNjsetf_runningTask(FNPooledThread__uget_threadPool(this%%), 1)
-      jv%% = FNjm_startTask_1__hO(FNPooledThread__uget_threadPool(this%%), l_task2%%)
+      jv%% = FNjm_startTask_1__hO__xRunnable(FNPooledThread__uget_threadPool(this%%), l_task2%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
       EXIT REPEAT
     UNTIL FALSE
@@ -76,7 +76,7 @@ DEF FNPooledThread__m_run_0(this%%)
     REPEAT
       jv%% = FNjm_run_0(l_task2%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
-      jv%% = FNjm_completedTask_1__hO(FNPooledThread__uget_threadPool(this%%), l_task2%%)
+      jv%% = FNjm_completedTask_1__hO__xRunnable(FNPooledThread__uget_threadPool(this%%), l_task2%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
       jv%% = FNjsetf_runningTask(FNPooledThread__uget_threadPool(this%%), 0)
       EXIT REPEAT
@@ -93,7 +93,7 @@ DEF FNPooledThread__m_run_0(this%%)
       jt_7%% = l_logUtil%%
       jt_2%% = FNjm_append_1__hS(FNStringMaker__new_0, FNjgetf_EXCEPTION_LABEL(FNPooledThread__uget_commonStrings(this%%)))
       jt_4%% = jt_2%%
-      jt_3%% = FNjm_toString_1__hO(FNStringUtil__s_getInstance_0, l_task2%%)
+      jt_3%% = FNjm_toString_1__hO__xRunnable(FNStringUtil__s_getInstance_0, l_task2%%)
       jt_5%% = FNjm_toString_0(FNjm_append_1__hS(jt_4%%, jt_3%%))
       jt_8%% = jt_5%%
       jt_9%% = this%%

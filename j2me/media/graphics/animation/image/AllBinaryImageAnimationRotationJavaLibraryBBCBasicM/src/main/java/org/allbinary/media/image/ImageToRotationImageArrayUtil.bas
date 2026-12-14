@@ -41,7 +41,7 @@ DEF FNImageToRotationImageArrayUtil__new_0
   = this%%
 = 0
 DEF FNImageToRotationImageArrayUtil__m_generate_3__pOII(this%%, p_image%%, p_angleIncrement%%, p_totalAngle%%)
-  LOCAL l_image%%, l_angleIncrement%%, l_totalAngle%%, l_imageRotationUtil%%, l_totalFrames%%, l_imageArray%%, l_index%%, jfirst_N70815%%
+  LOCAL l_image%%, l_angleIncrement%%, l_totalAngle%%, l_imageRotationUtil%%, l_totalFrames%%, l_imageArray%%, l_index%%, jfirst_N70842%%, jt_0%%, jt_1%%, jt_2%%
   l_image%% = p_image%%
   l_angleIncrement%% = p_angleIncrement%%
   l_totalAngle%% = p_totalAngle%%
@@ -53,14 +53,17 @@ DEF FNImageToRotationImageArrayUtil__m_generate_3__pOII(this%%, p_image%%, p_ang
   jv%% = FNjr_aset(l_imageArray%%, 0, l_image%%)
   IF (jexc%% <> 0) THEN = 0
   l_index%% = 1
-  jfirst_N70815%% = TRUE
+  jfirst_N70842%% = TRUE
   REPEAT
-    IF (NOT jfirst_N70815%%) THEN
+    IF (NOT jfirst_N70842%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N70815%% = FALSE
+    jfirst_N70842%% = FALSE
     IF (NOT (l_index%% < l_totalFrames%%)) THEN EXIT REPEAT
-    jv%% = FNjr_aset(l_imageArray%%, l_index%%, FNjm_createRotatedImage_2__hOI(l_imageRotationUtil%%, l_image%%, FNji((l_index%% * l_angleIncrement%%))))
+    jt_1%% = l_imageArray%%
+    jt_2%% = l_index%%
+    jt_0%% = FNjm_createRotatedImage_2__hOI__xImage_int(l_imageRotationUtil%%, l_image%%, FNji((l_index%% * l_angleIncrement%%)))
+    jv%% = FNjr_aset(jt_1%%, jt_2%%, jt_0%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
   UNTIL FALSE
   IF (jexc%% <> 0) THEN = 0

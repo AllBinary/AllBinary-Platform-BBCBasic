@@ -77,7 +77,7 @@ DEF FNBaseResourceAnimationInterfaceFactoryInterfaceFactory__m_add_2__pSO(this%%
   LOCAL l_resource%%, l_animationInterfaceFactoryInterface%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%
   l_resource%% = p_resource%%
   l_animationInterfaceFactoryInterface%% = p_animationInterfaceFactoryInterface%%
-  IF (FNjm_containsKey_1__hO(FNBaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable(this%%), l_resource%%) <> 0) THEN
+  IF (FNjm_containsKey_1__hO__xAny(FNBaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable(this%%), l_resource%%) <> 0) THEN
     jt_0%% = FNException__new_1(FNjm_toString_0(FNjm_append_1__hS(FNjm_append_1__hS(FNStringMaker__new_0, FNjr_str(jls_0f509f828d26db73%%)), l_resource%%)))
     jv%% = FNjthrow(jt_0%%)
     IF (jexc%% <> 0) THEN = 0
@@ -86,7 +86,7 @@ DEF FNBaseResourceAnimationInterfaceFactoryInterfaceFactory__m_add_2__pSO(this%%
   jt_3%% = jt_1%%
   jt_4%% = l_resource%%
   jt_2%% = l_animationInterfaceFactoryInterface%%
-  jv%% = FNjm_put_2__hSO(jt_3%%, jt_4%%, jt_2%%)
+  jv%% = FNjm_put_2__hSO__xString_BasicAnimationInterfaceFactoryInterface(jt_3%%, jt_4%%, jt_2%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
@@ -109,10 +109,11 @@ DEF FNBaseResourceAnimationInterfaceFactoryInterfaceFactory__m_getRectangle_1__p
   = 0
 = 0
 DEF FNBaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangle_2__pSO(this%%, p_resource%%, p_rectangle%%)
-  LOCAL l_resource%%, l_rectangle%%
+  LOCAL l_resource%%, l_rectangle%%, jt_0%%
   l_resource%% = p_resource%%
   l_rectangle%% = p_rectangle%%
-  jv%% = FNjm_put_2__hSO(FNBaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleHashtable(this%%), l_resource%%, l_rectangle%%)
+  jt_0%% = FNBaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleHashtable(this%%)
+  jv%% = FNjm_put_2__hSO__xString_Rectangle(jt_0%%, l_resource%%, l_rectangle%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

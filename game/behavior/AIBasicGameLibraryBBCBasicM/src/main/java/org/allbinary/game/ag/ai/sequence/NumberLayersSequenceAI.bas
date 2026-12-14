@@ -40,7 +40,7 @@ DEF FNNumberLayersSequenceAI__m_processAI_1__pO(this%%, p_allBinaryLayerManager%
       IF (jexc%% <> 0) THEN = 0
     ENDIF
   ENDIF
-  jv%% = FNSequenceAI__m_processAI_1__hO(this%%, l_allBinaryLayerManager%%)
+  jv%% = FNSequenceAI__m_processAI_1__hO__xAllBinaryLayerManager(this%%, l_allBinaryLayerManager%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

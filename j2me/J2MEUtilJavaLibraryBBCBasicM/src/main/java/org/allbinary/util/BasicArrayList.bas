@@ -429,7 +429,7 @@ DEF FNBasicArrayList__m_isEmpty_0(this%%)
 DEF FNBasicArrayList__m_contains_1__pO(this%%, p_anyType%%)
   LOCAL l_anyType%%
   l_anyType%% = p_anyType%%
-  = ((FNjm_indexOf_1__hO(this%%, l_anyType%%) >= 0) AND 1)
+  = ((FNjm_indexOf_1__hO__xAny(this%%, l_anyType%%) >= 0) AND 1)
   = 0
 = 0
 DEF FNBasicArrayList__m_toArray_0(this%%)
@@ -481,7 +481,7 @@ DEF FNBasicArrayList__m_clone_0(this%%)
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     l_anyType%% = FNjr_aget(FNBasicArrayList__uget_objectArray(this%%), l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
-    jv%% = FNjm_add_1__hO(l_list%%, l_anyType%%)
+    jv%% = FNjm_add_1__hO__xAny(l_list%%, l_anyType%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
   UNTIL FALSE
   IF (jexc%% <> 0) THEN = 0

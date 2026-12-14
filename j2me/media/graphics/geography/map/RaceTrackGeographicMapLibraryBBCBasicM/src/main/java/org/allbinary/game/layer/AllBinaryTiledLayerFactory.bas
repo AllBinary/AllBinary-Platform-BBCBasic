@@ -28,7 +28,7 @@ DEF FNAllBinaryTiledLayerFactory__m_getInstance_2__pOO(this%%, p_raceTrackInfo%%
   l_raceTrackInfo%% = p_raceTrackInfo%%
   l_raceTrackData%% = p_raceTrackData%%
   l_allbinaryTiledLayer%% = 0
-  l_tiledLayer%% = FNjm_getInstance_1__hO(FNTiledLayerFactory__new_0, l_raceTrackData%%)
+  l_tiledLayer%% = FNjm_getInstance_1__hO__xRaceTrackData(FNTiledLayerFactory__new_0, l_raceTrackData%%)
   IF (jexc%% <> 0) THEN = 0
   jt_0%% = FNjm_getId_0(l_raceTrackData%%)
   jt_3%% = jt_0%%
@@ -48,7 +48,7 @@ DEF FNAllBinaryTiledLayerFactory__m_getMiniInstance_1__pO(this%%, p_raceTrackDat
   l_raceTrackData%% = p_raceTrackData%%
   l_smallIntegerSingletonFactory%% = FNSmallIntegerSingletonFactory__s_getInstance_0
   IF (jexc%% <> 0) THEN = 0
-  l_tiledLayer%% = FNjm_getMiniInstance_1__hO(FNTiledLayerFactory__new_0, l_raceTrackData%%)
+  l_tiledLayer%% = FNjm_getMiniInstance_1__hO__xRaceTrackData(FNTiledLayerFactory__new_0, l_raceTrackData%%)
   IF (jexc%% <> 0) THEN = 0
   jt_0%% = FNjm_getAt_1__hI(l_smallIntegerSingletonFactory%%, FNji((FNji((FNjm_intValue_0(FNjm_getId_0(l_raceTrackData%%)) + 100)) + 1)))
   jt_3%% = jt_0%%

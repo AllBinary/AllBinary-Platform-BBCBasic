@@ -112,90 +112,81 @@ DEF FNLayerManagerLogging__m_appendAt_2__pOI(this%%, p_layerInterface%%, p_index
   = 0
 = 0
 DEF FNLayerManagerLogging__m_remove_1__pO(this%%, p_layerInterface%%)
-  LOCAL l_layerInterface%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%, jt_12%%, jt_13%%, jt_14%%, jt_15%%, jt_16%%
-  LOCAL jt_17%%
+  LOCAL l_layerInterface%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%, jt_12%%, jt_13%%
   l_layerInterface%% = p_layerInterface%%
   IF (l_layerInterface%% = 0) THEN
     jv%% = FNjm_delete_2__hII(FNLayerManagerLogging__uget_stringBuilder(this%%), 0, FNjm_length_0(FNLayerManagerLogging__uget_stringBuilder(this%%)))
     IF (jexc%% <> 0) THEN = 0
-    jt_3%% = FNLayerManagerLogging__uget_logUtil(this%%)
-    jt_6%% = jt_3%%
+    jt_4%% = FNLayerManagerLogging__uget_logUtil(this%%)
     jt_0%% = FNjm_appendint_1__hI(FNLayerManagerLogging__uget_stringBuilder(this%%), FNjm_hashCode_1__hO(FNTsUtil__s_getInstance_0, this%%))
     jt_2%% = jt_0%%
     jt_1%% = FNLayerManagerLogging__uget_ATTEMPT_REMOVE_(this%%)
-    jt_4%% = FNjm_toString_0(FNjm_append_1__hS(FNjm_append_1__hS(jt_2%%, jt_1%%), FNjm_toString_1__hO(FNStringUtil__s_getInstance_0, l_layerInterface%%)))
-    jt_7%% = jt_4%%
-    jt_8%% = this%%
-    jt_5%% = FNLayerManagerLogging__uget_REMOVE(this%%)
-    jv%% = FNjm_putF_3__hSOS(jt_6%%, jt_7%%, jt_8%%, jt_5%%)
+    jt_3%% = FNjm_append_1__hS(FNjm_append_1__hS(jt_2%%, jt_1%%), FNjm_toString_1__hO__xAllBinaryLayer(FNStringUtil__s_getInstance_0, l_layerInterface%%))
+    jv%% = FNjm_putF_3__hSOS(jt_4%%, FNjm_toString_0(jt_3%%), this%%, FNLayerManagerLogging__uget_REMOVE(this%%))
     IF (jexc%% <> 0) THEN = 0
   ELSE
     jv%% = FNjm_delete_2__hII(FNLayerManagerLogging__uget_stringBuilder(this%%), 0, FNjm_length_0(FNLayerManagerLogging__uget_stringBuilder(this%%)))
     IF (jexc%% <> 0) THEN = 0
-    jt_12%% = FNLayerManagerLogging__uget_logUtil(this%%)
-    jt_15%% = jt_12%%
-    jt_9%% = FNjm_appendint_1__hI(FNLayerManagerLogging__uget_stringBuilder(this%%), FNjm_hashCode_1__hO(FNTsUtil__s_getInstance_0, this%%))
-    jt_11%% = jt_9%%
-    jt_10%% = FNLayerManagerLogging__uget_ATTEMPT_REMOVE_(this%%)
-    jt_13%% = FNjm_toString_0(FNjm_append_1__hS(FNjm_append_1__hS(jt_11%%, jt_10%%), FNjm_getName_0(l_layerInterface%%)))
-    jt_16%% = jt_13%%
-    jt_17%% = this%%
-    jt_14%% = FNLayerManagerLogging__uget_REMOVE(this%%)
-    jv%% = FNjm_putF_3__hSOS(jt_15%%, jt_16%%, jt_17%%, jt_14%%)
+    jt_8%% = FNLayerManagerLogging__uget_logUtil(this%%)
+    jt_11%% = jt_8%%
+    jt_5%% = FNjm_appendint_1__hI(FNLayerManagerLogging__uget_stringBuilder(this%%), FNjm_hashCode_1__hO(FNTsUtil__s_getInstance_0, this%%))
+    jt_7%% = jt_5%%
+    jt_6%% = FNLayerManagerLogging__uget_ATTEMPT_REMOVE_(this%%)
+    jt_9%% = FNjm_toString_0(FNjm_append_1__hS(FNjm_append_1__hS(jt_7%%, jt_6%%), FNjm_getName_0(l_layerInterface%%)))
+    jt_12%% = jt_9%%
+    jt_13%% = this%%
+    jt_10%% = FNLayerManagerLogging__uget_REMOVE(this%%)
+    jv%% = FNjm_putF_3__hSOS(jt_11%%, jt_12%%, jt_13%%, jt_10%%)
     IF (jexc%% <> 0) THEN = 0
   ENDIF
   = 0
 = 0
 DEF FNLayerManagerLogging__m_removeResult_3__pOOZ(this%%, p_layerManager%%, p_layerInterface%%, p_result%%)
   LOCAL l_layerManager%%, l_layerInterface%%, l_result%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%, jt_12%%, jt_13%%
-  LOCAL jt_14%%, jt_15%%, jt_16%%, jt_17%%, jt_18%%, jt_19%%, jt_20%%, jt_21%%, jt_22%%, jt_23%%, jt_24%%, jt_25%%, jt_26%%
+  LOCAL jt_14%%, jt_15%%, jt_16%%, jt_17%%, jt_18%%, jt_19%%, jt_20%%, jt_21%%, jt_22%%
   l_layerManager%% = p_layerManager%%
   l_layerInterface%% = p_layerInterface%%
   l_result%% = p_result%%
   IF (l_layerInterface%% = 0) THEN
     jv%% = FNjm_delete_2__hII(FNLayerManagerLogging__uget_stringBuilder(this%%), 0, FNjm_length_0(FNLayerManagerLogging__uget_stringBuilder(this%%)))
     IF (jexc%% <> 0) THEN = 0
-    jt_3%% = FNLayerManagerLogging__uget_logUtil(this%%)
-    jt_6%% = jt_3%%
+    jt_4%% = FNLayerManagerLogging__uget_logUtil(this%%)
     jt_0%% = FNjm_appendint_1__hI(FNLayerManagerLogging__uget_stringBuilder(this%%), FNjm_hashCode_1__hO(FNTsUtil__s_getInstance_0, this%%))
     jt_2%% = jt_0%%
     jt_1%% = FNLayerManagerLogging__uget_REMOVE_(this%%)
-    jt_4%% = FNjm_toString_0(FNjm_append_1__hS(FNjm_append_1__hS(jt_2%%, jt_1%%), FNjm_toString_1__hO(FNStringUtil__s_getInstance_0, l_layerInterface%%)))
-    jt_7%% = jt_4%%
-    jt_8%% = this%%
-    jt_5%% = FNLayerManagerLogging__uget_REMOVE(this%%)
-    jv%% = FNjm_putF_3__hSOS(jt_6%%, jt_7%%, jt_8%%, jt_5%%)
+    jt_3%% = FNjm_append_1__hS(FNjm_append_1__hS(jt_2%%, jt_1%%), FNjm_toString_1__hO__xAllBinaryLayer(FNStringUtil__s_getInstance_0, l_layerInterface%%))
+    jv%% = FNjm_putF_3__hSOS(jt_4%%, FNjm_toString_0(jt_3%%), this%%, FNLayerManagerLogging__uget_REMOVE(this%%))
     IF (jexc%% <> 0) THEN = 0
   ELSE
     IF (l_result%% <> 0) THEN
       IF (FNLayerManagerLogging__sget_removeFailed <> 0) THEN
         jv%% = FNjm_delete_2__hII(FNLayerManagerLogging__uget_stringBuilder(this%%), 0, FNjm_length_0(FNLayerManagerLogging__uget_stringBuilder(this%%)))
         IF (jexc%% <> 0) THEN = 0
-        jt_12%% = FNLayerManagerLogging__uget_logUtil(this%%)
-        jt_15%% = jt_12%%
-        jt_9%% = FNjm_appendint_1__hI(FNLayerManagerLogging__uget_stringBuilder(this%%), FNjm_hashCode_1__hO(FNTsUtil__s_getInstance_0, this%%))
-        jt_11%% = jt_9%%
-        jt_10%% = FNLayerManagerLogging__uget_REMOVE_(this%%)
-        jt_13%% = FNjm_toString_0(FNjm_append_1__hS(FNjm_append_1__hS(jt_11%%, jt_10%%), FNjm_getName_0(l_layerInterface%%)))
-        jt_16%% = jt_13%%
-        jt_17%% = this%%
-        jt_14%% = FNLayerManagerLogging__uget_REMOVE(this%%)
-        jv%% = FNjm_putF_3__hSOS(jt_15%%, jt_16%%, jt_17%%, jt_14%%)
+        jt_8%% = FNLayerManagerLogging__uget_logUtil(this%%)
+        jt_11%% = jt_8%%
+        jt_5%% = FNjm_appendint_1__hI(FNLayerManagerLogging__uget_stringBuilder(this%%), FNjm_hashCode_1__hO(FNTsUtil__s_getInstance_0, this%%))
+        jt_7%% = jt_5%%
+        jt_6%% = FNLayerManagerLogging__uget_REMOVE_(this%%)
+        jt_9%% = FNjm_toString_0(FNjm_append_1__hS(FNjm_append_1__hS(jt_7%%, jt_6%%), FNjm_getName_0(l_layerInterface%%)))
+        jt_12%% = jt_9%%
+        jt_13%% = this%%
+        jt_10%% = FNLayerManagerLogging__uget_REMOVE(this%%)
+        jv%% = FNjm_putF_3__hSOS(jt_11%%, jt_12%%, jt_13%%, jt_10%%)
         IF (jexc%% <> 0) THEN = 0
       ENDIF
     ELSE
       jv%% = FNjm_delete_2__hII(FNLayerManagerLogging__uget_stringBuilder(this%%), 0, FNjm_length_0(FNLayerManagerLogging__uget_stringBuilder(this%%)))
       IF (jexc%% <> 0) THEN = 0
-      jt_21%% = FNLayerManagerLogging__uget_logUtil(this%%)
-      jt_24%% = jt_21%%
-      jt_18%% = FNjm_appendint_1__hI(FNLayerManagerLogging__uget_stringBuilder(this%%), FNjm_hashCode_1__hO(FNTsUtil__s_getInstance_0, this%%))
-      jt_20%% = jt_18%%
-      jt_19%% = FNLayerManagerLogging__uget_DID_NOT_REMOVE(this%%)
-      jt_22%% = FNjm_toString_0(FNjm_append_1__hS(FNjm_append_1__hS(jt_20%%, jt_19%%), FNjm_getName_0(l_layerInterface%%)))
-      jt_25%% = jt_22%%
-      jt_26%% = this%%
-      jt_23%% = FNLayerManagerLogging__uget_REMOVE(this%%)
-      jv%% = FNjm_putF_3__hSOS(jt_24%%, jt_25%%, jt_26%%, jt_23%%)
+      jt_17%% = FNLayerManagerLogging__uget_logUtil(this%%)
+      jt_20%% = jt_17%%
+      jt_14%% = FNjm_appendint_1__hI(FNLayerManagerLogging__uget_stringBuilder(this%%), FNjm_hashCode_1__hO(FNTsUtil__s_getInstance_0, this%%))
+      jt_16%% = jt_14%%
+      jt_15%% = FNLayerManagerLogging__uget_DID_NOT_REMOVE(this%%)
+      jt_18%% = FNjm_toString_0(FNjm_append_1__hS(FNjm_append_1__hS(jt_16%%, jt_15%%), FNjm_getName_0(l_layerInterface%%)))
+      jt_21%% = jt_18%%
+      jt_22%% = this%%
+      jt_19%% = FNLayerManagerLogging__uget_REMOVE(this%%)
+      jv%% = FNjm_putF_3__hSOS(jt_20%%, jt_21%%, jt_22%%, jt_19%%)
       IF (jexc%% <> 0) THEN = 0
       jv%% = FNLayerManagerLogging__sset_removeFailed(1)
     ENDIF
@@ -203,7 +194,7 @@ DEF FNLayerManagerLogging__m_removeResult_3__pOOZ(this%%, p_layerManager%%, p_la
   = 0
 = 0
 DEF FNLayerManagerLogging__m_log_1__pO(this%%, p_layerManager%%)
-  LOCAL l_layerManager%%, l_size%%, l_commonSeps%%, jt_0%%, jt_1%%, jt_2%%, l_allBinaryLayer%%, l_index%%, jfirst_N72931%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%
+  LOCAL l_layerManager%%, l_size%%, l_commonSeps%%, jt_0%%, jt_1%%, jt_2%%, l_allBinaryLayer%%, l_index%%, jfirst_N72946%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%
   LOCAL jt_9%%, jt_10%%, jt_11%%
   l_layerManager%% = p_layerManager%%
   jv%% = FNjm_delete_2__hII(FNLayerManagerLogging__uget_stringBuilder(this%%), 0, FNjm_length_0(FNLayerManagerLogging__uget_stringBuilder(this%%)))
@@ -214,19 +205,19 @@ DEF FNLayerManagerLogging__m_log_1__pO(this%%, p_layerManager%%)
   IF (jexc%% <> 0) THEN = 0
   jt_0%% = FNLayerManagerLogging__uget_stringBuilder(this%%)
   jt_2%% = jt_0%%
-  jt_1%% = FNInteger__s_toHexString_1__hI(FNjm_hashCode_1__hO(FNTsUtil__s_getInstance_0, l_layerManager%%))
+  jt_1%% = FNInteger__s_toHexString_1__hI(FNjm_hashCode_1__hO__xLayerManager(FNTsUtil__s_getInstance_0, l_layerManager%%))
   jv%% = FNjm_append_1__hS(FNjm_append_1__hS(jt_2%%, jt_1%%), FNjgetf_COLON_SEP(l_commonSeps%%))
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_append_1__hS(FNjm_appendint_1__hI(FNLayerManagerLogging__uget_stringBuilder(this%%), l_size%%), FNjgetf_COLON_SEP(l_commonSeps%%))
   IF (jexc%% <> 0) THEN = 0
   l_allBinaryLayer%% = 0
   l_index%% = 0
-  jfirst_N72931%% = TRUE
+  jfirst_N72946%% = TRUE
   REPEAT
-    IF (NOT jfirst_N72931%%) THEN
+    IF (NOT jfirst_N72946%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N72931%% = FALSE
+    jfirst_N72946%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     l_allBinaryLayer%% = FNjm_getLayerAt_1__hI(l_layerManager%%, l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT

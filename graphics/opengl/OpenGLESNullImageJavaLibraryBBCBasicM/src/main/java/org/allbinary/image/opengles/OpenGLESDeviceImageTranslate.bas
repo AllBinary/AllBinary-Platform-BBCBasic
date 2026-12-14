@@ -33,21 +33,24 @@ DEF FNOpenGLESDeviceImageTranslate__new_0
   = this%%
 = 0
 DEF FNOpenGLESDeviceImageTranslate__m_translate_4__pOODD(this%%, p_gl%%, p_openGLESImage%%, p_x%%, p_y%%)
-  LOCAL l_gl%%, l_openGLESImage%%, l_x%%, l_y%%, jt_0#, jt_1#, jt_2#, jt_3#, jt_4#, jt_5#, jt_6%%, jt_7%%, jt_8%%
+  LOCAL l_gl%%, l_openGLESImage%%, l_x%%, l_y%%, jt_0#, jt_1#, jt_2#, jt_3#, jt_4#, jt_5#, jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%
   l_gl%% = p_gl%%
   l_openGLESImage%% = p_openGLESImage%%
   l_x%% = p_x%%
   l_y%% = p_y%%
   jt_6%% = FNjgetf_imageProcessor(l_openGLESImage%%)
-  jt_7%% = l_gl%%
+  jt_9%% = jt_6%%
+  jt_10%% = l_gl%%
   jt_0# = FNjf(FNOpenGLESDeviceImageTranslate__uget_translateX(this%%))
   jt_2# = jt_0#
   jt_1# = FNjf(FNjd2f(FNjd((FNjf(FNjgetf_scaleX(FNjgetf_openGLESImageProperties(l_openGLESImage%%))) * FNjf(l_x%%)))))
-  jt_8%% = FNjd2f(FNjd((jt_2# + jt_1#)))
+  jt_7%% = FNjd2f(FNjd((jt_2# + jt_1#)))
+  jt_11%% = jt_7%%
   jt_3# = FNjf(FNOpenGLESDeviceImageTranslate__uget_translateY(this%%))
   jt_5# = jt_3#
   jt_4# = FNjf(FNjd2f(FNjd((FNjf(FNjgetf_scaleY(FNjgetf_openGLESImageProperties(l_openGLESImage%%))) * FNjf(l_y%%)))))
-  jv%% = FNjm_translate_3__hODD(jt_6%%, jt_7%%, jt_8%%, FNjd2f(FNjd((jt_5# + jt_4#))))
+  jt_8%% = FNjd2f(FNjd((jt_5# + jt_4#)))
+  jv%% = FNjm_translate_3__hODD__xGL10_float_float(jt_9%%, jt_10%%, jt_11%%, jt_8%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
@@ -61,7 +64,7 @@ DEF FNOpenGLESDeviceImageTranslate__m_translate2_2__pOO(this%%, p_gl%%, p_openGL
   jt_1%% = FNOpenGLESDeviceImageTranslate__uget_translateX2(this%%)
   jt_5%% = jt_1%%
   jt_2%% = FNOpenGLESDeviceImageTranslate__uget_translateY2(this%%)
-  jv%% = FNjm_translate_3__hODD(jt_3%%, jt_4%%, jt_5%%, jt_2%%)
+  jv%% = FNjm_translate_3__hODD__xGL10_float_float(jt_3%%, jt_4%%, jt_5%%, jt_2%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

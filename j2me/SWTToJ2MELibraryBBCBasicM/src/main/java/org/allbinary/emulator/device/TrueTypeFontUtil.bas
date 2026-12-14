@@ -114,7 +114,7 @@ DEF FNTrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO(this%%, p_gl%%, p_filename%%,
         IF (jexc%% <> 0) THEN EXIT REPEAT
         jv%% = FNjm_setName_1__hS(l_image%%, FNjgetf_FONT_ATLAS(l_canvasStrings%%))
         IF (jexc%% <> 0) THEN EXIT REPEAT
-        jv%% = FNTrueTypeFontUtil__uset_fontImage(this%%, FNjm_encapsulate_1__hO(FNTrueTypeFontUtil__uget_preResourceImageUtil(this%%), l_image%%))
+        jv%% = FNTrueTypeFontUtil__uset_fontImage(this%%, FNjm_encapsulate_1__hO__xImage(FNTrueTypeFontUtil__uget_preResourceImageUtil(this%%), l_image%%))
         IF (jexc%% <> 0) THEN EXIT REPEAT
       ELSE
         IF (FNjm_isTextureSizeValid_1__hI(l_openGLCapabilities%%, 512) <> 0) THEN
@@ -123,7 +123,7 @@ DEF FNTrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO(this%%, p_gl%%, p_filename%%,
           IF (jexc%% <> 0) THEN EXIT REPEAT
           jv%% = FNjm_setName_1__hS(l_image%%, FNjgetf_FONT_ATLAS(l_canvasStrings%%))
           IF (jexc%% <> 0) THEN EXIT REPEAT
-          jv%% = FNTrueTypeFontUtil__uset_fontImage(this%%, FNjm_encapsulate_1__hO(FNTrueTypeFontUtil__uget_preResourceImageUtil(this%%), l_image%%))
+          jv%% = FNTrueTypeFontUtil__uset_fontImage(this%%, FNjm_encapsulate_1__hO__xImage(FNTrueTypeFontUtil__uget_preResourceImageUtil(this%%), l_image%%))
           IF (jexc%% <> 0) THEN EXIT REPEAT
         ELSE
           l_FONT_ATLAS_512%% = FNjr_str(jls_0fc3f285500d5dca%%)
@@ -131,7 +131,7 @@ DEF FNTrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO(this%%, p_gl%%, p_filename%%,
           IF (jexc%% <> 0) THEN EXIT REPEAT
           jv%% = FNjm_setName_1__hS(l_image%%, FNjgetf_FONT_ATLAS(l_canvasStrings%%))
           IF (jexc%% <> 0) THEN EXIT REPEAT
-          jv%% = FNTrueTypeFontUtil__uset_fontImage(this%%, FNjm_encapsulate_1__hO(FNTrueTypeFontUtil__uget_preResourceImageUtil(this%%), l_image%%))
+          jv%% = FNTrueTypeFontUtil__uset_fontImage(this%%, FNjm_encapsulate_1__hO__xImage(FNTrueTypeFontUtil__uget_preResourceImageUtil(this%%), l_image%%))
           IF (jexc%% <> 0) THEN EXIT REPEAT
         ENDIF
       ENDIF
@@ -159,7 +159,7 @@ DEF FNTrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO(this%%, p_gl%%, p_filename%%,
   = 0
 = 0
 DEF FNTrueTypeFontUtil__m_saveFontAtlasAsFile_0(this%%)
-  LOCAL l_image%%, l_imageLoader%%, l_width%%, l_height%%, l_pixels%%, l_imageData%%, l_index%%, jfirst_N81788%%, l_row%%, jfirst_N81903%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%
+  LOCAL l_image%%, l_imageLoader%%, l_width%%, l_height%%, l_pixels%%, l_imageData%%, l_index%%, jfirst_N81920%%, l_row%%, jfirst_N82035%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%
   l_image%% = FNjm_getFontBitmap_3__hNUU(this%%, 0, FNTrueTypeFontUtil__uget_cellSize(this%%), FNjgetf_WHITE(FNBasicColorFactory__s_getInstance_0))
   IF (jexc%% <> 0) THEN = 0
   l_imageLoader%% = FNImageLoader__new_0
@@ -175,24 +175,24 @@ DEF FNTrueTypeFontUtil__m_saveFontAtlasAsFile_0(this%%)
   l_imageData%% = FNImageData__new_4(l_width%%, l_height%%, 32, FNPaletteData__new_3(16711680, 65280, 255))
   IF (jexc%% <> 0) THEN = 0
   l_index%% = 0
-  jfirst_N81788%% = TRUE
+  jfirst_N81920%% = TRUE
   REPEAT
-    IF (NOT jfirst_N81788%%) THEN
+    IF (NOT jfirst_N81920%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N81788%% = FALSE
+    jfirst_N81920%% = FALSE
     IF (NOT (l_index%% < FNjr_alen(l_pixels%%))) THEN EXIT REPEAT
     jv%% = FNjr_aset(l_pixels%%, l_index%%, (FNjr_aget(l_pixels%%, l_index%%) AND 16777215))
     IF (jexc%% <> 0) THEN EXIT REPEAT
   UNTIL FALSE
   IF (jexc%% <> 0) THEN = 0
   l_row%% = 0
-  jfirst_N81903%% = TRUE
+  jfirst_N82035%% = TRUE
   REPEAT
-    IF (NOT jfirst_N81903%%) THEN
+    IF (NOT jfirst_N82035%%) THEN
       l_row%% = FNji((l_row%% + 1))
     ENDIF
-    jfirst_N81903%% = FALSE
+    jfirst_N82035%% = FALSE
     IF (NOT (l_row%% < l_height%%)) THEN EXIT REPEAT
     jv%% = FNjm_setPixels_5__hIIIAI(l_imageData%%, 0, l_row%%, l_width%%, l_pixels%%, FNji((l_row%% * l_width%%)))
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -213,7 +213,7 @@ DEF FNTrueTypeFontUtil__m_saveFontAtlasAsFile_0(this%%)
 = 0
 DEF FNTrueTypeFontUtil__m_getFontBitmap_3__pSIO(this%%, p_filename%%, p_cellSize%%, p_basicColor%%)
   LOCAL l_filename%%, l_cellSize%%, l_basicColor%%, l_cellsPerRow2%%, l_cellsPerRow3%%, l_cellsPerRow4%%, l_cellsPerRow5%%, l_cellsPerRow6%%, l_cellsPerRow7%%, l_image%%
-  LOCAL l_graphics%%, l_biggestHeight%%, l_bounds%%, l_x%%, l_y%%, l_index%%, jfirst_N82923%%
+  LOCAL l_graphics%%, l_biggestHeight%%, l_bounds%%, l_x%%, l_y%%, l_index%%, jfirst_N83055%%
   l_filename%% = p_filename%%
   l_cellSize%% = p_cellSize%%
   l_basicColor%% = p_basicColor%%
@@ -235,12 +235,12 @@ DEF FNTrueTypeFontUtil__m_getFontBitmap_3__pSIO(this%%, p_filename%%, p_cellSize
   l_x%% = 0
   l_y%% = 0
   l_index%% = 0
-  jfirst_N82923%% = TRUE
+  jfirst_N83055%% = TRUE
   REPEAT
-    IF (NOT jfirst_N82923%%) THEN
+    IF (NOT jfirst_N83055%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N82923%% = FALSE
+    jfirst_N83055%% = FALSE
     IF (NOT (l_index%% < FNTrueTypeFontUtil__uget_size(this%%))) THEN EXIT REPEAT
     jv%% = FNjr_aset(FNTrueTypeFontUtil__uget_characterArray(this%%), 0, FNjm_charAt_1__hI(FNTrueTypeFontUtil__uget_pattern(this%%), l_index%%))
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -286,7 +286,7 @@ DEF FNTrueTypeFontUtil__m_getFontBitmap_3__pSIO(this%%, p_filename%%, p_cellSize
   = 0
 = 0
 DEF FNTrueTypeFontUtil__m_getFontWidths_2__pSI(this%%, p_filename%%, p_fontSize%%)
-  LOCAL l_filename%%, l_fontSize%%, l_commonStrings%%, l_index%%, jfirst_N84071%%, l_shortPatternIndex%%, jt_0%%, l_w%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%
+  LOCAL l_filename%%, l_fontSize%%, l_commonStrings%%, l_index%%, jfirst_N84203%%, l_shortPatternIndex%%, jt_0%%, l_w%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%
   LOCAL jt_8%%, jt_9%%, jt_10%%, jt_11%%, jt_12%%, jt_13%%, jt_14%%, jt_15%%, jt_16%%, jt_17%%, jt_18%%, jt_19%%, jt_20%%, jt_21%%, jt_22%%, jt_23%%, jt_24%%, jt_25%%, jt_26%%
   LOCAL jt_27%%, jt_28%%, jt_29%%, jt_30%%, jt_31%%, jt_32%%
   l_filename%% = p_filename%%
@@ -294,12 +294,12 @@ DEF FNTrueTypeFontUtil__m_getFontWidths_2__pSI(this%%, p_filename%%, p_fontSize%
   l_commonStrings%% = FNCommonStrings__s_getInstance_0
   IF (jexc%% <> 0) THEN = 0
   l_index%% = 0
-  jfirst_N84071%% = TRUE
+  jfirst_N84203%% = TRUE
   REPEAT
-    IF (NOT jfirst_N84071%%) THEN
+    IF (NOT jfirst_N84203%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N84071%% = FALSE
+    jfirst_N84203%% = FALSE
     IF (NOT (l_index%% < FNTrueTypeFontUtil__uget_size(this%%))) THEN EXIT REPEAT
     jv%% = FNjr_aset(FNTrueTypeFontUtil__uget_characterArray(this%%), 0, FNjm_charAt_1__hI(FNTrueTypeFontUtil__uget_pattern(this%%), l_index%%))
     IF (jexc%% <> 0) THEN EXIT REPEAT

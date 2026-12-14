@@ -29,12 +29,12 @@ DEF FNInGameFeatures__m_init_0(this%%)
   l_LABEL%% = FNjr_str(jls_668312d81a210db6%%)
   l_orientationData%% = FNOrientationData__s_getInstance_0
   IF (jexc%% <> 0) THEN = 0
-  l_exclusiveOrientationSensorVector%% = FNjm_get_1__hO(FNjm_get_0(FNGameFeatureChoiceGroups__s_getExclusiveInstance_0), FNjgetf_ORIENTATION_SENSOR_INPUT(l_orientationData%%))
+  l_exclusiveOrientationSensorVector%% = FNjm_get_1__hO__xAny(FNjm_get_0(FNGameFeatureChoiceGroups__s_getExclusiveInstance_0), FNjgetf_ORIENTATION_SENSOR_INPUT(l_orientationData%%))
   IF (jexc%% <> 0) THEN = 0
   l_inGameFeatureChoiceGroups%% = FNInGameFeatureChoiceGroups__s_getExclusiveInstance_0
   IF (jexc%% <> 0) THEN = 0
   IF (l_exclusiveOrientationSensorVector%% <> 0) THEN
-    l_inGameExclusiveOrientationSensorVectorCanBeNull%% = FNjm_get_1__hO(FNjm_get_0(l_inGameFeatureChoiceGroups%%), FNjgetf_ORIENTATION_SENSOR_INPUT(l_orientationData%%))
+    l_inGameExclusiveOrientationSensorVectorCanBeNull%% = FNjm_get_1__hO__xAny(FNjm_get_0(l_inGameFeatureChoiceGroups%%), FNjgetf_ORIENTATION_SENSOR_INPUT(l_orientationData%%))
     IF (jexc%% <> 0) THEN = 0
     IF (l_inGameExclusiveOrientationSensorVectorCanBeNull%% = 0) THEN
       jv%% = FNjm_addToInGameMenu_0(this%%)
@@ -68,7 +68,7 @@ DEF FNInGameFeatures__m_init_0(this%%)
     IF (jexc%% <> 0) THEN = 0
     jv%% = FNjm_add_1__hU(l_exclusiveScreenButtonsVector%%, FNjgetf_HIDE_SCREEN_BUTTONS(l_touchFeatureFactory%%))
     IF (jexc%% <> 0) THEN = 0
-    jv%% = FNjm_add_2__hSO(l_inGameFeatureChoiceGroups%%, l_LABEL%%, l_exclusiveScreenButtonsVector%%)
+    jv%% = FNjm_add_2__hSO__xString_BasicArrayList(l_inGameFeatureChoiceGroups%%, l_LABEL%%, l_exclusiveScreenButtonsVector%%)
     IF (jexc%% <> 0) THEN = 0
   ENDIF
   = 0
@@ -88,7 +88,7 @@ DEF FNInGameFeatures__m_addToInGameMenu_0(this%%)
   jt_1%% = FNjgetf_ORIENTATION_SENSOR_INPUT(l_orientationData%%)
   jt_4%% = jt_1%%
   jt_2%% = l_inGameExclusiveOrientationSensorVector%%
-  jv%% = FNjm_add_2__hSO(jt_3%%, jt_4%%, jt_2%%)
+  jv%% = FNjm_add_2__hSO__xString_BasicArrayList(jt_3%%, jt_4%%, jt_2%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
@@ -110,7 +110,7 @@ DEF FNInGameFeatures__m_isAny_0(this%%)
   jt_2%% = FNjm_get_0(FNGameFeatureChoiceGroups__s_getExclusiveInstance_0)
   jt_4%% = jt_2%%
   jt_3%% = FNjgetf_ORIENTATION_SENSOR_INPUT(FNOrientationData__s_getInstance_0)
-  l_exclusiveOrientationSensorVector%% = FNjm_get_1__hO(jt_4%%, jt_3%%)
+  l_exclusiveOrientationSensorVector%% = FNjm_get_1__hO__xAny(jt_4%%, jt_3%%)
   IF (jexc%% <> 0) THEN = 0
   IF (l_exclusiveOrientationSensorVector%% <> 0) THEN = 1
   = 0

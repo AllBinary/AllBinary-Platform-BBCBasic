@@ -54,9 +54,9 @@ DEF FNMirrorMotionGestureEventUtil__m_mirrorVerticle_2__pOI(this%%, p_motionGest
   IF (jexc%% <> 0) THEN = 0
   l_mirroredCurrentPoint%% = FNjm_createXY_2__hII(l_pointFactory%%, l_currentNewX%%, FNjm_getY_0(FNjm_getCurrentPoint_0(l_motionGestureEvent%%)))
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_setPreviousPoint_1__hO(l_event%%, l_mirroredPreviousPoint%%)
+  jv%% = FNjm_setPreviousPoint_1__hO__xGPoint(l_event%%, l_mirroredPreviousPoint%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_setCurrentPoint_1__hO(l_event%%, l_mirroredCurrentPoint%%)
+  jv%% = FNjm_setCurrentPoint_1__hO__xGPoint(l_event%%, l_mirroredCurrentPoint%%)
   IF (jexc%% <> 0) THEN = 0
   = l_event%%
   = 0

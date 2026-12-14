@@ -49,7 +49,7 @@ DEF FNGameNotificationEventHandler__m_removeAllListeners_0(this%%)
   jv%% = FNBasicEventHandler__m_removeAllListeners_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   IF (l_eventListenerInterface%% <> FNNullEventListener__sget_NULL_EVENT_LISTENER) THEN
-    jv%% = FNjm_addListenerInterface_1__hO(this%%, l_eventListenerInterface%%)
+    jv%% = FNjm_addListenerInterface_1__hO__xEventListenerInterface(this%%, l_eventListenerInterface%%)
     IF (jexc%% <> 0) THEN = 0
   ENDIF
   = 0
@@ -65,7 +65,7 @@ DEF FNGameNotificationEventHandler__m_process_2__pOO(this%%, p_eventObject%%, p_
   l_eventListenerInterface%% = p_eventListenerInterface%%
   IF ((((FNGameNotificationEventHandler__uget_enabled(this%%) <> 0) = 0) AND 1) <> 0) THEN = 0
   l_gameNotificationListenerInterface%% = l_eventListenerInterface%%
-  jv%% = FNjm_onGameNotificationEvent_1__hO(l_gameNotificationListenerInterface%%, l_eventObject%%)
+  jv%% = FNjm_onGameNotificationEvent_1__hO__xGameNotificationEvent(l_gameNotificationListenerInterface%%, l_eventObject%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

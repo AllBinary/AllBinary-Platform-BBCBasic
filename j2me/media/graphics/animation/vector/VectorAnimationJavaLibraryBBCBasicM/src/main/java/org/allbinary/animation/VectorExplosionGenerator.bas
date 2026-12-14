@@ -91,7 +91,7 @@ DEF FNVectorExplosionGenerator__m_getInstance_3__pAIO(this%%, p_points%%, p_howM
   jt_2%% = jt_0%%
   jt_3%% = l_pointsBasicArrayList%%
   jt_1%% = FNjm_size_0(l_tempBasicArrayList%%)
-  l_newPoints%% = FNjm_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__hOI(jt_2%%, jt_3%%, jt_1%%)
+  l_newPoints%% = FNjm_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__hOI__xBasicArrayList_int(jt_2%%, jt_3%%, jt_1%%)
   IF (jexc%% <> 0) THEN = 0
   = l_newPoints%%
   = 0
@@ -115,7 +115,7 @@ DEF FNVectorExplosionGenerator__m_getInstanceStartFrame_4__pAIOZ(this%%, p_point
       IF (jexc%% <> 0) THEN EXIT WHILE
       l_pointBasicArrayList%% = FNjm_createListFromPoints_4__hOAIO(this%%, l_tempBasicArrayList%%, l_points%%, l_howMuch%%, l_type%%)
       IF (jexc%% <> 0) THEN EXIT WHILE
-      jv%% = FNjm_add_1__hO(l_pointsBasicArrayList%%, l_pointBasicArrayList%%)
+      jv%% = FNjm_add_1__hO__xBasicArrayList(l_pointsBasicArrayList%%, l_pointBasicArrayList%%)
       IF (jexc%% <> 0) THEN EXIT WHILE
       l_frameIndex%% = FNji((l_frameIndex%% + 1))
     ENDWHILE
@@ -141,7 +141,8 @@ DEF FNVectorExplosionGenerator__m_getInstanceStartFrame_4__pAIOZ(this%%, p_point
   = 0
 = 0
 DEF FNVectorExplosionGenerator__m_createListFromPoints_4__pOAIO(this%%, p_tempBasicArrayList%%, p_points%%, p_howMuch%%, p_type%%)
-  LOCAL l_tempBasicArrayList%%, l_points%%, l_howMuch%%, l_type%%, l_index%%, l_pointBasicArrayList%%, l_sectionBasicArrayList%%, l_size%%, l_index2%%, jfirst_N69374%%
+  LOCAL l_tempBasicArrayList%%, l_points%%, l_howMuch%%, l_type%%, l_index%%, l_pointBasicArrayList%%, l_sectionBasicArrayList%%, jt_0%%, jt_1%%, jt_2%%, l_size%%, l_index2%%
+  LOCAL jfirst_N69374%%
   l_tempBasicArrayList%% = p_tempBasicArrayList%%
   l_points%% = p_points%%
   l_howMuch%% = p_howMuch%%
@@ -160,10 +161,13 @@ DEF FNVectorExplosionGenerator__m_createListFromPoints_4__pOAIO(this%%, p_tempBa
       IF (l_index%% >= FNjr_alen(l_points%%)) THEN EXIT WHILE
     ENDWHILE
     IF (jexc%% <> 0) THEN EXIT WHILE
-    l_sectionBasicArrayList%% = FNRandomTranslation__s_getInstance_2__hOI(l_sectionBasicArrayList%%, l_howMuch%%)
+    l_sectionBasicArrayList%% = FNRandomTranslation__s_getInstance_2__hOI__xBasicArrayList_int(l_sectionBasicArrayList%%, l_howMuch%%)
     IF (jexc%% <> 0) THEN EXIT WHILE
     IF (l_type%% = FNVectorExplosionGenerator__uget_ROTATION(this%%)) THEN
-      l_sectionBasicArrayList%% = FNjm_getInstanceList_2__hOI(FNVectorExplosionGenerator__uget_randomRotationFactory(this%%), l_sectionBasicArrayList%%, l_howMuch%%)
+      jt_0%% = FNVectorExplosionGenerator__uget_randomRotationFactory(this%%)
+      jt_2%% = jt_0%%
+      jt_1%% = l_sectionBasicArrayList%%
+      l_sectionBasicArrayList%% = FNjm_getInstanceList_2__hOI__xBasicArrayList_int(jt_2%%, jt_1%%, l_howMuch%%)
       IF (jexc%% <> 0) THEN EXIT WHILE
     ENDIF
     l_size%% = FNjm_size_0(l_sectionBasicArrayList%%)

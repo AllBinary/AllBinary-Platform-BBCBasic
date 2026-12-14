@@ -42,7 +42,8 @@ DEF FNOnDemandLoader__new_3(p_onDemandResourcesFactory%%, p_gameLayerPlacementIn
   = this%%
 = 0
 DEF FNOnDemandLoader__m_init_3__pOIS(this%%, p_imageCache%%, p_level%%, p_loadingString%%)
-  LOCAL l_imageCache%%, l_level%%, l_loadingString%%, l_resourceLoadingLevelFactory%%, l_layerPlacementInterfaceBasicArrayListFactoryInterface%%
+  LOCAL l_imageCache%%, l_level%%, l_loadingString%%, l_resourceLoadingLevelFactory%%, l_layerPlacementInterfaceBasicArrayListFactoryInterface%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%
+  LOCAL jt_4%%, jt_5%%, jt_6%%
   l_imageCache%% = p_imageCache%%
   l_level%% = p_level%%
   l_loadingString%% = p_loadingString%%
@@ -50,29 +51,36 @@ DEF FNOnDemandLoader__m_init_3__pOIS(this%%, p_imageCache%%, p_level%%, p_loadin
   IF (jexc%% <> 0) THEN = 0
   IF (FNjm_isFeature_1__hU(FNFeatures__s_getInstance_0, FNjgetf_LOAD_ALL(FNMainFeatureFactory__s_getInstance_0)) <> 0) THEN
     IF (FNjm_isInitialized_0(FNOnDemandLoader__uget_resourceAnimationInterfaceFactoryInterfaceFactory(this%%)) <> 0) THEN = 0
-    jv%% = FNjm_initAll_2__hOS(this%%, l_imageCache%%, l_loadingString%%)
+    jv%% = FNjm_initAll_2__hOS__xImageCache_String(this%%, l_imageCache%%, l_loadingString%%)
     IF (jexc%% <> 0) THEN = 0
   ELSE
     IF (l_level%% <> FNjm_getLevel_0(FNjgetf_LOAD_ALL(l_resourceLoadingLevelFactory%%))) THEN
       l_layerPlacementInterfaceBasicArrayListFactoryInterface%% = FNjm_getInstance_1__hI(FNOnDemandLoader__uget_gameLayerPlacementInterfaceBasicArrayListFactoryInterfaceFactory(this%%), l_level%%)
       IF (jexc%% <> 0) THEN = 0
-      jv%% = FNjm_initLevel_4__hOOIS(this%%, l_layerPlacementInterfaceBasicArrayListFactoryInterface%%, l_imageCache%%, l_level%%, l_loadingString%%)
+      jt_3%% = this%%
+      jt_0%% = l_layerPlacementInterfaceBasicArrayListFactoryInterface%%
+      jt_4%% = jt_0%%
+      jt_1%% = l_imageCache%%
+      jt_5%% = jt_1%%
+      jt_6%% = l_level%%
+      jt_2%% = l_loadingString%%
+      jv%% = FNjm_initLevel_4__hOOIS__xLayerPlacementInterfaceBasicArrayListFactoryInterface_ImageCache_int_String(jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_2%%)
       IF (jexc%% <> 0) THEN = 0
     ENDIF
   ENDIF
   = 0
 = 0
 DEF FNOnDemandLoader__m_initAll_2__pOS(this%%, p_imageCache%%, p_loadingString%%)
-  LOCAL l_imageCache%%, l_loadingString%%, l_index%%, l_portion%%, l_onDemandResources%%, l_onDemandIndex%%, jfirst_N70714%%, jt_0%%, jt_1%%, jt_2%%
+  LOCAL l_imageCache%%, l_loadingString%%, l_index%%, l_portion%%, l_onDemandResources%%, l_onDemandIndex%%, jfirst_N70819%%, jt_0%%, jt_1%%, jt_2%%
   l_imageCache%% = p_imageCache%%
   l_loadingString%% = p_loadingString%%
   l_index%% = 0
   l_portion%% = 120
   l_onDemandResources%% = 0
   l_onDemandIndex%% = FNjm_size_0(FNOnDemandLoader__uget_onDemandResourcesFactory(this%%))
-  jfirst_N70714%% = TRUE
+  jfirst_N70819%% = TRUE
   REPEAT
-    jfirst_N70714%% = FALSE
+    jfirst_N70819%% = FALSE
     l_onDemandIndex%% = FNji(l_onDemandIndex%% - 1)
     IF (NOT (l_onDemandIndex%% >= 0)) THEN EXIT REPEAT
     l_onDemandResources%% = FNjm_removeAt_1(FNOnDemandLoader__uget_onDemandResourcesFactory(this%%), l_onDemandIndex%%)
@@ -90,7 +98,7 @@ DEF FNOnDemandLoader__m_initAll_2__pOS(this%%, p_imageCache%%, p_loadingString%%
 = 0
 DEF FNOnDemandLoader__m_initLevel_4__pOOIS(this%%, p_layerPlacementInterfaceBasicArrayListFactoryInterface%%, p_imageCache%%, p_level%%, p_loadingString%%)
   LOCAL l_layerPlacementInterfaceBasicArrayListFactoryInterface%%, l_imageCache%%, l_level%%, l_loadingString%%, l_commonStrings%%, l_portion%%, l_index%%, l_onDemandArray%%
-  LOCAL jt_0%%, jt_1%%, jt_2%%, jt_3%%, l_onDemandResources%%, l_onDemandIndex%%, jfirst_N71338%%, jt_4%%, jt_5%%, jt_6%%
+  LOCAL jt_0%%, jt_1%%, jt_2%%, jt_3%%, l_onDemandResources%%, l_onDemandIndex%%, jfirst_N71443%%, jt_4%%, jt_5%%, jt_6%%
   l_layerPlacementInterfaceBasicArrayListFactoryInterface%% = p_layerPlacementInterfaceBasicArrayListFactoryInterface%%
   l_imageCache%% = p_imageCache%%
   l_level%% = p_level%%
@@ -109,9 +117,9 @@ DEF FNOnDemandLoader__m_initLevel_4__pOOIS(this%%, p_layerPlacementInterfaceBasi
   IF (jexc%% <> 0) THEN = 0
   l_onDemandResources%% = 0
   l_onDemandIndex%% = FNjr_alen(l_onDemandArray%%)
-  jfirst_N71338%% = TRUE
+  jfirst_N71443%% = TRUE
   REPEAT
-    jfirst_N71338%% = FALSE
+    jfirst_N71443%% = FALSE
     l_onDemandIndex%% = FNji(l_onDemandIndex%% - 1)
     IF (NOT (l_onDemandIndex%% >= 0)) THEN EXIT REPEAT
     l_onDemandResources%% = FNjm_removeAt_1(FNOnDemandLoader__uget_onDemandResourcesFactory(this%%), FNjr_aget(l_onDemandArray%%, l_onDemandIndex%%))

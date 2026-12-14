@@ -17,7 +17,7 @@ DEF FNBufferedLineReader__init_1(this%%, p_file%%)
   jv%% = FNObject__init_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNBufferedLineReader__initFields(this%%)
-  jv%% = FNBufferedLineReader__uset_tmpIn(this%%, FNBufferedReader__new_1(FNFileReader__new_1(FNAbFileNativeUtil__s_get_1__hO(l_file%%))))
+  jv%% = FNBufferedLineReader__uset_tmpIn(this%%, FNBufferedReader__new_1(FNFileReader__new_1(FNAbFileNativeUtil__s_get_1__hO__xAbFile(l_file%%))))
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

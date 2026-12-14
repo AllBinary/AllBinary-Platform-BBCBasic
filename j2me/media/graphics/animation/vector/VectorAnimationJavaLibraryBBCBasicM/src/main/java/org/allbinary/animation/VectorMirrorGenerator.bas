@@ -86,7 +86,7 @@ DEF FNVectorMirrorGenerator__m_getInstance_2__pAI(this%%, p_points%%, p_width%%)
         IF (jexc%% <> 0) THEN EXIT REPEAT
       UNTIL FALSE
       IF (jexc%% <> 0) THEN EXIT REPEAT
-      jv%% = FNjm_add_1__hO(l_pointsBasicArrayList%%, l_pointBasicArrayList%%)
+      jv%% = FNjm_add_1__hO__xBasicArrayList(l_pointsBasicArrayList%%, l_pointBasicArrayList%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
     UNTIL FALSE
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -99,12 +99,12 @@ DEF FNVectorMirrorGenerator__m_getInstance_2__pAI(this%%, p_points%%, p_width%%)
       jfirst_N69097%% = FALSE
       IF (NOT (l_index%% < FNjr_alen(l_points%%))) THEN EXIT REPEAT
       jt_3%% = l_pointsBasicArrayList%%
-      jt_2%% = FNjm_getInstance_2__hOI(this%%, FNjr_aget(FNjgetf_objectArray(l_pointsBasicArrayList%%), l_index%%), l_width%%)
+      jt_2%% = FNjm_getInstance_2__hOI__xBasicArrayList_int(this%%, FNjr_aget(FNjgetf_objectArray(l_pointsBasicArrayList%%), l_index%%), l_width%%)
       jv%% = FNjm_add_1__hU(jt_3%%, jt_2%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
     UNTIL FALSE
     IF (jexc%% <> 0) THEN EXIT REPEAT
-    l_newPoints%% = FNjm_toAnimationArrayFromListOfPointList_1__hO(FNVectorMirrorGenerator__uget_vectorAnimationUtil(this%%), l_pointsBasicArrayList%%)
+    l_newPoints%% = FNjm_toAnimationArrayFromListOfPointList_1__hO__xBasicArrayList(FNVectorMirrorGenerator__uget_vectorAnimationUtil(this%%), l_pointsBasicArrayList%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     = l_newPoints%%
     EXIT REPEAT

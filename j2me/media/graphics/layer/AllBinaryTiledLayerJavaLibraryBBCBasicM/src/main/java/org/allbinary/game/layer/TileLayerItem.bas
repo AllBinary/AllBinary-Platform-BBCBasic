@@ -73,7 +73,7 @@ DEF FNTileLayerItem__m_paintXY_3__pOII(this%%, p_graphics%%, p_x%%, p_y%%)
   l_y%% = p_y%%
   jv%% = FNjm_setPosition_3__hIII(FNTileLayerItem__uget_tiledLayer(this%%), l_x%%, l_y%%, FNjm_getZP_0(FNTileLayerItem__uget_tiledLayer(this%%)))
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_paint_1__hO(FNTileLayerItem__uget_tiledLayer(this%%), l_graphics%%)
+  jv%% = FNjm_paint_1__hO__xGraphics(FNTileLayerItem__uget_tiledLayer(this%%), l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

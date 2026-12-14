@@ -60,7 +60,8 @@ DEF FNGameKeyEventHandler__m_removeAllListeners_0(this%%)
   = 0
 = 0
 DEF FNGameKeyEventHandler__m_addListenerForPlayer_2__pOI(this%%, p_eventListenerInterface%%, p_playerInputId%%)
-  LOCAL l_eventListenerInterface%%, l_playerInputId%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%
+  LOCAL l_eventListenerInterface%%, l_playerInputId%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%, jt_12%%, jt_13%%
+  LOCAL jt_14%%
   l_eventListenerInterface%% = p_eventListenerInterface%%
   l_playerInputId%% = p_playerInputId%%
   jt_0%% = FNGameKeyEventHandler__uget_logUtil(this%%)
@@ -71,22 +72,25 @@ DEF FNGameKeyEventHandler__m_addListenerForPlayer_2__pOI(this%%, p_eventListener
   jt_2%% = FNjgetf_ADD_LISTENER(FNGameKeyEventHandler__uget_commonStrings(this%%))
   jv%% = FNjm_putF_3__hSOS(jt_3%%, jt_4%%, jt_5%%, jt_2%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_addListenerSingleThreaded_1__hO(FNGameKeyEventHandler__uget_pressGameKeyEventHandler(this%%), l_eventListenerInterface%%)
-  IF (jexc%% <> 0) THEN = 0
-  jt_6%% = FNjm_getInstanceForPlayer_1__hI(FNGameKeyEventHandler__uget_upGameKeyEventHandler(this%%), l_playerInputId%%)
+  jt_6%% = FNGameKeyEventHandler__uget_pressGameKeyEventHandler(this%%)
   jt_8%% = jt_6%%
   jt_7%% = l_eventListenerInterface%%
-  jv%% = FNjm_addListenerSingleThreaded_1__hO(jt_8%%, jt_7%%)
+  jv%% = FNjm_addListenerSingleThreaded_1__hO__xEventListenerInterface(jt_8%%, jt_7%%)
   IF (jexc%% <> 0) THEN = 0
-  jt_9%% = FNjm_getInstanceForPlayer_1__hI(FNGameKeyEventHandler__uget_downGameKeyEventHandler(this%%), l_playerInputId%%)
+  jt_9%% = FNjm_getInstanceForPlayer_1__hI(FNGameKeyEventHandler__uget_upGameKeyEventHandler(this%%), l_playerInputId%%)
   jt_11%% = jt_9%%
   jt_10%% = l_eventListenerInterface%%
-  jv%% = FNjm_addListenerSingleThreaded_1__hO(jt_11%%, jt_10%%)
+  jv%% = FNjm_addListenerSingleThreaded_1__hO__xEventListenerInterface(jt_11%%, jt_10%%)
+  IF (jexc%% <> 0) THEN = 0
+  jt_12%% = FNjm_getInstanceForPlayer_1__hI(FNGameKeyEventHandler__uget_downGameKeyEventHandler(this%%), l_playerInputId%%)
+  jt_14%% = jt_12%%
+  jt_13%% = l_eventListenerInterface%%
+  jv%% = FNjm_addListenerSingleThreaded_1__hO__xEventListenerInterface(jt_14%%, jt_13%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
 DEF FNGameKeyEventHandler__m_addListener_1__pO(this%%, p_eventListenerInterface%%)
-  LOCAL l_eventListenerInterface%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%
+  LOCAL l_eventListenerInterface%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%
   l_eventListenerInterface%% = p_eventListenerInterface%%
   jt_0%% = FNGameKeyEventHandler__uget_logUtil(this%%)
   jt_3%% = jt_0%%
@@ -96,16 +100,22 @@ DEF FNGameKeyEventHandler__m_addListener_1__pO(this%%, p_eventListenerInterface%
   jt_2%% = FNjgetf_ADD_LISTENER(FNGameKeyEventHandler__uget_commonStrings(this%%))
   jv%% = FNjm_putF_3__hSOS(jt_3%%, jt_4%%, jt_5%%, jt_2%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_addListenerSingleThreaded_1__hO(FNGameKeyEventHandler__uget_pressGameKeyEventHandler(this%%), l_eventListenerInterface%%)
+  jt_6%% = FNGameKeyEventHandler__uget_pressGameKeyEventHandler(this%%)
+  jt_8%% = jt_6%%
+  jt_7%% = l_eventListenerInterface%%
+  jv%% = FNjm_addListenerSingleThreaded_1__hO__xEventListenerInterface(jt_8%%, jt_7%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_addListenerSingleThreaded_1__hO(FNGameKeyEventHandler__uget_upGameKeyEventHandler(this%%), l_eventListenerInterface%%)
+  jv%% = FNjm_addListenerSingleThreaded_1__hO__xEventListenerInterface(FNGameKeyEventHandler__uget_upGameKeyEventHandler(this%%), l_eventListenerInterface%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_addListenerSingleThreaded_1__hO(FNGameKeyEventHandler__uget_downGameKeyEventHandler(this%%), l_eventListenerInterface%%)
+  jt_9%% = FNGameKeyEventHandler__uget_downGameKeyEventHandler(this%%)
+  jt_11%% = jt_9%%
+  jt_10%% = l_eventListenerInterface%%
+  jv%% = FNjm_addListenerSingleThreaded_1__hO__xEventListenerInterface(jt_11%%, jt_10%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
 DEF FNGameKeyEventHandler__m_removeListener_1__pO(this%%, p_eventListenerInterface%%)
-  LOCAL l_eventListenerInterface%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%
+  LOCAL l_eventListenerInterface%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%, jt_12%%, jt_13%%, jt_14%%
   l_eventListenerInterface%% = p_eventListenerInterface%%
   jt_0%% = FNGameKeyEventHandler__uget_logUtil(this%%)
   jt_3%% = jt_0%%
@@ -115,11 +125,20 @@ DEF FNGameKeyEventHandler__m_removeListener_1__pO(this%%, p_eventListenerInterfa
   jt_2%% = FNjgetf_REMOVE_LISTENER(FNGameKeyEventHandler__uget_commonStrings(this%%))
   jv%% = FNjm_putF_3__hSOS(jt_3%%, jt_4%%, jt_5%%, jt_2%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_removeListenerSingleThreaded_1__hO(FNGameKeyEventHandler__uget_pressGameKeyEventHandler(this%%), l_eventListenerInterface%%)
+  jt_6%% = FNGameKeyEventHandler__uget_pressGameKeyEventHandler(this%%)
+  jt_8%% = jt_6%%
+  jt_7%% = l_eventListenerInterface%%
+  jv%% = FNjm_removeListenerSingleThreaded_1__hO__xEventListenerInterface(jt_8%%, jt_7%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_removeListenerSingleThreaded_1__hO(FNGameKeyEventHandler__uget_upGameKeyEventHandler(this%%), l_eventListenerInterface%%)
+  jt_9%% = FNGameKeyEventHandler__uget_upGameKeyEventHandler(this%%)
+  jt_11%% = jt_9%%
+  jt_10%% = l_eventListenerInterface%%
+  jv%% = FNjm_removeListenerSingleThreaded_1__hO__xEventListenerInterface(jt_11%%, jt_10%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_removeListenerSingleThreaded_1__hO(FNGameKeyEventHandler__uget_downGameKeyEventHandler(this%%), l_eventListenerInterface%%)
+  jt_12%% = FNGameKeyEventHandler__uget_downGameKeyEventHandler(this%%)
+  jt_14%% = jt_12%%
+  jt_13%% = l_eventListenerInterface%%
+  jv%% = FNjm_removeListenerSingleThreaded_1__hO__xEventListenerInterface(jt_14%%, jt_13%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

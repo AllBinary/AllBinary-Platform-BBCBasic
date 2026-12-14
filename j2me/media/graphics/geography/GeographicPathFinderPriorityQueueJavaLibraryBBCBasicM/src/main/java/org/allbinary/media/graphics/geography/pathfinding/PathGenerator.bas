@@ -51,7 +51,7 @@ DEF FNPathGenerator__m_getInstanceNoCache_3__pOOI(this%%, p_geographicMapInterfa
   l_geographicMapInterface%% = p_geographicMapInterface%%
   l_pathFindingInfo%% = p_pathFindingInfo%%
   l_totalPaths%% = p_totalPaths%%
-  l_geographicMapCellPositionBasicArrayList%% = FNjm_create_3__hOOI(this%%, l_geographicMapInterface%%, l_pathFindingInfo%%, l_totalPaths%%)
+  l_geographicMapCellPositionBasicArrayList%% = FNjm_create_3__hOOI__xBasicGeographicMap_PathFindingInfo_int(this%%, l_geographicMapInterface%%, l_pathFindingInfo%%, l_totalPaths%%)
   IF (jexc%% <> 0) THEN = 0
   = l_geographicMapCellPositionBasicArrayList%%
   = 0
@@ -67,7 +67,8 @@ DEF FNPathGenerator__m_createList_4__pOOOI(this%%, p_geographicMapInterface%%, p
   = 0
 = 0
 DEF FNPathGenerator__m_create_3__pOOI(this%%, p_geographicMapInterface%%, p_pathFindingInfo%%, p_totalPaths%%)
-  LOCAL l_geographicMapInterface%%, l_pathFindingInfo%%, l_totalPaths%%, l_startPathFindingNodeList%%, l_endPathFindingNodeList%%, l_geographicPathFinderInterface%%, l_geographicMapCellPositionBasicArrayList%%
+  LOCAL l_geographicMapInterface%%, l_pathFindingInfo%%, l_totalPaths%%, l_startPathFindingNodeList%%, l_endPathFindingNodeList%%, l_geographicPathFinderInterface%%, jt_0%%
+  LOCAL jt_1%%, jt_2%%, jt_3%%, jt_4%%, l_geographicMapCellPositionBasicArrayList%%
   l_geographicMapInterface%% = p_geographicMapInterface%%
   l_pathFindingInfo%% = p_pathFindingInfo%%
   l_totalPaths%% = p_totalPaths%%
@@ -77,7 +78,12 @@ DEF FNPathGenerator__m_create_3__pOOI(this%%, p_geographicMapInterface%%, p_path
   IF (jexc%% <> 0) THEN = 0
   l_geographicPathFinderInterface%% = FNjm_getPathFinder_0(l_pathFindingInfo%%)
   IF (jexc%% <> 0) THEN = 0
-  l_geographicMapCellPositionBasicArrayList%% = FNjm_searchTotalPath_3__hOOI(l_geographicPathFinderInterface%%, l_startPathFindingNodeList%%, l_endPathFindingNodeList%%, l_totalPaths%%)
+  jt_0%% = l_geographicPathFinderInterface%%
+  jt_3%% = jt_0%%
+  jt_1%% = l_startPathFindingNodeList%%
+  jt_4%% = jt_1%%
+  jt_2%% = l_endPathFindingNodeList%%
+  l_geographicMapCellPositionBasicArrayList%% = FNjm_searchTotalPath_3__hOOI__xBasicArrayList_BasicArrayList_int(jt_3%%, jt_4%%, jt_2%%, l_totalPaths%%)
   IF (jexc%% <> 0) THEN = 0
   = l_geographicMapCellPositionBasicArrayList%%
   = 0
@@ -100,7 +106,7 @@ DEF FNPathGenerator__m_createN_4__pOOIO(this%%, p_geographicMapInterface%%, p_pa
   jt_1%% = l_startPathFindingNodeList%%
   jt_4%% = jt_1%%
   jt_2%% = l_endPathFindingNodeList%%
-  l_geographicMapCellPositionBasicArrayList%% = FNjm_searchTotalPathN_4__hOOIO(jt_3%%, jt_4%%, jt_2%%, l_totalPaths%%, l_multipassState%%)
+  l_geographicMapCellPositionBasicArrayList%% = FNjm_searchTotalPathN_4__hOOIO__xBasicArrayList_BasicArrayList_int_MultipassState(jt_3%%, jt_4%%, jt_2%%, l_totalPaths%%, l_multipassState%%)
   IF (jexc%% <> 0) THEN = 0
   = l_geographicMapCellPositionBasicArrayList%%
   = 0

@@ -45,13 +45,13 @@ DEF FNGameConfiguration__init_4(this%%, p_name%%, p_defaultValue%%, p_minValue%%
   jv%% = FNGameConfiguration__initFields(this%%)
   jv%% = FNjm_setName_1__hS(this%%, l_name%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_setDefaultValue_1__hO(this%%, l_defaultValue%%)
+  jv%% = FNjm_setDefaultValue_1__hO__xInteger(this%%, l_defaultValue%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNGameConfiguration__uset_value(this%%, FNjm_getDefaultValue_0(this%%))
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_setMinValue_1__hO(this%%, l_minValue%%)
+  jv%% = FNjm_setMinValue_1__hO__xInteger(this%%, l_minValue%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_setMaxValue_1__hO(this%%, l_maxValue%%)
+  jv%% = FNjm_setMaxValue_1__hO__xInteger(this%%, l_maxValue%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_put_2__hSO(FNjm_getHashtable_0(FNGameConfigurationSingleton__s_getInstance_0), FNjm_getName_0(this%%), this%%)
   IF (jexc%% <> 0) THEN = 0
@@ -81,7 +81,7 @@ DEF FNGameConfiguration__m_setValue_1__pO(this%%, p_value%%)
     jt_5%% = jt_3%%
     jt_4%% = FNjm_intValue_0(FNGameConfiguration__uget_value(this%%))
     jt_8%% = FNGameFeatureEvent__new_2(jt_6%%, FNjm_toString_0(FNjm_appendint_1__hI(jt_5%%, jt_4%%)))
-    jv%% = FNjm_fireEvent_1__hO(jt_9%%, jt_8%%)
+    jv%% = FNjm_fireEvent_1__hO__xGameFeatureEvent(jt_9%%, jt_8%%)
     IF (jexc%% <> 0) THEN = 0
   ENDIF
   = 0

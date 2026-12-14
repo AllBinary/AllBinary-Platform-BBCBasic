@@ -33,9 +33,9 @@ DEF FNMainGameDemoStatePaintable__new_2(p_ownershipPaintableInterface%%, p_menuP
 DEF FNMainGameDemoStatePaintable__m_paint_1__pO(this%%, p_graphics%%)
   LOCAL l_graphics%%
   l_graphics%% = p_graphics%%
-  jv%% = FNjm_paint_1__hO(FNMainGameDemoStatePaintable__uget_menuPaintableInterface(this%%), l_graphics%%)
+  jv%% = FNjm_paint_1__hO__xGraphics(FNMainGameDemoStatePaintable__uget_menuPaintableInterface(this%%), l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_paint_1__hO(FNMainGameDemoStatePaintable__uget_ownershipPaintableInterface(this%%), l_graphics%%)
+  jv%% = FNjm_paint_1__hO__xGraphics(FNMainGameDemoStatePaintable__uget_ownershipPaintableInterface(this%%), l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

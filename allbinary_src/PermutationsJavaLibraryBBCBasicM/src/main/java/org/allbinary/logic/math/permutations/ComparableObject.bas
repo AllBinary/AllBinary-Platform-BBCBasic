@@ -26,10 +26,10 @@ DEF FNComparableObject__new_0
 DEF FNComparableObject__m_compareTo_1__pO(this%%, p_anyType%%)
   LOCAL l_anyType%%
   l_anyType%% = p_anyType%%
-  IF (FNjm_hashCode_1__hO(FNTsUtil__s_getInstance_0, this%%) < FNjm_hashCode_1__hO(FNTsUtil__s_getInstance_0, l_anyType%%)) THEN
+  IF (FNjm_hashCode_1__hO(FNTsUtil__s_getInstance_0, this%%) < FNjm_hashCode_1__hO__xAny(FNTsUtil__s_getInstance_0, l_anyType%%)) THEN
     = (-1)
   ELSE
-    IF (FNjm_hashCode_1__hO(FNTsUtil__s_getInstance_0, this%%) > FNjm_hashCode_1__hO(FNTsUtil__s_getInstance_0, l_anyType%%)) THEN = 1
+    IF (FNjm_hashCode_1__hO(FNTsUtil__s_getInstance_0, this%%) > FNjm_hashCode_1__hO__xAny(FNTsUtil__s_getInstance_0, l_anyType%%)) THEN = 1
   ENDIF
   = 0
   = 0

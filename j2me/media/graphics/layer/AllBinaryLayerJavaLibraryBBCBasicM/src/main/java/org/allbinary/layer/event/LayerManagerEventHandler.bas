@@ -50,8 +50,8 @@ DEF FNLayerManagerEventHandler__new_0
 DEF FNLayerManagerEventHandler__m_addListener_1__pO(this%%, p_layerManagerEventListener%%)
   LOCAL l_layerManagerEventListener%%
   l_layerManagerEventListener%% = p_layerManagerEventListener%%
-  IF ((((FNjm_contains_1__hO(FNLayerManagerEventHandler__uget_list(this%%), l_layerManagerEventListener%%) <> 0) = 0) AND 1) <> 0) THEN
-    jv%% = FNjm_add_1__hO(FNLayerManagerEventHandler__uget_list(this%%), l_layerManagerEventListener%%)
+  IF ((((FNjm_contains_1__hO__xLayerManagerEventListener(FNLayerManagerEventHandler__uget_list(this%%), l_layerManagerEventListener%%) <> 0) = 0) AND 1) <> 0) THEN
+    jv%% = FNjm_add_1__hO__xLayerManagerEventListener(FNLayerManagerEventHandler__uget_list(this%%), l_layerManagerEventListener%%)
     IF (jexc%% <> 0) THEN = 0
   ENDIF
   = 0
@@ -66,9 +66,9 @@ DEF FNLayerManagerEventHandler__m_removeAllListeners_0(this%%)
 DEF FNLayerManagerEventHandler__m_removeListener_1__pO(this%%, p_eventListenerInterface%%)
   LOCAL l_eventListenerInterface%%
   l_eventListenerInterface%% = p_eventListenerInterface%%
-  jv%% = FNjm_remove_1__hO(FNLayerManagerEventHandler__uget_list(this%%), l_eventListenerInterface%%)
+  jv%% = FNjm_remove_1__hO__xEventListenerInterface(FNLayerManagerEventHandler__uget_list(this%%), l_eventListenerInterface%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNBasicEventHandler__m_removeListener_1__hO(this%%, l_eventListenerInterface%%)
+  jv%% = FNBasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(this%%, l_eventListenerInterface%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
@@ -84,7 +84,7 @@ DEF FNLayerManagerEventHandler__m_fireEvent_1__pO(this%%, p_eventObject%%)
     REPEAT
       l_layerManagerEventListener%% = FNjr_aget(FNjgetf_objectArray(FNLayerManagerEventHandler__uget_list(this%%)), l_index%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
-      jv%% = FNjm_onCreateLayerManagerEvent_1__hO(l_layerManagerEventListener%%, l_eventObject%%)
+      jv%% = FNjm_onCreateLayerManagerEvent_1__hO__xLayerManagerEvent(l_layerManagerEventListener%%, l_eventObject%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
       EXIT REPEAT
     UNTIL FALSE
@@ -107,7 +107,7 @@ DEF FNLayerManagerEventHandler__m_fireEvent_1__pO(this%%, p_eventObject%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
   UNTIL FALSE
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNBasicEventHandler__m_fireEvent_1__hO(this%%, l_eventObject%%)
+  jv%% = FNBasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject(this%%, l_eventObject%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
@@ -124,7 +124,7 @@ DEF FNLayerManagerEventHandler__m_fireDeleteEvent_1__pO(this%%, p_eventObject%%)
     REPEAT
       l_layerManagerEventListener%% = FNjr_aget(FNjgetf_objectArray(FNLayerManagerEventHandler__uget_list(this%%)), l_index%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
-      jv%% = FNjm_onDeleteLayerManagerEvent_1__hO(l_layerManagerEventListener%%, l_eventObject%%)
+      jv%% = FNjm_onDeleteLayerManagerEvent_1__hO__xLayerManagerEvent(l_layerManagerEventListener%%, l_eventObject%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
       EXIT REPEAT
     UNTIL FALSE
@@ -156,7 +156,7 @@ DEF FNLayerManagerEventHandler__m_fireDeleteEvent_1__pO(this%%, p_eventObject%%)
       l_eventListenerInterface%% = FNjr_aget(FNjgetf_objectArray(l_eventListenerInterfaceList%%), l_listenerIndex%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
       l_layerManagerEventListenerInterface%% = l_eventListenerInterface%%
-      jv%% = FNjm_onDeleteLayerManagerEvent_1__hO(l_layerManagerEventListenerInterface%%, l_eventObject%%)
+      jv%% = FNjm_onDeleteLayerManagerEvent_1__hO__xLayerManagerEvent(l_layerManagerEventListenerInterface%%, l_eventObject%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
       EXIT REPEAT
     UNTIL FALSE
@@ -187,7 +187,7 @@ DEF FNLayerManagerEventHandler__m_process_2__pOO(this%%, p_eventObject%%, p_even
   l_eventObject%% = p_eventObject%%
   l_eventListenerInterface%% = p_eventListenerInterface%%
   l_layerManagerEventListenerInterface%% = l_eventListenerInterface%%
-  jv%% = FNjm_onCreateLayerManagerEvent_1__hO(l_layerManagerEventListenerInterface%%, l_eventObject%%)
+  jv%% = FNjm_onCreateLayerManagerEvent_1__hO__xLayerManagerEvent(l_layerManagerEventListenerInterface%%, l_eventObject%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

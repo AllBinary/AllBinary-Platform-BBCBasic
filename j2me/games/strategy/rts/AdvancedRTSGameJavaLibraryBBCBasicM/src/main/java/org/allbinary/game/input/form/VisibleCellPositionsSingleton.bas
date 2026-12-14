@@ -72,7 +72,7 @@ DEF FNVisibleCellPositionsSingleton__m_init_1__pO(this%%, p_simpleTiledLayer%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNVisibleCellPositionsSingleton__uset_currentlyVisibleCellPositions(this%%, FNjr_newArray2(l_rows%%, l_columns%%))
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_setSimpleTiledLayer_1__hO(this%%, l_simpleTiledLayer%%)
+  jv%% = FNjm_setSimpleTiledLayer_1__hO__xSimpleTiledLayer(this%%, l_simpleTiledLayer%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

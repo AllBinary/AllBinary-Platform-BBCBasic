@@ -51,11 +51,11 @@ DEF FNStupidTimer__m_visit_2__pOO(this%%, p_visitorInterface%%, p_timeDelayHelpe
   l_WAITING_FOR%% = FNjr_str(jls_bea38e181c1253c6%%)
   jt_0%% = FNjm_append_1__hS(FNStringMaker__new_0, l_WAITING_FOR%%)
   jt_2%% = jt_0%%
-  jt_1%% = FNjm_toString_1__hO(FNStringUtil__s_getInstance_0, l_visitorInterface%%)
+  jt_1%% = FNjm_toString_1__hO__xVisitor(FNStringUtil__s_getInstance_0, l_visitorInterface%%)
   jv%% = FNPreLogUtil__s_put_3__hSOS(FNjm_toString_0(FNjm_append_1__hS(jt_2%%, jt_1%%)), this%%, FNjgetf_VISIT(FNStupidTimer__uget_commonStrings(this%%)))
   IF (jexc%% <> 0) THEN = 0
   l_index%% = 0
-  WHILE (FNjm_visitBool_1__hO(this%%, l_visitorInterface%%) <> 0)
+  WHILE (FNjm_visitBool_1__hO__xVisitor(this%%, l_visitorInterface%%) <> 0)
     IF (FNjirem(l_index%%, 10) = 0) THEN
       jt_3%% = FNjm_toString_0(FNjm_appendint_1__hI(FNjm_append_1__hS(FNStringMaker__new_0, l_WAITING_FOR%%), l_index%%))
       jt_5%% = jt_3%%
@@ -83,7 +83,7 @@ DEF FNStupidTimer__m_visit_2__pOO(this%%, p_visitorInterface%%, p_timeDelayHelpe
     jt_17%% = jt_12%%
     jt_7%% = FNjm_append_1__hS(FNStringMaker__new_0, FNjr_str(jls_0907142e20a92179%%))
     jt_9%% = jt_7%%
-    jt_8%% = FNjm_toString_1__hO(FNStringUtil__s_getInstance_0, l_visitorInterface%%)
+    jt_8%% = FNjm_toString_1__hO__xVisitor(FNStringUtil__s_getInstance_0, l_visitorInterface%%)
     jt_13%% = FNException__new_1(FNjm_toString_0(FNjm_append_1__hS(jt_9%%, jt_8%%)))
     jv%% = FNjm_put_4__hSOSO(jt_14%%, jt_15%%, jt_16%%, jt_17%%, jt_13%%)
     IF (jexc%% <> 0) THEN = 0

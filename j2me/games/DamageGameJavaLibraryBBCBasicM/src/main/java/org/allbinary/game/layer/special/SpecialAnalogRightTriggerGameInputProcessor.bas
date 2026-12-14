@@ -34,7 +34,7 @@ DEF FNSpecialAnalogRightTriggerGameInputProcessor__m_processAnalog_3__pOOI(this%
   jt_0%% = FNSpecialAnalogRightTriggerGameInputProcessor__uget_collidableDestroyableDamageableLayer(this%%)
   jt_2%% = jt_0%%
   jt_1%% = l_allbinaryLayerManager%%
-  jv%% = FNjm_rightTrigger_3__hOOI(jt_2%%, jt_1%%, l_gameKeyEvent%%, l_yAnalogValue%%)
+  jv%% = FNjm_rightTrigger_3__hOOI__xAllBinaryLayerManager_GameKeyEvent_int(jt_2%%, jt_1%%, l_gameKeyEvent%%, l_yAnalogValue%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

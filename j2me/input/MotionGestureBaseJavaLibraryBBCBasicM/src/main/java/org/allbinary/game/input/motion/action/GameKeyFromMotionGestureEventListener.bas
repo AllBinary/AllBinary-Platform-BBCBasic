@@ -54,7 +54,7 @@ DEF FNGameKeyFromMotionGestureEventListener__m_onCompleteMotionGestureInputEvent
         jt_0%% = (l_gameKeyEvent%% <> FNGameKeyEvent__sget_NONE)
       ENDIF
       IF jt_0%% THEN
-        jv%% = FNjm_fireEvent_1__hO(FNDownGameKeyEventHandler__s_getInstance_0, l_gameKeyEvent%%)
+        jv%% = FNjm_fireEvent_1__hO__xGameKeyEvent(FNDownGameKeyEventHandler__s_getInstance_0, l_gameKeyEvent%%)
         IF (jexc%% <> 0) THEN EXIT REPEAT
       ENDIF
     ENDIF

@@ -27,7 +27,10 @@ DEF FNCompositeSound__new_1(p_resource%%)
   = this%%
 = 0
 DEF FNCompositeSound__m_init_0(this%%)
-  jv%% = FNjm_setPlayerP_1__hO(this%%, FNPlayerComposite__new_2(FNAllBinaryMediaManager__s_createPlayer_1__hU(FNjm_getResource_0(this%%)), 570))
+  LOCAL jt_0%%, jt_1%%
+  jt_1%% = this%%
+  jt_0%% = FNPlayerComposite__new_2(FNAllBinaryMediaManager__s_createPlayer_1__hU(FNjm_getResource_0(this%%)), 570)
+  jv%% = FNjm_setPlayerP_1__hO__xPlayerComposite(jt_1%%, jt_0%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

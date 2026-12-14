@@ -151,7 +151,7 @@ DEF FNNullGameCanvas__m_initCommands_1__pO(this%%, p_cmdListener%%)
   l_cmdListener%% = p_cmdListener%%
   jv%% = FNjm_removeAllCommands_0(this%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_setCommandListener_1__hO(this%%, l_cmdListener%%)
+  jv%% = FNjm_setCommandListener_1__hO__xCommandListener(this%%, l_cmdListener%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

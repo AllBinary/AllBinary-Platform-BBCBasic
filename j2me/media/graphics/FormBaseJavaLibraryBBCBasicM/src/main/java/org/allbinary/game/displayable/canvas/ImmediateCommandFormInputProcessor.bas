@@ -37,7 +37,7 @@ DEF FNImmediateCommandFormInputProcessor__m_onPressGameKeyEvent_1__pO(this%%, p_
   LOCAL l_gameKeyEvent%%, jt_0%%, l_e%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%
   l_gameKeyEvent%% = p_gameKeyEvent%%
   REPEAT
-    jv%% = FNCommandFormInputProcessor__m_onPressGameKeyEvent_1__hO(this%%, l_gameKeyEvent%%)
+    jv%% = FNCommandFormInputProcessor__m_onPressGameKeyEvent_1__hO__xGameKeyEvent(this%%, l_gameKeyEvent%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     IF (FNjm_isTimeTNT_0(FNImmediateCommandFormInputProcessor__uget_timeHelper(this%%)) <> 0) THEN
       jv%% = FNjm_processInputList_0(this%%)
@@ -70,7 +70,7 @@ DEF FNImmediateCommandFormInputProcessor__m_onDownGameKeyEvent_1__pO(this%%, p_g
   LOCAL l_gameKeyEvent%%, jt_0%%, l_e%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%
   l_gameKeyEvent%% = p_gameKeyEvent%%
   REPEAT
-    jv%% = FNCommandFormInputProcessor__m_onDownGameKeyEvent_1__hO(this%%, l_gameKeyEvent%%)
+    jv%% = FNCommandFormInputProcessor__m_onDownGameKeyEvent_1__hO__xGameKeyEvent(this%%, l_gameKeyEvent%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     IF (FNjm_isTimeTNT_0(FNImmediateCommandFormInputProcessor__uget_timeHelper(this%%)) <> 0) THEN
       jv%% = FNjm_processInputList_0(this%%)
@@ -103,7 +103,7 @@ DEF FNImmediateCommandFormInputProcessor__m_onUpGameKeyEvent_1__pO(this%%, p_gam
   LOCAL l_gameKeyEvent%%, jt_0%%, l_e%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%
   l_gameKeyEvent%% = p_gameKeyEvent%%
   REPEAT
-    jv%% = FNCommandFormInputProcessor__m_onUpGameKeyEvent_1__hO(this%%, l_gameKeyEvent%%)
+    jv%% = FNCommandFormInputProcessor__m_onUpGameKeyEvent_1__hO__xGameKeyEvent(this%%, l_gameKeyEvent%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     IF (FNjm_isTimeTNT_0(FNImmediateCommandFormInputProcessor__uget_timeHelper(this%%)) <> 0) THEN
       jv%% = FNjm_processInputList_0(this%%)
@@ -136,7 +136,7 @@ DEF FNImmediateCommandFormInputProcessor__m_onMotionGestureEvent_1__pO(this%%, p
   LOCAL l_motionGestureEvent%%, jt_0%%, l_e%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%
   l_motionGestureEvent%% = p_motionGestureEvent%%
   REPEAT
-    jv%% = FNCommandFormInputProcessor__m_onMotionGestureEvent_1__hO(this%%, l_motionGestureEvent%%)
+    jv%% = FNCommandFormInputProcessor__m_onMotionGestureEvent_1__hO__xMotionGestureEvent(this%%, l_motionGestureEvent%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     IF (FNjm_isTimeTNT_0(FNImmediateCommandFormInputProcessor__uget_timeHelper(this%%)) <> 0) THEN
       jv%% = FNjm_processInputList_0(this%%)

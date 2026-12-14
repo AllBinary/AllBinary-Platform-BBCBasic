@@ -191,19 +191,19 @@ DEF FNScrollMapPlayerGameInput__m_processInputKey_1__pI(this%%, p_key%%)
   = 0
 = 0
 DEF FNScrollMapPlayerGameInput__m_processInput_1__pO(this%%, p_layerManager%%)
-  LOCAL l_layerManager%%, l_size%%, l_key%%, l_index%%, jfirst_N81940%%, l_gameKeyEvent%%, jt_0%%, l_e%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%
+  LOCAL l_layerManager%%, l_size%%, l_key%%, l_index%%, jfirst_N82018%%, l_gameKeyEvent%%, jt_0%%, l_e%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%
   l_layerManager%% = p_layerManager%%
   REPEAT
     l_size%% = FNjm_size_0(FNScrollMapPlayerGameInput__uget_inputList(this%%))
     IF (jexc%% <> 0) THEN EXIT REPEAT
     l_key%% = 0
     l_index%% = 0
-    jfirst_N81940%% = TRUE
+    jfirst_N82018%% = TRUE
     REPEAT
-      IF (NOT jfirst_N81940%%) THEN
+      IF (NOT jfirst_N82018%%) THEN
         l_index%% = FNji((l_index%% + 1))
       ENDIF
-      jfirst_N81940%% = FALSE
+      jfirst_N82018%% = FALSE
       IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
       l_gameKeyEvent%% = FNjm_get_1__hI(FNScrollMapPlayerGameInput__uget_inputList(this%%), l_index%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT

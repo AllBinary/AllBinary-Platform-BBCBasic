@@ -27,10 +27,13 @@ DEF FNSpecial4GameInputProcessor__new_1(p_collidableDestroyableDamageableLayer%%
   = this%%
 = 0
 DEF FNSpecial4GameInputProcessor__m_processEvent_2__pOO(this%%, p_allbinaryLayerManager%%, p_gameKeyEvent%%)
-  LOCAL l_allbinaryLayerManager%%, l_gameKeyEvent%%
+  LOCAL l_allbinaryLayerManager%%, l_gameKeyEvent%%, jt_0%%, jt_1%%, jt_2%%
   l_allbinaryLayerManager%% = p_allbinaryLayerManager%%
   l_gameKeyEvent%% = p_gameKeyEvent%%
-  jv%% = FNjm_special4_2__hOO(FNSpecial4GameInputProcessor__uget_collidableDestroyableDamageableLayer(this%%), l_allbinaryLayerManager%%, l_gameKeyEvent%%)
+  jt_0%% = FNSpecial4GameInputProcessor__uget_collidableDestroyableDamageableLayer(this%%)
+  jt_2%% = jt_0%%
+  jt_1%% = l_allbinaryLayerManager%%
+  jv%% = FNjm_special4_2__hOO__xAllBinaryLayerManager_GameKeyEvent(jt_2%%, jt_1%%, l_gameKeyEvent%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

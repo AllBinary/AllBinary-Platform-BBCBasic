@@ -38,7 +38,7 @@ DEF FNARectangleFilledAnimation__m_paintXY_3__pOII(this%%, p_graphics%%, p_unuse
   jt_0%% = FNARectangleFilledAnimation__uget_x(this%%)
   jt_4%% = jt_0%%
   jt_1%% = FNARectangleFilledAnimation__uget_y(this%%)
-  jv%% = FNRectangleFilledAnimation__m_paintXY_3__hOII(jt_2%%, jt_3%%, jt_4%%, jt_1%%)
+  jv%% = FNRectangleFilledAnimation__m_paintXY_3__hOII__xGraphics_int_int(jt_2%%, jt_3%%, jt_4%%, jt_1%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

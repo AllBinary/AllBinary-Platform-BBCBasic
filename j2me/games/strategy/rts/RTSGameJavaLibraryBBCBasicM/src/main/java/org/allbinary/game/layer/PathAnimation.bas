@@ -51,7 +51,7 @@ DEF FNPathAnimation__m_nextFrame_0(this%%)
 = 0
 DEF FNPathAnimation__m_paintXY_3__pOII(this%%, p_graphics%%, p_x%%, p_y%%)
   LOCAL l_graphics%%, l_x%%, l_y%%, l_waypointBehaviorBase%%, l_geographicMapCellHistory%%, l_list%%, l_size%%, l_geographicMapCompositeInterface%%, l_geographicMapInterface%%
-  LOCAL l_tiledLayer%%, l_geographicMapCellPosition%%, l_nextPoint%%, l_point%%, l_start%%, l_index%%, jfirst_N76923%%, jt_0%%, l_e%%
+  LOCAL l_tiledLayer%%, l_geographicMapCellPosition%%, l_nextPoint%%, l_point%%, l_start%%, l_index%%, jfirst_N76938%%, jt_0%%, jt_1%%, l_e%%
   l_graphics%% = p_graphics%%
   l_x%% = p_x%%
   l_y%% = p_y%%
@@ -76,12 +76,12 @@ DEF FNPathAnimation__m_paintXY_3__pOII(this%%, p_graphics%%, p_x%%, p_y%%)
         l_point%% = 0
         l_start%% = FNji((l_size%% - 2))
         l_index%% = 0
-        jfirst_N76923%% = TRUE
+        jfirst_N76938%% = TRUE
         REPEAT
-          IF (NOT jfirst_N76923%%) THEN
+          IF (NOT jfirst_N76938%%) THEN
             l_index%% = FNji((l_index%% + 1))
           ENDIF
-          jfirst_N76923%% = FALSE
+          jfirst_N76938%% = FALSE
           IF (NOT (l_index%% < FNji((l_size%% - 1)))) THEN EXIT REPEAT
           IF (l_index%% = l_start%%) THEN
             jv%% = FNjm_setBasicColorP_1__hO(this%%, FNPathAnimation__uget_startColor(this%%))
@@ -89,7 +89,7 @@ DEF FNPathAnimation__m_paintXY_3__pOII(this%%, p_graphics%%, p_x%%, p_y%%)
             jv%% = FNjm_setBasicColorP3_3__hOUI(FNPathAnimation__uget_basicSetColorUtil(this%%), l_graphics%%, FNjm_getBasicColorP_0(this%%), FNjm_getColor_0(this%%))
             IF (jexc%% <> 0) THEN EXIT REPEAT
           ELSE
-            IF (FNjm_isVisited_1__hO(l_geographicMapCellHistory%%, l_geographicMapCellPosition%%) <> 0) THEN
+            IF (FNjm_isVisited_1__hO__xGeographicMapCellPosition(l_geographicMapCellHistory%%, l_geographicMapCellPosition%%) <> 0) THEN
               jv%% = FNjm_setBasicColorP_1__hO(this%%, FNPathAnimation__uget_endColor(this%%))
               IF (jexc%% <> 0) THEN EXIT REPEAT
               jv%% = FNjm_setBasicColorP3_3__hOUI(FNPathAnimation__uget_basicSetColorUtil(this%%), l_graphics%%, FNjm_getBasicColorP_0(this%%), FNjm_getColor_0(this%%))
@@ -109,7 +109,8 @@ DEF FNPathAnimation__m_paintXY_3__pOII(this%%, p_graphics%%, p_x%%, p_y%%)
           IF (jexc%% <> 0) THEN EXIT REPEAT
           l_nextPoint%% = FNjm_getMidPoint_0(l_geographicMapCellPosition%%)
           IF (jexc%% <> 0) THEN EXIT REPEAT
-          jv%% = FNjm_paint_4__hOOOO(FNPathAnimation__uget_linePathAnimation(this%%), l_graphics%%, l_point%%, l_nextPoint%%, l_tiledLayer%%)
+          jt_0%% = FNPathAnimation__uget_linePathAnimation(this%%)
+          jv%% = FNjm_paint_4__hOOOO__xGraphics_GPoint_GPoint_AllBinaryTiledLayer(jt_0%%, l_graphics%%, l_point%%, l_nextPoint%%, l_tiledLayer%%)
           IF (jexc%% <> 0) THEN EXIT REPEAT
         UNTIL FALSE
         IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -117,11 +118,11 @@ DEF FNPathAnimation__m_paintXY_3__pOII(this%%, p_graphics%%, p_x%%, p_y%%)
     ENDIF
     EXIT REPEAT
   UNTIL FALSE
-  jt_0%% = (jexc%% <> 0)
-  IF jt_0%% THEN
-    jt_0%% = FNjr_catch(jcid_Exception%%)
+  jt_1%% = (jexc%% <> 0)
+  IF jt_1%% THEN
+    jt_1%% = FNjr_catch(jcid_Exception%%)
   ENDIF
-  IF jt_0%% THEN
+  IF jt_1%% THEN
     l_e%% = jexc%%
     jexc%% = 0
     jv%% = FNjm_putF_3__hSOS(FNPathAnimation__uget_logUtil(this%%), FNjr_str(jls_6877dc546a412f35%%), this%%, FNjgetf_PAINT(FNCanvasStrings__s_getInstance_0))

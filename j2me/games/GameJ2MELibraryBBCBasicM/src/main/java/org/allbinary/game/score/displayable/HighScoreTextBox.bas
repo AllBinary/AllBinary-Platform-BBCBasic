@@ -102,7 +102,7 @@ DEF FNHighScoreTextBox__m_initCommands_1__pO(this%%, p_cmdListener%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_addCommand_1__hU(this%%, FNHighScoreUtil__sget_SUBMIT_TEXTBOX_COMMAND)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_setCommandListener_1__hO(this%%, l_cmdListener%%)
+  jv%% = FNjm_setCommandListener_1__hO__xCommandListener(this%%, l_cmdListener%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
@@ -151,9 +151,9 @@ DEF FNHighScoreTextBox__m_update_0(this%%)
 DEF FNHighScoreTextBox__m_paint_1__pO(this%%, p_graphics%%)
   LOCAL l_graphics%%
   l_graphics%% = p_graphics%%
-  jv%% = FNCustomTextBox__m_paint_1__hO(this%%, l_graphics%%)
+  jv%% = FNCustomTextBox__m_paint_1__hO__xGraphics(this%%, l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_paint_1__hO(FNHighScoreTextBox__uget_paintable(this%%), l_graphics%%)
+  jv%% = FNjm_paint_1__hO__xGraphics(FNHighScoreTextBox__uget_paintable(this%%), l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

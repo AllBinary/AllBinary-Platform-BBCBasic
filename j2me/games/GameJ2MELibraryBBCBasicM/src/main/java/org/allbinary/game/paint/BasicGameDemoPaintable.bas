@@ -56,7 +56,7 @@ DEF FNBasicGameDemoPaintable__m_setState_1__pI(this%%, p_state%%)
 DEF FNBasicGameDemoPaintable__m_paint_1__pO(this%%, p_graphics%%)
   LOCAL l_graphics%%
   l_graphics%% = p_graphics%%
-  jv%% = FNjm_paint_1__hO(FNjm_getCurrentStatePaintable_0(this%%), l_graphics%%)
+  jv%% = FNjm_paint_1__hO__xGraphics(FNjm_getCurrentStatePaintable_0(this%%), l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

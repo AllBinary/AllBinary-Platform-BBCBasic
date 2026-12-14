@@ -29,12 +29,15 @@ DEF FNSingleAnalogControllerVisitor__new_1(p_playerInputId%%)
   = this%%
 = 0
 DEF FNSingleAnalogControllerVisitor__m_process_2__pOO(this%%, p_allbinaryLayerManager%%, p_analogLocationInputProcessor%%)
-  LOCAL l_allbinaryLayerManager%%, l_analogLocationInputProcessor%%, l_analogLocationInput%%
+  LOCAL l_allbinaryLayerManager%%, l_analogLocationInputProcessor%%, l_analogLocationInput%%, jt_0%%, jt_1%%, jt_2%%
   l_allbinaryLayerManager%% = p_allbinaryLayerManager%%
   l_analogLocationInputProcessor%% = p_analogLocationInputProcessor%%
   l_analogLocationInput%% = FNjm_getInstanceForPlayer_1__hI(FNAnalogLocationInputFactory__s_getInstance_0, FNSingleAnalogControllerVisitor__uget_playerInputId(this%%))
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_process_2__hOO(l_analogLocationInputProcessor%%, l_allbinaryLayerManager%%, l_analogLocationInput%%)
+  jt_0%% = l_analogLocationInputProcessor%%
+  jt_2%% = jt_0%%
+  jt_1%% = l_allbinaryLayerManager%%
+  jv%% = FNjm_process_2__hOO__xAllBinaryLayerManager_AnalogLocationInput(jt_2%%, jt_1%%, l_analogLocationInput%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

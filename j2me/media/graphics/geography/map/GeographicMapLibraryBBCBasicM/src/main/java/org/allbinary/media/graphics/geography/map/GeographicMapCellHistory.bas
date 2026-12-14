@@ -104,7 +104,7 @@ DEF FNGeographicMapCellHistory__m_trackAll_1__pO(this%%, p_list%%)
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     l_geographicMapCellPosition%% = FNjm_get_1__hI(l_list%%, l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
-    jv%% = FNjm_track_1__hO(this%%, l_geographicMapCellPosition%%)
+    jv%% = FNjm_track_1__hO__xGeographicMapCellPosition(this%%, l_geographicMapCellPosition%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
   UNTIL FALSE
   IF (jexc%% <> 0) THEN = 0
@@ -113,8 +113,8 @@ DEF FNGeographicMapCellHistory__m_trackAll_1__pO(this%%, p_list%%)
 DEF FNGeographicMapCellHistory__m_track_1__pO(this%%, p_geographicMapCellPosition%%)
   LOCAL l_geographicMapCellPosition%%
   l_geographicMapCellPosition%% = p_geographicMapCellPosition%%
-  IF ((((FNjm_contains_1__hO(FNGeographicMapCellHistory__uget_list(this%%), l_geographicMapCellPosition%%) <> 0) = 0) AND 1) <> 0) THEN
-    jv%% = FNjm_add_1__hO(FNGeographicMapCellHistory__uget_list(this%%), l_geographicMapCellPosition%%)
+  IF ((((FNjm_contains_1__hO__xGeographicMapCellPosition(FNGeographicMapCellHistory__uget_list(this%%), l_geographicMapCellPosition%%) <> 0) = 0) AND 1) <> 0) THEN
+    jv%% = FNjm_add_1__hO__xGeographicMapCellPosition(FNGeographicMapCellHistory__uget_list(this%%), l_geographicMapCellPosition%%)
     IF (jexc%% <> 0) THEN = 0
     jv%% = FNjm_add_1__hU(FNGeographicMapCellHistory__uget_visitedList(this%%), FNjgetf_FALSE(FNGeographicMapCellHistory__uget_booleanFactory(this%%)))
     IF (jexc%% <> 0) THEN = 0
@@ -133,7 +133,7 @@ DEF FNGeographicMapCellHistory__m_getAfterIfNotLast_1__pO(this%%, p_geographicMa
   LOCAL l_geographicMapCellPosition%%, l_localList%%, l_index%%
   l_geographicMapCellPosition%% = p_geographicMapCellPosition%%
   l_localList%% = FNGeographicMapCellHistory__uget_list(this%%)
-  l_index%% = FNjm_indexOf_1__hO(l_localList%%, l_geographicMapCellPosition%%)
+  l_index%% = FNjm_indexOf_1__hO__xGeographicMapCellPosition(l_localList%%, l_geographicMapCellPosition%%)
   IF (jexc%% <> 0) THEN = 0
   IF (FNjm_size_0(l_localList%%) > FNji((l_index%% + 1))) THEN = FNjm_get_1__hI(l_localList%%, FNji((l_index%% + 1)))
   = l_geographicMapCellPosition%%
@@ -203,8 +203,8 @@ DEF FNGeographicMapCellHistory__m_getInPathButNotTracked_1__pO(this%%, p_pathLis
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     l_geographicMapCellPosition%% = FNjm_get_1__hI(l_pathList%%, l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
-    IF ((((FNjm_contains_1__hO(l_localList%%, l_geographicMapCellPosition%%) <> 0) = 0) AND 1) <> 0) THEN
-      jv%% = FNjm_add_1__hO(l_inPathButNotTrackedList%%, l_geographicMapCellPosition%%)
+    IF ((((FNjm_contains_1__hO__xGeographicMapCellPosition(l_localList%%, l_geographicMapCellPosition%%) <> 0) = 0) AND 1) <> 0) THEN
+      jv%% = FNjm_add_1__hO__xGeographicMapCellPosition(l_inPathButNotTrackedList%%, l_geographicMapCellPosition%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
     ENDIF
   UNTIL FALSE
@@ -215,7 +215,7 @@ DEF FNGeographicMapCellHistory__m_getInPathButNotTracked_1__pO(this%%, p_pathLis
 DEF FNGeographicMapCellHistory__m_isVisited_1__pO(this%%, p_geographicMapCellPosition%%)
   LOCAL l_geographicMapCellPosition%%, l_index%%, l_value%%
   l_geographicMapCellPosition%% = p_geographicMapCellPosition%%
-  l_index%% = FNjm_indexOf_1__hO(FNGeographicMapCellHistory__uget_list(this%%), l_geographicMapCellPosition%%)
+  l_index%% = FNjm_indexOf_1__hO__xGeographicMapCellPosition(FNGeographicMapCellHistory__uget_list(this%%), l_geographicMapCellPosition%%)
   IF (jexc%% <> 0) THEN = 0
   IF (l_index%% <> (-1)) THEN
     l_value%% = FNjm_get_1__hI(FNGeographicMapCellHistory__uget_visitedList(this%%), l_index%%)
@@ -229,7 +229,7 @@ DEF FNGeographicMapCellHistory__m_isVisited_1__pO(this%%, p_geographicMapCellPos
 DEF FNGeographicMapCellHistory__m_visit_1__pO(this%%, p_geographicMapCellPosition%%)
   LOCAL l_geographicMapCellPosition%%, l_index%%, l_value%%, l_TRUE%%
   l_geographicMapCellPosition%% = p_geographicMapCellPosition%%
-  l_index%% = FNjm_indexOf_1__hO(FNGeographicMapCellHistory__uget_list(this%%), l_geographicMapCellPosition%%)
+  l_index%% = FNjm_indexOf_1__hO__xGeographicMapCellPosition(FNGeographicMapCellHistory__uget_list(this%%), l_geographicMapCellPosition%%)
   IF (jexc%% <> 0) THEN = 0
   l_value%% = 0
   IF (l_index%% <> (-1)) THEN
@@ -237,7 +237,7 @@ DEF FNGeographicMapCellHistory__m_visit_1__pO(this%%, p_geographicMapCellPositio
     IF (jexc%% <> 0) THEN = 0
     l_TRUE%% = FNjgetf_TRUE(FNGeographicMapCellHistory__uget_booleanFactory(this%%))
     IF (l_value%% <> l_TRUE%%) THEN
-      jv%% = FNjm_set_2__hIO(FNGeographicMapCellHistory__uget_visitedList(this%%), l_index%%, l_TRUE%%)
+      jv%% = FNjm_set_2__hIO__xint_Boolean(FNGeographicMapCellHistory__uget_visitedList(this%%), l_index%%, l_TRUE%%)
       IF (jexc%% <> 0) THEN = 0
       jv%% = FNGeographicMapCellHistory__uset_totalVisited(this%%, FNji((FNGeographicMapCellHistory__uget_totalVisited(this%%) + 1)))
       = 1
@@ -293,7 +293,7 @@ DEF FNGeographicMapCellHistory__m_reset_0(this%%)
     ENDIF
     jfirst_N77356%% = FALSE
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
-    jv%% = FNjm_set_2__hIO(l_localVisitedList%%, l_index%%, l_localFalseBoolean%%)
+    jv%% = FNjm_set_2__hIO__xint_Boolean(l_localVisitedList%%, l_index%%, l_localFalseBoolean%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
   UNTIL FALSE
   IF (jexc%% <> 0) THEN = 0
@@ -322,7 +322,7 @@ DEF FNGeographicMapCellHistory__m_paintNotVisitedRelativeToPoint_3__pOOO(this%%,
   jt_3%% = FNji((l_x%% + FNGeographicMapCellHistory__uget_halfWidth(this%%)))
   jt_7%% = jt_3%%
   jt_4%% = FNji((l_y%% + l_height%%))
-  jv%% = FNjm_paintXY_3__hOII(jt_5%%, jt_6%%, jt_7%%, jt_4%%)
+  jv%% = FNjm_paintXY_3__hOII__xGraphics_int_int(jt_5%%, jt_6%%, jt_7%%, jt_4%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
@@ -332,7 +332,7 @@ DEF FNGeographicMapCellHistory__m_paintNotVisited_2__pOO(this%%, p_graphics%%, p
   l_graphics%% = p_graphics%%
   l_geographicMapInterface%% = p_geographicMapInterface%%
   REPEAT
-    jv%% = FNjm_process_1__hO(FNGeographicMapCellHistory__uget_myFontProcessor(this%%), l_graphics%%)
+    jv%% = FNjm_process_1__hO__xGraphics(FNGeographicMapCellHistory__uget_myFontProcessor(this%%), l_graphics%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     jv%% = FNjm_setColor_1__hI(l_graphics%%, FNGeographicMapCellHistory__uget_RED(this%%))
     IF (jexc%% <> 0) THEN EXIT REPEAT

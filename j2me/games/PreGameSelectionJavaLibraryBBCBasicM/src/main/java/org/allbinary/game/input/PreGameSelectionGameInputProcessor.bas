@@ -62,7 +62,7 @@ DEF FNPreGameSelectionGameInputProcessor__m_onInput_1__pO(this%%, p_list%%)
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     l_anyType%% = FNjm_get_1__hI(l_list%%, l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
-    l_key%% = FNGameKeyEventUtil__s_getKey_1__hO(l_anyType%%)
+    l_key%% = FNGameKeyEventUtil__s_getKey_1__hO__xAny(l_anyType%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     jt_0%% = (l_key%% = FNCanvas__sget_LEFT)
     IF NOT jt_0%% THEN
@@ -96,7 +96,7 @@ DEF FNPreGameSelectionGameInputProcessor__m_onInput_1__pO(this%%, p_list%%)
           IF ((((FNjm_isRunning_0(FNPreGameSelectionGameInputProcessor__uget_abRunnable(this%%)) <> 0) = 0) AND 1) <> 0) THEN
             jv%% = FNjm_setRunning_1__hZ(FNPreGameSelectionGameInputProcessor__uget_abRunnable(this%%), 1)
             IF (jexc%% <> 0) THEN EXIT REPEAT
-            jv%% = FNjm_processThread_1__hO(FNThreadObjectUtil__s_getInstance_0, FNPreGameSelectionGameInputProcessor__uget_abRunnable(this%%))
+            jv%% = FNjm_processThread_1__hO__xABRunnable(FNThreadObjectUtil__s_getInstance_0, FNPreGameSelectionGameInputProcessor__uget_abRunnable(this%%))
             IF (jexc%% <> 0) THEN EXIT REPEAT
           ENDIF
           EXIT REPEAT
@@ -132,51 +132,52 @@ DEF FNPreGameSelectionGameInputProcessor__m_getPlayerGameInput_0(this%%)
   = FNPreGameSelectionGameInputProcessor__uget_playerGameInput(this%%)
   = 0
 = 0
-REM jclass PreGameSelectionRunnable extends Processor
+REM jclass PreGameSelectionRunnable extends ABRunnable
 REM jfield PreGameSelectionRunnable jouter inputProcessor
 REM jouter PreGameSelectionRunnable PreGameSelectionGameInputProcessor
 REM jglobal o_PreGameSelectionRunnable__sinit%% 0
 DEF FNPreGameSelectionRunnable__clinit
   IF (o_PreGameSelectionRunnable__sinit%% <> 0) THEN = 0
   o_PreGameSelectionRunnable__sinit%% = 1
-  jv%% = FNProcessor__clinit
+  jv%% = FNABRunnable__clinit
   = 0
 = 0
 DEF FNPreGameSelectionRunnable__initFields(this%%)
   = 0
 = 0
-DEF FNPreGameSelectionGameInputProcessor__init_1(this%%, p_inputProcessor%%)
+DEF FNPreGameSelectionRunnable__init_2(this%%, p_jouter%%, p_inputProcessor%%)
   LOCAL l_inputProcessor%%
+  jv%% = FNPreGameSelectionRunnable__uset_jouter(this%%, p_jouter%%)
   l_inputProcessor%% = p_inputProcessor%%
-  jv%% = FNProcessor__init_0(this%%)
+  jv%% = FNABRunnable__init_0(this%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNPreGameSelectionGameInputProcessor__initFields(this%%)
-  jv%% = FNPreGameSelectionGameInputProcessor__uset_inputProcessor(this%%, l_inputProcessor%%)
+  jv%% = FNPreGameSelectionRunnable__initFields(this%%)
+  jv%% = FNPreGameSelectionRunnable__uset_inputProcessor(this%%, l_inputProcessor%%)
   = 0
 = 0
-DEF FNPreGameSelectionGameInputProcessor__new_1(p_inputProcessor%%)
+DEF FNPreGameSelectionRunnable__new_2(p_jouter%%, p_inputProcessor%%)
   LOCAL this%%
-  jv%% = FNPreGameSelectionGameInputProcessor__clinit
-  this%% = FNjnew(jcid_PreGameSelectionGameInputProcessor%%, jsize_PreGameSelectionGameInputProcessor%%)
-  jv%% = FNPreGameSelectionGameInputProcessor__init_1(this%%, p_inputProcessor%%)
+  jv%% = FNPreGameSelectionRunnable__clinit
+  this%% = FNjnew(jcid_PreGameSelectionRunnable%%, jsize_PreGameSelectionRunnable%%)
+  jv%% = FNPreGameSelectionRunnable__init_2(this%%, p_jouter%%, p_inputProcessor%%)
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNPreGameSelectionGameInputProcessor__m_run_0(this%%)
+DEF FNPreGameSelectionRunnable__m_run_0(this%%)
   LOCAL jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, l_e%%, l_logUtil%%, l_commonStrings%%
   REPEAT
     jv%% = FNjm_setRunning_1__hZ(this%%, 1)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     jv%% = FNjm_add_1__hU(FNSecondaryPlayerQueueFactory__s_getInstance_0, FNSelectSound__s_getInstance_0)
     IF (jexc%% <> 0) THEN EXIT REPEAT
-    jt_0%% = FNjgetf_gameCanvas(FNPreGameSelectionGameInputProcessor__uget_inputProcessor(this%%))
+    jt_0%% = FNjgetf_gameCanvas(FNPreGameSelectionRunnable__uget_inputProcessor(this%%))
     jt_2%% = jt_0%%
-    jt_1%% = FNjgetf_nextGameState(FNPreGameSelectionGameInputProcessor__uget_inputProcessor(this%%))
+    jt_1%% = FNjgetf_nextGameState(FNPreGameSelectionRunnable__uget_inputProcessor(this%%))
     jv%% = FNjm_setGameState_1__hU(jt_2%%, jt_1%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     jt_3%% = FNGameKeyEventHandler__s_getInstance_0
     jt_5%% = jt_3%%
-    jt_4%% = FNjm_getPlayerGameInput_0(FNPreGameSelectionGameInputProcessor__uget_inputProcessor(this%%))
+    jt_4%% = FNjm_getPlayerGameInput_0(FNPreGameSelectionRunnable__uget_inputProcessor(this%%))
     jv%% = FNjm_removeListener_1__hU(jt_5%%, jt_4%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     jv%% = FNjm_setRunning_1__hZ(this%%, 0)

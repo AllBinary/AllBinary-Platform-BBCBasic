@@ -29,12 +29,13 @@ DEF FNVerticalItemIndexDx__new_1(p_scrollCurrentSelectionForm%%)
   = this%%
 = 0
 DEF FNVerticalItemIndexDx__m_getDx_4__pIOII(this%%, p_index%%, p_item%%, p_dx%%, p_dy%%)
-  LOCAL l_index%%, l_item%%, l_dx%%, l_dy%%
+  LOCAL l_index%%, l_item%%, l_dx%%, l_dy%%, jt_0%%
   l_index%% = p_index%%
   l_item%% = p_item%%
   l_dx%% = p_dx%%
   l_dy%% = p_dy%%
-  = FNjm_getXVerticalForm_4__hIOII(FNVerticalItemIndexDx__uget_scrollCurrentSelectionForm(this%%), l_index%%, l_item%%, l_dx%%, l_dy%%)
+  jt_0%% = FNVerticalItemIndexDx__uget_scrollCurrentSelectionForm(this%%)
+  = FNjm_getXVerticalForm_4__hIOII__xint_ABCustomItem_int_int(jt_0%%, l_index%%, l_item%%, l_dx%%, l_dy%%)
   = 0
 = 0
 

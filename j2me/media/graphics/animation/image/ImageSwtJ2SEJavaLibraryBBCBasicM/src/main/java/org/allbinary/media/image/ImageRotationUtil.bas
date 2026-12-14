@@ -47,13 +47,14 @@ DEF FNImageRotationUtil__new_0
 = 0
 DEF FNImageRotationUtil__m_rotateImage_3__pOOI(this%%, p_originalImage%%, p_image%%, p_totalAngle%%)
   LOCAL l_originalImage%%, l_image%%, l_totalAngle%%, l_originalImage2%%, l_openGLESImage%%, jt_0%%, jt_1%%, jt_2%%, l_originalSwtImage%%, l_gc%%, l_copySwtImage%%, l_swtImage%%
+  LOCAL jt_3%%
   l_originalImage%% = p_originalImage%%
   l_image%% = p_image%%
   l_totalAngle%% = p_totalAngle%%
   l_originalImage2%% = l_originalImage%%
   IF (FNjm_isFeature_1__hU(FNImageRotationUtil__uget_features(this%%), FNjgetf_OPENGL(FNOpenGLFeatureFactory__s_getInstance_0)) <> 0) THEN
     IF (FNjm_getType_0(l_image%%) >= FNOpenGLESImage__sget_TYPE) THEN
-      l_openGLESImage%% = FNSwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO(l_image%%)
+      l_openGLESImage%% = FNSwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage(l_image%%)
       IF (jexc%% <> 0) THEN = 0
       jv%% = FNjsetf_angle(FNjgetf_openGLESImageProperties(l_openGLESImage%%), l_totalAngle%%)
       = 0
@@ -75,7 +76,8 @@ DEF FNImageRotationUtil__m_rotateImage_3__pOOI(this%%, p_originalImage%%, p_imag
     IF (jexc%% <> 0) THEN = 0
     l_gc%% = FNjm_getGc_0(l_swtImage%%)
     IF (jexc%% <> 0) THEN = 0
-    jv%% = FNjm_rotateImage_4__hOOOI(FNImageRotationUtil__uget_imageSwtRotationUtil(this%%), l_originalSwtImage%%, l_copySwtImage%%, l_gc%%, l_totalAngle%%)
+    jt_3%% = FNImageRotationUtil__uget_imageSwtRotationUtil(this%%)
+    jv%% = FNjm_rotateImage_4__hOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int(jt_3%%, l_originalSwtImage%%, l_copySwtImage%%, l_gc%%, l_totalAngle%%)
     IF (jexc%% <> 0) THEN = 0
   ELSE
     jv%% = FNPreLogUtil__s_put_3__hSOS(FNjr_concat(FNjr_str(jls_ddcfda2332d8a898%%), FNjm_toString_0(l_image%%)), this%%, FNjr_str(jls_66edec620f5e3246%%))

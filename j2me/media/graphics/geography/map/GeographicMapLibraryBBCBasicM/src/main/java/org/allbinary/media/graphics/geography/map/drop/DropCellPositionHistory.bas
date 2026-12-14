@@ -50,25 +50,25 @@ DEF FNDropCellPositionHistory__m_add_2__pOO(this%%, p_cellPosition%%, p_layerInt
   LOCAL l_cellPosition%%, l_layerInterface%%
   l_cellPosition%% = p_cellPosition%%
   l_layerInterface%% = p_layerInterface%%
-  jv%% = FNjm_add_1__hO(FNDropCellPositionHistory__uget_positionList(this%%), l_cellPosition%%)
+  jv%% = FNjm_add_1__hO__xCellPosition(FNDropCellPositionHistory__uget_positionList(this%%), l_cellPosition%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_add_1__hO(FNDropCellPositionHistory__uget_layerList(this%%), l_layerInterface%%)
+  jv%% = FNjm_add_1__hO__xAllBinaryLayer(FNDropCellPositionHistory__uget_layerList(this%%), l_layerInterface%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
 DEF FNDropCellPositionHistory__m_addAll_2__pOO(this%%, p_list%%, p_layerInterface%%)
-  LOCAL l_list%%, l_layerInterface%%, l_index%%, jfirst_N69148%%
+  LOCAL l_list%%, l_layerInterface%%, l_index%%, jfirst_N69163%%
   l_list%% = p_list%%
   l_layerInterface%% = p_layerInterface%%
   l_index%% = FNji((FNjm_size_0(l_list%%) - 1))
-  jfirst_N69148%% = TRUE
+  jfirst_N69163%% = TRUE
   REPEAT
-    IF (NOT jfirst_N69148%%) THEN
+    IF (NOT jfirst_N69163%%) THEN
       l_index%% = FNji((l_index%% - 1))
     ENDIF
-    jfirst_N69148%% = FALSE
+    jfirst_N69163%% = FALSE
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
-    jv%% = FNjm_add_2__hOO(this%%, FNjm_get_1__hI(l_list%%, l_index%%), l_layerInterface%%)
+    jv%% = FNjm_add_2__hOO__xCellPosition_AllBinaryLayer(this%%, FNjm_get_1__hI(l_list%%, l_index%%), l_layerInterface%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
   UNTIL FALSE
   IF (jexc%% <> 0) THEN = 0
@@ -77,7 +77,7 @@ DEF FNDropCellPositionHistory__m_addAll_2__pOO(this%%, p_list%%, p_layerInterfac
 DEF FNDropCellPositionHistory__m_remove_1__pO(this%%, p_cellPosition%%)
   LOCAL l_cellPosition%%, l_index%%
   l_cellPosition%% = p_cellPosition%%
-  l_index%% = FNjm_indexOf_1__hO(FNDropCellPositionHistory__uget_positionList(this%%), l_cellPosition%%)
+  l_index%% = FNjm_indexOf_1__hO__xCellPosition(FNDropCellPositionHistory__uget_positionList(this%%), l_cellPosition%%)
   IF (jexc%% <> 0) THEN = 0
   IF (l_index%% >= 0) THEN
     jv%% = FNjm_removeAt_1__hI(FNDropCellPositionHistory__uget_positionList(this%%), l_index%%)
@@ -92,7 +92,7 @@ DEF FNDropCellPositionHistory__m_removeAll_1__pO(this%%, p_layerInterface%%)
   l_layerInterface%% = p_layerInterface%%
   l_index%% = 0
   WHILE (l_index%% <> (-1))
-    l_index%% = FNjm_indexOf_1__hO(FNDropCellPositionHistory__uget_layerList(this%%), l_layerInterface%%)
+    l_index%% = FNjm_indexOf_1__hO__xAllBinaryLayer(FNDropCellPositionHistory__uget_layerList(this%%), l_layerInterface%%)
     IF (jexc%% <> 0) THEN EXIT WHILE
     IF (l_index%% >= 0) THEN
       jv%% = FNjm_removeAt_1__hI(FNDropCellPositionHistory__uget_positionList(this%%), l_index%%)
@@ -114,41 +114,41 @@ DEF FNDropCellPositionHistory__m_clear_0(this%%)
 DEF FNDropCellPositionHistory__m_isCellPositionWithDrop_1__pO(this%%, p_cellPosition%%)
   LOCAL l_cellPosition%%
   l_cellPosition%% = p_cellPosition%%
-  = FNjm_contains_1__hO(FNDropCellPositionHistory__uget_positionList(this%%), l_cellPosition%%)
+  = FNjm_contains_1__hO__xCellPosition(FNDropCellPositionHistory__uget_positionList(this%%), l_cellPosition%%)
   = 0
 = 0
 DEF FNDropCellPositionHistory__m_anyCellPositionWithDrop_1__pO(this%%, p_list%%)
-  LOCAL l_list%%, l_index%%, jfirst_N69994%%
+  LOCAL l_list%%, l_index%%, jfirst_N70009%%
   l_list%% = p_list%%
   l_index%% = FNji((FNjm_size_0(l_list%%) - 1))
-  jfirst_N69994%% = TRUE
+  jfirst_N70009%% = TRUE
   REPEAT
-    IF (NOT jfirst_N69994%%) THEN
+    IF (NOT jfirst_N70009%%) THEN
       l_index%% = FNji((l_index%% - 1))
     ENDIF
-    jfirst_N69994%% = FALSE
+    jfirst_N70009%% = FALSE
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
-    IF (FNjm_isCellPositionWithDrop_1__hO(this%%, FNjm_get_1__hI(l_list%%, l_index%%)) <> 0) THEN = 1
+    IF (FNjm_isCellPositionWithDrop_1__hO__xCellPosition(this%%, FNjm_get_1__hI(l_list%%, l_index%%)) <> 0) THEN = 1
   UNTIL FALSE
   IF (jexc%% <> 0) THEN = 0
   = 0
   = 0
 = 0
 DEF FNDropCellPositionHistory__m_getCellPositionWithDrop_1__pO(this%%, p_list%%)
-  LOCAL l_list%%, l_cellPosition%%, l_index%%, jfirst_N70245%%
+  LOCAL l_list%%, l_cellPosition%%, l_index%%, jfirst_N70260%%
   l_list%% = p_list%%
   l_cellPosition%% = 0
   l_index%% = FNji((FNjm_size_0(l_list%%) - 1))
-  jfirst_N70245%% = TRUE
+  jfirst_N70260%% = TRUE
   REPEAT
-    IF (NOT jfirst_N70245%%) THEN
+    IF (NOT jfirst_N70260%%) THEN
       l_index%% = FNji((l_index%% - 1))
     ENDIF
-    jfirst_N70245%% = FALSE
+    jfirst_N70260%% = FALSE
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
     l_cellPosition%% = FNjm_get_1__hI(l_list%%, l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
-    IF (FNjm_isCellPositionWithDrop_1__hO(this%%, l_cellPosition%%) <> 0) THEN = l_cellPosition%%
+    IF (FNjm_isCellPositionWithDrop_1__hO__xCellPosition(this%%, l_cellPosition%%) <> 0) THEN = l_cellPosition%%
   UNTIL FALSE
   IF (jexc%% <> 0) THEN = 0
   = FNjgetf_NONE(FNDropCellPositionHistory__uget_cellPositionFactory(this%%))
@@ -157,7 +157,7 @@ DEF FNDropCellPositionHistory__m_getCellPositionWithDrop_1__pO(this%%, p_list%%)
 DEF FNDropCellPositionHistory__m_getLayerInterface_1__pO(this%%, p_cellPosition%%)
   LOCAL l_cellPosition%%, l_index%%
   l_cellPosition%% = p_cellPosition%%
-  l_index%% = FNjm_indexOf_1__hO(FNDropCellPositionHistory__uget_positionList(this%%), l_cellPosition%%)
+  l_index%% = FNjm_indexOf_1__hO__xCellPosition(FNDropCellPositionHistory__uget_positionList(this%%), l_cellPosition%%)
   IF (jexc%% <> 0) THEN = 0
   IF (l_index%% >= 0) THEN
     = FNjm_get_1__hI(FNDropCellPositionHistory__uget_layerList(this%%), l_index%%)

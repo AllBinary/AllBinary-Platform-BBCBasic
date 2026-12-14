@@ -72,7 +72,7 @@ DEF FNHighScoresHelper2__m_selectHighScores_0(this%%)
     l_index%% = FNji((l_index%% + 1))
   UNTIL FALSE
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_setSelectedHighScores_1__hO(this%%, l_highScores%%)
+  jv%% = FNjm_setSelectedHighScores_1__hO__xHighScores(this%%, l_highScores%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

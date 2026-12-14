@@ -50,9 +50,9 @@ DEF FNFileStreamFactory__m_getFileInputStreamInstance_2__pSS(this%%, p_path%%, p
   l_fileName%% = p_fileName%%
   l_FILEABPATH%% = FNAbPath__new_2(l_path%%, l_fileName%%)
   IF (jexc%% <> 0) THEN = 0
-  l_file%% = FNAbFile__s_createAbFileFromAbPath_1__hO(l_FILEABPATH%%)
+  l_file%% = FNAbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_FILEABPATH%%)
   IF (jexc%% <> 0) THEN = 0
-  = FNAbFileInputStream__s_createFromAbFile_1__hO(l_file%%)
+  = FNAbFileInputStream__s_createFromAbFile_1__hO__xAbFile(l_file%%)
   = 0
 = 0
 DEF FNFileStreamFactory__m_getFileOutputStreamInstance_2__pSS(this%%, p_path%%, p_fileName%%)
@@ -61,7 +61,7 @@ DEF FNFileStreamFactory__m_getFileOutputStreamInstance_2__pSS(this%%, p_path%%, 
   l_fileName%% = p_fileName%%
   l_FILEABPATH%% = FNAbPath__new_2(l_path%%, l_fileName%%)
   IF (jexc%% <> 0) THEN = 0
-  l_file%% = FNAbFile__s_createAbFileFromAbPath_1__hO(l_FILEABPATH%%)
+  l_file%% = FNAbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_FILEABPATH%%)
   IF (jexc%% <> 0) THEN = 0
   IF (FNjm_exists_0(l_file%%) <> 0) THEN
     jv%% = FNjm_delete_0(l_file%%)
@@ -69,7 +69,7 @@ DEF FNFileStreamFactory__m_getFileOutputStreamInstance_2__pSS(this%%, p_path%%, 
     jv%% = FNjm_createNewFile_0(l_file%%)
     IF (jexc%% <> 0) THEN = 0
   ENDIF
-  = FNAbFileOutputStream__s_createFromAbFile_1__hO(l_file%%)
+  = FNAbFileOutputStream__s_createFromAbFile_1__hO__xAbFile(l_file%%)
   = 0
 = 0
 DEF FNFileStreamFactory__m_delete_2__pSS(this%%, p_path%%, p_fileName%%)
@@ -78,7 +78,7 @@ DEF FNFileStreamFactory__m_delete_2__pSS(this%%, p_path%%, p_fileName%%)
   l_fileName%% = p_fileName%%
   l_FILEABPATH%% = FNAbPath__new_2(l_path%%, l_fileName%%)
   IF (jexc%% <> 0) THEN = 0
-  l_file%% = FNAbFile__s_createAbFileFromAbPath_1__hO(l_FILEABPATH%%)
+  l_file%% = FNAbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_FILEABPATH%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_delete_0(l_file%%)
   IF (jexc%% <> 0) THEN = 0

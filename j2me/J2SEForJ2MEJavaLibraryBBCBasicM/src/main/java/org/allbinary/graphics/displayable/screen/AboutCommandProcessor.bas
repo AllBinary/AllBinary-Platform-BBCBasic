@@ -44,7 +44,7 @@ DEF FNAboutCommandProcessor__m_process_3__pOOO(this%%, p_midletCommandListener%%
   l_midletCommandListener%% = p_midletCommandListener%%
   l_command%% = p_command%%
   l_canvas%% = p_canvas%%
-  jv%% = FNjm_commandAction_2__hOO(l_midletCommandListener%%, l_command%%, l_canvas%%)
+  jv%% = FNjm_commandAction_2__hOO__xCommand_Canvas(l_midletCommandListener%%, l_command%%, l_canvas%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

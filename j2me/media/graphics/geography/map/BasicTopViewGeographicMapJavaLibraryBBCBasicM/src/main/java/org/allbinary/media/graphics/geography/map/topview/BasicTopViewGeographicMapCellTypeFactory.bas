@@ -14,7 +14,7 @@ DEF FNBasicTopViewGeographicMapCellTypeFactory__initFields(this%%)
 DEF FNBasicTopViewGeographicMapCellTypeFactory__init_2(this%%, p_tileTypeToTileIdsMap%%, p_maxTileId%%)
   LOCAL l_tileTypeToTileIdsMap%%, l_maxTileId%%, l_commonStrings%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, l_basicTopViewGeographicMapStrings%%, l_geographicMapCellTypeFactory%%
   LOCAL l_geographicMapCellTypeArray%%, l_type%%, l_BLOCK_CELL_TYPE%%, l_OFF_MAP_CELL_TYPE%%, l_FLOOR_CELL_TYPE%%, l_DOOR_CELL_TYPE%%, l_STAIRS_UP_CELL_TYPE%%, l_STAIRS_DOWN_CELL_TYPE%%
-  LOCAL l_OTHER_CELL_TYPE%%, l_keyArray%%, l_size%%, l_idsWithTypeList%%, l_key%%, l_basicPlatormGeographicMapCellType%%, l_index%%, jfirst_N69310%%
+  LOCAL l_OTHER_CELL_TYPE%%, l_keyArray%%, l_size%%, l_idsWithTypeList%%, l_key%%, l_basicPlatormGeographicMapCellType%%, l_index%%, jfirst_N69353%%
   l_tileTypeToTileIdsMap%% = p_tileTypeToTileIdsMap%%
   l_maxTileId%% = p_maxTileId%%
   jv%% = FNGeographicMapCellTypeFactory__init_0(this%%)
@@ -51,19 +51,19 @@ DEF FNBasicTopViewGeographicMapCellTypeFactory__init_2(this%%, p_tileTypeToTileI
   l_STAIRS_UP_CELL_TYPE%% = l_BLOCK_CELL_TYPE%%
   l_STAIRS_DOWN_CELL_TYPE%% = l_BLOCK_CELL_TYPE%%
   l_OTHER_CELL_TYPE%% = l_BLOCK_CELL_TYPE%%
-  l_keyArray%% = FNjm_getKeysAsArray_1__hO(FNHashtableUtil__s_getInstance_0, l_tileTypeToTileIdsMap%%)
+  l_keyArray%% = FNjm_getKeysAsArray_1__hO__xABHashtable(FNHashtableUtil__s_getInstance_0, l_tileTypeToTileIdsMap%%)
   IF (jexc%% <> 0) THEN = 0
   l_size%% = FNjr_alen(l_keyArray%%)
   l_idsWithTypeList%% = 0
   l_key%% = 0
   l_basicPlatormGeographicMapCellType%% = 0
   l_index%% = 0
-  jfirst_N69310%% = TRUE
+  jfirst_N69353%% = TRUE
   REPEAT
-    IF (NOT jfirst_N69310%%) THEN
+    IF (NOT jfirst_N69353%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N69310%% = FALSE
+    jfirst_N69353%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     l_key%% = FNjr_aget(l_keyArray%%, l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -156,7 +156,7 @@ DEF FNBasicTopViewGeographicMapCellTypeFactory__m_getEmptyType_0(this%%)
 DEF FNBasicTopViewGeographicMapCellTypeFactory__m_isPath_1__pO(this%%, p_cellType%%)
   LOCAL l_cellType%%
   l_cellType%% = p_cellType%%
-  IF (FNjm_isType_1__hO(FNBasicTopViewGeographicMapCellTypeFactory__uget_FLOOR_CELL_TYPE(this%%), l_cellType%%) <> 0) THEN = 1
+  IF (FNjm_isType_1__hO__xGeographicMapCellType(FNBasicTopViewGeographicMapCellTypeFactory__uget_FLOOR_CELL_TYPE(this%%), l_cellType%%) <> 0) THEN = 1
   = 0
   = 0
 = 0

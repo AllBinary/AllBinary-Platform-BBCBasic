@@ -223,7 +223,7 @@ DEF FNRTSLayer__new_16(p_remoteInfo%%, p_groupInterface%%, p_rootName%%, p_name%
 DEF FNRTSLayer__m_setAllBinaryGameLayerManager_1__pO(this%%, p_allBinaryGameLayerManager%%)
   LOCAL l_allBinaryGameLayerManager%%, l_geographicMapCompositeInterface%%, l_geographicMapInterface%%, l_tiledLayer%%, l_viewPosition2%%
   l_allBinaryGameLayerManager%% = p_allBinaryGameLayerManager%%
-  jv%% = FNMultiPlayerGameLayer__m_setAllBinaryGameLayerManager_1__hO(this%%, l_allBinaryGameLayerManager%%)
+  jv%% = FNMultiPlayerGameLayer__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(this%%, l_allBinaryGameLayerManager%%)
   IF (jexc%% <> 0) THEN = 0
   l_geographicMapCompositeInterface%% = FNRTSLayer__uget_allBinaryGameLayerManagerP(this%%)
   l_geographicMapInterface%% = FNjr_aget(FNjm_getGeographicMapInterface_0(l_geographicMapCompositeInterface%%), 0)
@@ -232,23 +232,23 @@ DEF FNRTSLayer__m_setAllBinaryGameLayerManager_1__pO(this%%, p_allBinaryGameLaye
   IF (jexc%% <> 0) THEN = 0
   l_viewPosition2%% = FNjm_getViewPosition_0(this%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_setTiledLayer_1__hO(l_viewPosition2%%, l_tiledLayer%%)
+  jv%% = FNjm_setTiledLayer_1__hO__xAllBinaryTiledLayer(l_viewPosition2%%, l_tiledLayer%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_updateWaypointBehavior_1__hO(this%%, l_geographicMapInterface%%)
+  jv%% = FNjm_updateWaypointBehavior_1__hO__xBasicGeographicMap(this%%, l_geographicMapInterface%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
 DEF FNRTSLayer__m_updateWaypointBehavior_1__pO(this%%, p_geographicMapInterface%%)
   LOCAL l_geographicMapInterface%%
   l_geographicMapInterface%% = p_geographicMapInterface%%
-  jv%% = FNjm_update_1__hO(FNRTSLayer__uget_geographicMapCellPositionAreaBase(this%%), l_geographicMapInterface%%)
+  jv%% = FNjm_update_1__hO__xBasicGeographicMap(FNRTSLayer__uget_geographicMapCellPositionAreaBase(this%%), l_geographicMapInterface%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
 DEF FNRTSLayer__m_construct_1__pO(this%%, p_rtsPlayerLayerInterface%%)
   LOCAL l_rtsPlayerLayerInterface%%
   l_rtsPlayerLayerInterface%% = p_rtsPlayerLayerInterface%%
-  jv%% = FNjm_addListener_1__hO(FNViewPositionEventHandler__s_getInstance_0, this%%)
+  jv%% = FNjm_addListener_1__hO__xAllBinaryLayer(FNViewPositionEventHandler__s_getInstance_0, this%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNRTSLayer__uset_animationInterface(this%%, FNRTSLayer__uget_buildAnimationInterface(this%%))
   jv%% = FNRTSLayer__uset_hackVerticleBuild(this%%, 0)
@@ -305,7 +305,7 @@ DEF FNRTSLayer__m_processTick_1__pO(this%%, p_allBinaryLayerManager%%)
   l_allBinaryLayerManager%% = p_allBinaryLayerManager%%
   REPEAT
     IF (FNjm_isCompleted_0(this%%) <> 0) THEN
-      jv%% = FNjm_processBuiltTick_1__hO(this%%, l_allBinaryLayerManager%%)
+      jv%% = FNjm_processBuiltTick_1__hO__xAllBinaryLayerManager(this%%, l_allBinaryLayerManager%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
     ELSE
       jv%% = FNjm_build_0(this%%)
@@ -353,7 +353,7 @@ DEF FNRTSLayer__m_onMovementFound_1__pO(this%%, p_trackingEvent%%)
 DEF FNRTSLayer__m_paint_1__pO(this%%, p_graphics%%)
   LOCAL l_graphics%%, l_viewPosition%%, l_viewX%%, l_viewY%%
   l_graphics%% = p_graphics%%
-  jv%% = FNMultiPlayerGameLayer__m_paintFirst_1__hO(this%%, l_graphics%%)
+  jv%% = FNMultiPlayerGameLayer__m_paintFirst_1__hO__xGraphics(this%%, l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   l_viewPosition%% = FNjm_getViewPosition_0(this%%)
   IF (jexc%% <> 0) THEN = 0
@@ -361,7 +361,7 @@ DEF FNRTSLayer__m_paint_1__pO(this%%, p_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   l_viewY%% = FNjm_getY_0(l_viewPosition%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_paintXY_3__hOII(FNjm_getAnimationInterface_0(this%%), l_graphics%%, l_viewX%%, l_viewY%%)
+  jv%% = FNjm_paintXY_3__hOII__xGraphics_int_int(FNjm_getAnimationInterface_0(this%%), l_graphics%%, l_viewX%%, l_viewY%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
@@ -464,11 +464,11 @@ DEF FNRTSLayer__m_setAnimationInterface_1__pO(this%%, p_animationInterface%%)
 DEF FNRTSLayer__m_setTarget_1__pO(this%%, p_targetGameLayer%%)
   LOCAL l_targetGameLayer%%, l_anotherTargetDistance%%, l_waypointBehaviorBase%%
   l_targetGameLayer%% = p_targetGameLayer%%
-  l_anotherTargetDistance%% = FNjm_getDistance_2__hOO(FNRTSLayer__uget_layerDistanceUtil(this%%), this%%, l_targetGameLayer%%)
+  l_anotherTargetDistance%% = FNjm_getDistance_2__hOO__xAllBinaryLayer_AllBinaryLayer(FNRTSLayer__uget_layerDistanceUtil(this%%), this%%, l_targetGameLayer%%)
   IF (jexc%% <> 0) THEN = 0
   l_waypointBehaviorBase%% = FNjm_getWaypointBehavior_0(this%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_setTargetWithDistance_2__hOI(l_waypointBehaviorBase%%, l_targetGameLayer%%, l_anotherTargetDistance%%)
+  jv%% = FNjm_setTargetWithDistance_2__hOI__xPathFindingLayerInterface_int(l_waypointBehaviorBase%%, l_targetGameLayer%%, l_anotherTargetDistance%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

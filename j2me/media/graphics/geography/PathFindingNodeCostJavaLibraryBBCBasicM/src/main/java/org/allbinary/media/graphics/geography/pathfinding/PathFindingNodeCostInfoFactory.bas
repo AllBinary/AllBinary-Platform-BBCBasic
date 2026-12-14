@@ -30,36 +30,44 @@ DEF FNPathFindingNodeCostInfoFactory__new_1(p_max%%)
   = this%%
 = 0
 DEF FNPathFindingNodeCostInfoFactory__m_create_5__pOOOLL(this%%, p_geographicMapInterface%%, p_goingToGeographicMapCellPosition%%, p_geographicMapCellPosition%%, p_costFromStart%%, p_costToEnd%%)
-  LOCAL l_geographicMapInterface%%, l_goingToGeographicMapCellPosition%%, l_geographicMapCellPosition%%, l_costFromStart%%, l_costToEnd%%
+  LOCAL l_geographicMapInterface%%, l_goingToGeographicMapCellPosition%%, l_geographicMapCellPosition%%, l_costFromStart%%, l_costToEnd%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%
   l_geographicMapInterface%% = p_geographicMapInterface%%
   l_goingToGeographicMapCellPosition%% = p_goingToGeographicMapCellPosition%%
   l_geographicMapCellPosition%% = p_geographicMapCellPosition%%
   l_costFromStart%% = p_costFromStart%%
   l_costToEnd%% = p_costToEnd%%
-  jv%% = FNjm_getInstance_4__hOOLL(this%%, l_goingToGeographicMapCellPosition%%, l_geographicMapCellPosition%%, l_costFromStart%%, l_costToEnd%%)
+  jt_2%% = this%%
+  jt_0%% = l_goingToGeographicMapCellPosition%%
+  jt_3%% = jt_0%%
+  jt_1%% = l_geographicMapCellPosition%%
+  jv%% = FNjm_getInstance_4__hOOLL__xGeographicMapCellPosition_GeographicMapCellPosition_long_long(jt_2%%, jt_3%%, jt_1%%, l_costFromStart%%, l_costToEnd%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
 DEF FNPathFindingNodeCostInfoFactory__m_getInstance_4__pOOLL(this%%, p_goingToGeographicMapCellPosition%%, p_geographicMapCellPosition%%, p_costFromStart%%, p_costToEnd%%)
-  LOCAL l_goingToGeographicMapCellPosition%%, l_geographicMapCellPosition%%, l_costFromStart%%, l_costToEnd%%, l_pathFindingNodeCostInfo%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%
-  LOCAL jt_4%%
+  LOCAL l_goingToGeographicMapCellPosition%%, l_geographicMapCellPosition%%, l_costFromStart%%, l_costToEnd%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, l_pathFindingNodeCostInfo%%
+  LOCAL jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%
   l_goingToGeographicMapCellPosition%% = p_goingToGeographicMapCellPosition%%
   l_geographicMapCellPosition%% = p_geographicMapCellPosition%%
   l_costFromStart%% = p_costFromStart%%
   l_costToEnd%% = p_costToEnd%%
-  l_pathFindingNodeCostInfo%% = FNjm_getInstance_2__hOO(this%%, l_goingToGeographicMapCellPosition%%, l_geographicMapCellPosition%%)
+  jt_2%% = this%%
+  jt_0%% = l_goingToGeographicMapCellPosition%%
+  jt_3%% = jt_0%%
+  jt_1%% = l_geographicMapCellPosition%%
+  l_pathFindingNodeCostInfo%% = FNjm_getInstance_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition(jt_2%%, jt_3%%, jt_1%%)
   IF (jexc%% <> 0) THEN = 0
   IF (l_pathFindingNodeCostInfo%% = 0) THEN
     l_pathFindingNodeCostInfo%% = FNPathFindingNodeCostInfo__new_2(l_costFromStart%%, l_costToEnd%%)
     IF (jexc%% <> 0) THEN = 0
     jv%% = FNjm_setCalculatedTotalCost_0(l_pathFindingNodeCostInfo%%)
     IF (jexc%% <> 0) THEN = 0
-    jt_0%% = FNjr_aget(FNPathFindingNodeCostInfoFactory__uget_pathFindingNodeCostInfoAdjacencyList(this%%), FNjm_getId_0(l_geographicMapCellPosition%%))
-    jt_3%% = jt_0%%
-    jt_1%% = FNjm_getId_0(l_goingToGeographicMapCellPosition%%)
-    jt_4%% = jt_1%%
-    jt_2%% = l_pathFindingNodeCostInfo%%
-    jv%% = FNjr_aset(jt_3%%, jt_4%%, jt_2%%)
+    jt_4%% = FNjr_aget(FNPathFindingNodeCostInfoFactory__uget_pathFindingNodeCostInfoAdjacencyList(this%%), FNjm_getId_0(l_geographicMapCellPosition%%))
+    jt_7%% = jt_4%%
+    jt_5%% = FNjm_getId_0(l_goingToGeographicMapCellPosition%%)
+    jt_8%% = jt_5%%
+    jt_6%% = l_pathFindingNodeCostInfo%%
+    jv%% = FNjr_aset(jt_7%%, jt_8%%, jt_6%%)
     IF (jexc%% <> 0) THEN = 0
   ELSE
     jv%% = FNjm_setCostFromStart_1__hL(l_pathFindingNodeCostInfo%%, l_costFromStart%%)
@@ -83,11 +91,15 @@ DEF FNPathFindingNodeCostInfoFactory__m_getInstance_2__pOO(this%%, p_goingToFrom
   = 0
 = 0
 DEF FNPathFindingNodeCostInfoFactory__m_getTotalCost_3__pOOO(this%%, p_geographicMapInterface%%, p_comingFromGeographicMapCellPosition%%, p_geographicMapCellPosition%%)
-  LOCAL l_geographicMapInterface%%, l_comingFromGeographicMapCellPosition%%, l_geographicMapCellPosition%%
+  LOCAL l_geographicMapInterface%%, l_comingFromGeographicMapCellPosition%%, l_geographicMapCellPosition%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%
   l_geographicMapInterface%% = p_geographicMapInterface%%
   l_comingFromGeographicMapCellPosition%% = p_comingFromGeographicMapCellPosition%%
   l_geographicMapCellPosition%% = p_geographicMapCellPosition%%
-  = FNjgetf_totalCostP(FNjm_getInstance_2__hOO(this%%, l_comingFromGeographicMapCellPosition%%, l_geographicMapCellPosition%%))
+  jt_2%% = this%%
+  jt_0%% = l_comingFromGeographicMapCellPosition%%
+  jt_3%% = jt_0%%
+  jt_1%% = l_geographicMapCellPosition%%
+  = FNjgetf_totalCostP(FNjm_getInstance_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition(jt_2%%, jt_3%%, jt_1%%))
   = 0
 = 0
 

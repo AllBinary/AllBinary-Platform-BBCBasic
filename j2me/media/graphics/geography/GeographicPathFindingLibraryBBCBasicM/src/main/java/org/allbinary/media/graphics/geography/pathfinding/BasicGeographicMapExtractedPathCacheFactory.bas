@@ -54,7 +54,7 @@ DEF FNBasicGeographicMapExtractedPathCacheFactory__m_init_2__pII(this%%, p_maxCo
       ENDIF
       jfirst_N66590%% = FALSE
       IF (NOT (l_index%% >= FNBasicGeographicMapExtractedPathCacheFactory__uget_maxConcurrentPaths(this%%))) THEN EXIT REPEAT
-      jv%% = FNjm_add_1__hO(FNBasicGeographicMapExtractedPathCacheFactory__uget_list(this%%), FNBasicArrayListS__new_1(l_maxPaths%%))
+      jv%% = FNjm_add_1__hO__xBasicArrayListS(FNBasicGeographicMapExtractedPathCacheFactory__uget_list(this%%), FNBasicArrayListS__new_1(l_maxPaths%%))
       IF (jexc%% <> 0) THEN EXIT REPEAT
     UNTIL FALSE
     IF (jexc%% <> 0) THEN = 0
@@ -76,7 +76,7 @@ DEF FNBasicGeographicMapExtractedPathCacheFactory__m_release_1__pO(this%%, p_lis
   l_list%% = p_list%%
   jv%% = FNjm_clear_0(l_list%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_add_1__hO(FNBasicGeographicMapExtractedPathCacheFactory__uget_list(this%%), l_list%%)
+  jv%% = FNjm_add_1__hO__xBasicArrayList(FNBasicGeographicMapExtractedPathCacheFactory__uget_list(this%%), l_list%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

@@ -72,7 +72,7 @@ DEF FNGameCommandCanvas__init_4(this%%, p_cmdListener%%, p_name%%, p_backgroundB
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNGameCommandCanvas__uset_backgroundColor(this%%, FNjm_intValue_0(FNGameCommandCanvas__uget_backgroundBasicColor(this%%)))
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_initCommands_1__hO(this%%, l_cmdListener%%)
+  jv%% = FNjm_initCommands_1__hO__xCommandListener(this%%, l_cmdListener%%)
   IF (jexc%% <> 0) THEN = 0
   IF (l_cmdListener%% <> FNNullCommandListener__sget_NULL_COMMAND_LISTENER) THEN
     REPEAT
@@ -116,7 +116,7 @@ DEF FNGameCommandCanvas__m_updateMeasurement_1__pO(this%%, p_graphics%%)
     jt_0%% = FNjm_append_1__hS(FNStringMaker__new_0, FNjgetf_START(FNGameCommandCanvas__uget_commonStrings(this%%)))
     jt_2%% = jt_0%%
     jt_1%% = FNjgetf_FD_WIDTH(FNGameCommandCanvas__uget_canvasStrings(this%%))
-    jt_3%% = FNjm_appendint_1__hI(FNjm_append_1__hS(jt_2%%, jt_1%%), FNMyFontProcessor__s_defaultCharWidth_1__hO(l_font%%))
+    jt_3%% = FNjm_appendint_1__hI(FNjm_append_1__hS(jt_2%%, jt_1%%), FNMyFontProcessor__s_defaultCharWidth_1__hO__xFont(l_font%%))
     jt_5%% = jt_3%%
     jt_4%% = FNjgetf_FD_HEIGHT(FNGameCommandCanvas__uget_canvasStrings(this%%))
     jt_7%% = FNjm_toString_0(FNjm_appendint_1__hI(FNjm_append_1__hS(jt_5%%, jt_4%%), FNjm_getHeight_0(l_font%%)))
@@ -187,17 +187,19 @@ DEF FNGameCommandCanvas__m_initCommands_1__pO(this%%, p_cmdListener%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_addCommand_1__hU(this%%, FNjgetf_CLOSE_AND_SHOW_GAME_CANVAS(FNGameCommandsFactory__s_getInstance_0))
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_setCommandListener_1__hO(this%%, l_cmdListener%%)
+  jv%% = FNjm_setCommandListener_1__hO__xCommandListener(this%%, l_cmdListener%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
 DEF FNGameCommandCanvas__m_initMenu_0(this%%)
-  LOCAL l_form%%
+  LOCAL l_form%%, jt_0%%, jt_1%%
   l_form%% = FNjm_createForm_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNGameCommandCanvas__uset_menuForm(this%%, l_form%%)
   IF (l_form%% <> FNScrollSelectionFormNoneFactory__s_getInstance_0) THEN
-    jv%% = FNjm_setMenuInputProcessor_1__hO(this%%, FNImmediateCommandFormInputProcessor__new_4(FNBasicArrayListD__new_0, (-1), this%%, l_form%%))
+    jt_1%% = this%%
+    jt_0%% = FNImmediateCommandFormInputProcessor__new_4(FNBasicArrayListD__new_0, (-1), this%%, l_form%%)
+    jv%% = FNjm_setMenuInputProcessor_1__hO__xImmediateCommandFormInputProcessor(jt_1%%, jt_0%%)
     IF (jexc%% <> 0) THEN = 0
     jv%% = FNGameCommandCanvas__uset_menuPaintable(this%%, FNFormPaintable__new_1(l_form%%))
     IF (jexc%% <> 0) THEN = 0
@@ -348,8 +350,8 @@ DEF FNGameCommandCanvas__m_keyRepeatedByDevice_2__pII(this%%, p_keyCode%%, p_dev
   = 0
 = 0
 DEF FNGameCommandCanvas__m_addGameKeyEvent_3__pIIZ(this%%, p_keyCode%%, p_deviceId%%, p_repeated%%)
-  LOCAL l_keyCode%%, l_deviceId%%, l_repeated%%, l_gameKey%%, l_gameKeyEvent%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, l_e%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%
-  LOCAL jt_11%%, jt_12%%
+  LOCAL l_keyCode%%, l_deviceId%%, l_repeated%%, l_gameKey%%, l_gameKeyEvent%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, l_e%%, jt_8%%, jt_9%%, jt_10%%
+  LOCAL jt_11%%, jt_12%%, jt_13%%
   l_keyCode%% = p_keyCode%%
   l_deviceId%% = p_deviceId%%
   l_repeated%% = p_repeated%%
@@ -359,44 +361,45 @@ DEF FNGameCommandCanvas__m_addGameKeyEvent_3__pIIZ(this%%, p_keyCode%%, p_device
     IF (l_gameKey%% <> FNjgetf_NONE(FNGameCommandCanvas__uget_gameKeyFactory(this%%))) THEN
       l_gameKeyEvent%% = FNjm_getInstanceForInput_2__hOO(FNGameCommandCanvas__uget_gameKeyEventFactory(this%%), this%%, l_gameKey%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
-      jv%% = FNjm_fireEvent_1__hO(FNGameCommandCanvas__uget_downGameKeyEventHandler(this%%), l_gameKeyEvent%%)
+      jv%% = FNjm_fireEvent_1__hO__xGameKeyEvent(FNGameCommandCanvas__uget_downGameKeyEventHandler(this%%), l_gameKeyEvent%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
-      jv%% = FNjm_fireEvent_1__hO(FNjm_getInstanceForDevice_1__hI(FNGameCommandCanvas__uget_downGameKeyEventHandler(this%%), l_deviceId%%), l_gameKeyEvent%%)
+      jt_0%% = FNjm_getInstanceForDevice_1__hI(FNGameCommandCanvas__uget_downGameKeyEventHandler(this%%), l_deviceId%%)
+      jv%% = FNjm_fireEvent_1__hO__xGameKeyEvent(jt_0%%, l_gameKeyEvent%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
     ELSE
-      jt_1%% = FNGameCommandCanvas__uget_logUtil(this%%)
-      jt_3%% = jt_1%%
-      jt_0%% = FNjm_appendint_1__hI(FNjm_append_1__hS(FNStringMaker__new_0, FNjgetf_NO_KEY(FNGameCommandCanvas__uget_gameInputStrings(this%%))), l_keyCode%%)
-      jt_4%% = FNjm_toString_0(jt_0%%)
-      jt_5%% = this%%
-      jt_2%% = FNjgetf_ADD_KEY_EVENT(FNGameCommandCanvas__uget_gameInputStrings(this%%))
-      jv%% = FNjm_putF_3__hSOS(jt_3%%, jt_4%%, jt_5%%, jt_2%%)
+      jt_2%% = FNGameCommandCanvas__uget_logUtil(this%%)
+      jt_4%% = jt_2%%
+      jt_1%% = FNjm_appendint_1__hI(FNjm_append_1__hS(FNStringMaker__new_0, FNjgetf_NO_KEY(FNGameCommandCanvas__uget_gameInputStrings(this%%))), l_keyCode%%)
+      jt_5%% = FNjm_toString_0(jt_1%%)
+      jt_6%% = this%%
+      jt_3%% = FNjgetf_ADD_KEY_EVENT(FNGameCommandCanvas__uget_gameInputStrings(this%%))
+      jv%% = FNjm_putF_3__hSOS(jt_4%%, jt_5%%, jt_6%%, jt_3%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
     ENDIF
     EXIT REPEAT
   UNTIL FALSE
-  jt_6%% = (jexc%% <> 0)
-  IF jt_6%% THEN
-    jt_6%% = FNjr_catch(jcid_Exception%%)
+  jt_7%% = (jexc%% <> 0)
+  IF jt_7%% THEN
+    jt_7%% = FNjr_catch(jcid_Exception%%)
   ENDIF
-  IF jt_6%% THEN
+  IF jt_7%% THEN
     l_e%% = jexc%%
     jexc%% = 0
-    jt_7%% = FNGameCommandCanvas__uget_logUtil(this%%)
-    jt_10%% = jt_7%%
-    jt_8%% = FNjr_str(jls_63e7df8783eba40b%%)
+    jt_8%% = FNGameCommandCanvas__uget_logUtil(this%%)
     jt_11%% = jt_8%%
-    jt_12%% = this%%
-    jt_9%% = FNjgetf_ADD_KEY_EVENT(FNGameCommandCanvas__uget_gameInputStrings(this%%))
-    jv%% = FNjm_put_4__hSOSU(jt_10%%, jt_11%%, jt_12%%, jt_9%%, l_e%%)
+    jt_9%% = FNjr_str(jls_63e7df8783eba40b%%)
+    jt_12%% = jt_9%%
+    jt_13%% = this%%
+    jt_10%% = FNjgetf_ADD_KEY_EVENT(FNGameCommandCanvas__uget_gameInputStrings(this%%))
+    jv%% = FNjm_put_4__hSOSU(jt_11%%, jt_12%%, jt_13%%, jt_10%%, l_e%%)
     IF (jexc%% <> 0) THEN = 0
   ENDIF
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
 DEF FNGameCommandCanvas__m_removeGameKeyEvent_3__pIIZ(this%%, p_keyCode%%, p_deviceId%%, p_repeated%%)
-  LOCAL l_keyCode%%, l_deviceId%%, l_repeated%%, l_gameKey%%, l_gameKeyEvent%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, l_e%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%
-  LOCAL jt_11%%, jt_12%%
+  LOCAL l_keyCode%%, l_deviceId%%, l_repeated%%, l_gameKey%%, l_gameKeyEvent%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, l_e%%, jt_8%%, jt_9%%, jt_10%%
+  LOCAL jt_11%%, jt_12%%, jt_13%%
   l_keyCode%% = p_keyCode%%
   l_deviceId%% = p_deviceId%%
   l_repeated%% = p_repeated%%
@@ -406,36 +409,37 @@ DEF FNGameCommandCanvas__m_removeGameKeyEvent_3__pIIZ(this%%, p_keyCode%%, p_dev
     IF (l_gameKey%% <> FNjgetf_NONE(FNGameCommandCanvas__uget_gameKeyFactory(this%%))) THEN
       l_gameKeyEvent%% = FNjm_getInstanceForInput_2__hOO(FNGameCommandCanvas__uget_gameKeyEventFactory(this%%), this%%, l_gameKey%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
-      jv%% = FNjm_fireEvent_1__hO(FNGameCommandCanvas__uget_upGameKeyEventHandler(this%%), l_gameKeyEvent%%)
+      jv%% = FNjm_fireEvent_1__hO__xGameKeyEvent(FNGameCommandCanvas__uget_upGameKeyEventHandler(this%%), l_gameKeyEvent%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
-      jv%% = FNjm_fireEvent_1__hO(FNjm_getInstanceForDevice_1__hI(FNGameCommandCanvas__uget_upGameKeyEventHandler(this%%), l_deviceId%%), l_gameKeyEvent%%)
+      jt_0%% = FNjm_getInstanceForDevice_1__hI(FNGameCommandCanvas__uget_upGameKeyEventHandler(this%%), l_deviceId%%)
+      jv%% = FNjm_fireEvent_1__hO__xGameKeyEvent(jt_0%%, l_gameKeyEvent%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
     ELSE
-      jt_1%% = FNGameCommandCanvas__uget_logUtil(this%%)
-      jt_3%% = jt_1%%
-      jt_0%% = FNjm_appendint_1__hI(FNjm_append_1__hS(FNStringMaker__new_0, FNjgetf_NO_KEY(FNGameCommandCanvas__uget_gameInputStrings(this%%))), l_keyCode%%)
-      jt_4%% = FNjm_toString_0(jt_0%%)
-      jt_5%% = this%%
-      jt_2%% = FNjgetf_REMOVE_KEY_EVENT(FNGameCommandCanvas__uget_gameInputStrings(this%%))
-      jv%% = FNjm_putF_3__hSOS(jt_3%%, jt_4%%, jt_5%%, jt_2%%)
+      jt_2%% = FNGameCommandCanvas__uget_logUtil(this%%)
+      jt_4%% = jt_2%%
+      jt_1%% = FNjm_appendint_1__hI(FNjm_append_1__hS(FNStringMaker__new_0, FNjgetf_NO_KEY(FNGameCommandCanvas__uget_gameInputStrings(this%%))), l_keyCode%%)
+      jt_5%% = FNjm_toString_0(jt_1%%)
+      jt_6%% = this%%
+      jt_3%% = FNjgetf_REMOVE_KEY_EVENT(FNGameCommandCanvas__uget_gameInputStrings(this%%))
+      jv%% = FNjm_putF_3__hSOS(jt_4%%, jt_5%%, jt_6%%, jt_3%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
     ENDIF
     EXIT REPEAT
   UNTIL FALSE
-  jt_6%% = (jexc%% <> 0)
-  IF jt_6%% THEN
-    jt_6%% = FNjr_catch(jcid_Exception%%)
+  jt_7%% = (jexc%% <> 0)
+  IF jt_7%% THEN
+    jt_7%% = FNjr_catch(jcid_Exception%%)
   ENDIF
-  IF jt_6%% THEN
+  IF jt_7%% THEN
     l_e%% = jexc%%
     jexc%% = 0
-    jt_7%% = FNGameCommandCanvas__uget_logUtil(this%%)
-    jt_10%% = jt_7%%
-    jt_8%% = FNjr_str(jls_63e7df8783eba40b%%)
+    jt_8%% = FNGameCommandCanvas__uget_logUtil(this%%)
     jt_11%% = jt_8%%
-    jt_12%% = this%%
-    jt_9%% = FNjgetf_REMOVE_KEY_EVENT(FNGameCommandCanvas__uget_gameInputStrings(this%%))
-    jv%% = FNjm_put_4__hSOSU(jt_10%%, jt_11%%, jt_12%%, jt_9%%, l_e%%)
+    jt_9%% = FNjr_str(jls_63e7df8783eba40b%%)
+    jt_12%% = jt_9%%
+    jt_13%% = this%%
+    jt_10%% = FNjgetf_REMOVE_KEY_EVENT(FNGameCommandCanvas__uget_gameInputStrings(this%%))
+    jv%% = FNjm_put_4__hSOSU(jt_11%%, jt_12%%, jt_13%%, jt_10%%, l_e%%)
     IF (jexc%% <> 0) THEN = 0
   ENDIF
   IF (jexc%% <> 0) THEN = 0
@@ -444,9 +448,9 @@ DEF FNGameCommandCanvas__m_removeGameKeyEvent_3__pIIZ(this%%, p_keyCode%%, p_dev
 DEF FNGameCommandCanvas__m_paint_1__pO(this%%, p_graphics%%)
   LOCAL l_graphics%%
   l_graphics%% = p_graphics%%
-  jv%% = FNjm_process_1__hO(FNGameCommandCanvas__uget_myFontProcessor(this%%), l_graphics%%)
+  jv%% = FNjm_process_1__hO__xGraphics(FNGameCommandCanvas__uget_myFontProcessor(this%%), l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_paint_1__hO(FNGameCommandCanvas__uget_menuPaintable(this%%), l_graphics%%)
+  jv%% = FNjm_paint_1__hO__xGraphics(FNGameCommandCanvas__uget_menuPaintable(this%%), l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_repaint_1__hO(FNGameCommandCanvas__uget_repaintBehavior(this%%), this%%)
   IF (jexc%% <> 0) THEN = 0

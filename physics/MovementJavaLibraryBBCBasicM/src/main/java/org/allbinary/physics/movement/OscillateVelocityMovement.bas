@@ -37,7 +37,7 @@ DEF FNOscillateVelocityMovement__new_3(p_speedBasicDecimal%%, p_oscillateMin%%, 
 DEF FNOscillateVelocityMovement__m_process_1__pO(this%%, p_layer%%)
   LOCAL l_layer%%
   l_layer%% = p_layer%%
-  jv%% = FNBasicConstantVelocityMovement__m_process_1__hO(this%%, l_layer%%)
+  jv%% = FNBasicConstantVelocityMovement__m_process_1__hO__xAllBinaryGameLayer(this%%, l_layer%%)
   IF (jexc%% <> 0) THEN = 0
   IF (FNOscillateVelocityMovement__uget_oscillate(this%%) < FNOscillateVelocityMovement__uget_oscillateMin(this%%)) THEN
     jv%% = FNOscillateVelocityMovement__uset_oscillatePositive(this%%, 1)

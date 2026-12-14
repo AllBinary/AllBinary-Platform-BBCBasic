@@ -83,7 +83,7 @@ DEF FNSVGAsJSONSimpleLoader__s_getInstance_0
   = 0
 = 0
 DEF FNSVGAsJSONSimpleLoader__m_load_1__pS(this%%, p_svgAsJson%%)
-  LOCAL l_svgAsJson%%, l_root%%, l_svgValue%%, jt_0%%, l_svg%%, l_pointVector%%, l_objectArray%%, l_size%%, l_index%%, jfirst_N70533%%, l_key%%, l_value%%, jt_1%%, jt_2%%
+  LOCAL l_svgAsJson%%, l_root%%, l_svgValue%%, jt_0%%, l_svg%%, l_pointVector%%, l_objectArray%%, l_size%%, l_index%%, jfirst_N71140%%, l_key%%, l_value%%, jt_1%%, jt_2%%
   LOCAL l_e%%
   l_svgAsJson%% = p_svgAsJson%%
   IF (l_svgAsJson%% = 0) THEN = FNSVGAsJSONSimpleLoader__uget_EMPTY_POINTS(this%%)
@@ -95,7 +95,7 @@ DEF FNSVGAsJSONSimpleLoader__m_load_1__pS(this%%, p_svgAsJson%%)
     IF (l_svgValue%% = 0) THEN
       jt_0%% = l_root%%
     ELSE
-      jt_0%% = FNjm_asObject_2__hOS(this%%, l_svgValue%%, FNSVGAsJSONSimpleLoader__uget_KEY_SVG(this%%))
+      jt_0%% = FNjm_asObject_2__hOS__xAny_String(this%%, l_svgValue%%, FNSVGAsJSONSimpleLoader__uget_KEY_SVG(this%%))
     ENDIF
     l_svg%% = jt_0%%
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -105,12 +105,12 @@ DEF FNSVGAsJSONSimpleLoader__m_load_1__pS(this%%, p_svgAsJson%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     l_size%% = FNjr_alen(l_objectArray%%)
     l_index%% = 0
-    jfirst_N70533%% = TRUE
+    jfirst_N71140%% = TRUE
     REPEAT
-      IF (NOT jfirst_N70533%%) THEN
+      IF (NOT jfirst_N71140%%) THEN
         l_index%% = FNji((l_index%% + 1))
       ENDIF
-      jfirst_N70533%% = FALSE
+      jfirst_N71140%% = FALSE
       IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
       l_key%% = FNjr_aget(l_objectArray%%, l_index%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -136,7 +136,7 @@ DEF FNSVGAsJSONSimpleLoader__m_load_1__pS(this%%, p_svgAsJson%%)
       ENDIF
     UNTIL FALSE
     IF (jexc%% <> 0) THEN EXIT REPEAT
-    = FNjm_toPoints_1__hO(this%%, l_pointVector%%)
+    = FNjm_toPoints_1__hO__xBasicArrayList(this%%, l_pointVector%%)
     EXIT REPEAT
   UNTIL FALSE
   jt_2%% = (jexc%% <> 0)
@@ -153,7 +153,7 @@ DEF FNSVGAsJSONSimpleLoader__m_load_1__pS(this%%, p_svgAsJson%%)
   = 0
 = 0
 DEF FNSVGAsJSONSimpleLoader__m_addShapes_3__pOOO(this%%, p_pointVector%%, p_value%%, p_shapeType%%)
-  LOCAL l_pointVector%%, l_value%%, l_shapeType%%, l_array%%, l_size%%, l_index%%, jfirst_N71428%%
+  LOCAL l_pointVector%%, l_value%%, l_shapeType%%, l_array%%, l_size%%, l_index%%, jfirst_N72035%%
   l_pointVector%% = p_pointVector%%
   l_value%% = p_value%%
   l_shapeType%% = p_shapeType%%
@@ -162,19 +162,19 @@ DEF FNSVGAsJSONSimpleLoader__m_addShapes_3__pOOO(this%%, p_pointVector%%, p_valu
     l_size%% = FNjm_length_0(l_array%%)
     IF (jexc%% <> 0) THEN = 0
     l_index%% = 0
-    jfirst_N71428%% = TRUE
+    jfirst_N72035%% = TRUE
     REPEAT
-      IF (NOT jfirst_N71428%%) THEN
+      IF (NOT jfirst_N72035%%) THEN
         l_index%% = FNji((l_index%% + 1))
       ENDIF
-      jfirst_N71428%% = FALSE
+      jfirst_N72035%% = FALSE
       IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
       jv%% = FNjm_addShape_3__hOUO(this%%, l_pointVector%%, FNjm_opt_1__hI(l_array%%, l_index%%), l_shapeType%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
     UNTIL FALSE
     IF (jexc%% <> 0) THEN = 0
   ELSE
-    jv%% = FNjm_addShape_3__hOOO(this%%, l_pointVector%%, l_value%%, l_shapeType%%)
+    jv%% = FNjm_addShape_3__hOOO__xBasicArrayList_Any_ShapeType(this%%, l_pointVector%%, l_value%%, l_shapeType%%)
     IF (jexc%% <> 0) THEN = 0
   ENDIF
   = 0
@@ -184,17 +184,17 @@ DEF FNSVGAsJSONSimpleLoader__m_addShape_3__pOOO(this%%, p_pointVector%%, p_value
   l_pointVector%% = p_pointVector%%
   l_value%% = p_value%%
   l_shapeType%% = p_shapeType%%
-  l_shape%% = FNjm_asObject_2__hOS(this%%, l_value%%, FNjm_getName_0(l_shapeType%%))
+  l_shape%% = FNjm_asObject_2__hOS__xAny_String(this%%, l_value%%, FNjm_getName_0(l_shapeType%%))
   IF (jexc%% <> 0) THEN = 0
   IF (l_shapeType%% = FNjgetf_LINE(FNSVGAsJSONSimpleLoader__uget_shapeTypeFactory(this%%))) THEN
-    jv%% = FNjm_addLine_2__hOO(this%%, l_pointVector%%, l_shape%%)
+    jv%% = FNjm_addLine_2__hOO__xBasicArrayList_JSONObject(this%%, l_pointVector%%, l_shape%%)
     IF (jexc%% <> 0) THEN = 0
   ELSE
     IF (l_shapeType%% = FNjgetf_CIRCLE(FNSVGAsJSONSimpleLoader__uget_shapeTypeFactory(this%%))) THEN
-      jv%% = FNjm_addCircle_2__hOO(this%%, l_pointVector%%, l_shape%%)
+      jv%% = FNjm_addCircle_2__hOO__xBasicArrayList_JSONObject(this%%, l_pointVector%%, l_shape%%)
       IF (jexc%% <> 0) THEN = 0
     ELSE
-      jv%% = FNjm_addRectangle_2__hOO(this%%, l_pointVector%%, l_shape%%)
+      jv%% = FNjm_addRectangle_2__hOO__xBasicArrayList_JSONObject(this%%, l_pointVector%%, l_shape%%)
       IF (jexc%% <> 0) THEN = 0
     ENDIF
   ENDIF
@@ -206,39 +206,39 @@ DEF FNSVGAsJSONSimpleLoader__m_addLine_2__pOO(this%%, p_pointVector%%, p_line%%)
   l_line%% = p_line%%
   jt_2%% = this%%
   jt_3%% = l_pointVector%%
-  jt_0%% = FNjm_readInt_2__hOS(this%%, l_line%%, FNSVGAsJSONSimpleLoader__uget_KEY_X1(this%%))
+  jt_0%% = FNjm_readInt_2__hOS__xJSONObject_String(this%%, l_line%%, FNSVGAsJSONSimpleLoader__uget_KEY_X1(this%%))
   jt_4%% = jt_0%%
-  jt_1%% = FNjm_readInt_2__hOS(this%%, l_line%%, FNSVGAsJSONSimpleLoader__uget_KEY_Y1(this%%))
-  jv%% = FNjm_addPoint_3__hOII(jt_2%%, jt_3%%, jt_4%%, jt_1%%)
+  jt_1%% = FNjm_readInt_2__hOS__xJSONObject_String(this%%, l_line%%, FNSVGAsJSONSimpleLoader__uget_KEY_Y1(this%%))
+  jv%% = FNjm_addPoint_3__hOII__xBasicArrayList_int_int(jt_2%%, jt_3%%, jt_4%%, jt_1%%)
   IF (jexc%% <> 0) THEN = 0
   jt_7%% = this%%
   jt_8%% = l_pointVector%%
-  jt_5%% = FNjm_readInt_2__hOS(this%%, l_line%%, FNSVGAsJSONSimpleLoader__uget_KEY_X2(this%%))
+  jt_5%% = FNjm_readInt_2__hOS__xJSONObject_String(this%%, l_line%%, FNSVGAsJSONSimpleLoader__uget_KEY_X2(this%%))
   jt_9%% = jt_5%%
-  jt_6%% = FNjm_readInt_2__hOS(this%%, l_line%%, FNSVGAsJSONSimpleLoader__uget_KEY_Y2(this%%))
-  jv%% = FNjm_addPoint_3__hOII(jt_7%%, jt_8%%, jt_9%%, jt_6%%)
+  jt_6%% = FNjm_readInt_2__hOS__xJSONObject_String(this%%, l_line%%, FNSVGAsJSONSimpleLoader__uget_KEY_Y2(this%%))
+  jv%% = FNjm_addPoint_3__hOII__xBasicArrayList_int_int(jt_7%%, jt_8%%, jt_9%%, jt_6%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_addSeparator_1__hO(this%%, l_pointVector%%)
+  jv%% = FNjm_addSeparator_1__hO__xBasicArrayList(this%%, l_pointVector%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
 DEF FNSVGAsJSONSimpleLoader__m_addCircle_2__pOO(this%%, p_pointVector%%, p_circle%%)
-  LOCAL l_pointVector%%, l_circle%%, l_cx%%, l_cy%%, l_radius%%, l_index%%, jfirst_N72520%%, jt_0#, jt_1#, jt_2#, l_angle%%, l_x%%, l_y%%
+  LOCAL l_pointVector%%, l_circle%%, l_cx%%, l_cy%%, l_radius%%, l_index%%, jfirst_N73127%%, jt_0#, jt_1#, jt_2#, l_angle%%, l_x%%, l_y%%
   l_pointVector%% = p_pointVector%%
   l_circle%% = p_circle%%
-  l_cx%% = FNjm_readInt_2__hOS(this%%, l_circle%%, FNSVGAsJSONSimpleLoader__uget_KEY_CX(this%%))
+  l_cx%% = FNjm_readInt_2__hOS__xJSONObject_String(this%%, l_circle%%, FNSVGAsJSONSimpleLoader__uget_KEY_CX(this%%))
   IF (jexc%% <> 0) THEN = 0
-  l_cy%% = FNjm_readInt_2__hOS(this%%, l_circle%%, FNSVGAsJSONSimpleLoader__uget_KEY_CY(this%%))
+  l_cy%% = FNjm_readInt_2__hOS__xJSONObject_String(this%%, l_circle%%, FNSVGAsJSONSimpleLoader__uget_KEY_CY(this%%))
   IF (jexc%% <> 0) THEN = 0
-  l_radius%% = FNjm_readInt_2__hOS(this%%, l_circle%%, FNSVGAsJSONSimpleLoader__uget_KEY_R(this%%))
+  l_radius%% = FNjm_readInt_2__hOS__xJSONObject_String(this%%, l_circle%%, FNSVGAsJSONSimpleLoader__uget_KEY_R(this%%))
   IF (jexc%% <> 0) THEN = 0
   l_index%% = 0
-  jfirst_N72520%% = TRUE
+  jfirst_N73127%% = TRUE
   REPEAT
-    IF (NOT jfirst_N72520%%) THEN
+    IF (NOT jfirst_N73127%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N72520%% = FALSE
+    jfirst_N73127%% = FALSE
     IF (NOT (l_index%% <= FNSVGAsJSONSimpleLoader__uget_CIRCLE_SEGMENTS(this%%))) THEN EXIT REPEAT
     jt_0# = FNjf(FNjd((FNjf(FNjd((FNjf(FNMath__sget_PI) * FNjf(4611686018427387904)))) * FNjf(FNjl2d(l_index%%)))))
     jt_2# = jt_0#
@@ -248,11 +248,11 @@ DEF FNSVGAsJSONSimpleLoader__m_addCircle_2__pOO(this%%, p_pointVector%%, p_circl
     IF (jexc%% <> 0) THEN EXIT REPEAT
     l_y%% = FNji(FNMath__s_round_1(FNjd((FNjf(FNjl2d(l_cy%%)) + FNjf(FNjd((FNjf(FNMath__s_sin_1(l_angle%%)) * FNjf(FNjl2d(l_radius%%)))))))))
     IF (jexc%% <> 0) THEN EXIT REPEAT
-    jv%% = FNjm_addPoint_3__hOII(this%%, l_pointVector%%, l_x%%, l_y%%)
+    jv%% = FNjm_addPoint_3__hOII__xBasicArrayList_int_int(this%%, l_pointVector%%, l_x%%, l_y%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
   UNTIL FALSE
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_addSeparator_1__hO(this%%, l_pointVector%%)
+  jv%% = FNjm_addSeparator_1__hO__xBasicArrayList(this%%, l_pointVector%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
@@ -260,25 +260,25 @@ DEF FNSVGAsJSONSimpleLoader__m_addRectangle_2__pOO(this%%, p_pointVector%%, p_re
   LOCAL l_pointVector%%, l_rectangle%%, l_x%%, l_y%%, l_width%%, l_height%%
   l_pointVector%% = p_pointVector%%
   l_rectangle%% = p_rectangle%%
-  l_x%% = FNjm_readInt_3__hOSI(this%%, l_rectangle%%, FNSVGAsJSONSimpleLoader__uget_KEY_X(this%%), 0)
+  l_x%% = FNjm_readInt_3__hOSI__xJSONObject_String_int(this%%, l_rectangle%%, FNSVGAsJSONSimpleLoader__uget_KEY_X(this%%), 0)
   IF (jexc%% <> 0) THEN = 0
-  l_y%% = FNjm_readInt_3__hOSI(this%%, l_rectangle%%, FNSVGAsJSONSimpleLoader__uget_KEY_Y(this%%), 0)
+  l_y%% = FNjm_readInt_3__hOSI__xJSONObject_String_int(this%%, l_rectangle%%, FNSVGAsJSONSimpleLoader__uget_KEY_Y(this%%), 0)
   IF (jexc%% <> 0) THEN = 0
-  l_width%% = FNjm_readInt_2__hOS(this%%, l_rectangle%%, FNjgetf_WIDTH(FNSVGAsJSONSimpleLoader__uget_graphicsStrings(this%%)))
+  l_width%% = FNjm_readInt_2__hOS__xJSONObject_String(this%%, l_rectangle%%, FNjgetf_WIDTH(FNSVGAsJSONSimpleLoader__uget_graphicsStrings(this%%)))
   IF (jexc%% <> 0) THEN = 0
-  l_height%% = FNjm_readInt_2__hOS(this%%, l_rectangle%%, FNjgetf_HEIGHT(FNSVGAsJSONSimpleLoader__uget_graphicsStrings(this%%)))
+  l_height%% = FNjm_readInt_2__hOS__xJSONObject_String(this%%, l_rectangle%%, FNjgetf_HEIGHT(FNSVGAsJSONSimpleLoader__uget_graphicsStrings(this%%)))
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_addPoint_3__hOII(this%%, l_pointVector%%, l_x%%, l_y%%)
+  jv%% = FNjm_addPoint_3__hOII__xBasicArrayList_int_int(this%%, l_pointVector%%, l_x%%, l_y%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_addPoint_3__hOII(this%%, l_pointVector%%, FNji((l_x%% + l_width%%)), l_y%%)
+  jv%% = FNjm_addPoint_3__hOII__xBasicArrayList_int_int(this%%, l_pointVector%%, FNji((l_x%% + l_width%%)), l_y%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_addPoint_3__hOII(this%%, l_pointVector%%, FNji((l_x%% + l_width%%)), FNji((l_y%% + l_height%%)))
+  jv%% = FNjm_addPoint_3__hOII__xBasicArrayList_int_int(this%%, l_pointVector%%, FNji((l_x%% + l_width%%)), FNji((l_y%% + l_height%%)))
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_addPoint_3__hOII(this%%, l_pointVector%%, l_x%%, FNji((l_y%% + l_height%%)))
+  jv%% = FNjm_addPoint_3__hOII__xBasicArrayList_int_int(this%%, l_pointVector%%, l_x%%, FNji((l_y%% + l_height%%)))
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_addPoint_3__hOII(this%%, l_pointVector%%, l_x%%, l_y%%)
+  jv%% = FNjm_addPoint_3__hOII__xBasicArrayList_int_int(this%%, l_pointVector%%, l_x%%, l_y%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_addSeparator_1__hO(this%%, l_pointVector%%)
+  jv%% = FNjm_addSeparator_1__hO__xBasicArrayList(this%%, l_pointVector%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
@@ -291,7 +291,7 @@ DEF FNSVGAsJSONSimpleLoader__m_addPoint_3__pOII(this%%, p_pointVector%%, p_x%%, 
   jt_0%% = FNjr_newArray(2)
   jv%% = FNjr_aput(jt_0%%, 0, l_x%%)
   jv%% = FNjr_aput(jt_0%%, 1, l_y%%)
-  jv%% = FNjm_add_1__hA(jt_1%%, jt_0%%)
+  jv%% = FNjm_add_1__hA__xintA(jt_1%%, jt_0%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
@@ -302,7 +302,7 @@ DEF FNSVGAsJSONSimpleLoader__m_addSeparator_1__pO(this%%, p_pointVector%%)
   jt_0%% = FNjr_newArray(2)
   jv%% = FNjr_aput(jt_0%%, 0, FNjr_aget(FNSVGAsJSONSimpleLoader__uget_SHAPE_SEPARATOR(this%%), 0))
   jv%% = FNjr_aput(jt_0%%, 1, FNjr_aget(FNSVGAsJSONSimpleLoader__uget_SHAPE_SEPARATOR(this%%), 1))
-  jv%% = FNjm_add_1__hA(jt_1%%, jt_0%%)
+  jv%% = FNjm_add_1__hA__xintA(jt_1%%, jt_0%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
@@ -316,7 +316,7 @@ DEF FNSVGAsJSONSimpleLoader__m_readInt_2__pOS(this%%, p_anyType%%, p_key%%)
     jv%% = FNjthrow(FNIllegalArgumentException__new_1(FNjr_concat(FNSVGAsJSONSimpleLoader__uget_ERROR_MISSING_KEY_PREFIX(this%%), l_key%%)))
     IF (jexc%% <> 0) THEN = 0
   ENDIF
-  = FNjm_toInt_2__hOS(this%%, l_value%%, l_key%%)
+  = FNjm_toInt_2__hOS__xAny_String(this%%, l_value%%, l_key%%)
   = 0
 = 0
 DEF FNSVGAsJSONSimpleLoader__m_readInt_3__pOSI(this%%, p_anyType%%, p_key%%, p_defaultValue%%)
@@ -328,7 +328,7 @@ DEF FNSVGAsJSONSimpleLoader__m_readInt_3__pOSI(this%%, p_anyType%%, p_key%%, p_d
     IF (FNjm_has_1__hS(l_anyType%%, l_key%%) <> 0) THEN
       l_value%% = FNjm_get_1__hS(l_anyType%%, l_key%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
-      = FNjm_toInt_2__hOS(this%%, l_value%%, l_key%%)
+      = FNjm_toInt_2__hOS__xAny_String(this%%, l_value%%, l_key%%)
     ENDIF
     EXIT REPEAT
   UNTIL FALSE
@@ -351,7 +351,7 @@ DEF FNSVGAsJSONSimpleLoader__m_toInt_2__pOS(this%%, p_value%%, p_key%%)
   l_value%% = p_value%%
   l_key%% = p_key%%
   IF FNjisa(FNjclass(l_value%%), jcid_Number%%) THEN = FNji(FNMath__s_round_1(FNjm_doubleValue_0(l_value%%)))
-  IF FNjisa(FNjclass(l_value%%), jcid_String%%) THEN = FNji(FNMath__s_round_1(FNDouble__s_parseDouble_1__hO(l_value%%)))
+  IF FNjisa(FNjclass(l_value%%), jcid_String%%) THEN = FNji(FNMath__s_round_1(FNDouble__s_parseDouble_1__hO__xString(l_value%%)))
   jv%% = FNjthrow(FNIllegalArgumentException__new_1(FNjr_concat(FNSVGAsJSONSimpleLoader__uget_ERROR_INVALID_NUMBER_PREFIX(this%%), l_key%%)))
   IF (jexc%% <> 0) THEN = 0
   = 0
@@ -366,18 +366,18 @@ DEF FNSVGAsJSONSimpleLoader__m_asObject_2__pOS(this%%, p_value%%, p_name%%)
   = 0
 = 0
 DEF FNSVGAsJSONSimpleLoader__m_toPoints_1__pO(this%%, p_pointVector%%)
-  LOCAL l_pointVector%%, l_points%%, l_index%%, jfirst_N75150%%, l_point%%
+  LOCAL l_pointVector%%, l_points%%, l_index%%, jfirst_N75757%%, l_point%%
   l_pointVector%% = p_pointVector%%
   IF (FNjm_size_0(l_pointVector%%) = 0) THEN = FNSVGAsJSONSimpleLoader__uget_EMPTY_POINTS(this%%)
   l_points%% = FNjr_newArray2(FNjm_size_0(l_pointVector%%), 2)
   IF (jexc%% <> 0) THEN = 0
   l_index%% = 0
-  jfirst_N75150%% = TRUE
+  jfirst_N75757%% = TRUE
   REPEAT
-    IF (NOT jfirst_N75150%%) THEN
+    IF (NOT jfirst_N75757%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N75150%% = FALSE
+    jfirst_N75757%% = FALSE
     IF (NOT (l_index%% < FNjm_size_0(l_pointVector%%))) THEN EXIT REPEAT
     l_point%% = FNjm_get_1__hI(l_pointVector%%, l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -389,8 +389,8 @@ DEF FNSVGAsJSONSimpleLoader__m_toPoints_1__pO(this%%, p_pointVector%%)
   = 0
 = 0
 DEF FNSVGAsJSONSimpleLoader__s_main_1__pA(p_args%%)
-  LOCAL l_args%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%, l_svgAsJson%%, l_points%%, l_stringBuilder%%, l_size%%, l_index%%, jfirst_N75709%%
-  LOCAL l_size2%%, l_index2%%, jfirst_N75775%%
+  LOCAL l_args%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%, l_svgAsJson%%, l_points%%, l_stringBuilder%%, l_size%%, l_index%%, jfirst_N76316%%
+  LOCAL l_size2%%, l_index2%%, jfirst_N76382%%
   jv%% = FNSVGAsJSONSimpleLoader__clinit
   l_args%% = p_args%%
   jt_0%% = FNjr_concat(FNjr_concat(FNjr_str(jls_3cf43a2813aedc9b%%), FNjr_str(jls_fc34eddafc717a0b%%)), FNjr_str(jls_cfdec9663c68526f%%))
@@ -409,22 +409,22 @@ DEF FNSVGAsJSONSimpleLoader__s_main_1__pA(p_args%%)
   IF (jexc%% <> 0) THEN = 0
   l_size%% = FNjr_alen(l_points%%)
   l_index%% = 0
-  jfirst_N75709%% = TRUE
+  jfirst_N76316%% = TRUE
   REPEAT
-    IF (NOT jfirst_N75709%%) THEN
+    IF (NOT jfirst_N76316%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N75709%% = FALSE
+    jfirst_N76316%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     l_size2%% = FNjr_alen(FNjr_aget(l_points%%, l_index%%))
     IF (jexc%% <> 0) THEN EXIT REPEAT
     l_index2%% = 0
-    jfirst_N75775%% = TRUE
+    jfirst_N76382%% = TRUE
     REPEAT
-      IF (NOT jfirst_N75775%%) THEN
+      IF (NOT jfirst_N76382%%) THEN
         l_index2%% = FNji((l_index2%% + 1))
       ENDIF
-      jfirst_N75775%% = FALSE
+      jfirst_N76382%% = FALSE
       IF (NOT (l_index2%% < l_size2%%)) THEN EXIT REPEAT
       jv%% = FNjm_appendint_1__hU(l_stringBuilder%%, FNji(FNjr_aget(FNjr_aget(l_points%%, l_index%%), l_index2%%)))
       IF (jexc%% <> 0) THEN EXIT REPEAT

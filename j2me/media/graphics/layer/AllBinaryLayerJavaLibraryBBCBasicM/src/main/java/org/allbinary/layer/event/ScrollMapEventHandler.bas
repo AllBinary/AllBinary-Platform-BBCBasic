@@ -45,7 +45,7 @@ DEF FNScrollMapEventHandler__m_process_2__pOO(this%%, p_eventObject%%, p_eventLi
   l_eventObject%% = p_eventObject%%
   l_eventListenerInterface%% = p_eventListenerInterface%%
   l_scrollMapEventListenerInterface%% = l_eventListenerInterface%%
-  jv%% = FNjm_onMoveEvent_1__hO(l_scrollMapEventListenerInterface%%, l_eventObject%%)
+  jv%% = FNjm_onMoveEvent_1__hO__xScrollMapEvent(l_scrollMapEventListenerInterface%%, l_eventObject%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

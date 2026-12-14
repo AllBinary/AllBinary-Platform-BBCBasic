@@ -41,16 +41,16 @@ DEF FNImageJ2MEScaleUtil__new_0
   = this%%
 = 0
 DEF FNImageJ2MEScaleUtil__m_scaleArray_3__pAII(this%%, p_images%%, p_width%%, p_height%%)
-  LOCAL l_images%%, l_width%%, l_height%%, l_scaledImages%%, l_index%%, jfirst_N70315%%
+  LOCAL l_images%%, l_width%%, l_height%%, l_scaledImages%%, l_index%%, jfirst_N70342%%
   l_images%% = p_images%%
   l_width%% = p_width%%
   l_height%% = p_height%%
   l_scaledImages%% = FNjr_newArray(FNjr_alen(l_images%%))
   IF (jexc%% <> 0) THEN = 0
   l_index%% = FNjr_alen(l_images%%)
-  jfirst_N70315%% = TRUE
+  jfirst_N70342%% = TRUE
   REPEAT
-    jfirst_N70315%% = FALSE
+    jfirst_N70342%% = FALSE
     l_index%% = FNji(l_index%% - 1)
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
     jv%% = FNjr_aset(l_scaledImages%%, l_index%%, FNjm_scale_3__hOII(this%%, FNjr_aget(l_images%%, l_index%%), l_width%%, l_height%%))
@@ -62,7 +62,7 @@ DEF FNImageJ2MEScaleUtil__m_scaleArray_3__pAII(this%%, p_images%%, p_width%%, p_
 = 0
 DEF FNImageJ2MEScaleUtil__m_scale_3__pOII(this%%, p_image%%, p_width%%, p_height%%)
   LOCAL l_image%%, l_width%%, l_height%%, l_sourceWidth%%, l_sourceHeight%%, l_originalData%%, l_scaledData%%, l_heightRatioFactor%%, l_widthRatioFactor%%, l_scaledIndex%%
-  LOCAL l_dx%%, l_dy%%, l_index%%, jfirst_N71158%%, l_index2%%, jfirst_N71217%%, jt_0%%, jt_1%%, l_scaledImage%%
+  LOCAL l_dx%%, l_dy%%, l_index%%, jfirst_N71185%%, l_index2%%, jfirst_N71244%%, jt_0%%, jt_1%%, l_scaledImage%%
   l_image%% = p_image%%
   l_width%% = p_width%%
   l_height%% = p_height%%
@@ -82,16 +82,16 @@ DEF FNImageJ2MEScaleUtil__m_scale_3__pOII(this%%, p_image%%, p_width%%, p_height
   l_dx%% = 0
   l_dy%% = 0
   l_index%% = l_height%%
-  jfirst_N71158%% = TRUE
+  jfirst_N71185%% = TRUE
   REPEAT
-    jfirst_N71158%% = FALSE
+    jfirst_N71185%% = FALSE
     l_index%% = FNji(l_index%% - 1)
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
     l_dy%% = FNjishr(FNji((l_index%% * l_heightRatioFactor%%)), 3)
     l_index2%% = l_width%%
-    jfirst_N71217%% = TRUE
+    jfirst_N71244%% = TRUE
     REPEAT
-      jfirst_N71217%% = FALSE
+      jfirst_N71244%% = FALSE
       l_index2%% = FNji(l_index2%% - 1)
       IF (NOT (l_index2%% >= 0)) THEN EXIT REPEAT
       l_dx%% = FNjishr(FNji((l_index2%% * l_widthRatioFactor%%)), 3)

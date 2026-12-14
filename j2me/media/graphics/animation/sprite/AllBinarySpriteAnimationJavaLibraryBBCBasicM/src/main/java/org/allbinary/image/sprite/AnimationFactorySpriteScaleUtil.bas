@@ -70,12 +70,12 @@ DEF FNAnimationFactorySpriteScaleUtil__m_createImage_5__pOIIII(this%%, p_image%%
     jt_2%% = jt_0%%
     jt_1%% = ((FNjf(l_scaleX%%) = FNjf(0)) OR (FNjf(l_scaleY%%) = FNjf(0)))
     IF (jt_2%% OR jt_1%%) THEN
-      l_scaledImage%% = FNjm_addImage_1__hO(FNAnimationFactorySpriteScaleUtil__uget_openGLUtil(this%%), l_image%%)
+      l_scaledImage%% = FNjm_addImage_1__hO__xImage(FNAnimationFactorySpriteScaleUtil__uget_openGLUtil(this%%), l_image%%)
       IF (jexc%% <> 0) THEN = 0
-      l_sprite%% = FNjm_createSprite_3__hOII(l_spriteFactory%%, l_scaledImage%%, l_width%%, l_height%%)
+      l_sprite%% = FNjm_createSprite_3__hOII__xImage_int_int(l_spriteFactory%%, l_scaledImage%%, l_width%%, l_height%%)
       IF (jexc%% <> 0) THEN = 0
     ELSE
-      IF (FNjm_isCustomScaling_1__hO(FNAnimationFactorySpriteScaleUtil__uget_openGLESImageExclusionUtil(this%%), l_image%%) <> 0) THEN
+      IF (FNjm_isCustomScaling_1__hO__xImage(FNAnimationFactorySpriteScaleUtil__uget_openGLESImageExclusionUtil(this%%), l_image%%) <> 0) THEN
         jt_3%% = FNAnimationFactorySpriteScaleUtil__uget_j2seMath(this%%)
         jt_5%% = jt_3%%
         jt_4%% = FNjd2f(FNjd((FNjf(FNjd2f(FNjl2d(l_scaleWidth%%))) - FNjf(4602678819172646912))))
@@ -109,13 +109,13 @@ DEF FNAnimationFactorySpriteScaleUtil__m_createImage_5__pOIIII(this%%, p_image%%
       jt_12%% = FNjr_d2i(FNjd2f(FNjd((FNjf(FNjd2f(FNjl2d(l_width%%))) * FNjf(l_scaleX%%)))))
       jt_16%% = jt_12%%
       jt_13%% = FNjr_d2i(FNjd2f(FNjd((FNjf(FNjd2f(FNjl2d(l_height%%))) * FNjf(l_scaleY%%)))))
-      l_sprite%% = FNjm_createSprite_3__hOII(jt_14%%, jt_15%%, jt_16%%, jt_13%%)
+      l_sprite%% = FNjm_createSprite_3__hOII__xImage_int_int(jt_14%%, jt_15%%, jt_16%%, jt_13%%)
       IF (jexc%% <> 0) THEN = 0
     ENDIF
   ELSE
-    l_scaledImage%% = FNjm_addImage_1__hO(FNAnimationFactorySpriteScaleUtil__uget_openGLUtil(this%%), l_image%%)
+    l_scaledImage%% = FNjm_addImage_1__hO__xImage(FNAnimationFactorySpriteScaleUtil__uget_openGLUtil(this%%), l_image%%)
     IF (jexc%% <> 0) THEN = 0
-    l_sprite%% = FNjm_createSprite_3__hOII(l_spriteFactory%%, l_scaledImage%%, l_width%%, l_height%%)
+    l_sprite%% = FNjm_createSprite_3__hOII__xImage_int_int(l_spriteFactory%%, l_scaledImage%%, l_width%%, l_height%%)
     IF (jexc%% <> 0) THEN = 0
   ENDIF
   = l_sprite%%

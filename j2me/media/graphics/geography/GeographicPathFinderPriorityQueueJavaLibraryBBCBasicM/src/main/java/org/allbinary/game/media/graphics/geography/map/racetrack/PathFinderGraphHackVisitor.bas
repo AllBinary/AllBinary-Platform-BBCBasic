@@ -34,11 +34,11 @@ DEF FNPathFinderGraphHackVisitor__m_visit_3__pOOO(this%%, p_graph%%, p_startPath
   l_graph%% = p_graph%%
   l_startPathFindingNodeList%% = p_startPathFindingNodeList%%
   l_endPathFindingNodeList%% = p_endPathFindingNodeList%%
-  jv%% = FNjm_fixStart_2__hOO(this%%, l_graph%%, l_startPathFindingNodeList%%)
+  jv%% = FNjm_fixStart_2__hOO__xAny_BasicArrayList(this%%, l_graph%%, l_startPathFindingNodeList%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_fixEnd_2__hOO(this%%, l_graph%%, l_endPathFindingNodeList%%)
+  jv%% = FNjm_fixEnd_2__hOO__xAny_BasicArrayList(this%%, l_graph%%, l_endPathFindingNodeList%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_fixOverPassEdges_1__hO(this%%, l_graph%%)
+  jv%% = FNjm_fixOverPassEdges_1__hO__xAny(this%%, l_graph%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

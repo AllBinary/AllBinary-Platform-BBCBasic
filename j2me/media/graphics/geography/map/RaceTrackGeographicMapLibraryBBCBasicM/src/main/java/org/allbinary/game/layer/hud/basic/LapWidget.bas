@@ -59,7 +59,7 @@ DEF FNLapWidget__m_update_1__pO(this%%, p_lapInfo%%)
 DEF FNLapWidget__m_paint_1__pO(this%%, p_graphics%%)
   LOCAL l_graphics%%
   l_graphics%% = p_graphics%%
-  jv%% = FNBasicHud__m_paintString_2__hOS(this%%, l_graphics%%, FNLapWidget__uget_string(this%%))
+  jv%% = FNBasicHud__m_paintString_2__hOS__xGraphics_String(this%%, l_graphics%%, FNLapWidget__uget_string(this%%))
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

@@ -45,7 +45,7 @@ DEF FNGameInitializedEventHandler__m_process_2__pOO(this%%, p_eventObject%%, p_e
   l_eventObject%% = p_eventObject%%
   l_eventListenerInterface%% = p_eventListenerInterface%%
   l_gameInitializedListenerInterface%% = l_eventListenerInterface%%
-  jv%% = FNjm_onGameInitialized_1__hO(l_gameInitializedListenerInterface%%, l_eventObject%%)
+  jv%% = FNjm_onGameInitialized_1__hO__xGameInitializedEvent(l_gameInitializedListenerInterface%%, l_eventObject%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

@@ -61,7 +61,7 @@ DEF FNGLUtil__m_makeFloatBuffer3_3__pDDD(this%%, p_p_a%%, p_p_b%%, p_p_c%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_put_1__hD(l_buffer%%, l_p_c%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_position_2__hOI(this%%, l_buffer%%, 0)
+  jv%% = FNjm_position_2__hOI__xFloatBuffer_int(this%%, l_buffer%%, 0)
   IF (jexc%% <> 0) THEN = 0
   = l_buffer%%
   = 0
@@ -86,7 +86,7 @@ DEF FNGLUtil__m_makeFloatBuffer4_4__pDDDD(this%%, p_p_a%%, p_p_b%%, p_p_c%%, p_p
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_put_1__hD(l_buffer%%, l_p_d%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_position_2__hOI(this%%, l_buffer%%, 0)
+  jv%% = FNjm_position_2__hOI__xFloatBuffer_int(this%%, l_buffer%%, 0)
   IF (jexc%% <> 0) THEN = 0
   = l_buffer%%
   = 0
@@ -110,7 +110,7 @@ DEF FNGLUtil__m_makeFloatBuffer_1__pO(this%%, p_byteBuffer%%)
     IF (jexc%% <> 0) THEN EXIT WHILE
   ENDWHILE
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_position_2__hOI(this%%, l_buffer%%, 0)
+  jv%% = FNjm_position_2__hOI__xFloatBuffer_int(this%%, l_buffer%%, 0)
   IF (jexc%% <> 0) THEN = 0
   = l_buffer%%
   = 0

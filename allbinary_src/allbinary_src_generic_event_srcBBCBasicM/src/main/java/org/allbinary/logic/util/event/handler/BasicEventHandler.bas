@@ -57,7 +57,7 @@ DEF FNBasicEventHandler__m_toString_0(this%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
       jv%% = FNjm_append_1__hS(l_stringBuffer%%, l_LISTENER%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
-      jv%% = FNjm_append_1__hS(l_stringBuffer%%, FNjm_toString_1__hO(FNStringUtil__s_getInstance_0, l_eventListenerInterface%%))
+      jv%% = FNjm_append_1__hS(l_stringBuffer%%, FNjm_toString_1__hO__xEventListenerInterface(FNStringUtil__s_getInstance_0, l_eventListenerInterface%%))
       IF (jexc%% <> 0) THEN EXIT REPEAT
       EXIT REPEAT
     UNTIL FALSE
@@ -94,8 +94,8 @@ DEF FNBasicEventHandler__m_removeAllListeners_0(this%%)
 DEF FNBasicEventHandler__m_addListenerSingleThreaded_1__pO(this%%, p_eventListenerInterface%%)
   LOCAL l_eventListenerInterface%%
   l_eventListenerInterface%% = p_eventListenerInterface%%
-  IF ((((FNjm_contains_1__hO(FNBasicEventHandler__uget_eventListenerInterfaceList(this%%), l_eventListenerInterface%%) <> 0) = 0) AND 1) <> 0) THEN
-    jv%% = FNjm_add_1__hO(FNBasicEventHandler__uget_eventListenerInterfaceList(this%%), l_eventListenerInterface%%)
+  IF ((((FNjm_contains_1__hO__xEventListenerInterface(FNBasicEventHandler__uget_eventListenerInterfaceList(this%%), l_eventListenerInterface%%) <> 0) = 0) AND 1) <> 0) THEN
+    jv%% = FNjm_add_1__hO__xEventListenerInterface(FNBasicEventHandler__uget_eventListenerInterfaceList(this%%), l_eventListenerInterface%%)
     IF (jexc%% <> 0) THEN = 0
   ENDIF
   = 0
@@ -103,8 +103,8 @@ DEF FNBasicEventHandler__m_addListenerSingleThreaded_1__pO(this%%, p_eventListen
 DEF FNBasicEventHandler__m_addListenerInterface_1__pO(this%%, p_eventListenerInterface%%)
   LOCAL l_eventListenerInterface%%
   l_eventListenerInterface%% = p_eventListenerInterface%%
-  IF ((((FNjm_contains_1__hO(FNBasicEventHandler__uget_eventListenerInterfaceList(this%%), l_eventListenerInterface%%) <> 0) = 0) AND 1) <> 0) THEN
-    jv%% = FNjm_add_1__hO(FNBasicEventHandler__uget_eventListenerInterfaceList(this%%), l_eventListenerInterface%%)
+  IF ((((FNjm_contains_1__hO__xEventListenerInterface(FNBasicEventHandler__uget_eventListenerInterfaceList(this%%), l_eventListenerInterface%%) <> 0) = 0) AND 1) <> 0) THEN
+    jv%% = FNjm_add_1__hO__xEventListenerInterface(FNBasicEventHandler__uget_eventListenerInterfaceList(this%%), l_eventListenerInterface%%)
     IF (jexc%% <> 0) THEN = 0
   ENDIF
   = 0
@@ -112,14 +112,14 @@ DEF FNBasicEventHandler__m_addListenerInterface_1__pO(this%%, p_eventListenerInt
 DEF FNBasicEventHandler__m_removeListenerSingleThreaded_1__pO(this%%, p_eventListenerInterface%%)
   LOCAL l_eventListenerInterface%%
   l_eventListenerInterface%% = p_eventListenerInterface%%
-  jv%% = FNjm_remove_1__hO(FNBasicEventHandler__uget_eventListenerInterfaceList(this%%), l_eventListenerInterface%%)
+  jv%% = FNjm_remove_1__hO__xEventListenerInterface(FNBasicEventHandler__uget_eventListenerInterfaceList(this%%), l_eventListenerInterface%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
 DEF FNBasicEventHandler__m_removeListener_1__pO(this%%, p_eventListenerInterface%%)
   LOCAL l_eventListenerInterface%%
   l_eventListenerInterface%% = p_eventListenerInterface%%
-  jv%% = FNjm_remove_1__hO(FNBasicEventHandler__uget_eventListenerInterfaceList(this%%), l_eventListenerInterface%%)
+  jv%% = FNjm_remove_1__hO__xEventListenerInterface(FNBasicEventHandler__uget_eventListenerInterfaceList(this%%), l_eventListenerInterface%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
@@ -132,7 +132,7 @@ DEF FNBasicEventHandler__m_fireEvent_1__pO(this%%, p_eventObject%%)
     REPEAT
       l_eventListenerInterface%% = FNjr_aget(FNjgetf_objectArray(FNBasicEventHandler__uget_eventListenerInterfaceList(this%%)), l_index%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
-      jv%% = FNjm_process_2__hOO(this%%, l_eventObject%%, l_eventListenerInterface%%)
+      jv%% = FNjm_process_2__hOO__xAllBinaryEventObject_EventListenerInterface(this%%, l_eventObject%%, l_eventListenerInterface%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
       EXIT REPEAT
     UNTIL FALSE
@@ -164,7 +164,7 @@ DEF FNBasicEventHandler__m_process_2__pOO(this%%, p_eventObject%%, p_eventListen
   LOCAL l_eventObject%%, l_eventListenerInterface%%
   l_eventObject%% = p_eventObject%%
   l_eventListenerInterface%% = p_eventListenerInterface%%
-  jv%% = FNjm_onEvent_1__hO(l_eventListenerInterface%%, l_eventObject%%)
+  jv%% = FNjm_onEvent_1__hO__xAllBinaryEventObject(l_eventListenerInterface%%, l_eventObject%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

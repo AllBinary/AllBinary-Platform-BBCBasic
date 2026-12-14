@@ -46,7 +46,7 @@ DEF FNGeologicalResourceInfoHudPaintable__new_0
 DEF FNGeologicalResourceInfoHudPaintable__m_updateMeasurement_1__pO(this%%, p_graphics%%)
   LOCAL l_graphics%%, l_font%%
   l_graphics%% = p_graphics%%
-  jv%% = FNWaypointInfoHudPaintable__m_updateMeasurement_1__hO(this%%, l_graphics%%)
+  jv%% = FNWaypointInfoHudPaintable__m_updateMeasurement_1__hO__xGraphics(this%%, l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   l_font%% = FNjm_getFont_0(l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
@@ -55,7 +55,7 @@ DEF FNGeologicalResourceInfoHudPaintable__m_updateMeasurement_1__pO(this%%, p_gr
   = 0
 = 0
 DEF FNGeologicalResourceInfoHudPaintable__m_updateSelectionInfo_0(this%%)
-  LOCAL l_rtsLayer%%, l_list%%, l_total%%, l_index%%, jfirst_N77123%%, l_geographicMapCellPosition%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%
+  LOCAL l_rtsLayer%%, l_list%%, l_total%%, l_index%%, jfirst_N77138%%, l_geographicMapCellPosition%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%
   jv%% = FNWaypointInfoHudPaintable__m_updateSelectionInfo_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   l_rtsLayer%% = FNGeologicalResourceInfoHudPaintable__uget_rtsLayerP(this%%)
@@ -63,9 +63,9 @@ DEF FNGeologicalResourceInfoHudPaintable__m_updateSelectionInfo_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   l_total%% = 0
   l_index%% = FNjm_size_0(l_list%%)
-  jfirst_N77123%% = TRUE
+  jfirst_N77138%% = TRUE
   REPEAT
-    jfirst_N77123%% = FALSE
+    jfirst_N77138%% = FALSE
     l_index%% = FNji(l_index%% - 1)
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
     l_geographicMapCellPosition%% = FNjm_get_1__hI(l_list%%, l_index%%)
@@ -86,7 +86,7 @@ DEF FNGeologicalResourceInfoHudPaintable__m_updateSelectionInfo_0(this%%)
 DEF FNGeologicalResourceInfoHudPaintable__m_paint_1__pO(this%%, p_graphics%%)
   LOCAL l_graphics%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%
   l_graphics%% = p_graphics%%
-  jv%% = FNWaypointInfoHudPaintable__m_paint_1__hO(this%%, l_graphics%%)
+  jv%% = FNWaypointInfoHudPaintable__m_paint_1__hO__xGraphics(this%%, l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   jt_0%% = FNGeologicalResourceInfoHudPaintable__uget_keyvalueDrawString(this%%)
   jt_2%% = jt_0%%

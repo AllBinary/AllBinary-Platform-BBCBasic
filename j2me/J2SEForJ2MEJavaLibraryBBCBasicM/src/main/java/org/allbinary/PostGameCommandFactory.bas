@@ -42,7 +42,7 @@ DEF FNPostGameCommandFactory__s_getInstance_0
 DEF FNPostGameCommandFactory__m_addCommands_1__pO(this%%, p_canvas%%)
   LOCAL l_canvas%%
   l_canvas%% = p_canvas%%
-  jv%% = FNjm_addCommands_1__hO(FNMultiPlayerGameFeatureFactory__s_getInstance_0, l_canvas%%)
+  jv%% = FNjm_addCommands_1__hO__xCanvas(FNMultiPlayerGameFeatureFactory__s_getInstance_0, l_canvas%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

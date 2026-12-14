@@ -29,7 +29,7 @@ DEF FNCapitalEventHandler__m_process_2__pOO(this%%, p_eventObject%%, p_eventList
   l_eventObject%% = p_eventObject%%
   l_eventListenerInterface%% = p_eventListenerInterface%%
   l_capitalEventListenerInterface%% = l_eventListenerInterface%%
-  jv%% = FNjm_onCapitalChangeEvent_1__hO(l_capitalEventListenerInterface%%, l_eventObject%%)
+  jv%% = FNjm_onCapitalChangeEvent_1__hO__xCapitalEvent(l_capitalEventListenerInterface%%, l_eventObject%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

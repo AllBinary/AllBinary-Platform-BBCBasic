@@ -144,7 +144,7 @@ DEF FNUnitWaypointBehavior2__m_processTick_1__pO(this%%, p_allBinaryLayerManager
         IF (jexc%% <> 0) THEN = 0
       ELSE
         IF (FNUnitWaypointBehavior2__uget_waitingOnWaypointPath(this%%) <> 0) THEN
-          jv%% = FNjm_setWaypointPath_1__hO(this%%, FNjm_getTargetLayer_0(FNUnitWaypointBehavior2__uget_waypointPathRunnable(this%%)))
+          jv%% = FNjm_setWaypointPath_1__hO__xAdvancedRTSGameLayer(this%%, FNjm_getTargetLayer_0(FNUnitWaypointBehavior2__uget_waypointPathRunnable(this%%)))
           IF (jexc%% <> 0) THEN = 0
         ELSE
           jv%% = FNjthrow(FNException__new_1(FNjr_str(jls_bbae00c43ef3f8f9%%)))
@@ -189,7 +189,7 @@ DEF FNUnitWaypointBehavior2__m_onEnemyMovement_1__pO(this%%, p_layerInterface%%)
     jv%% = FNjm_setCurrentTargetDistance_1__hI(this%%, l_anotherTargetDistance%%)
     IF (jexc%% <> 0) THEN = 0
   ELSE
-    jv%% = FNjm_processPossibleTarget_2__hOI(this%%, l_layerInterface%%, l_anotherTargetDistance%%)
+    jv%% = FNjm_processPossibleTarget_2__hOI__xAdvancedRTSGameLayer_int(this%%, l_layerInterface%%, l_anotherTargetDistance%%)
     IF (jexc%% <> 0) THEN = 0
   ENDIF
   = 0
@@ -223,7 +223,7 @@ DEF FNUnitWaypointBehavior2__m_processPossibleTarget_2__pOI(this%%, p_layerInter
   IF (jexc%% <> 0) THEN = 0
   jt_12%% = (FNjm_isWaypointListEmptyOrOnlyTargets_0(this%%) <> 0)
   IF jt_12%% THEN
-    jt_12%% = (FNjm_isInSensorRange_2__hOI(this%%, l_layerInterface%%, l_anotherTargetDistance%%) <> 0)
+    jt_12%% = (FNjm_isInSensorRange_2__hOI__xAdvancedRTSGameLayer_int(this%%, l_layerInterface%%, l_anotherTargetDistance%%) <> 0)
   ENDIF
   IF (jt_12%% AND ((l_isShorterThanCurrentTargetDistance%% <> 0) OR (l_isCurrentTargetDestroyed%% <> 0))) THEN
     jt_13%% = FNjgetf_waypoint2LogHelperP(FNUnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer(this%%))
@@ -235,10 +235,10 @@ DEF FNUnitWaypointBehavior2__m_processPossibleTarget_2__pOI(this%%, p_layerInter
     jt_15%% = l_anotherTargetDistance%%
     jv%% = FNjm_processSetTarget_4__hUOOI(jt_16%%, jt_17%%, jt_18%%, jt_19%%, jt_15%%)
     IF (jexc%% <> 0) THEN = 0
-    jv%% = FNjm_setTarget_2__hOI(this%%, l_layerInterface%%, l_anotherTargetDistance%%)
+    jv%% = FNjm_setTarget_2__hOI__xAdvancedRTSGameLayer_int(this%%, l_layerInterface%%, l_anotherTargetDistance%%)
     IF (jexc%% <> 0) THEN = 0
   ELSE
-    jt_20%% = (FNjm_isCloseRange_2__hOI(this%%, l_layerInterface%%, l_anotherTargetDistance%%) <> 0)
+    jt_20%% = (FNjm_isCloseRange_2__hOI__xAdvancedRTSGameLayer_int(this%%, l_layerInterface%%, l_anotherTargetDistance%%) <> 0)
     jt_22%% = jt_20%%
     jt_21%% = ((l_isShorterThanCurrentTargetDistance%% <> 0) OR (l_isCurrentTargetDestroyed%% <> 0))
     IF (jt_22%% AND jt_21%%) THEN
@@ -251,14 +251,14 @@ DEF FNUnitWaypointBehavior2__m_processPossibleTarget_2__pOI(this%%, p_layerInter
       jt_25%% = l_anotherTargetDistance%%
       jv%% = FNjm_processPossibleTargetCloser_4__hUOOI(jt_26%%, jt_27%%, jt_28%%, jt_29%%, jt_25%%)
       IF (jexc%% <> 0) THEN = 0
-      jv%% = FNjm_setTarget_2__hOI(this%%, l_layerInterface%%, l_anotherTargetDistance%%)
+      jv%% = FNjm_setTarget_2__hOI__xAdvancedRTSGameLayer_int(this%%, l_layerInterface%%, l_anotherTargetDistance%%)
       IF (jexc%% <> 0) THEN = 0
     ENDIF
   ENDIF
   = 0
 = 0
 DEF FNUnitWaypointBehavior2__m_teleportIfNoProgress_0(this%%)
-  LOCAL jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, l_geographicMapCellPosition%%
+  LOCAL jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, l_geographicMapCellPosition%%, jt_11%%, jt_12%%, jt_13%%
   jt_0%% = (FNjm_isTrackingWaypoint_0(this%%) <> 0)
   IF NOT jt_0%% THEN
     jt_0%% = (FNjm_isDestroyed_0(FNjm_getParentLayer_0(FNUnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer(this%%))) <> 0)
@@ -284,7 +284,10 @@ DEF FNUnitWaypointBehavior2__m_teleportIfNoProgress_0(this%%)
       jt_9%% = FNji((FNjm_getSize_0(FNUnitWaypointBehavior2__uget_currentGeographicMapCellHistoryP(this%%)) - 1))
       l_geographicMapCellPosition%% = FNjm_get_1__hI(jt_10%%, jt_9%%)
       IF (jexc%% <> 0) THEN = 0
-      jv%% = FNjm_teleportTo_1__hO(FNUnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer(this%%), l_geographicMapCellPosition%%)
+      jt_11%% = FNUnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer(this%%)
+      jt_13%% = jt_11%%
+      jt_12%% = l_geographicMapCellPosition%%
+      jv%% = FNjm_teleportTo_1__hO__xGeographicMapCellPosition(jt_13%%, jt_12%%)
       IF (jexc%% <> 0) THEN = 0
     ENDIF
   ENDIF
@@ -315,13 +318,13 @@ DEF FNUnitWaypointBehavior2__m_setTarget_2__pOI(this%%, p_layerInterface%%, p_an
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_setCurrentTargetDistance_1__hI(this%%, l_anotherTargetDistance%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_setCurrentTargetLayerInterface_1__hO(this%%, l_layerInterface%%)
+  jv%% = FNjm_setCurrentTargetLayerInterface_1__hO__xAdvancedRTSGameLayer(this%%, l_layerInterface%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_setTrackingWaypoint_1__hZ(this%%, 0)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_clear_0(FNUnitWaypointBehavior2__uget_targetList(this%%))
   IF (jexc%% <> 0) THEN = 0
-  jt_12%% = ((((FNjm_isCloseRange_2__hOI(this%%, l_layerInterface%%, l_anotherTargetDistance%%) <> 0) = 0) AND 1) <> 0)
+  jt_12%% = ((((FNjm_isCloseRange_2__hOI__xAdvancedRTSGameLayer_int(this%%, l_layerInterface%%, l_anotherTargetDistance%%) <> 0) = 0) AND 1) <> 0)
   IF jt_12%% THEN
     jt_12%% = (FNjm_canInsertWaypoint_2__hIU(this%%, 0, FNUnitWaypointBehavior2__uget_currentTargetLayerInterfaceP(this%%)) <> 0)
   ENDIF
@@ -331,9 +334,9 @@ DEF FNUnitWaypointBehavior2__m_setTarget_2__pOI(this%%, p_layerInterface%%, p_an
     l_pathFindingLayerInterface%% = FNUnitWaypointBehavior2__uget_currentTargetLayerInterfaceP(this%%)
     l_waypoint%% = FNjm_getWaypoint_0(FNjm_getWaypointBehavior_0(l_pathFindingLayerInterface%%))
     IF (jexc%% <> 0) THEN = 0
-    l_list%% = FNjm_getPathsListFromCacheOnly_1__hO(l_waypoint%%, l_geographicMapCellPosition%%)
+    l_list%% = FNjm_getPathsListFromCacheOnly_1__hO__xGeographicMapCellPosition(l_waypoint%%, l_geographicMapCellPosition%%)
     IF (jexc%% <> 0) THEN = 0
-    jv%% = FNjm_setWaypointPathsList_1__hO(this%%, l_list%%)
+    jv%% = FNjm_setWaypointPathsList_1__hO__xBasicArrayList(this%%, l_list%%)
     IF (jexc%% <> 0) THEN = 0
     IF (FNUnitWaypointBehavior2__uget_waypointPathsListP(this%%) = 0) THEN
       jv%% = FNUnitWaypointBehavior2__uset_targetWithoutCachedPathLayerInterface(this%%, FNUnitWaypointBehavior2__uget_currentTargetLayerInterfaceP(this%%))
@@ -391,14 +394,14 @@ DEF FNUnitWaypointBehavior2__m_setGeographicMapCellHistoryPath_1__pO(this%%, p_g
   jt_1%% = this%%
   jt_0%% = FNSimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION
   jv%% = FNUnitWaypointBehavior2__uset_nextUnvisitedPathGeographicMapCellPosition(jt_1%%, jt_0%%)
-  jv%% = FNUnitWaypointBehavior__m_setGeographicMapCellHistoryPath_1__hO(this%%, l_geographicMapCellPositionBasicArrayList%%)
+  jv%% = FNUnitWaypointBehavior__m_setGeographicMapCellHistoryPath_1__hO__xBasicArrayList(this%%, l_geographicMapCellPositionBasicArrayList%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
 DEF FNUnitWaypointBehavior2__m_processWaypoint_0(this%%)
-  LOCAL l_size%%, l_targetLayer%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, l_geographicMapCellPosition%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%, jt_12%%
-  LOCAL jt_13%%, jt_14%%, jt_15%%, jt_16%%, l_oldWaypointLayer%%, jt_17%%, jt_18%%, jt_19%%, jt_20%%, jt_21%%, jt_22%%, jt_23%%, jt_24%%, jt_25%%, jt_26%%, jt_27%%, jt_28%%
-  LOCAL jt_29%%, l_list%%, jt_30%%, jt_31%%, jt_32%%, jt_33%%, jt_34%%
+  LOCAL l_size%%, l_targetLayer%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, l_geographicMapCellPosition%%, jt_11%%, jt_12%%
+  LOCAL jt_13%%, jt_14%%, jt_15%%, jt_16%%, jt_17%%, jt_18%%, jt_19%%, l_oldWaypointLayer%%, jt_20%%, jt_21%%, jt_22%%, jt_23%%, jt_24%%, jt_25%%, jt_26%%, jt_27%%, jt_28%%
+  LOCAL jt_29%%, jt_30%%, jt_31%%, jt_32%%, jt_33%%, jt_34%%, jt_35%%, l_list%%, jt_36%%, jt_37%%, jt_38%%, jt_39%%, jt_40%%
   l_size%% = FNjm_size_0(FNUnitWaypointBehavior2__uget_targetList(this%%))
   IF (jexc%% <> 0) THEN = 0
   IF (l_size%% > 0) THEN
@@ -417,75 +420,81 @@ DEF FNUnitWaypointBehavior2__m_processWaypoint_0(this%%)
       jt_5%% = FNjgetf_YELLOW(FNUnitWaypointBehavior2__uget_basicColorFactory(this%%))
       jv%% = FNjm_update_2__hSU(jt_6%%, jt_7%%, jt_5%%)
       IF (jexc%% <> 0) THEN = 0
-      jv%% = FNjm_removeWaypoint_2__hOS(this%%, l_targetLayer%%, FNjgetf_WAYPOINT_DESTROYED(FNUnitWaypointBehavior2__uget_unitWaypointStrings(this%%)))
+      jt_9%% = this%%
+      jt_10%% = l_targetLayer%%
+      jt_8%% = FNjgetf_WAYPOINT_DESTROYED(FNUnitWaypointBehavior2__uget_unitWaypointStrings(this%%))
+      jv%% = FNjm_removeWaypoint_2__hOS__xAdvancedRTSGameLayer_String(jt_9%%, jt_10%%, jt_8%%)
       IF (jexc%% <> 0) THEN = 0
     ELSE
       l_geographicMapCellPosition%% = FNjm_getCurrentGeographicMapCellPosition_0(FNUnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer(this%%))
       IF (jexc%% <> 0) THEN = 0
       IF (FNjm_isTrackingWaypoint_0(this%%) <> 0) THEN
-        jt_8%% = FNjgetf_waypoint2LogHelperP(FNUnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer(this%%))
-        jt_10%% = jt_8%%
-        jt_9%% = FNUnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer(this%%)
-        jv%% = FNjm_processWaypointTracked_2__hUO(jt_10%%, jt_9%%, this%%)
+        jt_11%% = FNjgetf_waypoint2LogHelperP(FNUnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer(this%%))
+        jt_13%% = jt_11%%
+        jt_12%% = FNUnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer(this%%)
+        jv%% = FNjm_processWaypointTracked_2__hUO(jt_13%%, jt_12%%, this%%)
         IF (jexc%% <> 0) THEN = 0
-        IF (FNjm_visitIfAtMidPoint_1__hO(this%%, l_geographicMapCellPosition%%) <> 0) THEN
-          jt_11%% = FNjgetf_waypoint2LogHelperP(FNUnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer(this%%))
-          jt_14%% = jt_11%%
-          jt_12%% = FNUnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer(this%%)
-          jt_15%% = jt_12%%
-          jt_13%% = l_geographicMapCellPosition%%
-          jv%% = FNjm_processWaypointTrackedVisit_2__hUO(jt_14%%, jt_15%%, jt_13%%)
+        IF (FNjm_visitIfAtMidPoint_1__hO__xGeographicMapCellPosition(this%%, l_geographicMapCellPosition%%) <> 0) THEN
+          jt_14%% = FNjgetf_waypoint2LogHelperP(FNUnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer(this%%))
+          jt_17%% = jt_14%%
+          jt_15%% = FNUnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer(this%%)
+          jt_18%% = jt_15%%
+          jt_16%% = l_geographicMapCellPosition%%
+          jv%% = FNjm_processWaypointTrackedVisit_2__hUO(jt_17%%, jt_18%%, jt_16%%)
           IF (jexc%% <> 0) THEN = 0
         ENDIF
-        jt_16%% = (FNjm_isAllVisited2_0(FNUnitWaypointBehavior2__uget_currentGeographicMapCellHistoryP(this%%)) <> 0)
-        IF jt_16%% THEN
-          jt_16%% = (FNUnitWaypointBehavior2__uget_currentTargetLayerInterfaceP(this%%) <> FNCollidableDestroyableDamageableLayer__s_getNullInstance_0)
+        jt_19%% = (FNjm_isAllVisited2_0(FNUnitWaypointBehavior2__uget_currentGeographicMapCellHistoryP(this%%)) <> 0)
+        IF jt_19%% THEN
+          jt_19%% = (FNUnitWaypointBehavior2__uget_currentTargetLayerInterfaceP(this%%) <> FNCollidableDestroyableDamageableLayer__s_getNullInstance_0)
         ENDIF
-        IF jt_16%% THEN
+        IF jt_19%% THEN
           l_oldWaypointLayer%% = FNUnitWaypointBehavior2__uget_currentTargetLayerInterfaceP(this%%)
-          jt_17%% = FNjm_getWaypoint_0(FNjm_getWaypointBehavior_0(l_oldWaypointLayer%%))
-          jt_19%% = jt_17%%
-          jt_18%% = FNUnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer(this%%)
-          jv%% = FNjm_visit_1__hU(jt_19%%, jt_18%%)
+          jt_20%% = FNjm_getWaypoint_0(FNjm_getWaypointBehavior_0(l_oldWaypointLayer%%))
+          jt_22%% = jt_20%%
+          jt_21%% = FNUnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer(this%%)
+          jv%% = FNjm_visit_1__hU(jt_22%%, jt_21%%)
           IF (jexc%% <> 0) THEN = 0
-          jt_20%% = FNjm_getCaptionAnimationHelper_0(FNUnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer(this%%))
-          jt_23%% = jt_20%%
-          jt_21%% = FNjgetf_ALL_VISITED_SHORT(FNUnitWaypointBehavior2__uget_unitWaypointStrings(this%%))
-          jt_24%% = jt_21%%
-          jt_22%% = FNjgetf_GREEN(FNUnitWaypointBehavior2__uget_basicColorFactory(this%%))
-          jv%% = FNjm_update_2__hSU(jt_23%%, jt_24%%, jt_22%%)
+          jt_23%% = FNjm_getCaptionAnimationHelper_0(FNUnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer(this%%))
+          jt_26%% = jt_23%%
+          jt_24%% = FNjgetf_ALL_VISITED_SHORT(FNUnitWaypointBehavior2__uget_unitWaypointStrings(this%%))
+          jt_27%% = jt_24%%
+          jt_25%% = FNjgetf_GREEN(FNUnitWaypointBehavior2__uget_basicColorFactory(this%%))
+          jv%% = FNjm_update_2__hSU(jt_26%%, jt_27%%, jt_25%%)
           IF (jexc%% <> 0) THEN = 0
-          jt_27%% = this%%
-          jt_25%% = FNUnitWaypointBehavior2__uget_currentTargetLayerInterfaceP(this%%)
-          jt_28%% = jt_25%%
-          jt_26%% = FNjgetf_ALL_VISITED(FNUnitWaypointBehavior2__uget_unitWaypointStrings(this%%))
-          jv%% = FNjm_removeWaypoint_2__hOS(jt_27%%, jt_28%%, jt_26%%)
+          jt_30%% = this%%
+          jt_28%% = FNUnitWaypointBehavior2__uget_currentTargetLayerInterfaceP(this%%)
+          jt_31%% = jt_28%%
+          jt_29%% = FNjgetf_ALL_VISITED(FNUnitWaypointBehavior2__uget_unitWaypointStrings(this%%))
+          jv%% = FNjm_removeWaypoint_2__hOS__xAdvancedRTSGameLayer_String(jt_30%%, jt_31%%, jt_29%%)
           IF (jexc%% <> 0) THEN = 0
         ENDIF
       ELSE
-        jt_29%% = (FNUnitWaypointBehavior2__uget_currentTargetLayerInterfaceP(this%%) = 0)
-        IF NOT jt_29%% THEN
-          jt_29%% = (FNUnitWaypointBehavior2__uget_waypointOverridesAttacking(this%%) <> 0)
+        jt_32%% = (FNUnitWaypointBehavior2__uget_currentTargetLayerInterfaceP(this%%) = 0)
+        IF NOT jt_32%% THEN
+          jt_32%% = (FNUnitWaypointBehavior2__uget_waypointOverridesAttacking(this%%) <> 0)
         ENDIF
-        IF jt_29%% THEN
-          l_list%% = FNjm_getPathsListFromCacheOnly_1__hO(FNjm_getWaypoint_0(FNjm_getWaypointBehavior_0(l_targetLayer%%)), l_geographicMapCellPosition%%)
+        IF jt_32%% THEN
+          jt_33%% = FNjm_getWaypoint_0(FNjm_getWaypointBehavior_0(l_targetLayer%%))
+          jt_35%% = jt_33%%
+          jt_34%% = l_geographicMapCellPosition%%
+          l_list%% = FNjm_getPathsListFromCacheOnly_1__hO__xGeographicMapCellPosition(jt_35%%, jt_34%%)
           IF (jexc%% <> 0) THEN = 0
-          jv%% = FNjm_setWaypointPathsList_1__hO(this%%, l_list%%)
+          jv%% = FNjm_setWaypointPathsList_1__hO__xBasicArrayList(this%%, l_list%%)
           IF (jexc%% <> 0) THEN = 0
           IF (FNUnitWaypointBehavior2__uget_waypointPathsListP(this%%) = 0) THEN
             jv%% = FNUnitWaypointBehavior2__uset_waitingOnWaypointPath(this%%, 1)
-            jt_30%% = FNjm_getCaptionAnimationHelper_0(FNUnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer(this%%))
-            jt_33%% = jt_30%%
-            jt_31%% = FNjgetf_THINKING(FNUnitWaypointBehavior2__uget_unitWaypointStrings(this%%))
-            jt_34%% = jt_31%%
-            jt_32%% = FNjgetf_GREEN(FNUnitWaypointBehavior2__uget_basicColorFactory(this%%))
-            jv%% = FNjm_update_2__hSU(jt_33%%, jt_34%%, jt_32%%)
+            jt_36%% = FNjm_getCaptionAnimationHelper_0(FNUnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer(this%%))
+            jt_39%% = jt_36%%
+            jt_37%% = FNjgetf_THINKING(FNUnitWaypointBehavior2__uget_unitWaypointStrings(this%%))
+            jt_40%% = jt_37%%
+            jt_38%% = FNjgetf_GREEN(FNUnitWaypointBehavior2__uget_basicColorFactory(this%%))
+            jv%% = FNjm_update_2__hSU(jt_39%%, jt_40%%, jt_38%%)
             IF (jexc%% <> 0) THEN = 0
-            jv%% = FNjm_runWaypointPathTask_1__hO(this%%, l_targetLayer%%)
+            jv%% = FNjm_runWaypointPathTask_1__hO__xAdvancedRTSGameLayer(this%%, l_targetLayer%%)
             IF (jexc%% <> 0) THEN = 0
             = 0
           ENDIF
-          jv%% = FNjm_setWaypointPath_1__hO(this%%, l_targetLayer%%)
+          jv%% = FNjm_setWaypointPath_1__hO__xAdvancedRTSGameLayer(this%%, l_targetLayer%%)
           IF (jexc%% <> 0) THEN = 0
         ENDIF
       ENDIF
@@ -573,30 +582,30 @@ DEF FNUnitWaypointBehavior2__m_visitIfAtMidPoint_1__pO(this%%, p_geographicMapCe
         ENDIF
       ENDIF
     ENDIF
-    IF (l_beyondMidPoint%% <> 0) THEN = FNjm_visit_1__hO(FNUnitWaypointBehavior2__uget_currentGeographicMapCellHistoryP(this%%), l_geographicMapCellPosition%%)
+    IF (l_beyondMidPoint%% <> 0) THEN = FNjm_visit_1__hO__xGeographicMapCellPosition(FNUnitWaypointBehavior2__uget_currentGeographicMapCellHistoryP(this%%), l_geographicMapCellPosition%%)
   ENDIF
   = 0
   = 0
 = 0
 DEF FNUnitWaypointBehavior2__m_processTargetList_0(this%%)
-  LOCAL l_index%%, jfirst_N88514%%, l_layerInterface%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%
+  LOCAL l_index%%, jfirst_N88529%%, l_layerInterface%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%
   jv%% = FNUnitWaypointBehavior2__uset_targetWithoutCachedPathLayerInterface(this%%, FNCollidableDestroyableDamageableLayer__s_getNullInstance_0)
   IF (jexc%% <> 0) THEN = 0
   l_index%% = FNji((FNjm_size_0(FNjm_getPossibleTargetList_0(this%%)) - 1))
-  jfirst_N88514%% = TRUE
+  jfirst_N88529%% = TRUE
   REPEAT
-    IF (NOT jfirst_N88514%%) THEN
+    IF (NOT jfirst_N88529%%) THEN
       l_index%% = FNji((l_index%% - 1))
     ENDIF
-    jfirst_N88514%% = FALSE
+    jfirst_N88529%% = FALSE
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
     l_layerInterface%% = FNjm_get_1__hI(FNjm_getPossibleTargetList_0(this%%), l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     IF (FNjm_isDestroyed_0(l_layerInterface%%) <> 0) THEN
-      jv%% = FNjm_remove_1__hO(FNjm_getPossibleTargetList_0(this%%), l_layerInterface%%)
+      jv%% = FNjm_remove_1__hO__xAdvancedRTSGameLayer(FNjm_getPossibleTargetList_0(this%%), l_layerInterface%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
     ELSE
-      jv%% = FNjm_onEnemyMovement_1__hO(this%%, l_layerInterface%%)
+      jv%% = FNjm_onEnemyMovement_1__hO__xAdvancedRTSGameLayer(this%%, l_layerInterface%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
     ENDIF
   UNTIL FALSE
@@ -610,7 +619,7 @@ DEF FNUnitWaypointBehavior2__m_processTargetList_0(this%%)
     jt_2%% = FNjgetf_GREEN(FNUnitWaypointBehavior2__uget_basicColorFactory(this%%))
     jv%% = FNjm_update_2__hSU(jt_3%%, jt_4%%, jt_2%%)
     IF (jexc%% <> 0) THEN = 0
-    jv%% = FNjm_runWaypointPathTask_1__hO(this%%, FNUnitWaypointBehavior2__uget_currentTargetLayerInterfaceP(this%%))
+    jv%% = FNjm_runWaypointPathTask_1__hO__xAdvancedRTSGameLayer(this%%, FNUnitWaypointBehavior2__uget_currentTargetLayerInterfaceP(this%%))
     IF (jexc%% <> 0) THEN = 0
   ENDIF
   jv%% = FNjm_clear_0(FNjm_getPossibleTargetList_0(this%%))
@@ -739,10 +748,10 @@ DEF FNUnitWaypointBehavior2__m_updateCurrentPathGeographicMapCellPosition_0(this
   = 0
 = 0
 DEF FNUnitWaypointBehavior2__m_setWaypointPath_1__pO(this%%, p_waypointLayer%%)
-  LOCAL l_waypointLayer%%, l_MAX%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%
+  LOCAL l_waypointLayer%%, l_MAX%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%
   l_waypointLayer%% = p_waypointLayer%%
   IF (FNjm_size_0(FNUnitWaypointBehavior2__uget_waypointPathsListP(this%%)) <> 0) THEN
-    jv%% = FNjm_setCurrentTargetLayerInterface_1__hO(this%%, l_waypointLayer%%)
+    jv%% = FNjm_setCurrentTargetLayerInterface_1__hO__xAdvancedRTSGameLayer(this%%, l_waypointLayer%%)
     IF (jexc%% <> 0) THEN = 0
     l_MAX%% = FNInteger__sget_MAX_VALUE
     jv%% = FNjm_setCurrentTargetDistance_1__hI(this%%, l_MAX%%)
@@ -762,7 +771,10 @@ DEF FNUnitWaypointBehavior2__m_setWaypointPath_1__pO(this%%, p_waypointLayer%%)
     jt_5%% = FNjgetf_YELLOW(FNUnitWaypointBehavior2__uget_basicColorFactory(this%%))
     jv%% = FNjm_update_2__hSU(jt_6%%, jt_7%%, jt_5%%)
     IF (jexc%% <> 0) THEN = 0
-    jv%% = FNjm_removeWaypoint_2__hOS(this%%, l_waypointLayer%%, FNjgetf_ALREADY_THERE(FNUnitWaypointBehavior2__uget_unitWaypointStrings(this%%)))
+    jt_9%% = this%%
+    jt_10%% = l_waypointLayer%%
+    jt_8%% = FNjgetf_ALREADY_THERE(FNUnitWaypointBehavior2__uget_unitWaypointStrings(this%%))
+    jv%% = FNjm_removeWaypoint_2__hOS__xAdvancedRTSGameLayer_String(jt_9%%, jt_10%%, jt_8%%)
     IF (jexc%% <> 0) THEN = 0
   ENDIF
   = 0
@@ -783,7 +795,7 @@ DEF FNUnitWaypointBehavior2__m_runWaypointPathTask_1__pO(this%%, p_waypointLayer
   jt_1%% = FNUnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer(this%%)
   jv%% = FNjm_setUnitLayer_1__hU(jt_2%%, jt_1%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_setTargetLayer_1__hO(FNUnitWaypointBehavior2__uget_waypointPathRunnable(this%%), l_waypointLayer%%)
+  jv%% = FNjm_setTargetLayer_1__hO__xAdvancedRTSGameLayer(FNUnitWaypointBehavior2__uget_waypointPathRunnable(this%%), l_waypointLayer%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_runTask_1__hO(FNUnitWaypointBehavior2__uget_pathFindingThreadPool(this%%), FNUnitWaypointBehavior2__uget_waypointPathRunnable(this%%))
   IF (jexc%% <> 0) THEN = 0
@@ -798,7 +810,7 @@ DEF FNUnitWaypointBehavior2__m_removeWaypoint_2__pOS(this%%, p_waypointLayer%%, 
   jt_1%% = FNUnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer(this%%)
   jv%% = FNjm_removeWaypoint_4__hUOOS(jt_2%%, jt_1%%, this%%, l_waypointLayer%%, l_reason%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_remove_1__hO(FNUnitWaypointBehavior2__uget_targetList(this%%), l_waypointLayer%%)
+  jv%% = FNjm_remove_1__hO__xRTSLayer(FNUnitWaypointBehavior2__uget_targetList(this%%), l_waypointLayer%%)
   IF (jexc%% <> 0) THEN = 0
   jt_3%% = FNjgetf_waypoint2LogHelperP(FNUnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer(this%%))
   jt_6%% = jt_3%%
@@ -841,16 +853,16 @@ DEF FNUnitWaypointBehavior2__m_clearTarget_0(this%%)
   = 0
 = 0
 DEF FNUnitWaypointBehavior2__m_isWaypointListEmptyOrOnlyTargets_0(this%%)
-  LOCAL l_list%%, l_index%%, jfirst_N91934%%, l_layerInterface%%
+  LOCAL l_list%%, l_index%%, jfirst_N91949%%, l_layerInterface%%
   l_list%% = FNUnitWaypointBehavior2__uget_targetList(this%%)
   IF (FNjm_size_0(l_list%%) = 0) THEN = 1
   l_index%% = FNji((FNjm_size_0(l_list%%) - 1))
-  jfirst_N91934%% = TRUE
+  jfirst_N91949%% = TRUE
   REPEAT
-    IF (NOT jfirst_N91934%%) THEN
+    IF (NOT jfirst_N91949%%) THEN
       l_index%% = FNji((l_index%% - 1))
     ENDIF
-    jfirst_N91934%% = FALSE
+    jfirst_N91949%% = FALSE
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
     l_layerInterface%% = FNjm_get_1__hI(l_list%%, l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -911,7 +923,7 @@ DEF FNUnitWaypointBehavior2__m_addWaypointFromUser_1__pO(this%%, p_advancedRTSGa
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_clear_0(FNUnitWaypointBehavior2__uget_targetList(this%%))
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_add_1__hO(FNUnitWaypointBehavior2__uget_targetList(this%%), l_advancedRTSGameLayer%%)
+  jv%% = FNjm_add_1__hO__xAdvancedRTSGameLayer(FNUnitWaypointBehavior2__uget_targetList(this%%), l_advancedRTSGameLayer%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_clearTarget_0(this%%)
   IF (jexc%% <> 0) THEN = 0
@@ -921,10 +933,10 @@ DEF FNUnitWaypointBehavior2__m_addBuildingChase_2__pOO(this%%, p_allbinaryLayer%
   LOCAL l_allbinaryLayer%%, l_cellPosition%%
   l_allbinaryLayer%% = p_allbinaryLayer%%
   l_cellPosition%% = p_cellPosition%%
-  IF ((((FNjm_contains_1__hO(FNjm_getList_0(FNUnitWaypointBehavior2__uget_buildingSteeringVisitor(this%%)), l_allbinaryLayer%%) <> 0) = 0) AND 1) <> 0) THEN
-    jv%% = FNjm_add_1__hO(FNjm_getList_0(FNUnitWaypointBehavior2__uget_buildingSteeringVisitor(this%%)), l_allbinaryLayer%%)
+  IF ((((FNjm_contains_1__hO__xAllBinaryLayer(FNjm_getList_0(FNUnitWaypointBehavior2__uget_buildingSteeringVisitor(this%%)), l_allbinaryLayer%%) <> 0) = 0) AND 1) <> 0) THEN
+    jv%% = FNjm_add_1__hO__xAllBinaryLayer(FNjm_getList_0(FNUnitWaypointBehavior2__uget_buildingSteeringVisitor(this%%)), l_allbinaryLayer%%)
     IF (jexc%% <> 0) THEN = 0
-    jv%% = FNjm_add_1__hO(FNjm_getPositionList_0(FNUnitWaypointBehavior2__uget_buildingSteeringVisitor(this%%)), l_cellPosition%%)
+    jv%% = FNjm_add_1__hO__xGeographicMapCellPosition(FNjm_getPositionList_0(FNUnitWaypointBehavior2__uget_buildingSteeringVisitor(this%%)), l_cellPosition%%)
     IF (jexc%% <> 0) THEN = 0
   ENDIF
   IF ((((FNjm_contains_1__hO(FNjm_getSteeringVisitorList_0(this%%), FNUnitWaypointBehavior2__uget_buildingSteeringVisitor(this%%)) <> 0) = 0) AND 1) <> 0) THEN
@@ -934,20 +946,21 @@ DEF FNUnitWaypointBehavior2__m_addBuildingChase_2__pOO(this%%, p_allbinaryLayer%
   = 0
 = 0
 DEF FNUnitWaypointBehavior2__m_buildingChase_2__pOO(this%%, p_allbinaryLayer%%, p_cellPosition%%)
-  LOCAL l_allbinaryLayer%%, l_cellPosition%%
+  LOCAL l_allbinaryLayer%%, l_cellPosition%%, jt_0%%
   l_allbinaryLayer%% = p_allbinaryLayer%%
   l_cellPosition%% = p_cellPosition%%
-  = FNjm_buildingChase_2__hOO(FNUnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer(this%%), l_allbinaryLayer%%, l_cellPosition%%)
+  jt_0%% = FNUnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer(this%%)
+  = FNjm_buildingChase_2__hOO__xAllBinaryLayer_GeographicMapCellPosition(jt_0%%, l_allbinaryLayer%%, l_cellPosition%%)
   = 0
 = 0
-REM jclass BuildingSteeringVisitor extends UnitWaypointBehavior
+REM jclass BuildingSteeringVisitor extends SteeringVisitor
 REM jfield BuildingSteeringVisitor jouter positionList
 REM jouter BuildingSteeringVisitor UnitWaypointBehavior2
 REM jglobal o_BuildingSteeringVisitor__sinit%% 0
 DEF FNBuildingSteeringVisitor__clinit
   IF (o_BuildingSteeringVisitor__sinit%% <> 0) THEN = 0
   o_BuildingSteeringVisitor__sinit%% = 1
-  jv%% = FNUnitWaypointBehavior__clinit
+  jv%% = FNSteeringVisitor__clinit
   = 0
 = 0
 DEF FNBuildingSteeringVisitor__initFields(this%%)
@@ -957,7 +970,7 @@ DEF FNBuildingSteeringVisitor__initFields(this%%)
 = 0
 DEF FNBuildingSteeringVisitor__init_1(this%%, p_jouter%%)
   jv%% = FNBuildingSteeringVisitor__uset_jouter(this%%, p_jouter%%)
-  jv%% = FNUnitWaypointBehavior__init_0(this%%)
+  jv%% = FNSteeringVisitor__init_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   = FNBuildingSteeringVisitor__initFields(this%%)
 = 0
@@ -969,8 +982,8 @@ DEF FNBuildingSteeringVisitor__new_1(p_jouter%%)
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNUnitWaypointBehavior2__m_visit_1__pO(this%%, p_anyType%%)
-  LOCAL l_anyType%%, l_logUtil%%, l_allbinaryLayer%%, l_cellPosition%%, l_clear%%, jt_0%%, l_e%%, l_commonStrings%%
+DEF FNBuildingSteeringVisitor__m_visit_1__pO(this%%, p_anyType%%)
+  LOCAL l_anyType%%, l_logUtil%%, l_allbinaryLayer%%, l_cellPosition%%, jt_0%%, l_clear%%, jt_1%%, l_e%%, l_commonStrings%%
   l_anyType%% = p_anyType%%
   l_logUtil%% = FNLogUtil__s_getInstance_0
   IF (jexc%% <> 0) THEN = 0
@@ -980,12 +993,13 @@ DEF FNUnitWaypointBehavior2__m_visit_1__pO(this%%, p_anyType%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
       l_cellPosition%% = FNjm_get_1__hI(FNjm_getPositionList_0(this%%), 0)
       IF (jexc%% <> 0) THEN EXIT REPEAT
-      l_clear%% = FNjm_buildingChase_2__hOO(this%%, l_allbinaryLayer%%, l_cellPosition%%)
+      jt_0%% = FNBuildingSteeringVisitor__uget_jouter(this%%)
+      l_clear%% = FNjm_buildingChase_2__hOO__xAllBinaryLayer_GeographicMapCellPosition(jt_0%%, l_allbinaryLayer%%, l_cellPosition%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
       IF (l_clear%% <> 0) THEN
         jv%% = FNjm_clear_0(FNjm_getList_0(this%%))
         IF (jexc%% <> 0) THEN EXIT REPEAT
-        jv%% = FNjm_clear_0(FNUnitWaypointBehavior2__uget_positionList(this%%))
+        jv%% = FNjm_clear_0(FNBuildingSteeringVisitor__uget_positionList(this%%))
         IF (jexc%% <> 0) THEN EXIT REPEAT
         = FNjgetf_NULL_OBJECT(FNNullUtil__s_getInstance_0)
       ENDIF
@@ -994,11 +1008,11 @@ DEF FNUnitWaypointBehavior2__m_visit_1__pO(this%%, p_anyType%%)
     = FNjgetf_NULL_OBJECT(FNNullUtil__s_getInstance_0)
     EXIT REPEAT
   UNTIL FALSE
-  jt_0%% = (jexc%% <> 0)
-  IF jt_0%% THEN
-    jt_0%% = FNjr_catch(jcid_Exception%%)
+  jt_1%% = (jexc%% <> 0)
+  IF jt_1%% THEN
+    jt_1%% = FNjr_catch(jcid_Exception%%)
   ENDIF
-  IF jt_0%% THEN
+  IF jt_1%% THEN
     l_e%% = jexc%%
     jexc%% = 0
     l_commonStrings%% = FNCommonStrings__s_getInstance_0
@@ -1010,8 +1024,8 @@ DEF FNUnitWaypointBehavior2__m_visit_1__pO(this%%, p_anyType%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNUnitWaypointBehavior2__m_getPositionList_0(this%%)
-  = FNUnitWaypointBehavior2__uget_positionList(this%%)
+DEF FNBuildingSteeringVisitor__m_getPositionList_0(this%%)
+  = FNBuildingSteeringVisitor__uget_positionList(this%%)
   = 0
 = 0
 REM jstr jls_747ddd4bd612b147 "Target Layer"

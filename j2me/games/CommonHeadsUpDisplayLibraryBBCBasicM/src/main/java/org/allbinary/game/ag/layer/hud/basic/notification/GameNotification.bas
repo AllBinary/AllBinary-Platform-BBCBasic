@@ -58,9 +58,9 @@ DEF FNGameNotification__m_add_3__pSOO(this%%, p_string%%, p_seconds%%, p_basicCo
   IF ((((FNjm_contains_1__hS(FNGameNotification__uget_stringList(this%%), l_string%%) <> 0) = 0) AND 1) <> 0) THEN
     jv%% = FNjm_add_1__hS(FNGameNotification__uget_stringList(this%%), l_string%%)
     IF (jexc%% <> 0) THEN = 0
-    jv%% = FNjm_add_1__hO(FNGameNotification__uget_timeList(this%%), l_seconds%%)
+    jv%% = FNjm_add_1__hO__xInteger(FNGameNotification__uget_timeList(this%%), l_seconds%%)
     IF (jexc%% <> 0) THEN = 0
-    jv%% = FNjm_add_1__hO(FNGameNotification__uget_colorList(this%%), l_basicColor%%)
+    jv%% = FNjm_add_1__hO__xBasicColor(FNGameNotification__uget_colorList(this%%), l_basicColor%%)
     IF (jexc%% <> 0) THEN = 0
   ENDIF
   = 0

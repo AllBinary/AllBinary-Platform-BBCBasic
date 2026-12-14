@@ -34,7 +34,7 @@ DEF FNGameCanvasPaintHelper__m_process_0(this%%)
 DEF FNGameCanvasPaintHelper__m_paint_1__pO(this%%, p_graphics%%)
   LOCAL l_graphics%%
   l_graphics%% = p_graphics%%
-  jv%% = FNjm_draw_1__hO(FNGameCanvasPaintHelper__uget_gameCanvas(this%%), l_graphics%%)
+  jv%% = FNjm_draw_1__hO__xGraphics(FNGameCanvasPaintHelper__uget_gameCanvas(this%%), l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

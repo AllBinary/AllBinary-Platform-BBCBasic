@@ -44,10 +44,16 @@ DEF FNAnalogControllerConfigurationEventHandler__new_0
   = this%%
 = 0
 DEF FNAnalogControllerConfigurationEventHandler__m_addListener_1__pO(this%%, p_analogControllerConfigurationEventListenerInterface%%)
-  LOCAL l_analogControllerConfigurationEventListenerInterface%%
+  LOCAL l_analogControllerConfigurationEventListenerInterface%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%
   l_analogControllerConfigurationEventListenerInterface%% = p_analogControllerConfigurationEventListenerInterface%%
-  IF ((((FNjm_contains_1__hO(FNAnalogControllerConfigurationEventHandler__uget_list(this%%), l_analogControllerConfigurationEventListenerInterface%%) <> 0) = 0) AND 1) <> 0) THEN
-    jv%% = FNjm_add_1__hO(FNAnalogControllerConfigurationEventHandler__uget_list(this%%), l_analogControllerConfigurationEventListenerInterface%%)
+  jt_0%% = FNAnalogControllerConfigurationEventHandler__uget_list(this%%)
+  jt_2%% = jt_0%%
+  jt_1%% = l_analogControllerConfigurationEventListenerInterface%%
+  IF ((((FNjm_contains_1__hO__xAnalogControllerConfigurationEventListenerInterface(jt_2%%, jt_1%%) <> 0) = 0) AND 1) <> 0) THEN
+    jt_3%% = FNAnalogControllerConfigurationEventHandler__uget_list(this%%)
+    jt_5%% = jt_3%%
+    jt_4%% = l_analogControllerConfigurationEventListenerInterface%%
+    jv%% = FNjm_add_1__hO__xAnalogControllerConfigurationEventListenerInterface(jt_5%%, jt_4%%)
     IF (jexc%% <> 0) THEN = 0
   ENDIF
   = 0
@@ -62,9 +68,9 @@ DEF FNAnalogControllerConfigurationEventHandler__m_removeAllListeners_0(this%%)
 DEF FNAnalogControllerConfigurationEventHandler__m_removeListener_1__pO(this%%, p_eventListenerInterface%%)
   LOCAL l_eventListenerInterface%%
   l_eventListenerInterface%% = p_eventListenerInterface%%
-  jv%% = FNjm_remove_1__hO(FNAnalogControllerConfigurationEventHandler__uget_list(this%%), l_eventListenerInterface%%)
+  jv%% = FNjm_remove_1__hO__xEventListenerInterface(FNAnalogControllerConfigurationEventHandler__uget_list(this%%), l_eventListenerInterface%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNBasicEventHandler__m_removeListener_1__hO(this%%, l_eventListenerInterface%%)
+  jv%% = FNBasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(this%%, l_eventListenerInterface%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
@@ -80,7 +86,7 @@ DEF FNAnalogControllerConfigurationEventHandler__m_fireEvent_1__pO(this%%, p_eve
     REPEAT
       l_playerGameInput%% = FNjr_aget(FNjgetf_objectArray(FNAnalogControllerConfigurationEventHandler__uget_list(this%%)), l_index%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
-      jv%% = FNjm_onAnalogControllerConfigurationEvent_1__hO(l_playerGameInput%%, l_eventObject%%)
+      jv%% = FNjm_onAnalogControllerConfigurationEvent_1__hO__xAnalogControllerConfigurationEvent(l_playerGameInput%%, l_eventObject%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
       EXIT REPEAT
     UNTIL FALSE
@@ -103,16 +109,17 @@ DEF FNAnalogControllerConfigurationEventHandler__m_fireEvent_1__pO(this%%, p_eve
     IF (jexc%% <> 0) THEN EXIT REPEAT
   UNTIL FALSE
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNBasicEventHandler__m_fireEvent_1__hO(this%%, l_eventObject%%)
+  jv%% = FNBasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject(this%%, l_eventObject%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
 DEF FNAnalogControllerConfigurationEventHandler__m_process_2__pOO(this%%, p_eventObject%%, p_eventListenerInterface%%)
-  LOCAL l_eventObject%%, l_eventListenerInterface%%, l_analogControllerConfigurationEventListenerInterface%%
+  LOCAL l_eventObject%%, l_eventListenerInterface%%, l_analogControllerConfigurationEventListenerInterface%%, jt_0%%
   l_eventObject%% = p_eventObject%%
   l_eventListenerInterface%% = p_eventListenerInterface%%
   l_analogControllerConfigurationEventListenerInterface%% = l_eventListenerInterface%%
-  jv%% = FNjm_onAnalogControllerConfigurationEvent_1__hO(l_analogControllerConfigurationEventListenerInterface%%, l_eventObject%%)
+  jt_0%% = l_analogControllerConfigurationEventListenerInterface%%
+  jv%% = FNjm_onAnalogControllerConfigurationEvent_1__hO__xAnalogControllerConfigurationEvent(jt_0%%, l_eventObject%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

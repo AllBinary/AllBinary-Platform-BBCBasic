@@ -52,8 +52,8 @@ DEF FNUpKeyEventHandlerBase__new_0
 DEF FNUpKeyEventHandlerBase__m_addListener_1__pO(this%%, p_playerGameInput%%)
   LOCAL l_playerGameInput%%
   l_playerGameInput%% = p_playerGameInput%%
-  IF ((((FNjm_contains_1__hO(FNUpKeyEventHandlerBase__uget_list(this%%), l_playerGameInput%%) <> 0) = 0) AND 1) <> 0) THEN
-    jv%% = FNjm_add_1__hO(FNUpKeyEventHandlerBase__uget_list(this%%), l_playerGameInput%%)
+  IF ((((FNjm_contains_1__hO__xPlayerGameInput(FNUpKeyEventHandlerBase__uget_list(this%%), l_playerGameInput%%) <> 0) = 0) AND 1) <> 0) THEN
+    jv%% = FNjm_add_1__hO__xPlayerGameInput(FNUpKeyEventHandlerBase__uget_list(this%%), l_playerGameInput%%)
     IF (jexc%% <> 0) THEN = 0
   ENDIF
   = 0
@@ -68,18 +68,18 @@ DEF FNUpKeyEventHandlerBase__m_removeAllListeners_0(this%%)
 DEF FNUpKeyEventHandlerBase__m_removeListenerSingleThreaded_1__pO(this%%, p_eventListenerInterface%%)
   LOCAL l_eventListenerInterface%%
   l_eventListenerInterface%% = p_eventListenerInterface%%
-  jv%% = FNjm_remove_1__hO(FNUpKeyEventHandlerBase__uget_list(this%%), l_eventListenerInterface%%)
+  jv%% = FNjm_remove_1__hO__xEventListenerInterface(FNUpKeyEventHandlerBase__uget_list(this%%), l_eventListenerInterface%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNBasicEventHandler__m_removeListenerSingleThreaded_1__hO(this%%, l_eventListenerInterface%%)
+  jv%% = FNBasicEventHandler__m_removeListenerSingleThreaded_1__hO__xEventListenerInterface(this%%, l_eventListenerInterface%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
 DEF FNUpKeyEventHandlerBase__m_removeListener_1__pO(this%%, p_eventListenerInterface%%)
   LOCAL l_eventListenerInterface%%
   l_eventListenerInterface%% = p_eventListenerInterface%%
-  jv%% = FNjm_remove_1__hO(FNUpKeyEventHandlerBase__uget_list(this%%), l_eventListenerInterface%%)
+  jv%% = FNjm_remove_1__hO__xEventListenerInterface(FNUpKeyEventHandlerBase__uget_list(this%%), l_eventListenerInterface%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNBasicEventHandler__m_removeListener_1__hO(this%%, l_eventListenerInterface%%)
+  jv%% = FNBasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(this%%, l_eventListenerInterface%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
@@ -96,7 +96,7 @@ DEF FNUpKeyEventHandlerBase__m_fireEventForInteger_1__pO(this%%, p_eventObject%%
     REPEAT
       l_playerGameInput%% = FNjr_aget(FNjgetf_objectArray(FNUpKeyEventHandlerBase__uget_list(this%%)), l_index%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
-      jv%% = FNjm_onUpKeyEvent_1__hO(l_playerGameInput%%, l_eventObject%%)
+      jv%% = FNjm_onUpKeyEvent_1__hO__xInteger(l_playerGameInput%%, l_eventObject%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
       EXIT REPEAT
     UNTIL FALSE
@@ -125,7 +125,7 @@ DEF FNUpKeyEventHandlerBase__m_fireEventForInteger_1__pO(this%%, p_eventObject%%
     REPEAT
       l_eventListenerInterface%% = FNjm_get_1__hI(FNUpKeyEventHandlerBase__uget_eventListenerInterfaceList(this%%), l_index%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
-      jv%% = FNjm_processForInteger_2__hOO(this%%, l_eventObject%%, l_eventListenerInterface%%)
+      jv%% = FNjm_processForInteger_2__hOO__xInteger_EventListenerInterface(this%%, l_eventObject%%, l_eventListenerInterface%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
       EXIT REPEAT
     UNTIL FALSE
@@ -156,7 +156,7 @@ DEF FNUpKeyEventHandlerBase__m_processForInteger_2__pOO(this%%, p_eventObject%%,
   l_eventObject%% = p_eventObject%%
   l_eventListenerInterface%% = p_eventListenerInterface%%
   l_upKeyEventListenerInterface%% = l_eventListenerInterface%%
-  jv%% = FNjm_onUpKeyEvent_1__hO(l_upKeyEventListenerInterface%%, l_eventObject%%)
+  jv%% = FNjm_onUpKeyEvent_1__hO__xInteger(l_upKeyEventListenerInterface%%, l_eventObject%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

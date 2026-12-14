@@ -54,7 +54,7 @@ DEF FNAnalogLocationInputFactory__m_addPlayer_1__pI(this%%, p_playerInputId%%)
   IF (l_analogLocationInput%% = FNAnalogLocationInput__sget_NULL_ANALOG_LOCATION_INPUT) THEN
     l_analogLocationInput%% = FNAnalogLocationInput__new_1(l_playerInputId%%)
     IF (jexc%% <> 0) THEN = 0
-    jv%% = FNjm_add_1__hO(FNAnalogLocationInputFactory__uget_list(this%%), l_analogLocationInput%%)
+    jv%% = FNjm_add_1__hO__xAnalogLocationInput(FNAnalogLocationInputFactory__uget_list(this%%), l_analogLocationInput%%)
     IF (jexc%% <> 0) THEN = 0
   ENDIF
   = 0

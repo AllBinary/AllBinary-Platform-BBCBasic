@@ -53,14 +53,14 @@ DEF FNPathCacheFactory__m_add_2__pOO(this%%, p_pathId%%, p_list%%)
   LOCAL l_pathId%%, l_list%%
   l_pathId%% = p_pathId%%
   l_list%% = p_list%%
-  jv%% = FNjm_put_2__hOO(FNPathCacheFactory__uget_hashtable(this%%), l_pathId%%, l_list%%)
+  jv%% = FNjm_put_2__hOO__xInteger_BasicArrayList(FNPathCacheFactory__uget_hashtable(this%%), l_pathId%%, l_list%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
 DEF FNPathCacheFactory__m_remove_1__pO(this%%, p_pathId%%)
   LOCAL l_pathId%%
   l_pathId%% = p_pathId%%
-  jv%% = FNjm_remove_1__hO(FNPathCacheFactory__uget_hashtable(this%%), l_pathId%%)
+  jv%% = FNjm_remove_1__hO__xInteger(FNPathCacheFactory__uget_hashtable(this%%), l_pathId%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
@@ -76,7 +76,7 @@ DEF FNPathCacheFactory__m_removeAll_0(this%%)
 DEF FNPathCacheFactory__m_getOrCreate_1__pO(this%%, p_pathIdInteger%%)
   LOCAL l_pathIdInteger%%, l_listCanBeNull%%
   l_pathIdInteger%% = p_pathIdInteger%%
-  l_listCanBeNull%% = FNjm_get_1__hO(FNPathCacheFactory__uget_hashtable(this%%), l_pathIdInteger%%)
+  l_listCanBeNull%% = FNjm_get_1__hO__xInteger(FNPathCacheFactory__uget_hashtable(this%%), l_pathIdInteger%%)
   IF (jexc%% <> 0) THEN = 0
   IF (l_listCanBeNull%% = 0) THEN
     l_listCanBeNull%% = FNjm_getImmutableInstance_0(FNPathCacheFactory__uget_basicArrayListUtil(this%%))

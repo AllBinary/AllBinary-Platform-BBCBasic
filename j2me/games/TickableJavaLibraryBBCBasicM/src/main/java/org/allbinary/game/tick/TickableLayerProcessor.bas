@@ -30,7 +30,7 @@ DEF FNTickableLayerProcessor__m_processAt_3__pOOI(this%%, p_allBinaryLayerManage
   l_layerInterface%% = p_layerInterface%%
   l_index%% = p_index%%
   l_tickableInterface%% = l_layerInterface%%
-  jv%% = FNjm_processTick_1__hO(l_tickableInterface%%, l_allBinaryLayerManager%%)
+  jv%% = FNjm_processTick_1__hO__xAllBinaryLayerManager(l_tickableInterface%%, l_allBinaryLayerManager%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

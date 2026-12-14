@@ -32,13 +32,13 @@ DEF FNCommandTextItemArrayFactory__new_1(p_visitorInterface%%)
 = 0
 DEF FNCommandTextItemArrayFactory__m_getInstance_3__pOOO(this%%, p_vector%%, p_backgroundBasicColor%%, p_foregroundBasicColor%%)
   LOCAL l_vector%%, l_backgroundBasicColor%%, l_foregroundBasicColor%%, l_vectorUtil%%, l_size%%, l_textItem%%, l_priorityLimit%%, l_displayInfo%%, jt_0%%, jt_1%%, jt_2%%
-  LOCAL l_isLargeEnoughDisplayForBigMenu%%, l_command%%, l_index%%, jfirst_N73682%%, l_aBoolean%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, l_textItemArray%%, l_size2%%, jfirst_N74217%%
+  LOCAL l_isLargeEnoughDisplayForBigMenu%%, l_command%%, l_index%%, jfirst_N73899%%, l_aBoolean%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, l_textItemArray%%, l_size2%%, jfirst_N74434%%
   l_vector%% = p_vector%%
   l_backgroundBasicColor%% = p_backgroundBasicColor%%
   l_foregroundBasicColor%% = p_foregroundBasicColor%%
   l_vectorUtil%% = FNVectorUtil__s_getInstance_0
   IF (jexc%% <> 0) THEN = 0
-  l_size%% = FNjm_getSize_1__hO(l_vectorUtil%%, l_vector%%)
+  l_size%% = FNjm_getSize_1__hO__xAny(l_vectorUtil%%, l_vector%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_clear_0(FNCommandTextItemArrayFactory__uget_list(this%%))
   IF (jexc%% <> 0) THEN = 0
@@ -65,17 +65,17 @@ DEF FNCommandTextItemArrayFactory__m_getInstance_3__pOOO(this%%, p_vector%%, p_b
   ENDIF
   l_command%% = 0
   l_index%% = 0
-  jfirst_N73682%% = TRUE
+  jfirst_N73899%% = TRUE
   REPEAT
-    IF (NOT jfirst_N73682%%) THEN
+    IF (NOT jfirst_N73899%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N73682%% = FALSE
+    jfirst_N73899%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
-    l_command%% = FNjm_elementAt_2__hOI(l_vectorUtil%%, l_vector%%, l_index%%)
+    l_command%% = FNjm_elementAt_2__hOI__xAny_int(l_vectorUtil%%, l_vector%%, l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     IF (FNjm_getPriority_0(l_command%%) < l_priorityLimit%%) THEN
-      l_aBoolean%% = FNjm_visit_1__hO(FNCommandTextItemArrayFactory__uget_visitorInterface(this%%), l_command%%)
+      l_aBoolean%% = FNjm_visit_1__hO__xCommand(FNCommandTextItemArrayFactory__uget_visitorInterface(this%%), l_command%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
       IF (FNjm_booleanValue_0(l_aBoolean%%) <> 0) THEN
         jt_5%% = l_command%%
@@ -84,7 +84,7 @@ DEF FNCommandTextItemArrayFactory__m_getInstance_3__pOOO(this%%, p_vector%%, p_b
         jt_4%% = FNjgetf_EMPTY_STRING(FNStringUtil__s_getInstance_0)
         l_textItem%% = FNCommandTextItem__new_5(jt_5%%, jt_6%%, jt_4%%, l_backgroundBasicColor%%, l_foregroundBasicColor%%)
         IF (jexc%% <> 0) THEN EXIT REPEAT
-        jv%% = FNjm_add_1__hO(FNCommandTextItemArrayFactory__uget_list(this%%), l_textItem%%)
+        jv%% = FNjm_add_1__hO__xCommandTextItem(FNCommandTextItemArrayFactory__uget_list(this%%), l_textItem%%)
         IF (jexc%% <> 0) THEN EXIT REPEAT
       ENDIF
     ENDIF
@@ -94,12 +94,12 @@ DEF FNCommandTextItemArrayFactory__m_getInstance_3__pOOO(this%%, p_vector%%, p_b
   IF (jexc%% <> 0) THEN = 0
   l_size2%% = FNjr_alen(l_textItemArray%%)
   l_index%% = 0
-  jfirst_N74217%% = TRUE
+  jfirst_N74434%% = TRUE
   REPEAT
-    IF (NOT jfirst_N74217%%) THEN
+    IF (NOT jfirst_N74434%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N74217%% = FALSE
+    jfirst_N74434%% = FALSE
     IF (NOT (l_index%% < l_size2%%)) THEN EXIT REPEAT
     jv%% = FNjr_aset(l_textItemArray%%, l_index%%, FNjr_aget(FNjgetf_objectArray(FNCommandTextItemArrayFactory__uget_list(this%%)), l_index%%))
     IF (jexc%% <> 0) THEN EXIT REPEAT

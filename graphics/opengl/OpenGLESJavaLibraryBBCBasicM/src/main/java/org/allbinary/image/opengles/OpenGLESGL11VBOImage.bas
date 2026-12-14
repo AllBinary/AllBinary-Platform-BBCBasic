@@ -88,7 +88,7 @@ DEF FNOpenGLESGL11VBOImage__m_set_1__pO(this%%, p_gl%%)
   LOCAL l_gl%%, l_gl10%%
   l_gl%% = p_gl%%
   l_gl10%% = l_gl%%
-  IF (FNOpenGLESImage__m_initTexture_1__hO(this%%, l_gl10%%) <> 0) THEN
+  IF (FNOpenGLESImage__m_initTexture_1__hO__xGL10(this%%, l_gl10%%) <> 0) THEN
     jv%% = FNjm_load_6__hOIIOIZ(FNOpenGLESGL11VBOImage__uget_textureFactory(this%%), l_gl10%%, FNGL10__sget_GL_TEXTURE_2D, 0, this%%, 0, 1)
     IF (jexc%% <> 0) THEN = 0
     jv%% = FNjm_glDisable_1__hI(l_gl10%%, FNGL10__sget_GL_TEXTURE_2D)

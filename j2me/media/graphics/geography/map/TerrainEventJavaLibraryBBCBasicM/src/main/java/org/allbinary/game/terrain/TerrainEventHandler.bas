@@ -34,12 +34,12 @@ DEF FNTerrainEventHandler__s_getInstance_1__pO(p_anyType%%)
   LOCAL l_anyType%%, l_eventHandlerCanBeNull%%
   jv%% = FNTerrainEventHandler__clinit
   l_anyType%% = p_anyType%%
-  l_eventHandlerCanBeNull%% = FNjm_get_1__hO(FNTerrainEventHandler__sget_hashtable, l_anyType%%)
+  l_eventHandlerCanBeNull%% = FNjm_get_1__hO__xAny(FNTerrainEventHandler__sget_hashtable, l_anyType%%)
   IF (jexc%% <> 0) THEN = 0
   IF (l_eventHandlerCanBeNull%% = 0) THEN
     l_eventHandlerCanBeNull%% = FNTerrainEventHandler__new_0
     IF (jexc%% <> 0) THEN = 0
-    jv%% = FNjm_put_2__hOO(FNTerrainEventHandler__sget_hashtable, l_anyType%%, l_eventHandlerCanBeNull%%)
+    jv%% = FNjm_put_2__hOO__xAny_Any(FNTerrainEventHandler__sget_hashtable, l_anyType%%, l_eventHandlerCanBeNull%%)
     IF (jexc%% <> 0) THEN = 0
   ENDIF
   = l_eventHandlerCanBeNull%%
@@ -62,8 +62,8 @@ DEF FNTerrainEventHandler__new_0
 DEF FNTerrainEventHandler__m_addListener_1__pO(this%%, p_terrainEventListener%%)
   LOCAL l_terrainEventListener%%
   l_terrainEventListener%% = p_terrainEventListener%%
-  IF ((((FNjm_contains_1__hO(FNTerrainEventHandler__uget_list(this%%), l_terrainEventListener%%) <> 0) = 0) AND 1) <> 0) THEN
-    jv%% = FNjm_add_1__hO(FNTerrainEventHandler__uget_list(this%%), l_terrainEventListener%%)
+  IF ((((FNjm_contains_1__hO__xTerrainEventListener(FNTerrainEventHandler__uget_list(this%%), l_terrainEventListener%%) <> 0) = 0) AND 1) <> 0) THEN
+    jv%% = FNjm_add_1__hO__xTerrainEventListener(FNTerrainEventHandler__uget_list(this%%), l_terrainEventListener%%)
     IF (jexc%% <> 0) THEN = 0
   ENDIF
   = 0
@@ -78,25 +78,25 @@ DEF FNTerrainEventHandler__m_removeAllListeners_0(this%%)
 DEF FNTerrainEventHandler__m_removeListener_1__pO(this%%, p_eventListenerInterface%%)
   LOCAL l_eventListenerInterface%%
   l_eventListenerInterface%% = p_eventListenerInterface%%
-  jv%% = FNjm_remove_1__hO(FNTerrainEventHandler__uget_list(this%%), l_eventListenerInterface%%)
+  jv%% = FNjm_remove_1__hO__xEventListenerInterface(FNTerrainEventHandler__uget_list(this%%), l_eventListenerInterface%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNBasicEventHandler__m_removeListener_1__hO(this%%, l_eventListenerInterface%%)
+  jv%% = FNBasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(this%%, l_eventListenerInterface%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
 DEF FNTerrainEventHandler__m_fireEvent_1__pO(this%%, p_eventObject%%)
-  LOCAL l_eventObject%%, l_index%%, jfirst_N69420%%, l_terrainEventListener%%, jt_0%%, l_e%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%
+  LOCAL l_eventObject%%, l_index%%, jfirst_N69463%%, l_terrainEventListener%%, jt_0%%, l_e%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%
   l_eventObject%% = p_eventObject%%
   l_index%% = FNjm_size_0(FNTerrainEventHandler__uget_list(this%%))
-  jfirst_N69420%% = TRUE
+  jfirst_N69463%% = TRUE
   REPEAT
-    jfirst_N69420%% = FALSE
+    jfirst_N69463%% = FALSE
     l_index%% = FNji(l_index%% - 1)
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
     REPEAT
       l_terrainEventListener%% = FNjm_get_1__hI(FNTerrainEventHandler__uget_list(this%%), l_index%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
-      jv%% = FNjm_onTerrainEvent_1__hO(l_terrainEventListener%%, l_eventObject%%)
+      jv%% = FNjm_onTerrainEvent_1__hO__xTerrainEvent(l_terrainEventListener%%, l_eventObject%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
       EXIT REPEAT
     UNTIL FALSE
@@ -119,7 +119,7 @@ DEF FNTerrainEventHandler__m_fireEvent_1__pO(this%%, p_eventObject%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
   UNTIL FALSE
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNBasicEventHandler__m_fireEvent_1__hO(this%%, l_eventObject%%)
+  jv%% = FNBasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject(this%%, l_eventObject%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
@@ -128,7 +128,7 @@ DEF FNTerrainEventHandler__m_process_2__pOO(this%%, p_eventObject%%, p_eventList
   l_eventObject%% = p_eventObject%%
   l_eventListenerInterface%% = p_eventListenerInterface%%
   l_terrainEventListenerInterface%% = l_eventListenerInterface%%
-  jv%% = FNjm_onTerrainEvent_1__hO(l_terrainEventListenerInterface%%, l_eventObject%%)
+  jv%% = FNjm_onTerrainEvent_1__hO__xTerrainEvent(l_terrainEventListenerInterface%%, l_eventObject%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

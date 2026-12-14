@@ -35,7 +35,7 @@ DEF FNScrollSelectionFormTempHorizontalDx__m_getDx_4__pIOII(this%%, p_index%%, p
   l_dx%% = p_dx%%
   l_dy%% = p_dy%%
   jt_0%% = FNScrollSelectionFormTempHorizontalDx__uget_scrollSelectionForm(this%%)
-  = FNjm_getSelectedIndexForPointTempHorizontalDx_4__hIOII(jt_0%%, l_index%%, l_item%%, l_dx%%, l_dy%%)
+  = FNjm_getSelectedIndexForPointTempHorizontalDx_4__hIOII__xint_ABCustomItem_int_int(jt_0%%, l_index%%, l_item%%, l_dx%%, l_dy%%)
   = 0
 = 0
 

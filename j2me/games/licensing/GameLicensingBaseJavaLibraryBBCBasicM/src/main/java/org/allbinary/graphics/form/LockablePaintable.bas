@@ -46,7 +46,7 @@ DEF FNLockablePaintable__m_paint_4__pOIII(this%%, p_graphics%%, p_currentIndex%%
     jt_0%% = (l_currentIndex%% >= FNjm_getLockedIndex_0(this%%))
   ENDIF
   IF jt_0%% THEN
-    jv%% = FNjm_paintXY_3__hOII(FNjm_getAnimation_0(this%%), l_graphics%%, l_x%%, l_y%%)
+    jv%% = FNjm_paintXY_3__hOII__xGraphics_int_int(FNjm_getAnimation_0(this%%), l_graphics%%, l_x%%, l_y%%)
     IF (jexc%% <> 0) THEN = 0
   ENDIF
   = 0

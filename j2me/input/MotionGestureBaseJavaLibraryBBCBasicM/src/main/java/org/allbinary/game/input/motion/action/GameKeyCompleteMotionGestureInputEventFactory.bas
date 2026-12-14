@@ -45,9 +45,12 @@ DEF FNGameKeyCompleteMotionGestureInputEventFactory__s_getInstance_0
   = 0
 = 0
 DEF FNGameKeyCompleteMotionGestureInputEventFactory__m_add_1__pO(this%%, p_gameKeyCompleteMotionGestureInputEvent%%)
-  LOCAL l_gameKeyCompleteMotionGestureInputEvent%%
+  LOCAL l_gameKeyCompleteMotionGestureInputEvent%%, jt_0%%, jt_1%%, jt_2%%
   l_gameKeyCompleteMotionGestureInputEvent%% = p_gameKeyCompleteMotionGestureInputEvent%%
-  jv%% = FNjm_add_1__hO(FNGameKeyCompleteMotionGestureInputEventFactory__uget_eventList(this%%), l_gameKeyCompleteMotionGestureInputEvent%%)
+  jt_0%% = FNGameKeyCompleteMotionGestureInputEventFactory__uget_eventList(this%%)
+  jt_2%% = jt_0%%
+  jt_1%% = l_gameKeyCompleteMotionGestureInputEvent%%
+  jv%% = FNjm_add_1__hO__xGameKeyCompleteMotionGestureInputEvent(jt_2%%, jt_1%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

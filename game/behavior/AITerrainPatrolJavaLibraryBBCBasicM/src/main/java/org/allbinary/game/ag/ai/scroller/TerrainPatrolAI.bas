@@ -18,19 +18,22 @@ DEF FNTerrainPatrolAI__initFields(this%%)
   = 0
 = 0
 DEF FNTerrainPatrolAI__init_3(this%%, p_hashtable%%, p_ownerLayerInterface%%, p_gameInput%%)
-  LOCAL l_hashtable%%, l_ownerLayerInterface%%, l_gameInput%%, jt_0%%, jt_1%%, jt_2%%
+  LOCAL l_hashtable%%, l_ownerLayerInterface%%, l_gameInput%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%
   l_hashtable%% = p_hashtable%%
   l_ownerLayerInterface%% = p_ownerLayerInterface%%
   l_gameInput%% = p_gameInput%%
   jv%% = FNPacePatrolAI__init_3(this%%, l_hashtable%%, l_ownerLayerInterface%%, l_gameInput%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNTerrainPatrolAI__initFields(this%%)
-  jv%% = FNjm_addListener_1__hO(FNTerrainEventHandler__s_getInstance_1__hO(l_ownerLayerInterface%%), FNTerrainPatrolAI__uget_terrainEventListener(this%%))
-  IF (jexc%% <> 0) THEN = 0
-  jt_0%% = FNTerrainPatrolAI__uget_terrainEventListener(this%%)
+  jt_0%% = FNTerrainEventHandler__s_getInstance_1__hO__xAllBinaryLayer(l_ownerLayerInterface%%)
   jt_2%% = jt_0%%
-  jt_1%% = FNjm_getNext_1__hO(FNTerrainEventCircularStaticPool__s_getInstance_0, FNTerrainPatrolAI__uget_CLIFF(this%%))
-  jv%% = FNjm_onTerrainEvent_1__hU(jt_2%%, jt_1%%)
+  jt_1%% = FNTerrainPatrolAI__uget_terrainEventListener(this%%)
+  jv%% = FNjm_addListener_1__hO(jt_2%%, jt_1%%)
+  IF (jexc%% <> 0) THEN = 0
+  jt_3%% = FNTerrainPatrolAI__uget_terrainEventListener(this%%)
+  jt_5%% = jt_3%%
+  jt_4%% = FNjm_getNext_1__hO(FNTerrainEventCircularStaticPool__s_getInstance_0, FNTerrainPatrolAI__uget_CLIFF(this%%))
+  jv%% = FNjm_onTerrainEvent_1__hU(jt_5%%, jt_4%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
@@ -50,18 +53,18 @@ DEF FNTerrainPatrolAI__m_update_0(this%%)
   = 0
 = 0
 DEF FNTerrainPatrolAI__m_changeDirectionIfCliffReached_0(this%%)
-  LOCAL l_list%%, l_size%%, l_index%%, jfirst_N71593%%, l_terrainEvent%%, l_basicTerrainInfo%%, l_angle%%
+  LOCAL l_list%%, l_size%%, l_index%%, jfirst_N71651%%, l_terrainEvent%%, l_basicTerrainInfo%%, l_angle%%
   l_list%% = FNjm_getList_0(FNTerrainPatrolAI__uget_terrainEventListener(this%%))
   IF (jexc%% <> 0) THEN = 0
   l_size%% = FNjm_size_0(l_list%%)
   IF (jexc%% <> 0) THEN = 0
   l_index%% = 0
-  jfirst_N71593%% = TRUE
+  jfirst_N71651%% = TRUE
   REPEAT
-    IF (NOT jfirst_N71593%%) THEN
+    IF (NOT jfirst_N71651%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N71593%% = FALSE
+    jfirst_N71651%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     l_terrainEvent%% = FNjm_removeAt_1__hI(l_list%%, l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT

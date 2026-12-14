@@ -36,7 +36,7 @@ DEF FNMultipleScrollSelectionFormVerticalPaintable__m_paint_5__pOIOII(this%%, p_
   l_dx%% = p_dx%%
   l_dy%% = p_dy%%
   jt_0%% = FNMultipleScrollSelectionFormVerticalPaintable__uget_multipleScrollSelectionForm(this%%)
-  = FNjm_paintVertical_5__hOIOII(jt_0%%, l_graphics%%, l_index%%, l_item%%, l_dx%%, l_dy%%)
+  = FNjm_paintVertical_5__hOIOII__xGraphics_int_ABCustomItem_int_int(jt_0%%, l_graphics%%, l_index%%, l_item%%, l_dx%%, l_dy%%)
   = 0
 = 0
 

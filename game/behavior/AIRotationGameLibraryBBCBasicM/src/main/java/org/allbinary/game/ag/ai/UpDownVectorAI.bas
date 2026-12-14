@@ -60,7 +60,7 @@ DEF FNUpDownVectorAI__m_processAI_1__pO(this%%, p_allBinaryLayerManager%%)
       jv%% = FNUpDownVectorAI__uset_index(this%%, FNji((FNUpDownVectorAI__uget_index(this%%) + 1)))
     ELSE
       jv%% = FNUpDownVectorAI__uset_index(this%%, 0)
-      jv%% = FNjm_processAI_1__hO(this%%, l_allBinaryLayerManager%%)
+      jv%% = FNjm_processAI_1__hO__xAllBinaryLayerManager(this%%, l_allBinaryLayerManager%%)
       IF (jexc%% <> 0) THEN = 0
     ENDIF
   ENDIF

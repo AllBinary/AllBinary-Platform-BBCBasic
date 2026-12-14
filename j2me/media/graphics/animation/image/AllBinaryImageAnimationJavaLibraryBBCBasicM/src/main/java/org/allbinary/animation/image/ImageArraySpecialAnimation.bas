@@ -91,7 +91,7 @@ DEF FNImageArraySpecialAnimation__m_paintXY_3__pOII(this%%, p_graphics%%, p_x%%,
   l_x%% = FNji((jt_2%% - jt_1%%))
   IF (jexc%% <> 0) THEN = 0
   l_y%% = 5
-  jv%% = FNImageArrayAnimation__m_paintXY_3__hOII(this%%, l_graphics%%, l_x%%, l_y%%)
+  jv%% = FNImageArrayAnimation__m_paintXY_3__hOII__xGraphics_int_int(this%%, l_graphics%%, l_x%%, l_y%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

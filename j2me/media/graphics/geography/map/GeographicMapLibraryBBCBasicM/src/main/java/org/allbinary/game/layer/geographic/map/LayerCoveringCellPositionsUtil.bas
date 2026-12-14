@@ -43,7 +43,8 @@ DEF FNLayerCoveringCellPositionsUtil__s_getInstance_0
   = 0
 = 0
 DEF FNLayerCoveringCellPositionsUtil__m_getAllXY_5__pOOIIO(this%%, p_geographicMapInterface%%, p_layerInterface%%, p_x%%, p_y%%, p_reusableList%%)
-  LOCAL l_geographicMapInterface%%, l_layerInterface%%, l_x%%, l_y%%, l_reusableList%%, l_topLeftGeographicMapCellPosition%%
+  LOCAL l_geographicMapInterface%%, l_layerInterface%%, l_x%%, l_y%%, l_reusableList%%, l_topLeftGeographicMapCellPosition%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%
+  LOCAL jt_6%%, jt_7%%
   l_geographicMapInterface%% = p_geographicMapInterface%%
   l_layerInterface%% = p_layerInterface%%
   l_x%% = p_x%%
@@ -51,11 +52,20 @@ DEF FNLayerCoveringCellPositionsUtil__m_getAllXY_5__pOOIIO(this%%, p_geographicM
   l_reusableList%% = p_reusableList%%
   l_topLeftGeographicMapCellPosition%% = FNjm_getCellPositionAtXY_2__hII(l_geographicMapInterface%%, l_x%%, l_y%%)
   IF (jexc%% <> 0) THEN = 0
-  = FNjm_getAll_4__hOOOO(this%%, l_geographicMapInterface%%, l_topLeftGeographicMapCellPosition%%, l_layerInterface%%, l_reusableList%%)
+  jt_4%% = this%%
+  jt_0%% = l_geographicMapInterface%%
+  jt_5%% = jt_0%%
+  jt_1%% = l_topLeftGeographicMapCellPosition%%
+  jt_6%% = jt_1%%
+  jt_2%% = l_layerInterface%%
+  jt_7%% = jt_2%%
+  jt_3%% = l_reusableList%%
+  = FNjm_getAll_4__hOOOO__xBasicGeographicMap_GeographicMapCellPosition_AllBinaryLayer_BasicArrayList(jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_3%%)
   = 0
 = 0
 DEF FNLayerCoveringCellPositionsUtil__m_getAll_4__pOOOO(this%%, p_geographicMapInterface%%, p_topLeftGeographicMapCellPosition%%, p_layerInterface%%, p_reusableList%%)
   LOCAL l_geographicMapInterface%%, l_topLeftGeographicMapCellPosition%%, l_layerInterface%%, l_reusableList%%, l_columns%%, l_rows%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%
+  LOCAL jt_5%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%
   l_geographicMapInterface%% = p_geographicMapInterface%%
   l_topLeftGeographicMapCellPosition%% = p_topLeftGeographicMapCellPosition%%
   l_layerInterface%% = p_layerInterface%%
@@ -73,11 +83,16 @@ DEF FNLayerCoveringCellPositionsUtil__m_getAll_4__pOOOO(this%%, p_geographicMapI
     l_rows%% = 1
   ENDIF
   jt_0%% = FNLayerCoveringCellPositionsUtil__uget_cellPositionsUtil(this%%)
-  jt_3%% = jt_0%%
+  jt_5%% = jt_0%%
   jt_1%% = l_geographicMapInterface%%
-  jt_4%% = jt_1%%
+  jt_6%% = jt_1%%
   jt_2%% = l_topLeftGeographicMapCellPosition%%
-  = FNjm_getAll_5__hOOIIO(jt_3%%, jt_4%%, jt_2%%, l_columns%%, l_rows%%, l_reusableList%%)
+  jt_7%% = jt_2%%
+  jt_3%% = l_columns%%
+  jt_8%% = jt_3%%
+  jt_9%% = l_rows%%
+  jt_4%% = l_reusableList%%
+  = FNjm_getAll_5__hOOIIO__xBasicGeographicMap_GeographicMapCellPosition_int_int_BasicArrayList(jt_5%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_4%%)
   = 0
 = 0
 

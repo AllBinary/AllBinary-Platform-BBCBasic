@@ -35,7 +35,7 @@ DEF FNWaypointInfoHudPaintable__new_0
 DEF FNWaypointInfoHudPaintable__m_updateMeasurement_1__pO(this%%, p_graphics%%)
   LOCAL l_graphics%%, l_font%%
   l_graphics%% = p_graphics%%
-  jv%% = FNSelectionHudPaintable__m_updateMeasurement_1__hO(this%%, l_graphics%%)
+  jv%% = FNSelectionHudPaintable__m_updateMeasurement_1__hO__xGraphics(this%%, l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   l_font%% = FNjm_getFont_0(l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
@@ -65,19 +65,23 @@ DEF FNWaypointInfoHudPaintable__m_getRtsLayer_0(this%%)
   = 0
 = 0
 DEF FNWaypointInfoHudPaintable__m_paint_1__pO(this%%, p_graphics%%)
-  LOCAL l_graphics%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%
+  LOCAL l_graphics%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%
   l_graphics%% = p_graphics%%
-  jv%% = FNSelectionHudPaintable__m_paint_1__hO(this%%, l_graphics%%)
+  jv%% = FNSelectionHudPaintable__m_paint_1__hO__xGraphics(this%%, l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_paint_2__hOI(FNWaypointInfoHudPaintable__uget_keyvalueDrawString(this%%), l_graphics%%, FNWaypointInfoHudPaintable__uget_textLine2Y(this%%))
+  jt_0%% = FNWaypointInfoHudPaintable__uget_keyvalueDrawString(this%%)
+  jt_2%% = jt_0%%
+  jt_3%% = l_graphics%%
+  jt_1%% = FNWaypointInfoHudPaintable__uget_textLine2Y(this%%)
+  jv%% = FNjm_paint_2__hOI__xGraphics_int(jt_2%%, jt_3%%, jt_1%%)
   IF (jexc%% <> 0) THEN = 0
-  jt_0%% = FNjm_getAnimationInterface_0(this%%)
-  jt_3%% = jt_0%%
-  jt_4%% = l_graphics%%
-  jt_1%% = FNWaypointInfoHudPaintable__uget_imageX(this%%)
-  jt_5%% = jt_1%%
-  jt_2%% = FNWaypointInfoHudPaintable__uget_y(this%%)
-  jv%% = FNjm_paintXY_3__hOUU(jt_3%%, jt_4%%, jt_5%%, jt_2%%)
+  jt_4%% = FNjm_getAnimationInterface_0(this%%)
+  jt_7%% = jt_4%%
+  jt_8%% = l_graphics%%
+  jt_5%% = FNWaypointInfoHudPaintable__uget_imageX(this%%)
+  jt_9%% = jt_5%%
+  jt_6%% = FNWaypointInfoHudPaintable__uget_y(this%%)
+  jv%% = FNjm_paintXY_3__hOUU(jt_7%%, jt_8%%, jt_9%%, jt_6%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

@@ -51,7 +51,7 @@ DEF FNTouchButtonsListBuilder__m_addList_1__pO(this%%, p_list%%)
 DEF FNTouchButtonsListBuilder__m_add_1__pO(this%%, p_baseTouchInput%%)
   LOCAL l_baseTouchInput%%
   l_baseTouchInput%% = p_baseTouchInput%%
-  jv%% = FNjm_add_1__hO(FNTouchButtonsListBuilder__uget_baseTouchInputList(this%%), l_baseTouchInput%%)
+  jv%% = FNjm_add_1__hO__xBaseTouchInput(FNTouchButtonsListBuilder__uget_baseTouchInputList(this%%), l_baseTouchInput%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

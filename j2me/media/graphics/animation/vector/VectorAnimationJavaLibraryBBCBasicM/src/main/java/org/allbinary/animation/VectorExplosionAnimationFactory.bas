@@ -23,7 +23,7 @@ DEF FNVectorExplosionAnimationFactory__init_2(this%%, p_basicColor%%, p_animatio
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNVectorExplosionAnimationFactory__initFields(this%%)
   jv%% = FNVectorExplosionAnimationFactory__uset_animationBehaviorFactory(this%%, l_animationBehaviorFactory%%)
-  jv%% = FNjm_setBasicColorP_1__hO(this%%, l_basicColor%%)
+  jv%% = FNjm_setBasicColorP_1__hO__xBasicColor(this%%, l_basicColor%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

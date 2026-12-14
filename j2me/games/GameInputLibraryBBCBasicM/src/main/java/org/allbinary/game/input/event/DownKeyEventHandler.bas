@@ -95,9 +95,9 @@ DEF FNDownKeyEventHandler__m_removeAllListeners_0(this%%)
   = 0
 = 0
 DEF FNDownKeyEventHandler__m_removeListenerSingleThreaded_1__pO(this%%, p_eventListenerInterface%%)
-  LOCAL l_eventListenerInterface%%, l_index%%, jfirst_N67652%%
+  LOCAL l_eventListenerInterface%%, l_index%%, jfirst_N67652%%, jt_0%%, jt_1%%, jt_2%%
   l_eventListenerInterface%% = p_eventListenerInterface%%
-  jv%% = FNDownKeyEventHandlerBase__m_removeListenerSingleThreaded_1__hO(this%%, l_eventListenerInterface%%)
+  jv%% = FNDownKeyEventHandlerBase__m_removeListenerSingleThreaded_1__hO__xEventListenerInterface(this%%, l_eventListenerInterface%%)
   IF (jexc%% <> 0) THEN = 0
   l_index%% = FNji((FNjr_alen(FNDownKeyEventHandler__sget_instanceArray) - 1))
   jfirst_N67652%% = TRUE
@@ -107,7 +107,10 @@ DEF FNDownKeyEventHandler__m_removeListenerSingleThreaded_1__pO(this%%, p_eventL
     ENDIF
     jfirst_N67652%% = FALSE
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
-    jv%% = FNjm_removeListenerSingleThreaded_1__hO(FNjr_aget(FNDownKeyEventHandler__sget_instanceArray, l_index%%), l_eventListenerInterface%%)
+    jt_0%% = FNjr_aget(FNDownKeyEventHandler__sget_instanceArray, l_index%%)
+    jt_2%% = jt_0%%
+    jt_1%% = l_eventListenerInterface%%
+    jv%% = FNjm_removeListenerSingleThreaded_1__hO__xEventListenerInterface(jt_2%%, jt_1%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
   UNTIL FALSE
   IF (jexc%% <> 0) THEN = 0
@@ -116,7 +119,7 @@ DEF FNDownKeyEventHandler__m_removeListenerSingleThreaded_1__pO(this%%, p_eventL
 DEF FNDownKeyEventHandler__m_removeListener_1__pO(this%%, p_eventListenerInterface%%)
   LOCAL l_eventListenerInterface%%, l_index%%, jfirst_N67884%%
   l_eventListenerInterface%% = p_eventListenerInterface%%
-  jv%% = FNDownKeyEventHandlerBase__m_removeListener_1__hO(this%%, l_eventListenerInterface%%)
+  jv%% = FNDownKeyEventHandlerBase__m_removeListener_1__hO__xEventListenerInterface(this%%, l_eventListenerInterface%%)
   IF (jexc%% <> 0) THEN = 0
   l_index%% = FNji((FNjr_alen(FNDownKeyEventHandler__sget_instanceArray) - 1))
   jfirst_N67884%% = TRUE
@@ -126,7 +129,7 @@ DEF FNDownKeyEventHandler__m_removeListener_1__pO(this%%, p_eventListenerInterfa
     ENDIF
     jfirst_N67884%% = FALSE
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
-    jv%% = FNjm_removeListener_1__hO(FNjr_aget(FNDownKeyEventHandler__sget_instanceArray, l_index%%), l_eventListenerInterface%%)
+    jv%% = FNjm_removeListener_1__hO__xEventListenerInterface(FNjr_aget(FNDownKeyEventHandler__sget_instanceArray, l_index%%), l_eventListenerInterface%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
   UNTIL FALSE
   IF (jexc%% <> 0) THEN = 0

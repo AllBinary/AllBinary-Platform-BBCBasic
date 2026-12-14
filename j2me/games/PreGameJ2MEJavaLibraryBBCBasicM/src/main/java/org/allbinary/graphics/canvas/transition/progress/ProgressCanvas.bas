@@ -279,14 +279,14 @@ DEF FNProgressCanvas__m_setValue_1__pI(this%%, p_value%%)
 DEF FNProgressCanvas__m_paint_1__pO(this%%, p_graphics%%)
   LOCAL l_graphics%%
   l_graphics%% = p_graphics%%
-  jv%% = FNjm_paint_1__hO(FNProgressCanvas__uget_paintable(this%%), l_graphics%%)
+  jv%% = FNjm_paint_1__hO__xGraphics(FNProgressCanvas__uget_paintable(this%%), l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
 DEF FNProgressCanvas__m_paint2_1__pO(this%%, p_graphics%%)
   LOCAL l_graphics%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%
   l_graphics%% = p_graphics%%
-  jv%% = FNjm_process_1__hO(FNProgressCanvas__uget_myFontProcessor(this%%), l_graphics%%)
+  jv%% = FNjm_process_1__hO__xGraphics(FNProgressCanvas__uget_myFontProcessor(this%%), l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_setColor_1__hI(l_graphics%%, FNjm_intValue_0(FNProgressCanvas__uget_backgroundBasicColor(this%%)))
   IF (jexc%% <> 0) THEN = 0
@@ -296,7 +296,7 @@ DEF FNProgressCanvas__m_paint2_1__pO(this%%, p_graphics%%)
   jt_1%% = FNjm_getLastHeight_0(FNProgressCanvas__uget_displayInfo(this%%))
   jv%% = FNjm_fillRect_4__hIIII(jt_2%%, 0, 0, jt_3%%, jt_1%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_paintXY_3__hOII(FNProgressCanvas__uget_gauge(this%%), l_graphics%%, 0, 0)
+  jv%% = FNjm_paintXY_3__hOII__xGraphics_int_int(FNProgressCanvas__uget_gauge(this%%), l_graphics%%, 0, 0)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNProgressCanvas__uset_hasPainted(this%%, 1)
   = 0

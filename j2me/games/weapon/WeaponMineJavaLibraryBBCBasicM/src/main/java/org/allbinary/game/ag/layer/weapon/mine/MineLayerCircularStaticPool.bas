@@ -43,7 +43,7 @@ DEF FNMineLayerCircularStaticPool__s_init_1__pO(p_viewPositionFactoryInterface%%
   jt_0%% = FNMineLayerCircularStaticPool__sget_WEAPON_LAYER_CIRCULAR_STATIC_POOL
   jt_2%% = jt_0%%
   jt_1%% = FNMineLayerFactory__new_1(l_viewPositionFactoryInterface%%)
-  jv%% = FNjm_initAllBinaryLayerCircularPool_2__hOI(jt_2%%, jt_1%%, 20)
+  jv%% = FNjm_initAllBinaryLayerCircularPool_2__hOI__xMineLayerFactory_int(jt_2%%, jt_1%%, 20)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

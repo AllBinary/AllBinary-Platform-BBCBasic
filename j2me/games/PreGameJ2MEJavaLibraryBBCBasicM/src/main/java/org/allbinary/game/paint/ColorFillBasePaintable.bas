@@ -19,7 +19,7 @@ DEF FNColorFillBasePaintable__init_1(this%%, p_basicColor%%)
   jv%% = FNPaintable__init_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNColorFillBasePaintable__initFields(this%%)
-  jv%% = FNjm_setBasicColorP_1__hO(this%%, l_basicColor%%)
+  jv%% = FNjm_setBasicColorP_1__hO__xBasicColor(this%%, l_basicColor%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

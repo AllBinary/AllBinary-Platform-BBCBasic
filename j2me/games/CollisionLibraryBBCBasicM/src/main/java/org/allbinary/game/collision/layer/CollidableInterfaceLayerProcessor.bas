@@ -25,18 +25,21 @@ DEF FNCollidableInterfaceLayerProcessor__new_0
   = this%%
 = 0
 DEF FNCollidableInterfaceLayerProcessor__m_processAt_3__pOOI(this%%, p_allBinaryLayerManager%%, p_layerInterface%%, p_index%%)
-  LOCAL l_allBinaryLayerManager%%, l_layerInterface%%, l_index%%, l_collidableInterfaceCompositeInterface%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%
+  LOCAL l_allBinaryLayerManager%%, l_layerInterface%%, l_index%%, l_collidableInterfaceCompositeInterface%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%
   l_allBinaryLayerManager%% = p_allBinaryLayerManager%%
   l_layerInterface%% = p_layerInterface%%
   l_index%% = p_index%%
   l_collidableInterfaceCompositeInterface%% = l_layerInterface%%
-  IF (FNjm_isCollidable_1__hO(FNjm_getCollidableInferface_0(l_collidableInterfaceCompositeInterface%%), l_collidableInterfaceCompositeInterface%%) <> 0) THEN
-    jt_0%% = FNAllBinaryCollisionManager__s_getInstance_0
-    jt_3%% = jt_0%%
-    jt_1%% = FNjm_getLayerManager_0(this%%)
-    jt_4%% = jt_1%%
-    jt_2%% = l_collidableInterfaceCompositeInterface%%
-    jv%% = FNjm_process_3__hUOI(jt_3%%, jt_4%%, jt_2%%, l_index%%)
+  jt_0%% = FNjm_getCollidableInferface_0(l_collidableInterfaceCompositeInterface%%)
+  jt_2%% = jt_0%%
+  jt_1%% = l_collidableInterfaceCompositeInterface%%
+  IF (FNjm_isCollidable_1__hO__xCollidableCompositeLayer(jt_2%%, jt_1%%) <> 0) THEN
+    jt_3%% = FNAllBinaryCollisionManager__s_getInstance_0
+    jt_6%% = jt_3%%
+    jt_4%% = FNjm_getLayerManager_0(this%%)
+    jt_7%% = jt_4%%
+    jt_5%% = l_collidableInterfaceCompositeInterface%%
+    jv%% = FNjm_process_3__hUOI(jt_6%%, jt_7%%, jt_5%%, l_index%%)
     IF (jexc%% <> 0) THEN = 0
   ENDIF
   = 0

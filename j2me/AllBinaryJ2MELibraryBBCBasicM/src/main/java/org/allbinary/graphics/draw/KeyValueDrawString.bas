@@ -51,7 +51,7 @@ DEF FNKeyValueDrawString__m_paint_2__pOI(this%%, p_graphics%%, p_y%%)
   LOCAL l_graphics%%, l_y%%
   l_graphics%% = p_graphics%%
   l_y%% = p_y%%
-  jv%% = FNjm_process_1__hO(FNKeyValueDrawString__uget_myFontProcessor(this%%), l_graphics%%)
+  jv%% = FNjm_process_1__hO__xGraphics(FNKeyValueDrawString__uget_myFontProcessor(this%%), l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_drawString_4__hSIII(l_graphics%%, FNKeyValueDrawString__uget_LABEL(this%%), FNKeyValueDrawString__uget_labelX(this%%), l_y%%, 0)
   IF (jexc%% <> 0) THEN = 0

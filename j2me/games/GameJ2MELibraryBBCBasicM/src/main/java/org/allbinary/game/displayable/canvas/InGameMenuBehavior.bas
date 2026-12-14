@@ -43,14 +43,14 @@ DEF FNInGameMenuBehavior__m_onDisplayChangeEvent_2__pOO(this%%, p_allBinaryGameC
   LOCAL l_allBinaryGameCanvas%%, l_displayChangeEvent%%
   l_allBinaryGameCanvas%% = p_allBinaryGameCanvas%%
   l_displayChangeEvent%% = p_displayChangeEvent%%
-  jv%% = FNjm_updateMenuFromEvent_1__hO(l_allBinaryGameCanvas%%, l_displayChangeEvent%%)
+  jv%% = FNjm_updateMenuFromEvent_1__hO__xDisplayChangeEvent(l_allBinaryGameCanvas%%, l_displayChangeEvent%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
 DEF FNInGameMenuBehavior__m_initSpecialPaint_1__pO(this%%, p_allBinaryGameCanvas%%)
   LOCAL l_allBinaryGameCanvas%%
   l_allBinaryGameCanvas%% = p_allBinaryGameCanvas%%
-  jv%% = FNjm_setNonBotPaintableP_1__hO(l_allBinaryGameCanvas%%, FNGameCanvasNonBotPaintable__new_1(l_allBinaryGameCanvas%%))
+  jv%% = FNjm_setNonBotPaintableP_1__hO__xGameCanvasNonBotPaintable(l_allBinaryGameCanvas%%, FNGameCanvasNonBotPaintable__new_1(l_allBinaryGameCanvas%%))
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

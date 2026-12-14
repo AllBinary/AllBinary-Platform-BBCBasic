@@ -131,7 +131,7 @@ DEF FNAllBinaryLayer__m_isVisible_0(this%%)
 DEF FNAllBinaryLayer__m_paint_1__pO(this%%, p_graphics%%)
   LOCAL l_graphics%%
   l_graphics%% = p_graphics%%
-  jv%% = FNLayer__m_paint_1__hO(this%%, l_graphics%%)
+  jv%% = FNLayer__m_paint_1__hO__xGraphics(this%%, l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
@@ -280,7 +280,7 @@ DEF FNAllBinaryLayer__m_toString_0(this%%)
   LOCAL l_stringBuffer%%
   l_stringBuffer%% = FNStringMaker__new_0
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_toStringAppend_1__hO(this%%, l_stringBuffer%%)
+  jv%% = FNjm_toStringAppend_1__hO__xStringMaker(this%%, l_stringBuffer%%)
   IF (jexc%% <> 0) THEN = 0
   = FNjm_toString_0(l_stringBuffer%%)
   = 0

@@ -100,13 +100,13 @@ DEF FNBasicTouchButtonsBuilder__m_getList_0(this%%)
     jt_44%% = FNjm_getRowsRemainderHalf_0(l_touchButtonLocationHelper%%)
     l_RIGHT%% = FNTouchButton__s_createButton_6__hUUUUII(jt_45%%, jt_46%%, jt_47%%, jt_48%%, jt_49%%, jt_44%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
-    jv%% = FNjm_add_1__hO(l_list%%, l_UP%%)
+    jv%% = FNjm_add_1__hO__xTouchButton(l_list%%, l_UP%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
-    jv%% = FNjm_add_1__hO(l_list%%, l_LEFT%%)
+    jv%% = FNjm_add_1__hO__xTouchButton(l_list%%, l_LEFT%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
-    jv%% = FNjm_add_1__hO(l_list%%, l_RIGHT%%)
+    jv%% = FNjm_add_1__hO__xTouchButton(l_list%%, l_RIGHT%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
-    jv%% = FNjm_add_1__hO(l_list%%, l_DOWN%%)
+    jv%% = FNjm_add_1__hO__xTouchButton(l_list%%, l_DOWN%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     = l_list%%
     EXIT REPEAT

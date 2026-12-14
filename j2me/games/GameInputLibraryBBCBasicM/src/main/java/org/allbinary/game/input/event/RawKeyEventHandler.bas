@@ -88,7 +88,7 @@ DEF FNRawKeyEventHandler__m_addListeners_1__pO(this%%, p_vector%%)
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     l_eventListenerInterface%% = FNjm_get_1__hI(l_vector%%, l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
-    jv%% = FNjm_addListener_1__hO(this%%, l_eventListenerInterface%%)
+    jv%% = FNjm_addListener_1__hO__xRawKeyEventListener(this%%, l_eventListenerInterface%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
   UNTIL FALSE
   IF (jexc%% <> 0) THEN = 0
@@ -97,8 +97,8 @@ DEF FNRawKeyEventHandler__m_addListeners_1__pO(this%%, p_vector%%)
 DEF FNRawKeyEventHandler__m_addListenerSingleThreaded_1__pO(this%%, p_eventListenerInterface%%)
   LOCAL l_eventListenerInterface%%
   l_eventListenerInterface%% = p_eventListenerInterface%%
-  IF ((((FNjm_contains_1__hO(FNRawKeyEventHandler__uget_eventListenerInterfaceList(this%%), l_eventListenerInterface%%) <> 0) = 0) AND 1) <> 0) THEN
-    jv%% = FNjm_add_1__hO(FNRawKeyEventHandler__uget_eventListenerInterfaceList(this%%), l_eventListenerInterface%%)
+  IF ((((FNjm_contains_1__hO__xRawKeyEventListener(FNRawKeyEventHandler__uget_eventListenerInterfaceList(this%%), l_eventListenerInterface%%) <> 0) = 0) AND 1) <> 0) THEN
+    jv%% = FNjm_add_1__hO__xRawKeyEventListener(FNRawKeyEventHandler__uget_eventListenerInterfaceList(this%%), l_eventListenerInterface%%)
     IF (jexc%% <> 0) THEN = 0
   ENDIF
   = 0
@@ -106,8 +106,8 @@ DEF FNRawKeyEventHandler__m_addListenerSingleThreaded_1__pO(this%%, p_eventListe
 DEF FNRawKeyEventHandler__m_addListener_1__pO(this%%, p_eventListenerInterface%%)
   LOCAL l_eventListenerInterface%%
   l_eventListenerInterface%% = p_eventListenerInterface%%
-  IF ((((FNjm_contains_1__hO(FNRawKeyEventHandler__uget_eventListenerInterfaceList(this%%), l_eventListenerInterface%%) <> 0) = 0) AND 1) <> 0) THEN
-    jv%% = FNjm_add_1__hO(FNRawKeyEventHandler__uget_eventListenerInterfaceList(this%%), l_eventListenerInterface%%)
+  IF ((((FNjm_contains_1__hO__xRawKeyEventListener(FNRawKeyEventHandler__uget_eventListenerInterfaceList(this%%), l_eventListenerInterface%%) <> 0) = 0) AND 1) <> 0) THEN
+    jv%% = FNjm_add_1__hO__xRawKeyEventListener(FNRawKeyEventHandler__uget_eventListenerInterfaceList(this%%), l_eventListenerInterface%%)
     IF (jexc%% <> 0) THEN = 0
   ENDIF
   = 0
@@ -115,14 +115,14 @@ DEF FNRawKeyEventHandler__m_addListener_1__pO(this%%, p_eventListenerInterface%%
 DEF FNRawKeyEventHandler__m_removeListenerSingleThreaded_1__pO(this%%, p_eventListenerInterface%%)
   LOCAL l_eventListenerInterface%%
   l_eventListenerInterface%% = p_eventListenerInterface%%
-  jv%% = FNjm_remove_1__hO(FNRawKeyEventHandler__uget_eventListenerInterfaceList(this%%), l_eventListenerInterface%%)
+  jv%% = FNjm_remove_1__hO__xRawKeyEventListener(FNRawKeyEventHandler__uget_eventListenerInterfaceList(this%%), l_eventListenerInterface%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
 DEF FNRawKeyEventHandler__m_removeListener_1__pO(this%%, p_eventListenerInterface%%)
   LOCAL l_eventListenerInterface%%
   l_eventListenerInterface%% = p_eventListenerInterface%%
-  jv%% = FNjm_remove_1__hO(FNRawKeyEventHandler__uget_eventListenerInterfaceList(this%%), l_eventListenerInterface%%)
+  jv%% = FNjm_remove_1__hO__xRawKeyEventListener(FNRawKeyEventHandler__uget_eventListenerInterfaceList(this%%), l_eventListenerInterface%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
@@ -137,7 +137,7 @@ DEF FNRawKeyEventHandler__m_fireEvent_3__pIIZ(this%%, p_keyCode%%, p_deviceId%%,
     REPEAT
       l_eventListenerInterface%% = FNjm_get_1__hI(FNRawKeyEventHandler__uget_eventListenerInterfaceList(this%%), l_index%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
-      jv%% = FNjm_process_4__hIIZO(this%%, l_keyCode%%, l_deviceId%%, l_repeated%%, l_eventListenerInterface%%)
+      jv%% = FNjm_process_4__hIIZO__xint_int_boolean_RawKeyEventListener(this%%, l_keyCode%%, l_deviceId%%, l_repeated%%, l_eventListenerInterface%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
       EXIT REPEAT
     UNTIL FALSE

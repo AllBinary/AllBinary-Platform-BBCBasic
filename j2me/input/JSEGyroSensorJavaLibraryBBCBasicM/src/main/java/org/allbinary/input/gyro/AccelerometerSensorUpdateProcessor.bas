@@ -31,14 +31,14 @@ DEF FNAccelerometerSensorUpdateProcessor__m_process_0(this%%)
     jt_0%% = FNAccelerometerSensorFactory__s_getInstance_0
     jt_2%% = jt_0%%
     jt_1%% = FNSingleKeyPressGameKeyFromMotionGestureEventListener__new_0
-    jv%% = FNjm_setCompleteMotionGestureInputEventListener_1__hO(jt_2%%, jt_1%%)
+    jv%% = FNjm_setCompleteMotionGestureInputEventListener_1__hO__xSingleKeyPressGameKeyFromMotionGestureEventListener(jt_2%%, jt_1%%)
     IF (jexc%% <> 0) THEN = 0
   ELSE
     IF (FNjm_isFeature_1__hU(FNFeatures__s_getInstance_0, FNjgetf_SIMULATED_ORIENTATION_SENSORS(l_sensorFeatureFactory%%)) <> 0) THEN
       jt_3%% = FNAccelerometerSensorFactory__s_getInstance_0
       jt_5%% = jt_3%%
       jt_4%% = FNSingleKeyPressGameKeyFromMotionGestureEventListener__new_0
-      jv%% = FNjm_setCompleteMotionGestureInputEventListener_1__hO(jt_5%%, jt_4%%)
+      jv%% = FNjm_setCompleteMotionGestureInputEventListener_1__hO__xSingleKeyPressGameKeyFromMotionGestureEventListener(jt_5%%, jt_4%%)
       IF (jexc%% <> 0) THEN = 0
     ELSE
       IF (FNjm_isFeature_1__hU(FNFeatures__s_getInstance_0, FNjgetf_NO_ORIENTATION(l_sensorFeatureFactory%%)) <> 0) THEN

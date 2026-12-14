@@ -38,7 +38,7 @@ DEF FNWorkWaypoint__new_1(p_ownerLayer%%)
   = this%%
 = 0
 DEF FNWorkWaypoint__m_visit_1__pO(this%%, p_unitLayer%%)
-  LOCAL l_unitLayer%%, l_size%%, l_occupyList%%, l_outOfResources%%, l_geologicalGeographicMapCellPosition%%, l_geologicalResource%%, l_index%%, jfirst_N79331%%, l_maxResourceLoad%%
+  LOCAL l_unitLayer%%, l_size%%, l_occupyList%%, l_outOfResources%%, l_geologicalGeographicMapCellPosition%%, l_geologicalResource%%, l_index%%, jfirst_N79346%%, l_maxResourceLoad%%
   LOCAL l_waypointInfoHudPaintable%%, l_unitWaypointBehavior%%, l_rtsLayer%%
   l_unitLayer%% = p_unitLayer%%
   IF (FNjr_aget(FNjm_getGroupInterface_0(l_unitLayer%%), 0) <> FNjr_aget(FNjm_getGroupInterface_0(FNWorkWaypoint__uget_ownerLayer(this%%)), 0)) THEN = 0
@@ -51,9 +51,9 @@ DEF FNWorkWaypoint__m_visit_1__pO(this%%, p_unitLayer%%)
     l_geologicalGeographicMapCellPosition%% = 0
     l_geologicalResource%% = 0
     l_index%% = FNjm_size_0(l_occupyList%%)
-    jfirst_N79331%% = TRUE
+    jfirst_N79346%% = TRUE
     REPEAT
-      jfirst_N79331%% = FALSE
+      jfirst_N79346%% = FALSE
       l_index%% = FNji(l_index%% - 1)
       IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
       l_geologicalGeographicMapCellPosition%% = FNjm_get_1__hI(l_occupyList%%, l_index%%)
@@ -85,10 +85,10 @@ DEF FNWorkWaypoint__m_visit_1__pO(this%%, p_unitLayer%%)
         l_rtsLayer%% = FNjm_get_1__hI(FNjm_getConnectedWaypointList_0(this%%), 0)
         IF (jexc%% <> 0) THEN EXIT WHILE
         IF (FNjm_isDestroyed_0(l_rtsLayer%%) <> 0) THEN
-          jv%% = FNjm_remove_1__hO(FNjm_getConnectedWaypointList_0(this%%), l_rtsLayer%%)
+          jv%% = FNjm_remove_1__hO__xRTSLayer(FNjm_getConnectedWaypointList_0(this%%), l_rtsLayer%%)
           IF (jexc%% <> 0) THEN EXIT WHILE
         ELSE
-          jv%% = FNjm_insertWaypoint_2__hIO(l_unitWaypointBehavior%%, 0, l_rtsLayer%%)
+          jv%% = FNjm_insertWaypoint_2__hIO__xint_RTSLayer(l_unitWaypointBehavior%%, 0, l_rtsLayer%%)
           IF (jexc%% <> 0) THEN EXIT WHILE
           EXIT WHILE
         ENDIF

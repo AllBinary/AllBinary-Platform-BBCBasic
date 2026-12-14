@@ -49,7 +49,7 @@ DEF FNTimeStampUtil__m_getAsString_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   l_date%% = FNjm_getTime_0(l_calendar%%)
   IF (jexc%% <> 0) THEN = 0
-  = FNjm_format_1__hO(FNTimeStampUtil__uget_simpleDataFormat(this%%), l_date%%)
+  = FNjm_format_1__hO__xDate(FNTimeStampUtil__uget_simpleDataFormat(this%%), l_date%%)
   = 0
 = 0
 REM jstr jls_6af0dab1a4fac60d "yyyy-MM-dd HH:mm:ss.SSS"

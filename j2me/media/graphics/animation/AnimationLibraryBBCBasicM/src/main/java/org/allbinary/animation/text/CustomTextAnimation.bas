@@ -43,15 +43,15 @@ DEF FNCustomTextAnimation__m_paintXY_3__pOII(this%%, p_graphics%%, p_x%%, p_y%%)
   l_graphics%% = p_graphics%%
   l_x%% = p_x%%
   l_y%% = p_y%%
-  jv%% = FNjm_process_1__hO(FNCustomTextAnimation__uget_myFontProcessor(this%%), l_graphics%%)
+  jv%% = FNjm_process_1__hO__xGraphics(FNCustomTextAnimation__uget_myFontProcessor(this%%), l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   l_existingFont%% = FNjm_getFont_0(l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_setFont_2__hOO(FNCustomTextAnimation__uget_fontDebugFactory(this%%), FNCustomTextAnimation__uget_font(this%%), l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNTextAnimation__m_paintXYNoUpdate_3__hOII(this%%, l_graphics%%, l_x%%, l_y%%)
+  jv%% = FNTextAnimation__m_paintXYNoUpdate_3__hOII__xGraphics_int_int(this%%, l_graphics%%, l_x%%, l_y%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_setFont_2__hOO(FNCustomTextAnimation__uget_fontDebugFactory(this%%), l_existingFont%%, l_graphics%%)
+  jv%% = FNjm_setFont_2__hOO__xFont_Graphics(FNCustomTextAnimation__uget_fontDebugFactory(this%%), l_existingFont%%, l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
@@ -76,7 +76,7 @@ DEF FNCustomTextAnimation__m_setTextWithOnMeasure_2__pSO(this%%, p_text%%, p_tex
   LOCAL l_text%%, l_textChangeListener%%
   l_text%% = p_text%%
   l_textChangeListener%% = p_textChangeListener%%
-  jv%% = FNTextAnimation__m_setTextWithOnMeasure_2__hSO(this%%, l_text%%, l_textChangeListener%%)
+  jv%% = FNTextAnimation__m_setTextWithOnMeasure_2__hSO__xString_TextChangeListener(this%%, l_text%%, l_textChangeListener%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

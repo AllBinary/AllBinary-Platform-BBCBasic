@@ -50,7 +50,7 @@ DEF FNMotionGestureEvent__init_3(this%%, p_source%%, p_id%%, p_motionGesture%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNMotionGestureEvent__initFields(this%%)
   jv%% = FNMotionGestureEvent__uset_id(this%%, l_id%%)
-  jv%% = FNjm_setMotionGesture_1__hO(this%%, l_motionGesture%%)
+  jv%% = FNjm_setMotionGesture_1__hO__xMotionGestureInput(this%%, l_motionGesture%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

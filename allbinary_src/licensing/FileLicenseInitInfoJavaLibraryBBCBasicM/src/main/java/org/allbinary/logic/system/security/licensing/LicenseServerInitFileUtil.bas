@@ -73,7 +73,7 @@ DEF FNLicenseServerInitFileUtil__m_init_0(this%%)
 = 0
 DEF FNLicenseServerInitFileUtil__m_write_0(this%%)
   LOCAL l_fileOutputStream%%, l_resourceUtil%%, l_filePath%%, l_inputStream%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, l_fileStreamFactory%%, l_b%%, l_index%%, jt_6%%
-  LOCAL jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%, jt_12%%, l_e%%, jt_13%%, jt_14%%, jt_15%%, jt_16%%, jt_17%%, jt_18%%, jsave_N71670%%
+  LOCAL jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%, jt_12%%, l_e%%, jt_13%%, jt_14%%, jt_15%%, jt_16%%, jt_17%%, jt_18%%, jsave_N72461%%
   l_fileOutputStream%% = FNLicenseServerInitFileUtil__uget_NULL_OUTPUT_STREAM(this%%)
   REPEAT
     l_resourceUtil%% = FNResourceUtil__s_getInstance_0
@@ -133,12 +133,12 @@ DEF FNLicenseServerInitFileUtil__m_write_0(this%%)
     jv%% = FNjm_put_4__hSOSU(jt_16%%, jt_17%%, jt_18%%, jt_15%%, l_e%%)
     IF (jexc%% <> 0) THEN = 0
   ENDIF
-  jsave_N71670%% = jexc%%
+  jsave_N72461%% = jexc%%
   jexc%% = 0
-  jv%% = FNjm_close_1__hO(FNStreamUtil__s_getInstance_0, l_fileOutputStream%%)
+  jv%% = FNjm_close_1__hO__xOutputStream(FNStreamUtil__s_getInstance_0, l_fileOutputStream%%)
   IF (jexc%% <> 0) THEN = 0
   IF (jexc%% = 0) THEN
-    jexc%% = jsave_N71670%%
+    jexc%% = jsave_N72461%%
   ENDIF
   IF (jexc%% <> 0) THEN = 0
   = 0

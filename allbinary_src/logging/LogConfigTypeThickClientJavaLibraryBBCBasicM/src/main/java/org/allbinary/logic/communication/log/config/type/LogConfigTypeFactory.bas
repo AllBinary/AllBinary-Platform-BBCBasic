@@ -66,7 +66,7 @@ DEF FNLogConfigTypeFactory__init_0(this%%)
   jv%% = FNObject__init_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNLogConfigTypeFactory__initFields(this%%)
-  jv%% = FNjm_add_1__hO(FNLogConfigTypes__sget_LOGGING, FNLogConfigTypeFactory__uget_OS(this%%))
+  jv%% = FNjm_add_1__hO__xLogConfigType(FNLogConfigTypes__sget_LOGGING, FNLogConfigTypeFactory__uget_OS(this%%))
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_add_1__hO(FNLogConfigTypes__sget_LOGGING, FNLogConfigTypeFactory__uget_FACTORYERROR(this%%))
   IF (jexc%% <> 0) THEN = 0

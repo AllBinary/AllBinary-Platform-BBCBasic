@@ -37,7 +37,7 @@ DEF FNBasicMenuInputProcessor__new_3(p_gameKeyEventList%%, p_playerInputId%%, p_
 DEF FNBasicMenuInputProcessor__m_onMotionGestureEvent_1__pO(this%%, p_motionGestureEvent%%)
   LOCAL l_motionGestureEvent%%
   l_motionGestureEvent%% = p_motionGestureEvent%%
-  jv%% = FNjm_add_1__hO(FNBasicMenuInputProcessor__uget_motionGestureEventList(this%%), l_motionGestureEvent%%)
+  jv%% = FNjm_add_1__hO__xMotionGestureEvent(FNBasicMenuInputProcessor__uget_motionGestureEventList(this%%), l_motionGestureEvent%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

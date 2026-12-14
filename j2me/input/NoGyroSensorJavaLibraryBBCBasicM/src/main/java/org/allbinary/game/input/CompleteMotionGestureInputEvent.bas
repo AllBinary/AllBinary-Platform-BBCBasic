@@ -27,7 +27,7 @@ DEF FNCompleteMotionGestureInputEvent__init_2(this%%, p_name%%, p_motionGestureI
   jv%% = FNjm_setName_1__hS(this%%, l_name%%)
   IF (jexc%% <> 0) THEN = 0
   REPEAT
-    jv%% = FNjm_setMotionGestureInput_1__hO(this%%, l_motionGestureInput%%)
+    jv%% = FNjm_setMotionGestureInput_1__hO__xMotionGestureInput(this%%, l_motionGestureInput%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     EXIT REPEAT
   UNTIL FALSE

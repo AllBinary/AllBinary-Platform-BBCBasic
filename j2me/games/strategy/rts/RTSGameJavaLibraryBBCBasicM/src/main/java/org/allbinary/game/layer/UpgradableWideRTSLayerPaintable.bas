@@ -32,7 +32,7 @@ DEF FNUpgradableWideRTSLayerPaintable__new_1(p_upgradableRTSLayerHudPaintable%%)
 DEF FNUpgradableWideRTSLayerPaintable__m_update_1__pO(this%%, p_rtsLayer%%)
   LOCAL l_rtsLayer%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%
   l_rtsLayer%% = p_rtsLayer%%
-  jv%% = FNRTSLayerCompositePaintable__m_update_1__hO(this%%, l_rtsLayer%%)
+  jv%% = FNRTSLayerCompositePaintable__m_update_1__hO__xRTSLayer(this%%, l_rtsLayer%%)
   IF (jexc%% <> 0) THEN = 0
   jt_3%% = this%%
   jt_0%% = FNjm_append_1__hS(FNjm_append_1__hU(FNStringMaker__new_0, FNjm_getUpgradeCost_0(this%%)), FNjgetf_SPACE(FNCommonSeps__s_getInstance_0))

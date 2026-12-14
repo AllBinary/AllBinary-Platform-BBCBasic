@@ -47,7 +47,7 @@ DEF FNAbstractArrayListPool__m_remove_1__pO(this%%, p_key%%)
 DEF FNAbstractArrayListPool__m_add_1__pO(this%%, p_cacheableInterface%%)
   LOCAL l_cacheableInterface%%
   l_cacheableInterface%% = p_cacheableInterface%%
-  jv%% = FNjm_add_1__hO(FNAbstractArrayListPool__uget_buffers(this%%), l_cacheableInterface%%)
+  jv%% = FNjm_add_1__hO__xCacheableInterface(FNAbstractArrayListPool__uget_buffers(this%%), l_cacheableInterface%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

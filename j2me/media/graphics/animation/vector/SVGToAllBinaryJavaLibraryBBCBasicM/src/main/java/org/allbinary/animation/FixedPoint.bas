@@ -42,13 +42,13 @@ DEF FNFixedPoint__s_getInstance_0
   = FNFixedPoint__sget_instance
   = 0
 = 0
-DEF FNFixedPoint__m_toFixed_1__pD(this%%, p_val%%)
+DEF FNFixedPoint__m_toFixed_1__pD__xdouble(this%%, p_val%%)
   LOCAL l_val%%
   l_val%% = p_val%%
   = FNjr_d2i(FNjd((FNjf(l_val%%) * FNjf(4679240012837945344))))
   = 0
 = 0
-DEF FNFixedPoint__m_toFixed_1__pD(this%%, p_val%%)
+DEF FNFixedPoint__m_toFixed_1__pD__xfloat(this%%, p_val%%)
   LOCAL l_val%%
   l_val%% = p_val%%
   = FNjr_d2i(FNjd2f(FNjd((FNjf(l_val%%) * FNjf(4679240012837945344)))))

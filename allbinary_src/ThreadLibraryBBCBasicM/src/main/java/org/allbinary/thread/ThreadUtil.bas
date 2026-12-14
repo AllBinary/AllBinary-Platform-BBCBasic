@@ -61,7 +61,7 @@ DEF FNThreadUtil__m_isRunning_1__pO(this%%, p_thread%%)
 DEF FNThreadUtil__m_join_1__pO(this%%, p_thread%%)
   LOCAL l_thread%%
   l_thread%% = p_thread%%
-  IF (FNjm_isRunning_1__hO(FNThreadUtil__s_getInstance_0, l_thread%%) <> 0) THEN
+  IF (FNjm_isRunning_1__hO__xThread(FNThreadUtil__s_getInstance_0, l_thread%%) <> 0) THEN
     jv%% = FNjm_putF_3__hSOS(FNThreadUtil__uget_logUtil(this%%), FNjr_str(jls_039b53b99e655714%%), this%%, FNThreadUtil__uget_JOIN(this%%))
     IF (jexc%% <> 0) THEN = 0
     jv%% = FNjm_join_0(l_thread%%)

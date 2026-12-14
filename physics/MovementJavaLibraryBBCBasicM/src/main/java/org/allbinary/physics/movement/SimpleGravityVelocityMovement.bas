@@ -42,7 +42,7 @@ DEF FNSimpleGravityVelocityMovement__m_process_1__pO(this%%, p_layer%%)
   jt_2%% = FNjgetf_GAME_GRAVITY_VELOCITY(FNSimpleGravityVelocityMovement__uget_gravityUtil(this%%))
   jv%% = FNjm_process_2__hUI(jt_3%%, jt_4%%, jt_2%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNBasicConstantVelocityMovement__m_process_1__hO(this%%, l_layer%%)
+  jv%% = FNBasicConstantVelocityMovement__m_process_1__hO__xAllBinaryGameLayer(this%%, l_layer%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

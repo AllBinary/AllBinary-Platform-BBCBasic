@@ -43,7 +43,7 @@ DEF FNFontDebugFactory__m_setFont_2__pOO(this%%, p_font%%, p_graphics%%)
   LOCAL l_font%%, l_graphics%%
   l_font%% = p_font%%
   l_graphics%% = p_graphics%%
-  jv%% = FNjm_setFont_1__hO(l_graphics%%, l_font%%)
+  jv%% = FNjm_setFont_1__hO__xFont(l_graphics%%, l_font%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

@@ -46,8 +46,8 @@ DEF FNBasicPlatormGeographicMapCellTypeFactory__init_2(this%%, p_tileTypeToTileI
   l_idsWithTypeList%% = 0
   l_key%% = 0
   l_basicPlatormGeographicMapCellType%% = 0
-  WHILE (FNjm_hasMoreElements_1__hO(FNBasicPlatormGeographicMapCellTypeFactory__uget_enumerationUtil(this%%), l_enumeration%%) <> 0)
-    l_key%% = FNjm_nextElement_1__hO(FNBasicPlatormGeographicMapCellTypeFactory__uget_enumerationUtil(this%%), l_enumeration%%)
+  WHILE (FNjm_hasMoreElements_1__hO__xEnumeration(FNBasicPlatormGeographicMapCellTypeFactory__uget_enumerationUtil(this%%), l_enumeration%%) <> 0)
+    l_key%% = FNjm_nextElement_1__hO__xEnumeration(FNBasicPlatormGeographicMapCellTypeFactory__uget_enumerationUtil(this%%), l_enumeration%%)
     IF (jexc%% <> 0) THEN EXIT WHILE
     jv%% = FNjm_putF_3__hSOS(FNBasicPlatormGeographicMapCellTypeFactory__uget_logUtil(this%%), l_key%%, this%%, FNjgetf_INIT(l_commonStrings%%))
     IF (jexc%% <> 0) THEN EXIT WHILE

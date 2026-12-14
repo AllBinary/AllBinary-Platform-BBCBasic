@@ -146,7 +146,7 @@ DEF FNBasicTouchInputFactory__m_updateAllFromList_2__pOO(this%%, p_list%%, p_inp
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
     l_touchButtonInput%% = FNjr_aget(FNjgetf_objectArray(l_list%%), l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
-    jv%% = FNjm_update_1__hO(l_touchButtonInput%%, l_inputToGameKeyMapping%%)
+    jv%% = FNjm_update_1__hO__xInputToGameKeyMapping(l_touchButtonInput%%, l_inputToGameKeyMapping%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
   UNTIL FALSE
   IF (jexc%% <> 0) THEN = 0

@@ -63,8 +63,8 @@ DEF FNGameFeatureItemStateListener__s_add_1__pO(p_gameFeature%%)
   LOCAL l_gameFeature%%
   jv%% = FNGameFeatureItemStateListener__clinit
   l_gameFeature%% = p_gameFeature%%
-  IF ((((FNjm_contains_1__hO(FNGameFeatureItemStateListener__sget_toggleList, l_gameFeature%%) <> 0) = 0) AND 1) <> 0) THEN
-    jv%% = FNjm_add_1__hO(FNGameFeatureItemStateListener__sget_toggleList, l_gameFeature%%)
+  IF ((((FNjm_contains_1__hO__xGameFeature(FNGameFeatureItemStateListener__sget_toggleList, l_gameFeature%%) <> 0) = 0) AND 1) <> 0) THEN
+    jv%% = FNjm_add_1__hO__xGameFeature(FNGameFeatureItemStateListener__sget_toggleList, l_gameFeature%%)
     IF (jexc%% <> 0) THEN = 0
   ENDIF
   = 0
@@ -92,10 +92,10 @@ DEF FNGameFeatureItemStateListener__m_itemStateChanged_1__pO(this%%, p_item%%)
         l_gameFeatureUtil%% = FNGameFeatureUtil__s_getInstance_0
         IF (jexc%% <> 0) THEN EXIT REPEAT
         IF (FNjm_isExclusive_1__hS(l_gameFeatureUtil%%, l_itemLabel%%) <> 0) THEN
-          jv%% = FNjm_updateExclusiveForChoiceGroup_1__hO(l_gameFeatureUtil%%, l_item%%)
+          jv%% = FNjm_updateExclusiveForChoiceGroup_1__hO__xChoiceGroup(l_gameFeatureUtil%%, l_item%%)
           IF (jexc%% <> 0) THEN EXIT REPEAT
         ELSE
-          jv%% = FNjm_updateMultiple_1__hO(l_gameFeatureUtil%%, l_item%%)
+          jv%% = FNjm_updateMultiple_1__hO__xChoiceGroup(l_gameFeatureUtil%%, l_item%%)
           IF (jexc%% <> 0) THEN EXIT REPEAT
         ENDIF
       ENDIF

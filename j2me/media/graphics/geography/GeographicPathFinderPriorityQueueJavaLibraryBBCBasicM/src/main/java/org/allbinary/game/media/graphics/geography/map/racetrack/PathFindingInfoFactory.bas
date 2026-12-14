@@ -85,7 +85,7 @@ DEF FNPathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOA(this%%, p_geog
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_init_3__hOOA(this%%, l_geographicMapInterface%%, l_pathFindingInfo%%, l_mapArray%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_init_1__hO(FNPathFindingInfoFactory__uget_pathFinder(this%%), l_geographicMapInterface%%)
+  jv%% = FNjm_init_1__hO__xBasicGeographicMap(FNPathFindingInfoFactory__uget_pathFinder(this%%), l_geographicMapInterface%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_setPathFinder_1__hO(l_pathFindingInfo%%, FNPathFindingInfoFactory__uget_pathFinder(this%%))
   IF (jexc%% <> 0) THEN = 0

@@ -83,7 +83,7 @@ DEF FNCompoundAnimationInterfaceFactory__m_setInitialScale_1__pO(this%%, p_scale
     jfirst_N67688%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     jt_0%% = FNjr_aget(FNCompoundAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArrayP(this%%), l_index%%)
-    jv%% = FNjm_setInitialScale_1__hO(jt_0%%, l_scaleProperties%%)
+    jv%% = FNjm_setInitialScale_1__hO__xScaleProperties(jt_0%%, l_scaleProperties%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
   UNTIL FALSE
   IF (jexc%% <> 0) THEN = 0

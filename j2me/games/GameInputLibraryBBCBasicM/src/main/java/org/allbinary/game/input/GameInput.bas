@@ -43,11 +43,11 @@ DEF FNGameInput__m_add_1__pO(this%%, p_gameKeyEvent%%)
   l_gameKeyEvent%% = p_gameKeyEvent%%
   jt_0%% = (FNGameInput__uget_isRemoveDuplicateKeyPresses(this%%) <> 0)
   IF jt_0%% THEN
-    jt_0%% = (FNjm_contains_1__hO(FNGameInput__uget_gameKeyEventList(this%%), l_gameKeyEvent%%) <> 0)
+    jt_0%% = (FNjm_contains_1__hO__xGameKeyEvent(FNGameInput__uget_gameKeyEventList(this%%), l_gameKeyEvent%%) <> 0)
   ENDIF
   IF jt_0%% THEN = 0
   IF (l_gameKeyEvent%% <> 0) THEN
-    jv%% = FNjm_add_1__hO(FNGameInput__uget_gameKeyEventList(this%%), l_gameKeyEvent%%)
+    jv%% = FNjm_add_1__hO__xGameKeyEvent(FNGameInput__uget_gameKeyEventList(this%%), l_gameKeyEvent%%)
     IF (jexc%% <> 0) THEN = 0
   ELSE
     jv%% = FNjm_putF_3__hSOS(FNGameInput__uget_logUtil(this%%), FNjr_str(jls_12690b6014b2fdb6%%), this%%, FNjgetf_ADD(FNGameInput__uget_commonStrings(this%%)))
@@ -58,14 +58,14 @@ DEF FNGameInput__m_add_1__pO(this%%, p_gameKeyEvent%%)
 DEF FNGameInput__m_addForRemoval_1__pO(this%%, p_gameKeyEvent%%)
   LOCAL l_gameKeyEvent%%
   l_gameKeyEvent%% = p_gameKeyEvent%%
-  jv%% = FNjm_add_1__hO(FNGameInput__uget_removalGameKeyEventList(this%%), l_gameKeyEvent%%)
+  jv%% = FNjm_add_1__hO__xGameKeyEvent(FNGameInput__uget_removalGameKeyEventList(this%%), l_gameKeyEvent%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
 DEF FNGameInput__m_isForRemoval_1__pO(this%%, p_gameKeyEvent%%)
   LOCAL l_gameKeyEvent%%
   l_gameKeyEvent%% = p_gameKeyEvent%%
-  = FNjm_contains_1__hO(FNGameInput__uget_removalGameKeyEventList(this%%), l_gameKeyEvent%%)
+  = FNjm_contains_1__hO__xGameKeyEvent(FNGameInput__uget_removalGameKeyEventList(this%%), l_gameKeyEvent%%)
   = 0
 = 0
 DEF FNGameInput__m_clear_0(this%%)

@@ -50,7 +50,7 @@ DEF FNVirtualKeyboardEventHandler__m_process_2__pOO(this%%, p_eventObject%%, p_e
   l_eventObject%% = p_eventObject%%
   l_eventListenerInterface%% = p_eventListenerInterface%%
   l_virtualKeyboardEventListenerInterface%% = l_eventListenerInterface%%
-  jv%% = FNjm_onVirtualKeyboardEvent_1__hO(l_virtualKeyboardEventListenerInterface%%, l_eventObject%%)
+  jv%% = FNjm_onVirtualKeyboardEvent_1__hO__xVirtualKeyboardEvent(l_virtualKeyboardEventListenerInterface%%, l_eventObject%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

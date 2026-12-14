@@ -110,7 +110,7 @@ DEF FNVectorRotationGenerator__m_getInstanceFrames_4__pIIAI(this%%, p_width%%, p
     jt_10%% = jt_8%%
     jt_11%% = l_pointsBasicArrayList%%
     jt_9%% = FNjm_size_0(l_pointBasicArrayList%%)
-    l_newPoints%% = FNjm_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__hOI(jt_10%%, jt_11%%, jt_9%%)
+    l_newPoints%% = FNjm_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__hOI__xBasicArrayList_int(jt_10%%, jt_11%%, jt_9%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     = l_newPoints%%
     EXIT REPEAT
@@ -149,7 +149,7 @@ DEF FNVectorRotationGenerator__m_getListAtAngle_4__pIIOO(this%%, p_width%%, p_he
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_translate_2__hII(l_graphicsPipe%%, FNji((0 - FNjishr(l_width%%, 1))), FNji((0 - FNjishr(l_height%%, 1))))
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_rotateToAngle_1__hO(l_graphicsPipe%%, l_angle%%)
+  jv%% = FNjm_rotateToAngle_1__hO__xAngle(l_graphicsPipe%%, l_angle%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_translate_2__hII(l_graphicsPipe%%, FNjishr(l_width%%, 1), FNjishr(l_height%%, 1))
   IF (jexc%% <> 0) THEN = 0

@@ -23,7 +23,7 @@ DEF FNPathFindingNode__init_2(this%%, p_parent%%, p_geographicMapCellPosition%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNPathFindingNode__initFields(this%%)
   jv%% = FNPathFindingNode__uset_parent(this%%, l_parent%%)
-  jv%% = FNjm_setGeographicMapCellPositionP_1__hO(this%%, l_geographicMapCellPosition%%)
+  jv%% = FNjm_setGeographicMapCellPositionP_1__hO__xGeographicMapCellPosition(this%%, l_geographicMapCellPosition%%)
   IF (jexc%% <> 0) THEN = 0
   IF (FNPathFindingNode__uget_geographicMapCellPosition(this%%) = FNSimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION) THEN
     jv%% = FNjthrow(FNException__new_1(FNjr_str(jls_a204dc986b60b31e%%)))

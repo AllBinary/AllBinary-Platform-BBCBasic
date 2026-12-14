@@ -152,7 +152,7 @@ DEF FNSelectionHudPaintable__m_getX_0(this%%)
 DEF FNSelectionHudPaintable__m_paint_1__pO(this%%, p_graphics%%)
   LOCAL l_graphics%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%
   l_graphics%% = p_graphics%%
-  jv%% = FNjm_process_1__hO(FNSelectionHudPaintable__uget_myFontProcessor(this%%), l_graphics%%)
+  jv%% = FNjm_process_1__hO__xGraphics(FNSelectionHudPaintable__uget_myFontProcessor(this%%), l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_setColor_1__hI(l_graphics%%, FNSelectionHudPaintable__uget_backgroundColor(this%%))
   IF (jexc%% <> 0) THEN = 0

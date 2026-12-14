@@ -54,15 +54,15 @@ DEF FNLevelLayersFinder__m_get_1__pO(this%%, p_hashtable%%)
   l_layerHashtableCanBeNull%% = 0
   l_integerCanBeNull%% = 0
   l_cachedIntegerCanBeNull%% = 0
-  WHILE (FNjm_hasMoreElements_1__hO(FNLevelLayersFinder__uget_enumerationUtil(this%%), l_enumeration%%) <> 0)
-    l_layerHashtableCanBeNull%% = FNjm_get_1__hO(l_hashtable%%, FNjm_nextElement_1__hO(FNLevelLayersFinder__uget_enumerationUtil(this%%), l_enumeration%%))
+  WHILE (FNjm_hasMoreElements_1__hO__xEnumeration(FNLevelLayersFinder__uget_enumerationUtil(this%%), l_enumeration%%) <> 0)
+    l_layerHashtableCanBeNull%% = FNjm_get_1__hO__xAny(l_hashtable%%, FNjm_nextElement_1__hO__xEnumeration(FNLevelLayersFinder__uget_enumerationUtil(this%%), l_enumeration%%))
     IF (jexc%% <> 0) THEN EXIT WHILE
-    l_integerCanBeNull%% = FNjm_get_1__hO(l_layerHashtableCanBeNull%%, FNLayer__sget_ID)
+    l_integerCanBeNull%% = FNjm_get_1__hO__xAny(l_layerHashtableCanBeNull%%, FNLayer__sget_ID)
     IF (jexc%% <> 0) THEN EXIT WHILE
     l_cachedIntegerCanBeNull%% = FNjm_getAt_1__hI(l_smallIntegerSingletonFactory%%, FNjm_intValue_0(l_integerCanBeNull%%))
     IF (jexc%% <> 0) THEN EXIT WHILE
-    IF ((((FNjm_contains_1__hO(l_list%%, l_cachedIntegerCanBeNull%%) <> 0) = 0) AND 1) <> 0) THEN
-      jv%% = FNjm_add_1__hO(l_list%%, l_cachedIntegerCanBeNull%%)
+    IF ((((FNjm_contains_1__hO__xInteger(l_list%%, l_cachedIntegerCanBeNull%%) <> 0) = 0) AND 1) <> 0) THEN
+      jv%% = FNjm_add_1__hO__xInteger(l_list%%, l_cachedIntegerCanBeNull%%)
       IF (jexc%% <> 0) THEN EXIT WHILE
     ENDIF
   ENDWHILE

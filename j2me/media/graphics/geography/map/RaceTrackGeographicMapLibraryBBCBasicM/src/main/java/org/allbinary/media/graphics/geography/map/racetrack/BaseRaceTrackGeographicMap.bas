@@ -160,7 +160,7 @@ DEF FNBaseRaceTrackGeographicMap__m_getCellTypeFromMapCellTypeInt_1__pI(this%%, 
 DEF FNBaseRaceTrackGeographicMap__m_getCellTypeAt_1__pO(this%%, p_cellPosition%%)
   LOCAL l_cellPosition%%
   l_cellPosition%% = p_cellPosition%%
-  = FNBasicGeographicMap__m_getCellTypeAt_1__hO(this%%, l_cellPosition%%)
+  = FNBasicGeographicMap__m_getCellTypeAt_1__hO__xGeographicMapCellPosition(this%%, l_cellPosition%%)
   = 0
 = 0
 DEF FNBaseRaceTrackGeographicMap__m_getForegroundBasicColor_0(this%%)

@@ -88,19 +88,23 @@ DEF FNPathFinder__m_init_1__pO(this%%, p_geographicMapInterface%%)
   = 0
 = 0
 DEF FNPathFinder__m_searchTotalPath_3__pOOI(this%%, p_startPathFindingNodeList%%, p_endPathFindingNodeList%%, p_totalPaths%%)
-  LOCAL l_startPathFindingNodeList%%, l_endPathFindingNodeList%%, l_totalPaths%%, jt_0%%, l_e%%, l_commonStrings%%
+  LOCAL l_startPathFindingNodeList%%, l_endPathFindingNodeList%%, l_totalPaths%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, l_e%%, l_commonStrings%%
   l_startPathFindingNodeList%% = p_startPathFindingNodeList%%
   l_endPathFindingNodeList%% = p_endPathFindingNodeList%%
   l_totalPaths%% = p_totalPaths%%
   REPEAT
-    = FNjm_search_2__hOO(this%%, FNjm_get_1__hI(l_startPathFindingNodeList%%, 0), FNjm_get_1__hI(l_endPathFindingNodeList%%, 0))
+    jt_2%% = this%%
+    jt_0%% = FNjm_get_1__hI(l_startPathFindingNodeList%%, 0)
+    jt_3%% = jt_0%%
+    jt_1%% = FNjm_get_1__hI(l_endPathFindingNodeList%%, 0)
+    = FNjm_search_2__hOO__xPathFindingNode_PathFindingNode(jt_2%%, jt_3%%, jt_1%%)
     EXIT REPEAT
   UNTIL FALSE
-  jt_0%% = (jexc%% <> 0)
-  IF jt_0%% THEN
-    jt_0%% = FNjr_catch(jcid_Exception%%)
+  jt_4%% = (jexc%% <> 0)
+  IF jt_4%% THEN
+    jt_4%% = FNjr_catch(jcid_Exception%%)
   ENDIF
-  IF jt_0%% THEN
+  IF jt_4%% THEN
     l_e%% = jexc%%
     jexc%% = 0
     l_commonStrings%% = FNCommonStrings__s_getInstance_0
@@ -113,7 +117,8 @@ DEF FNPathFinder__m_searchTotalPath_3__pOOI(this%%, p_startPathFindingNodeList%%
   = 0
 = 0
 DEF FNPathFinder__m_searchTotalPathN_4__pOOIO(this%%, p_startPathFindingNodeList%%, p_endPathFindingNodeList%%, p_totalPaths%%, p_multipassState%%)
-  LOCAL l_startPathFindingNodeList%%, l_endPathFindingNodeList%%, l_totalPaths%%, l_multipassState%%
+  LOCAL l_startPathFindingNodeList%%, l_endPathFindingNodeList%%, l_totalPaths%%, l_multipassState%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%
+  LOCAL jt_9%%, jt_10%%, jt_11%%
   l_startPathFindingNodeList%% = p_startPathFindingNodeList%%
   l_endPathFindingNodeList%% = p_endPathFindingNodeList%%
   l_totalPaths%% = p_totalPaths%%
@@ -122,10 +127,20 @@ DEF FNPathFinder__m_searchTotalPathN_4__pOOIO(this%%, p_startPathFindingNodeList
     jv%% = FNjsetf_step(l_multipassState%%, FNji((FNjgetf_step(l_multipassState%%) + 1)))
   ELSE
     IF (FNjgetf_step(l_multipassState%%) = 1) THEN
-      jv%% = FNjm_searchStart_3__hOOO(this%%, FNjm_get_1__hI(l_startPathFindingNodeList%%, 0), FNjm_get_1__hI(l_endPathFindingNodeList%%, 0), l_multipassState%%)
+      jt_2%% = this%%
+      jt_0%% = FNjm_get_1__hI(l_startPathFindingNodeList%%, 0)
+      jt_3%% = jt_0%%
+      jt_1%% = FNjm_get_1__hI(l_endPathFindingNodeList%%, 0)
+      jv%% = FNjm_searchStart_3__hOOO__xPathFindingNode_PathFindingNode_MultipassState(jt_2%%, jt_3%%, jt_1%%, l_multipassState%%)
       IF (jexc%% <> 0) THEN = 0
     ELSE
-      IF (FNjgetf_step(l_multipassState%%) = 2) THEN = FNjm_searchN_3__hOOO(this%%, FNjm_get_1__hI(l_startPathFindingNodeList%%, 0), FNjm_get_1__hI(l_endPathFindingNodeList%%, 0), l_multipassState%%)
+      IF (FNjgetf_step(l_multipassState%%) = 2) THEN
+        jt_10%% = this%%
+        jt_8%% = FNjm_get_1__hI(l_startPathFindingNodeList%%, 0)
+        jt_11%% = jt_8%%
+        jt_9%% = FNjm_get_1__hI(l_endPathFindingNodeList%%, 0)
+        = FNjm_searchN_3__hOOO__xPathFindingNode_PathFindingNode_MultipassState(jt_10%%, jt_11%%, jt_9%%, l_multipassState%%)
+      ENDIF
     ENDIF
   ENDIF
   = FNjm_getImmutableInstance_0(FNPathFinder__uget_basicArrayListUtil(this%%))
@@ -139,7 +154,7 @@ DEF FNPathFinder__m_search_2__pOO(this%%, p_startPathFindingNode%%, p_endPathFin
   IF (jexc%% <> 0) THEN = 0
   l_pathList%% = FNBasicArrayListD__new_0
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_add_1__hO(l_pathList%%, l_list%%)
+  jv%% = FNjm_add_1__hO__xBasicArrayList(l_pathList%%, l_list%%)
   IF (jexc%% <> 0) THEN = 0
   = l_pathList%%
   = 0
@@ -171,7 +186,7 @@ DEF FNPathFinder__m_searchN_3__pOOO(this%%, p_startPathFindingNode%%, p_endPathF
   IF (l_list%% = 0) THEN = FNjm_getImmutableInstance_0(FNPathFinder__uget_basicArrayListUtil(this%%))
   l_pathList%% = FNBasicArrayListD__new_0
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_add_1__hO(l_pathList%%, l_list%%)
+  jv%% = FNjm_add_1__hO__xBasicArrayList(l_pathList%%, l_list%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjsetf_iteration(l_multipassState%%, 0)
   jv%% = FNjsetf_step(l_multipassState%%, 0)
@@ -229,7 +244,7 @@ DEF FNPathFinder__m_findPath_2__pOO(this%%, p_start%%, p_target%%)
   IF (jexc%% <> 0) THEN = 0
   l_startNode%% = FNjr_aget(FNjr_aget(FNPathFinder__uget_costArray(this%%), FNjm_getColumn_0(l_start%%)), FNjm_getRow_0(l_start%%))
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_add_1__hO(FNPathFinder__uget_openPriorityQueue(this%%), l_startNode%%)
+  jv%% = FNjm_add_1__hO__xPathFindingNodeCost(FNPathFinder__uget_openPriorityQueue(this%%), l_startNode%%)
   IF (jexc%% <> 0) THEN = 0
   l_geographicMapInterface%% = FNPathFinder__uget_geographicMapInterface(this%%)
   l_basicGeographicMapCellPositionFactory%% = FNjm_getGeographicMapCellPositionFactory_0(l_geographicMapInterface%%)
@@ -249,9 +264,9 @@ DEF FNPathFinder__m_findPath_2__pOO(this%%, p_start%%, p_target%%)
     jfirst_N75163%% = FALSE
     l_current%% = FNjm_poll_0(FNPathFinder__uget_openPriorityQueue(this%%))
     IF (jexc%% <> 0) THEN EXIT REPEAT
-    jv%% = FNjm_add_1__hO(FNPathFinder__uget_closedSet(this%%), l_current%%)
+    jv%% = FNjm_add_1__hO__xPathFindingNodeCost(FNPathFinder__uget_closedSet(this%%), l_current%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
-    IF (FNjm_equals_1__hO(l_current%%, l_targetNode%%) <> 0) THEN = FNjm_extractPath_2__hOO(this%%, l_start%%, l_current%%)
+    IF (FNjm_equals_1__hO__xPathFindingNodeCost(l_current%%, l_targetNode%%) <> 0) THEN = FNjm_extractPath_2__hOO__xGeographicMapCellPosition_PathFindingNodeCost(this%%, l_start%%, l_current%%)
     l_neighbor%% = 0
     l_neighborInfo%% = 0
     l_calculatedCost%% = 0
@@ -286,7 +301,7 @@ DEF FNPathFinder__m_findPath_2__pOO(this%%, p_start%%, p_target%%)
         IF jt_6%% THEN
           l_neighbor%% = FNjr_aget(FNjr_aget(FNPathFinder__uget_costArray(this%%), l_column%%), l_row%%)
           IF (jexc%% <> 0) THEN EXIT REPEAT
-          IF (FNjm_contains_1__hO(FNPathFinder__uget_closedSet(this%%), l_neighbor%%) <> 0) THEN GOTO @jl0
+          IF (FNjm_contains_1__hO__xPathFindingNodeCost(FNPathFinder__uget_closedSet(this%%), l_neighbor%%) <> 0) THEN GOTO @jl0
           l_neighborInfo%% = FNjgetf_pathFindingNodeCostInfoP(l_neighbor%%)
           jt_7%% = FNjladd(FNjgetf_costToEndP(l_neighborInfo%%), FNjgetf_costFromStartP(l_neighborInfo%%))
           jt_9%% = jt_7%%
@@ -294,19 +309,19 @@ DEF FNPathFinder__m_findPath_2__pOO(this%%, p_start%%, p_target%%)
           l_calculatedCost%% = FNjladd(jt_9%%, jt_8%%)
           jt_10%% = (l_calculatedCost%% < FNjgetf_totalCostP(l_neighborInfo%%))
           IF NOT jt_10%% THEN
-            jt_10%% = ((((FNjm_contains_1__hO(FNPathFinder__uget_openPriorityQueue(this%%), l_neighbor%%) <> 0) = 0) AND 1) <> 0)
+            jt_10%% = ((((FNjm_contains_1__hO__xPathFindingNodeCost(FNPathFinder__uget_openPriorityQueue(this%%), l_neighbor%%) <> 0) = 0) AND 1) <> 0)
           ENDIF
           IF jt_10%% THEN
             jv%% = FNjsetf_totalCostP(l_neighborInfo%%, l_calculatedCost%%)
             jv%% = FNjsetf_parent(l_neighbor%%, l_current%%)
-            IF ((((FNjm_contains_1__hO(FNPathFinder__uget_openPriorityQueue(this%%), l_neighbor%%) <> 0) = 0) AND 1) <> 0) THEN
+            IF ((((FNjm_contains_1__hO__xPathFindingNodeCost(FNPathFinder__uget_openPriorityQueue(this%%), l_neighbor%%) <> 0) = 0) AND 1) <> 0) THEN
               jt_11%% = l_geographicMapInterface%%
               jt_14%% = jt_11%%
               jt_12%% = FNjgetf_geographicMapCellPosition(l_current%%)
               jt_15%% = jt_12%%
               jt_13%% = FNjgetf_geographicMapCellPosition(l_neighbor%%)
               IF (FNjm_isOfFourDirections_2__hUU(jt_14%%, jt_15%%, jt_13%%) <> 0) THEN
-                jv%% = FNjm_add_1__hO(FNPathFinder__uget_openPriorityQueue(this%%), l_neighbor%%)
+                jv%% = FNjm_add_1__hO__xPathFindingNodeCost(FNPathFinder__uget_openPriorityQueue(this%%), l_neighbor%%)
                 IF (jexc%% <> 0) THEN EXIT REPEAT
               ENDIF
             ENDIF
@@ -373,7 +388,7 @@ DEF FNPathFinder__m_findPathStart_3__pOOO(this%%, p_start%%, p_target%%, p_multi
   IF (jexc%% <> 0) THEN = 0
   l_startNode%% = FNjr_aget(FNjr_aget(FNPathFinder__uget_costArray(this%%), FNjm_getColumn_0(l_start%%)), FNjm_getRow_0(l_start%%))
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_add_1__hO(FNPathFinder__uget_openPriorityQueue(this%%), l_startNode%%)
+  jv%% = FNjm_add_1__hO__xPathFindingNodeCost(FNPathFinder__uget_openPriorityQueue(this%%), l_startNode%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjsetf_step(l_multipassState%%, FNji((FNjgetf_step(l_multipassState%%) + 1)))
   = 0
@@ -404,9 +419,9 @@ DEF FNPathFinder__m_findPathEnd_3__pOOO(this%%, p_start%%, p_target%%, p_multipa
     jfirst_N77709%% = FALSE
     l_current%% = FNjm_poll_0(FNPathFinder__uget_openPriorityQueue(this%%))
     IF (jexc%% <> 0) THEN EXIT REPEAT
-    jv%% = FNjm_add_1__hO(FNPathFinder__uget_closedSet(this%%), l_current%%)
+    jv%% = FNjm_add_1__hO__xPathFindingNodeCost(FNPathFinder__uget_closedSet(this%%), l_current%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
-    IF (FNjm_equals_1__hO(l_current%%, l_targetNode%%) <> 0) THEN = FNjm_extractPath_2__hOO(this%%, l_start%%, l_current%%)
+    IF (FNjm_equals_1__hO__xPathFindingNodeCost(l_current%%, l_targetNode%%) <> 0) THEN = FNjm_extractPath_2__hOO__xGeographicMapCellPosition_PathFindingNodeCost(this%%, l_start%%, l_current%%)
     l_neighbor%% = 0
     l_neighborInfo%% = 0
     l_calculatedCost%% = 0
@@ -441,7 +456,7 @@ DEF FNPathFinder__m_findPathEnd_3__pOOO(this%%, p_start%%, p_target%%, p_multipa
         IF jt_3%% THEN
           l_neighbor%% = FNjr_aget(FNjr_aget(FNPathFinder__uget_costArray(this%%), l_column%%), l_row%%)
           IF (jexc%% <> 0) THEN EXIT REPEAT
-          IF (FNjm_contains_1__hO(FNPathFinder__uget_closedSet(this%%), l_neighbor%%) <> 0) THEN GOTO @jl0
+          IF (FNjm_contains_1__hO__xPathFindingNodeCost(FNPathFinder__uget_closedSet(this%%), l_neighbor%%) <> 0) THEN GOTO @jl0
           l_neighborInfo%% = FNjgetf_pathFindingNodeCostInfoP(l_neighbor%%)
           jt_4%% = FNjladd(FNjgetf_costToEndP(l_neighborInfo%%), FNjgetf_costFromStartP(l_neighborInfo%%))
           jt_6%% = jt_4%%
@@ -449,19 +464,19 @@ DEF FNPathFinder__m_findPathEnd_3__pOOO(this%%, p_start%%, p_target%%, p_multipa
           l_calculatedCost%% = FNjladd(jt_6%%, jt_5%%)
           jt_7%% = (l_calculatedCost%% < FNjgetf_totalCostP(l_neighborInfo%%))
           IF NOT jt_7%% THEN
-            jt_7%% = ((((FNjm_contains_1__hO(FNPathFinder__uget_openPriorityQueue(this%%), l_neighbor%%) <> 0) = 0) AND 1) <> 0)
+            jt_7%% = ((((FNjm_contains_1__hO__xPathFindingNodeCost(FNPathFinder__uget_openPriorityQueue(this%%), l_neighbor%%) <> 0) = 0) AND 1) <> 0)
           ENDIF
           IF jt_7%% THEN
             jv%% = FNjsetf_totalCostP(l_neighborInfo%%, l_calculatedCost%%)
             jv%% = FNjsetf_parent(l_neighbor%%, l_current%%)
-            IF ((((FNjm_contains_1__hO(FNPathFinder__uget_openPriorityQueue(this%%), l_neighbor%%) <> 0) = 0) AND 1) <> 0) THEN
+            IF ((((FNjm_contains_1__hO__xPathFindingNodeCost(FNPathFinder__uget_openPriorityQueue(this%%), l_neighbor%%) <> 0) = 0) AND 1) <> 0) THEN
               jt_8%% = l_geographicMapInterface%%
               jt_11%% = jt_8%%
               jt_9%% = FNjgetf_geographicMapCellPosition(l_current%%)
               jt_12%% = jt_9%%
               jt_10%% = FNjgetf_geographicMapCellPosition(l_neighbor%%)
               IF (FNjm_isOfFourDirections_2__hUU(jt_11%%, jt_12%%, jt_10%%) <> 0) THEN
-                jv%% = FNjm_add_1__hO(FNPathFinder__uget_openPriorityQueue(this%%), l_neighbor%%)
+                jv%% = FNjm_add_1__hO__xPathFindingNodeCost(FNPathFinder__uget_openPriorityQueue(this%%), l_neighbor%%)
                 IF (jexc%% <> 0) THEN EXIT REPEAT
               ENDIF
             ENDIF
@@ -492,9 +507,9 @@ DEF FNPathFinder__m_extractPath_2__pOO(this%%, p_start%%, p_current%%)
     l_current%% = FNjgetf_parent(l_current%%)
   ENDWHILE
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_add_1__hO(l_path%%, l_start%%)
+  jv%% = FNjm_add_1__hO__xGeographicMapCellPosition(l_path%%, l_start%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_reverse_1__hO(FNPathFinder__uget_basicArrayListUtil(this%%), l_path%%)
+  jv%% = FNjm_reverse_1__hO__xBasicArrayList(FNPathFinder__uget_basicArrayListUtil(this%%), l_path%%)
   IF (jexc%% <> 0) THEN = 0
   = l_path%%
   = 0

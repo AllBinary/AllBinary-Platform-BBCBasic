@@ -45,13 +45,21 @@ DEF FNBasicWeaponPartCircularPool__m_init_1__pO(this%%, p_basicWeaponPartFactory
   = 0
 = 0
 DEF FNBasicWeaponPartCircularPool__m_getInstance_4__pOOOO(this%%, p_sourceLayerInterface%%, p_weaponProperties%%, p_scoreableInterface%%, p_relativeRelationship%%)
-  LOCAL l_sourceLayerInterface%%, l_weaponProperties%%, l_scoreableInterface%%, l_relativeRelationship%%, jt_0%%
+  LOCAL l_sourceLayerInterface%%, l_weaponProperties%%, l_scoreableInterface%%, l_relativeRelationship%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%
   l_sourceLayerInterface%% = p_sourceLayerInterface%%
   l_weaponProperties%% = p_weaponProperties%%
   l_scoreableInterface%% = p_scoreableInterface%%
   l_relativeRelationship%% = p_relativeRelationship%%
   jt_0%% = FNBasicWeaponPartCircularPool__uget_basicWeaponPart(this%%)
-  jv%% = FNjm_init_4__hOOOO(jt_0%%, l_sourceLayerInterface%%, l_weaponProperties%%, l_scoreableInterface%%, l_relativeRelationship%%)
+  jt_5%% = jt_0%%
+  jt_1%% = l_sourceLayerInterface%%
+  jt_6%% = jt_1%%
+  jt_2%% = l_weaponProperties%%
+  jt_7%% = jt_2%%
+  jt_3%% = l_scoreableInterface%%
+  jt_8%% = jt_3%%
+  jt_4%% = l_relativeRelationship%%
+  jv%% = FNjm_init_4__hOOOO__xAllBinaryLayer_WeaponProperties_ScoreableInterface_RelativeRelationship(jt_5%%, jt_6%%, jt_7%%, jt_8%%, jt_4%%)
   IF (jexc%% <> 0) THEN = 0
   = FNBasicWeaponPartCircularPool__uget_basicWeaponPart(this%%)
   = 0

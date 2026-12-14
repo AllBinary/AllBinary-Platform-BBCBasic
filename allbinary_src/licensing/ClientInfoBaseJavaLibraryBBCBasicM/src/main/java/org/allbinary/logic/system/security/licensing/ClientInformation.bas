@@ -110,7 +110,7 @@ DEF FNClientInformation__m_toHashtable_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_put_2__hSS(l_clientInfoHashtable%%, FNjgetf_OS(l_abeClientInformationData%%), FNjm_toString_0(l_genericOperatingSystem%%))
   IF (jexc%% <> 0) THEN = 0
-  l_hardwareInterface%% = FNjm_getInstance_1__hO(FNSystemHardwareFactory__s_getInstance_0, l_genericOperatingSystem%%)
+  l_hardwareInterface%% = FNjm_getInstance_1__hO__xGenericOperatingSystem(FNSystemHardwareFactory__s_getInstance_0, l_genericOperatingSystem%%)
   IF (jexc%% <> 0) THEN = 0
   l_hardwareString%% = FNjm_toString_0(l_hardwareInterface%%)
   IF (jexc%% <> 0) THEN = 0
@@ -130,7 +130,7 @@ DEF FNClientInformation__m_isSameId_1__pS(this%%, p_alicenseId%%)
   = 0
 = 0
 DEF FNClientInformation__m_isLargerOrDifferentServerList_1__pO(this%%, p_list%%)
-  LOCAL l_list%%, l_size%%, l_currentSize%%, l_index%%, jfirst_N89900%%, l_newServerName%%, l_index2%%, jfirst_N89982%%, l_nextOldServerName%%
+  LOCAL l_list%%, l_size%%, l_currentSize%%, l_index%%, jfirst_N89949%%, l_newServerName%%, l_index2%%, jfirst_N90031%%, l_nextOldServerName%%
   l_list%% = p_list%%
   l_size%% = FNji((FNjm_size_0(l_list%%) - 1))
   IF (jexc%% <> 0) THEN = 0
@@ -138,22 +138,22 @@ DEF FNClientInformation__m_isLargerOrDifferentServerList_1__pO(this%%, p_list%%)
   IF (jexc%% <> 0) THEN = 0
   IF (l_size%% > l_currentSize%%) THEN = 1
   l_index%% = l_size%%
-  jfirst_N89900%% = TRUE
+  jfirst_N89949%% = TRUE
   REPEAT
-    IF (NOT jfirst_N89900%%) THEN
+    IF (NOT jfirst_N89949%%) THEN
       l_index%% = FNji((l_index%% - 1))
     ENDIF
-    jfirst_N89900%% = FALSE
+    jfirst_N89949%% = FALSE
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
     l_newServerName%% = FNjr_aget(FNjgetf_objectArray(l_list%%), l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     l_index2%% = l_currentSize%%
-    jfirst_N89982%% = TRUE
+    jfirst_N90031%% = TRUE
     REPEAT
-      IF (NOT jfirst_N89982%%) THEN
+      IF (NOT jfirst_N90031%%) THEN
         l_index2%% = FNji((l_index2%% - 1))
       ENDIF
-      jfirst_N89982%% = FALSE
+      jfirst_N90031%% = FALSE
       IF (NOT (l_index2%% >= 0)) THEN EXIT REPEAT
       l_nextOldServerName%% = FNjr_aget(FNjgetf_objectArray(FNClientInformation__uget_licenseServers(this%%)), l_index%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT

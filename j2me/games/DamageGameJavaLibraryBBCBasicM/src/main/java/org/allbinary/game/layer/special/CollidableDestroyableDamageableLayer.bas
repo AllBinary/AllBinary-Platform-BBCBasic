@@ -112,7 +112,7 @@ DEF FNCollidableDestroyableDamageableLayer__m_initPositionXYZ_3__pIII(this%%, p_
 DEF FNCollidableDestroyableDamageableLayer__m_paint_1__pO(this%%, p_graphics%%)
   LOCAL l_graphics%%
   l_graphics%% = p_graphics%%
-  jv%% = FNCollidableCompositeLayer__m_paint_1__hO(this%%, l_graphics%%)
+  jv%% = FNCollidableCompositeLayer__m_paint_1__hO__xGraphics(this%%, l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
@@ -301,13 +301,13 @@ DEF FNCollidableDestroyableDamageableLayer__m_getPartInterfaceArray_0(this%%)
   = 0
 = 0
 DEF FNCollidableDestroyableDamageableLayer__m_toStringAppend_1__pO(this%%, p_stringBuffer%%)
-  LOCAL l_stringBuffer%%, l_commonSeps%%, l_positionStrings%%, l_groupInterfaceArray%%, l_size%%, l_index%%, jfirst_N81261%%, l_pickupBehavior%%
+  LOCAL l_stringBuffer%%, l_commonSeps%%, l_positionStrings%%, l_groupInterfaceArray%%, l_size%%, l_index%%, jfirst_N82082%%, l_pickupBehavior%%
   l_stringBuffer%% = p_stringBuffer%%
   l_commonSeps%% = FNCommonSeps__s_getInstance_0
   IF (jexc%% <> 0) THEN = 0
   l_positionStrings%% = FNPositionStrings__s_getInstance_0
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNCollidableCompositeLayer__m_toStringAppend_1__hO(this%%, l_stringBuffer%%)
+  jv%% = FNCollidableCompositeLayer__m_toStringAppend_1__hO__xStringMaker(this%%, l_stringBuffer%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_append_1__hS(l_stringBuffer%%, FNjgetf_NEW_LINE(l_commonSeps%%))
   IF (jexc%% <> 0) THEN = 0
@@ -315,12 +315,12 @@ DEF FNCollidableDestroyableDamageableLayer__m_toStringAppend_1__pO(this%%, p_str
   IF (jexc%% <> 0) THEN = 0
   l_size%% = FNjr_alen(l_groupInterfaceArray%%)
   l_index%% = 0
-  jfirst_N81261%% = TRUE
+  jfirst_N82082%% = TRUE
   REPEAT
-    IF (NOT jfirst_N81261%%) THEN
+    IF (NOT jfirst_N82082%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N81261%% = FALSE
+    jfirst_N82082%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     jv%% = FNjm_append_1__hS(l_stringBuffer%%, FNjm_toString_0(FNjr_aget(l_groupInterfaceArray%%, l_index%%)))
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -366,7 +366,7 @@ DEF FNCollidableDestroyableDamageableLayer__m_toString_0(this%%)
   LOCAL l_stringBuffer%%
   l_stringBuffer%% = FNStringMaker__new_0
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_toStringAppend_1__hO(this%%, l_stringBuffer%%)
+  jv%% = FNjm_toStringAppend_1__hO__xStringMaker(this%%, l_stringBuffer%%)
   IF (jexc%% <> 0) THEN = 0
   = FNjm_toString_0(l_stringBuffer%%)
   = 0

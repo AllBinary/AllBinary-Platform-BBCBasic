@@ -39,7 +39,7 @@ DEF FNAbCrypt__m_init_1__pS(this%%, p_keyAsString%%)
   IF (jexc%% <> 0) THEN = 0
   REPEAT
     REPEAT
-      jv%% = FNSecurity__s_addProvider_1__hO(FNBouncyCastleProvider__new_0)
+      jv%% = FNSecurity__s_addProvider_1__hO__xBouncyCastleProvider(FNBouncyCastleProvider__new_0)
       IF (jexc%% <> 0) THEN EXIT REPEAT
       EXIT REPEAT
     UNTIL FALSE
@@ -60,7 +60,7 @@ DEF FNAbCrypt__m_init_1__pS(this%%, p_keyAsString%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     l_keyFactory%% = FNSecretKeyFactory__s_getInstance_1__hS(FNAbCrypt__uget_algorithm(this%%))
     IF (jexc%% <> 0) THEN EXIT REPEAT
-    l_secretKey%% = FNjm_generateSecret_1__hO(l_keyFactory%%, l_keySpec%%)
+    l_secretKey%% = FNjm_generateSecret_1__hO__xKeySpec(l_keyFactory%%, l_keySpec%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     l_cipher%% = FNCipher__s_getInstance_1__hS(FNAbCrypt__uget_algorithm(this%%))
     IF (jexc%% <> 0) THEN EXIT REPEAT

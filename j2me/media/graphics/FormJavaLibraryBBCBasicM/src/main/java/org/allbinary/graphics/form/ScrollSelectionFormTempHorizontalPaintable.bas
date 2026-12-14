@@ -36,7 +36,7 @@ DEF FNScrollSelectionFormTempHorizontalPaintable__m_paint_5__pOIOII(this%%, p_gr
   l_dx%% = p_dx%%
   l_dy%% = p_dy%%
   jt_0%% = FNScrollSelectionFormTempHorizontalPaintable__uget_scrollSelectionForm(this%%)
-  = FNjm_paintItemTempHorizontal_5__hOIOII(jt_0%%, l_graphics%%, l_index%%, l_item%%, l_dx%%, l_dy%%)
+  = FNjm_paintItemTempHorizontal_5__hOIOII__xGraphics_int_ABCustomItem_int_int(jt_0%%, l_graphics%%, l_index%%, l_item%%, l_dx%%, l_dy%%)
   = 0
 = 0
 

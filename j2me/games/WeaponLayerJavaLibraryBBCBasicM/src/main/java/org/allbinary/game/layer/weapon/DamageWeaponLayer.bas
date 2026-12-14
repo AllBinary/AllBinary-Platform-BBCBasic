@@ -42,7 +42,7 @@ DEF FNDamageWeaponLayer__init_11(this%%, p_name%%, p_remoteInfo%%, p_movement%%,
   jv%% = FNWeaponLayer__init_8(jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%, jt_12%%, jt_13%%, jt_14%%, jt_6%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNDamageWeaponLayer__initFields(this%%)
-  jv%% = FNjm_setCollidableInferface_1__hO(this%%, FNCollidableDamageWeaponBehavior__new_1(1))
+  jv%% = FNjm_setCollidableInferface_1__hO__xCollidableDamageWeaponBehavior(this%%, FNCollidableDamageWeaponBehavior__new_1(1))
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

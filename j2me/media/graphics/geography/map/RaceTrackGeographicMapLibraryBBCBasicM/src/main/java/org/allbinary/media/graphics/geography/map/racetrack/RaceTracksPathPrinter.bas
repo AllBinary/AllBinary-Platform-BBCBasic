@@ -65,7 +65,7 @@ DEF FNRaceTracksPathPrinter__m_printPaths_1__pO(this%%, p_list%%)
     jt_1%% = FNjgetf_COLON_SEP(FNCommonLabels__s_getInstance_0)
     jv%% = FNjr_println(FNjm_toString_0(FNjm_append_1__hS(jt_2%%, jt_1%%)))
     IF (jexc%% <> 0) THEN EXIT REPEAT
-    jv%% = FNjm_printPath_1__hO(this%%, FNjm_get_1__hI(l_list%%, l_index%%))
+    jv%% = FNjm_printPath_1__hO__xBasicArrayList(this%%, FNjm_get_1__hI(l_list%%, l_index%%))
     IF (jexc%% <> 0) THEN EXIT REPEAT
   UNTIL FALSE
   IF (jexc%% <> 0) THEN = 0

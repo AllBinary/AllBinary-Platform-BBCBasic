@@ -85,7 +85,7 @@ DEF FNBasicGeographicMapCellPositionFactory__m_init_0(this%%)
 = 0
 DEF FNBasicGeographicMapCellPositionFactory__m_visit_1__pO(this%%, p_geographicMapCelPositionFactoryInitVisitorInterface%%)
   LOCAL l_geographicMapCelPositionFactoryInitVisitorInterface%%, l_tiledLayer%%, l_columns%%, l_rows%%, l_cellPosition%%, l_column%%, jfirst_N70970%%, l_row%%, jfirst_N70978%%
-  LOCAL jt_0%%, l_e%%, l_commonSeps%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%, jt_12%%
+  LOCAL jt_0%%, jt_1%%, l_e%%, l_commonSeps%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%, jt_12%%, jt_13%%
   l_geographicMapCelPositionFactoryInitVisitorInterface%% = p_geographicMapCelPositionFactoryInitVisitorInterface%%
   l_tiledLayer%% = FNBasicGeographicMapCellPositionFactory__uget_tiledLayer(this%%)
   l_columns%% = FNjm_getColumns_0(this%%)
@@ -112,7 +112,8 @@ DEF FNBasicGeographicMapCellPositionFactory__m_visit_1__pO(this%%, p_geographicM
         IF (NOT (l_row%% < l_rows%%)) THEN EXIT REPEAT
         l_cellPosition%% = FNjm_getAt_2__hII(this%%, l_column%%, l_row%%)
         IF (jexc%% <> 0) THEN EXIT REPEAT
-        jv%% = FNjm_visit_2__hOO(l_geographicMapCelPositionFactoryInitVisitorInterface%%, l_tiledLayer%%, l_cellPosition%%)
+        jt_0%% = l_geographicMapCelPositionFactoryInitVisitorInterface%%
+        jv%% = FNjm_visit_2__hOO__xAllBinaryTiledLayer_GeographicMapCellPosition(jt_0%%, l_tiledLayer%%, l_cellPosition%%)
         IF (jexc%% <> 0) THEN EXIT REPEAT
       UNTIL FALSE
       IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -120,28 +121,28 @@ DEF FNBasicGeographicMapCellPositionFactory__m_visit_1__pO(this%%, p_geographicM
     IF (jexc%% <> 0) THEN EXIT REPEAT
     EXIT REPEAT
   UNTIL FALSE
-  jt_0%% = (jexc%% <> 0)
-  IF jt_0%% THEN
-    jt_0%% = FNjr_catch(jcid_Exception%%)
+  jt_1%% = (jexc%% <> 0)
+  IF jt_1%% THEN
+    jt_1%% = FNjr_catch(jcid_Exception%%)
   ENDIF
-  IF jt_0%% THEN
+  IF jt_1%% THEN
     l_e%% = jexc%%
     jexc%% = 0
     l_commonSeps%% = FNCommonSeps__s_getInstance_0
     IF (jexc%% <> 0) THEN = 0
-    jt_7%% = FNBasicGeographicMapCellPositionFactory__uget_logUtil(this%%)
-    jt_10%% = jt_7%%
-    jt_1%% = FNjm_appendint_1__hI(FNjm_append_1__hS(FNStringMaker__new_0, FNjgetf_BRACKET_OPEN(l_commonSeps%%)), l_rows%%)
-    jt_3%% = jt_1%%
-    jt_2%% = FNjgetf_BRACKET_CLOSE(l_commonSeps%%)
-    jt_4%% = FNjm_appendint_1__hI(FNjm_append_1__hS(FNjm_append_1__hS(jt_3%%, jt_2%%), FNjgetf_BRACKET_OPEN(l_commonSeps%%)), l_columns%%)
-    jt_6%% = jt_4%%
-    jt_5%% = FNjgetf_BRACKET_CLOSE(l_commonSeps%%)
-    jt_8%% = FNjm_toString_0(FNjm_append_1__hS(jt_6%%, jt_5%%))
+    jt_8%% = FNBasicGeographicMapCellPositionFactory__uget_logUtil(this%%)
     jt_11%% = jt_8%%
-    jt_12%% = this%%
-    jt_9%% = FNjr_str(jls_9de70f6546b2452f%%)
-    jv%% = FNjm_put_4__hSOSU(jt_10%%, jt_11%%, jt_12%%, jt_9%%, l_e%%)
+    jt_2%% = FNjm_appendint_1__hI(FNjm_append_1__hS(FNStringMaker__new_0, FNjgetf_BRACKET_OPEN(l_commonSeps%%)), l_rows%%)
+    jt_4%% = jt_2%%
+    jt_3%% = FNjgetf_BRACKET_CLOSE(l_commonSeps%%)
+    jt_5%% = FNjm_appendint_1__hI(FNjm_append_1__hS(FNjm_append_1__hS(jt_4%%, jt_3%%), FNjgetf_BRACKET_OPEN(l_commonSeps%%)), l_columns%%)
+    jt_7%% = jt_5%%
+    jt_6%% = FNjgetf_BRACKET_CLOSE(l_commonSeps%%)
+    jt_9%% = FNjm_toString_0(FNjm_append_1__hS(jt_7%%, jt_6%%))
+    jt_12%% = jt_9%%
+    jt_13%% = this%%
+    jt_10%% = FNjr_str(jls_9de70f6546b2452f%%)
+    jv%% = FNjm_put_4__hSOSU(jt_11%%, jt_12%%, jt_13%%, jt_10%%, l_e%%)
     IF (jexc%% <> 0) THEN = 0
     jv%% = FNjthrow(l_e%%)
     IF (jexc%% <> 0) THEN = 0

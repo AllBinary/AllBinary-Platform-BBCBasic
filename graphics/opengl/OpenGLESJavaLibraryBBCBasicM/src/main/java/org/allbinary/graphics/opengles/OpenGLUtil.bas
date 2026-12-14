@@ -103,9 +103,9 @@ DEF FNOpenGLUtil__m_onSurfaceCreated_2__pOO(this%%, p_gl%%, p_loadTextures%%)
   l_gl%% = p_gl%%
   l_loadTextures%% = p_loadTextures%%
   REPEAT
-    jv%% = FNjm_load_1__hO(l_loadTextures%%, l_gl%%)
+    jv%% = FNjm_load_1__hO__xGL10(l_loadTextures%%, l_gl%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
-    jv%% = FNjm_logError_1__hO(FNOpenGLLogUtil__s_getInstance_0, l_gl%%)
+    jv%% = FNjm_logError_1__hO__xGL10(FNOpenGLLogUtil__s_getInstance_0, l_gl%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     EXIT REPEAT
   UNTIL FALSE
@@ -141,23 +141,23 @@ DEF FNOpenGLUtil__m_onSurfaceChanged_2__pOO(this%%, p_gl%%, p_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   l_progressCanvas%% = FNProgressCanvasFactory__s_getInstance_0
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_update_1__hO(l_progressCanvas%%, l_graphics%%)
+  jv%% = FNjm_update_1__hO__xOpenGLESGraphics(l_progressCanvas%%, l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_update_1__hO(FNOpenGLImageCacheFactory__s_getInstance_0, l_gl%%)
+  jv%% = FNjm_update_1__hO__xGL10(FNOpenGLImageCacheFactory__s_getInstance_0, l_gl%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_processRunnables_0(this%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_set_1__hO(this%%, l_gl%%)
+  jv%% = FNjm_set_1__hO__xGL10(this%%, l_gl%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
 DEF FNOpenGLUtil__m_addImage_1__pO(this%%, p_image%%)
   LOCAL l_image%%, l_encapsulateImage%%
   l_image%% = p_image%%
-  l_encapsulateImage%% = FNjm_encapsulate_1__hO(FNOpenGLUtil__uget_preResourceImageUtil(this%%), l_image%%)
+  l_encapsulateImage%% = FNjm_encapsulate_1__hO__xImage(FNOpenGLUtil__uget_preResourceImageUtil(this%%), l_image%%)
   IF (jexc%% <> 0) THEN = 0
   IF (l_encapsulateImage%% <> l_image%%) THEN
-    jv%% = FNjm_add_1__hO(FNOpenGLUtil__uget_list(this%%), l_encapsulateImage%%)
+    jv%% = FNjm_add_1__hO__xImage(FNOpenGLUtil__uget_list(this%%), l_encapsulateImage%%)
     IF (jexc%% <> 0) THEN = 0
     = l_encapsulateImage%%
   ENDIF
@@ -172,8 +172,8 @@ DEF FNOpenGLUtil__m_clear_0(this%%)
 DEF FNOpenGLUtil__m_addRunnable_1__pO(this%%, p_runnable%%)
   LOCAL l_runnable%%
   l_runnable%% = p_runnable%%
-  IF ((((FNjm_contains_1__hO(FNOpenGLUtil__uget_runnableList(this%%), l_runnable%%) <> 0) = 0) AND 1) <> 0) THEN
-    jv%% = FNjm_add_1__hO(FNOpenGLUtil__uget_runnableList(this%%), l_runnable%%)
+  IF ((((FNjm_contains_1__hO__xRunnable(FNOpenGLUtil__uget_runnableList(this%%), l_runnable%%) <> 0) = 0) AND 1) <> 0) THEN
+    jv%% = FNjm_add_1__hO__xRunnable(FNOpenGLUtil__uget_runnableList(this%%), l_runnable%%)
     IF (jexc%% <> 0) THEN = 0
     jv%% = FNjm_add_1__hS(FNOpenGLUtil__uget_displayInfoSingleton(this%%), FNjgetf_SCALED_IMAGES(FNOpenGLUtil__uget_canvasStrings(this%%)))
     IF (jexc%% <> 0) THEN = 0
@@ -181,17 +181,17 @@ DEF FNOpenGLUtil__m_addRunnable_1__pO(this%%, p_runnable%%)
   = 0
 = 0
 DEF FNOpenGLUtil__m_processRunnables_0(this%%)
-  LOCAL l_runnable%%, l_size%%, l_index%%, jfirst_N88818%%
+  LOCAL l_runnable%%, l_size%%, l_index%%, jfirst_N88931%%
   l_runnable%% = 0
   l_size%% = FNjm_size_0(FNOpenGLUtil__uget_runnableList(this%%))
   IF (jexc%% <> 0) THEN = 0
   l_index%% = 0
-  jfirst_N88818%% = TRUE
+  jfirst_N88931%% = TRUE
   REPEAT
-    IF (NOT jfirst_N88818%%) THEN
+    IF (NOT jfirst_N88931%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N88818%% = FALSE
+    jfirst_N88931%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     l_runnable%% = FNjm_get_1__hI(FNOpenGLUtil__uget_runnableList(this%%), l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -204,22 +204,22 @@ DEF FNOpenGLUtil__m_processRunnables_0(this%%)
   = 0
 = 0
 DEF FNOpenGLUtil__m_set_1__pO(this%%, p_gl%%)
-  LOCAL l_gl%%, l_size%%, l_image%%, l_index2%%, jfirst_N89117%%
+  LOCAL l_gl%%, l_size%%, l_image%%, l_index2%%, jfirst_N89230%%
   l_gl%% = p_gl%%
   l_size%% = FNjm_size_0(FNOpenGLUtil__uget_list(this%%))
   IF (jexc%% <> 0) THEN = 0
   l_image%% = 0
   l_index2%% = 0
-  jfirst_N89117%% = TRUE
+  jfirst_N89230%% = TRUE
   REPEAT
-    IF (NOT jfirst_N89117%%) THEN
+    IF (NOT jfirst_N89230%%) THEN
       l_index2%% = FNji((l_index2%% + 1))
     ENDIF
-    jfirst_N89117%% = FALSE
+    jfirst_N89230%% = FALSE
     IF (NOT (l_index2%% < l_size%%)) THEN EXIT REPEAT
     l_image%% = FNjm_get_1__hI(FNOpenGLUtil__uget_list(this%%), l_index2%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
-    jv%% = FNjm_set_1__hO(l_image%%, l_gl%%)
+    jv%% = FNjm_set_1__hO__xGL10(l_image%%, l_gl%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
   UNTIL FALSE
   IF (jexc%% <> 0) THEN = 0

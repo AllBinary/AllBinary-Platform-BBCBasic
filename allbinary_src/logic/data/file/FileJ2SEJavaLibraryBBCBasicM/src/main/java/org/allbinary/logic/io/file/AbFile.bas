@@ -173,7 +173,7 @@ DEF FNAbFile__m_list_0(this%%)
 DEF FNAbFile__m_listWithFilter_1__pO(this%%, p_filter%%)
   LOCAL l_filter%%
   l_filter%% = p_filter%%
-  = FNjm_list_1__hO(FNAbFile__uget_file(this%%), l_filter%%)
+  = FNjm_list_1__hO__xFilenameFilter(FNAbFile__uget_file(this%%), l_filter%%)
   = 0
 = 0
 DEF FNAbFile__m_listFiles_0(this%%)
@@ -183,13 +183,13 @@ DEF FNAbFile__m_listFiles_0(this%%)
 DEF FNAbFile__m_listFilesFileNameFilter_1__pO(this%%, p_filter%%)
   LOCAL l_filter%%
   l_filter%% = p_filter%%
-  = FNjm_listFiles_1__hO(FNAbFile__uget_file(this%%), l_filter%%)
+  = FNjm_listFiles_1__hO__xFilenameFilter(FNAbFile__uget_file(this%%), l_filter%%)
   = 0
 = 0
 DEF FNAbFile__m_listFilesFileFilter_1__pO(this%%, p_filter%%)
   LOCAL l_filter%%
   l_filter%% = p_filter%%
-  = FNjm_listFiles_1__hO(FNAbFile__uget_file(this%%), l_filter%%)
+  = FNjm_listFiles_1__hO__xFileFilter(FNAbFile__uget_file(this%%), l_filter%%)
   = 0
 = 0
 DEF FNAbFile__m_mkdir_0(this%%)
@@ -274,7 +274,7 @@ DEF FNAbFile__m_getUsableSpace_0(this%%)
 DEF FNAbFile__m_compareTo_1__pO(this%%, p_pathname%%)
   LOCAL l_pathname%%
   l_pathname%% = p_pathname%%
-  = FNjm_compareTo_1__hO(FNAbFile__uget_file(this%%), l_pathname%%)
+  = FNjm_compareTo_1__hO__xFile(FNAbFile__uget_file(this%%), l_pathname%%)
   = 0
 = 0
 DEF FNAbFile__m_equals_1__pO(this%%, p_obj%%)

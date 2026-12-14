@@ -48,7 +48,8 @@ DEF FNBasicWeaponPart__s_createBasicWeaponPart_1__pO(p_animationInterface%%)
   = 0
 = 0
 DEF FNBasicWeaponPart__init_5(this%%, p_animationInterface%%, p_sourceLayerInterface%%, p_weaponProperties%%, p_scoreableInterface%%, p_relativeRelationship%%)
-  LOCAL l_animationInterface%%, l_sourceLayerInterface%%, l_weaponProperties%%, l_scoreableInterface%%, l_relativeRelationship%%
+  LOCAL l_animationInterface%%, l_sourceLayerInterface%%, l_weaponProperties%%, l_scoreableInterface%%, l_relativeRelationship%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%
+  LOCAL jt_6%%, jt_7%%
   l_animationInterface%% = p_animationInterface%%
   l_sourceLayerInterface%% = p_sourceLayerInterface%%
   l_weaponProperties%% = p_weaponProperties%%
@@ -57,9 +58,17 @@ DEF FNBasicWeaponPart__init_5(this%%, p_animationInterface%%, p_sourceLayerInter
   jv%% = FNObject__init_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNBasicWeaponPart__initFields(this%%)
-  jv%% = FNjm_init_4__hOOOO(this%%, l_sourceLayerInterface%%, l_weaponProperties%%, l_scoreableInterface%%, l_relativeRelationship%%)
+  jt_4%% = this%%
+  jt_0%% = l_sourceLayerInterface%%
+  jt_5%% = jt_0%%
+  jt_1%% = l_weaponProperties%%
+  jt_6%% = jt_1%%
+  jt_2%% = l_scoreableInterface%%
+  jt_7%% = jt_2%%
+  jt_3%% = l_relativeRelationship%%
+  jv%% = FNjm_init_4__hOOOO__xAllBinaryLayer_WeaponProperties_ScoreableInterface_RelativeRelationship(jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_3%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_setAnimationInterface_1__hO(this%%, l_animationInterface%%)
+  jv%% = FNjm_setAnimationInterface_1__hO__xAnimation(this%%, l_animationInterface%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
@@ -87,9 +96,9 @@ DEF FNBasicWeaponPart__m_init_4__pOOOO(this%%, p_sourceLayerInterface%%, p_weapo
   l_weaponProperties%% = p_weaponProperties%%
   l_scoreableInterface%% = p_scoreableInterface%%
   l_relativeRelationship%% = p_relativeRelationship%%
-  jv%% = FNjm_setOwnerLayerInterface_1__hO(this%%, l_sourceLayerInterface%%)
+  jv%% = FNjm_setOwnerLayerInterface_1__hO__xAllBinaryLayer(this%%, l_sourceLayerInterface%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_setWeaponProperties_1__hO(this%%, l_weaponProperties%%)
+  jv%% = FNjm_setWeaponProperties_1__hO__xWeaponProperties(this%%, l_weaponProperties%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNBasicWeaponPart__uset_scoreableInterface(this%%, l_scoreableInterface%%)
   jv%% = FNBasicWeaponPart__uset_relativeRelationship(this%%, l_relativeRelationship%%)
@@ -152,7 +161,7 @@ DEF FNBasicWeaponPart__m_paint_1__pO(this%%, p_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   l_viewY%% = FNjm_getY_0(l_viewPosition%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_paintXY_3__hOII(FNBasicWeaponPart__uget_animationInterface(this%%), l_graphics%%, l_viewX%%, l_viewY%%)
+  jv%% = FNjm_paintXY_3__hOII__xGraphics_int_int(FNBasicWeaponPart__uget_animationInterface(this%%), l_graphics%%, l_viewX%%, l_viewY%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

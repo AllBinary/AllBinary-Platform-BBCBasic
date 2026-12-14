@@ -82,7 +82,7 @@ DEF FNMiniMapLayer__m_onRemoveGeographicMapCellPositionEvent_1__pO(this%%, p_geo
   l_geographicMapCellPositionEvent%% = p_geographicMapCellPositionEvent%%
   l_colorCompositeInterface%% = FNjm_getSource_0(l_geographicMapCellPositionEvent%%)
   IF (jexc%% <> 0) THEN = 0
-  l_index%% = FNjm_indexOf_1__hO(FNMiniMapLayer__uget_list(this%%), l_colorCompositeInterface%%)
+  l_index%% = FNjm_indexOf_1__hO__xColorCompositeInterface(FNMiniMapLayer__uget_list(this%%), l_colorCompositeInterface%%)
   IF (jexc%% <> 0) THEN = 0
   IF (l_index%% >= 0) THEN
     jv%% = FNjm_removeAt_1__hI(FNMiniMapLayer__uget_list(this%%), l_index%%)
@@ -95,7 +95,7 @@ DEF FNMiniMapLayer__m_onRemoveGeographicMapCellPositionEvent_1__pO(this%%, p_geo
   = 0
 = 0
 DEF FNMiniMapLayer__m_onGeographicMapCellPositionEvent_1__pO(this%%, p_geographicMapCellPositionEvent%%)
-  LOCAL l_geographicMapCellPositionEvent%%, l_colorCompositeInterface%%, l_layerIndex%%, l_size%%, l_nextColorCompositeInterface%%, l_index%%, jfirst_N73839%%, jt_0%%, jt_1%%
+  LOCAL l_geographicMapCellPositionEvent%%, l_colorCompositeInterface%%, l_layerIndex%%, l_size%%, l_nextColorCompositeInterface%%, l_index%%, jfirst_N73866%%, jt_0%%, jt_1%%
   LOCAL jt_2%%, l_geographicMapCellPosition%%, l_point%%, l_basicColor%%
   l_geographicMapCellPositionEvent%% = p_geographicMapCellPositionEvent%%
   l_colorCompositeInterface%% = FNjm_getSource_0(l_geographicMapCellPositionEvent%%)
@@ -105,12 +105,12 @@ DEF FNMiniMapLayer__m_onGeographicMapCellPositionEvent_1__pO(this%%, p_geographi
   IF (jexc%% <> 0) THEN = 0
   l_nextColorCompositeInterface%% = 0
   l_index%% = 0
-  jfirst_N73839%% = TRUE
+  jfirst_N73866%% = TRUE
   REPEAT
-    IF (NOT jfirst_N73839%%) THEN
+    IF (NOT jfirst_N73866%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N73839%% = FALSE
+    jfirst_N73866%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     l_nextColorCompositeInterface%% = FNjm_get_1__hI(FNMiniMapLayer__uget_list(this%%), l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -128,24 +128,24 @@ DEF FNMiniMapLayer__m_onGeographicMapCellPositionEvent_1__pO(this%%, p_geographi
   l_point%% = FNjm_getPoint_0(l_geographicMapCellPosition%%)
   IF (jexc%% <> 0) THEN = 0
   IF (l_layerIndex%% = (-1)) THEN
-    jv%% = FNjm_add_1__hO(FNMiniMapLayer__uget_list(this%%), l_colorCompositeInterface%%)
+    jv%% = FNjm_add_1__hO__xColorCompositeInterface(FNMiniMapLayer__uget_list(this%%), l_colorCompositeInterface%%)
     IF (jexc%% <> 0) THEN = 0
     l_basicColor%% = FNjm_getBasicColorP_0(l_colorCompositeInterface%%)
     IF (jexc%% <> 0) THEN = 0
-    jv%% = FNjm_add_1__hO(FNMiniMapLayer__uget_basicColorList(this%%), l_basicColor%%)
+    jv%% = FNjm_add_1__hO__xBasicColor(FNMiniMapLayer__uget_basicColorList(this%%), l_basicColor%%)
     IF (jexc%% <> 0) THEN = 0
-    jv%% = FNjm_add_1__hO(FNMiniMapLayer__uget_positionList(this%%), l_point%%)
+    jv%% = FNjm_add_1__hO__xGPoint(FNMiniMapLayer__uget_positionList(this%%), l_point%%)
     IF (jexc%% <> 0) THEN = 0
     l_layerIndex%% = FNji((FNjm_size_0(FNMiniMapLayer__uget_basicColorList(this%%)) - 1))
     IF (jexc%% <> 0) THEN = 0
   ELSE
-    jv%% = FNjm_set_2__hIO(FNMiniMapLayer__uget_positionList(this%%), l_layerIndex%%, l_point%%)
+    jv%% = FNjm_set_2__hIO__xint_GPoint(FNMiniMapLayer__uget_positionList(this%%), l_layerIndex%%, l_point%%)
     IF (jexc%% <> 0) THEN = 0
   ENDIF
   = 0
 = 0
 DEF FNMiniMapLayer__m_paintDots_1__pO(this%%, p_graphics%%)
-  LOCAL l_graphics%%, l_localPositionList%%, l_localBasicColorList%%, l_length%%, l_point%%, l_basicColor%%, l_index%%, jfirst_N74695%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%
+  LOCAL l_graphics%%, l_localPositionList%%, l_localBasicColorList%%, l_length%%, l_point%%, l_basicColor%%, l_index%%, jfirst_N74722%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%
   LOCAL jt_5%%
   l_graphics%% = p_graphics%%
   l_localPositionList%% = FNMiniMapLayer__uget_positionList(this%%)
@@ -155,9 +155,9 @@ DEF FNMiniMapLayer__m_paintDots_1__pO(this%%, p_graphics%%)
   l_point%% = 0
   l_basicColor%% = 0
   l_index%% = l_length%%
-  jfirst_N74695%% = TRUE
+  jfirst_N74722%% = TRUE
   REPEAT
-    jfirst_N74695%% = FALSE
+    jfirst_N74722%% = FALSE
     l_index%% = FNji(l_index%% - 1)
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
     l_point%% = FNjm_get_1__hI(l_localPositionList%%, l_index%%)
@@ -166,7 +166,7 @@ DEF FNMiniMapLayer__m_paintDots_1__pO(this%%, p_graphics%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     jv%% = FNjm_setColor_1__hI(l_graphics%%, FNjm_intValue_0(l_basicColor%%))
     IF (jexc%% <> 0) THEN EXIT REPEAT
-    jv%% = FNjm_setBasicColorP_1__hO(FNMiniMapLayer__uget_animationInterface(this%%), l_basicColor%%)
+    jv%% = FNjm_setBasicColorP_1__hO__xBasicColor(FNMiniMapLayer__uget_animationInterface(this%%), l_basicColor%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     jt_0%% = FNMiniMapLayer__uget_animationInterface(this%%)
     jt_3%% = jt_0%%
@@ -183,9 +183,9 @@ DEF FNMiniMapLayer__m_paintDots_1__pO(this%%, p_graphics%%)
 DEF FNMiniMapLayer__m_paint_1__pO(this%%, p_graphics%%)
   LOCAL l_graphics%%
   l_graphics%% = p_graphics%%
-  jv%% = FNjm_paint_1__hO(FNMiniMapLayer__uget_allBinaryTiledLayer(this%%), l_graphics%%)
+  jv%% = FNjm_paint_1__hO__xGraphics(FNMiniMapLayer__uget_allBinaryTiledLayer(this%%), l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_paintDots_1__hO(this%%, l_graphics%%)
+  jv%% = FNjm_paintDots_1__hO__xGraphics(this%%, l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

@@ -46,7 +46,7 @@ DEF FNMyFontProcessor__s_defaultStringWidth_2__pOI(p_font%%, p_size%%)
   jv%% = FNMyFontProcessor__clinit
   l_font%% = p_font%%
   l_size%% = p_size%%
-  = FNji((FNMyFontProcessor__s_defaultCharWidth_1__hO(l_font%%) * l_size%%))
+  = FNji((FNMyFontProcessor__s_defaultCharWidth_1__hO__xFont(l_font%%) * l_size%%))
   = 0
 = 0
 DEF FNMyFontProcessor__s_getInstance_0

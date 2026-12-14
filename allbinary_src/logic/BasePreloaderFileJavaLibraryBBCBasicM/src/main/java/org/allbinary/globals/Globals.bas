@@ -53,9 +53,9 @@ DEF FNGlobals__m_init_2__pOS(this%%, p_classLoader%%, p_pathString%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_setWebappPath_1__hS(l_appUrlGlobals%%, l_pathString%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNURLGLOBALS__s_init_1__hO(l_appUrlGlobals%%)
+  jv%% = FNURLGLOBALS__s_init_1__hO__xAppUrlGlobals(l_appUrlGlobals%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNWebappClassLoaderInfo__s_setLoader_1__hO(l_classLoader%%)
+  jv%% = FNWebappClassLoaderInfo__s_setLoader_1__hO__xClassLoader(l_classLoader%%)
   IF (jexc%% <> 0) THEN = 0
   l_stringBuffer%% = FNStringMaker__new_0
   IF (jexc%% <> 0) THEN = 0

@@ -31,7 +31,7 @@ DEF FNProgressPaintable__new_1(p_progressCanvas%%)
 DEF FNProgressPaintable__m_paint_1__pO(this%%, p_graphics%%)
   LOCAL l_graphics%%
   l_graphics%% = p_graphics%%
-  jv%% = FNjm_paint2_1__hO(FNProgressPaintable__uget_progressCanvas(this%%), l_graphics%%)
+  jv%% = FNjm_paint2_1__hO__xGraphics(FNProgressPaintable__uget_progressCanvas(this%%), l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

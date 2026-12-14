@@ -68,7 +68,7 @@ DEF FNPoints20kPickedUpLayerInterfaceFactory__s_getInstance_0
 DEF FNPoints20kPickedUpLayerInterfaceFactory__m_process_1__pO(this%%, p_sourceLayerInterface%%)
   LOCAL l_sourceLayerInterface%%
   l_sourceLayerInterface%% = p_sourceLayerInterface%%
-  jv%% = FNjm_visit_1__hO(FNPoints20kPickedUpLayerInterfaceFactory__uget_pool(this%%), l_sourceLayerInterface%%)
+  jv%% = FNjm_visit_1__hO__xAllBinaryLayer(FNPoints20kPickedUpLayerInterfaceFactory__uget_pool(this%%), l_sourceLayerInterface%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

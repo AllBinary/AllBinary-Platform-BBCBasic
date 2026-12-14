@@ -68,7 +68,7 @@ DEF FNPlayerGameNotificationHud__m_updateMeasurement_1__pO(this%%, p_graphics%%)
   LOCAL l_graphics%%, l_font%%, jt_0%%, l_e%%, l_logUtil%%, l_commonStrings%%
   l_graphics%% = p_graphics%%
   REPEAT
-    jv%% = FNGameNotificationHud__m_updateMeasurement_1__hO(this%%, l_graphics%%)
+    jv%% = FNGameNotificationHud__m_updateMeasurement_1__hO__xGraphics(this%%, l_graphics%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     l_font%% = FNjm_getFont_0(l_graphics%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -111,7 +111,7 @@ DEF FNPlayerGameNotificationHud__m_getPoint_2__pII(this%%, p_x%%, p_y%%)
   = 0
 = 0
 DEF FNPlayerGameNotificationHud__m_add_4__pSOOO(this%%, p_string%%, p_seconds%%, p_basicColor%%, p_permanent%%)
-  LOCAL l_string%%, l_seconds%%, l_basicColor%%, l_permanent%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%
+  LOCAL l_string%%, l_seconds%%, l_basicColor%%, l_permanent%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%
   l_string%% = p_string%%
   l_seconds%% = p_seconds%%
   l_basicColor%% = p_basicColor%%
@@ -128,15 +128,16 @@ DEF FNPlayerGameNotificationHud__m_add_4__pSOOO(this%%, p_string%%, p_seconds%%,
       jv%% = FNjm_putF_3__hSOS(jt_3%%, jt_4%%, jt_5%%, jt_2%%)
       IF (jexc%% <> 0) THEN = 0
     ENDIF
-    jv%% = FNjm_add_3__hSOO(FNPlayerGameNotificationHud__uget_permanentGameNotification(this%%), l_string%%, l_seconds%%, l_basicColor%%)
+    jt_6%% = FNPlayerGameNotificationHud__uget_permanentGameNotification(this%%)
+    jv%% = FNjm_add_3__hSOO__xString_Integer_BasicColor(jt_6%%, l_string%%, l_seconds%%, l_basicColor%%)
     IF (jexc%% <> 0) THEN = 0
-    jt_6%% = FNPlayerGameNotificationHud__uget_circularIndexUtil(this%%)
-    jt_8%% = jt_6%%
-    jt_7%% = FNjm_getSize_0(FNPlayerGameNotificationHud__uget_permanentGameNotification(this%%))
-    jv%% = FNjm_setSize_1__hI(jt_8%%, jt_7%%)
+    jt_7%% = FNPlayerGameNotificationHud__uget_circularIndexUtil(this%%)
+    jt_9%% = jt_7%%
+    jt_8%% = FNjm_getSize_0(FNPlayerGameNotificationHud__uget_permanentGameNotification(this%%))
+    jv%% = FNjm_setSize_1__hI(jt_9%%, jt_8%%)
     IF (jexc%% <> 0) THEN = 0
   ELSE
-    jv%% = FNjm_add_3__hSOO(FNPlayerGameNotificationHud__uget_gameNotification(this%%), l_string%%, l_seconds%%, l_basicColor%%)
+    jv%% = FNjm_add_3__hSOO__xString_Integer_BasicColor(FNPlayerGameNotificationHud__uget_gameNotification(this%%), l_string%%, l_seconds%%, l_basicColor%%)
     IF (jexc%% <> 0) THEN = 0
   ENDIF
   = 0
@@ -178,7 +179,7 @@ DEF FNPlayerGameNotificationHud__m_setAndRemove_0(this%%)
   = 0
 = 0
 DEF FNPlayerGameNotificationHud__m_setAndRemoveProcess_0(this%%)
-  LOCAL jt_0%%, jt_1%%, l_time%%, l_iTime%%
+  LOCAL jt_0%%, jt_1%%, l_time%%, l_iTime%%, jt_2%%, jt_3%%
   jt_1%% = this%%
   jt_0%% = FNjishr(FNji((FNjm_getLastWidth_0(FNPlayerGameNotificationHud__uget_displayInfo(this%%)) - FNPlayerGameNotificationHud__uget_width(this%%))), 1)
   jv%% = FNjm_setX_1__hI(jt_1%%, jt_0%%)
@@ -195,7 +196,9 @@ DEF FNPlayerGameNotificationHud__m_setAndRemoveProcess_0(this%%)
     l_iTime%% = 500
   ENDIF
   jv%% = FNjsetf_delay(FNPlayerGameNotificationHud__uget_timeDelayHelper(this%%), l_iTime%%)
-  jv%% = FNjm_setBasicColorP_1__hO(this%%, FNjm_removeAt_1__hI(FNjgetf_colorList(FNPlayerGameNotificationHud__uget_gameNotification(this%%)), 0))
+  jt_3%% = this%%
+  jt_2%% = FNjm_removeAt_1__hI(FNjgetf_colorList(FNPlayerGameNotificationHud__uget_gameNotification(this%%)), 0)
+  jv%% = FNjm_setBasicColorP_1__hO__xBasicColor(jt_3%%, jt_2%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
@@ -228,7 +231,7 @@ DEF FNPlayerGameNotificationHud__m_setNextUnremoveableProcess_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   jt_3%% = this%%
   jt_2%% = FNjr_aget(FNjgetf_objectArray(FNjgetf_colorList(FNPlayerGameNotificationHud__uget_permanentGameNotification(this%%))), l_index%%)
-  jv%% = FNjm_setBasicColorP_1__hO(jt_3%%, jt_2%%)
+  jv%% = FNjm_setBasicColorP_1__hO__xBasicColor(jt_3%%, jt_2%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_next_0(FNPlayerGameNotificationHud__uget_circularIndexUtil(this%%))
   IF (jexc%% <> 0) THEN = 0
@@ -244,9 +247,9 @@ DEF FNPlayerGameNotificationHud__m_clear_0(this%%)
 DEF FNPlayerGameNotificationHud__m_paint_1__pO(this%%, p_graphics%%)
   LOCAL l_graphics%%
   l_graphics%% = p_graphics%%
-  jv%% = FNjm_process_1__hO(FNPlayerGameNotificationHud__uget_myFontProcessor(this%%), l_graphics%%)
+  jv%% = FNjm_process_1__hO__xGraphics(FNPlayerGameNotificationHud__uget_myFontProcessor(this%%), l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNGameNotificationHud__m_paintString_2__hOS(this%%, l_graphics%%, FNPlayerGameNotificationHud__uget_string(this%%))
+  jv%% = FNGameNotificationHud__m_paintString_2__hOS__xGraphics_String(this%%, l_graphics%%, FNPlayerGameNotificationHud__uget_string(this%%))
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

@@ -45,9 +45,9 @@ DEF FNGameOptionsForm__init_4(this%%, p_commandListener%%, p_title%%, p_backgrou
   jt_9%% = FNjm_get_0(FNGameFeatureChoiceGroups__s_getMultipleInstance_0)
   jv%% = FNjm_addChoiceGroup_3__hOUI(jt_10%%, jt_11%%, jt_9%%, FNChoice__sget_MULTIPLE)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_initCommands_1__hO(this%%, l_commandListener%%)
+  jv%% = FNjm_initCommands_1__hO__xCommandListener(this%%, l_commandListener%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_setItemStateListener_1__hO(this%%, FNGameFeatureItemStateListener__new_1(this%%))
+  jv%% = FNjm_setItemStateListener_1__hO__xGameFeatureItemStateListener(this%%, FNGameFeatureItemStateListener__new_1(this%%))
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_addTextFieldsIfSimulated_0(this%%)
   IF (jexc%% <> 0) THEN = 0
@@ -66,7 +66,7 @@ DEF FNGameOptionsForm__m_closeClientInformation_1__pO(this%%, p_abeClientInforma
   l_abeClientInformation%% = p_abeClientInformation%%
   jv%% = FNCommandForm__m_close_0(this%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_save_1__hO(this%%, l_abeClientInformation%%)
+  jv%% = FNjm_save_1__hO__xAbeClientInformationInterface(this%%, l_abeClientInformation%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
@@ -90,24 +90,24 @@ DEF FNGameOptionsForm__m_addTextFieldsIfSimulated_0(this%%)
   = 0
 = 0
 DEF FNGameOptionsForm__m_addTextFields_0(this%%)
-  LOCAL l_hashtable%%, l_size%%, l_objectArray%%, l_gameConfigurationTextInput%%, l_textField%%, l_index%%, jfirst_N82421%%
+  LOCAL l_hashtable%%, l_size%%, l_objectArray%%, l_gameConfigurationTextInput%%, l_textField%%, l_index%%, jfirst_N83527%%
   l_hashtable%% = FNGameConfigurationTextInput__s_getHashtable_0
   IF (jexc%% <> 0) THEN = 0
   l_size%% = FNjm_size_0(l_hashtable%%)
   IF (jexc%% <> 0) THEN = 0
-  l_objectArray%% = FNjm_getKeysAsArray_1__hO(FNHashtableUtil__s_getInstance_0, l_hashtable%%)
+  l_objectArray%% = FNjm_getKeysAsArray_1__hO__xABHashtable(FNHashtableUtil__s_getInstance_0, l_hashtable%%)
   IF (jexc%% <> 0) THEN = 0
   l_gameConfigurationTextInput%% = 0
   l_textField%% = 0
   l_index%% = 0
-  jfirst_N82421%% = TRUE
+  jfirst_N83527%% = TRUE
   REPEAT
-    IF (NOT jfirst_N82421%%) THEN
+    IF (NOT jfirst_N83527%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N82421%% = FALSE
+    jfirst_N83527%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
-    l_gameConfigurationTextInput%% = FNjm_get_1__hO(l_hashtable%%, FNjr_aget(l_objectArray%%, l_index%%))
+    l_gameConfigurationTextInput%% = FNjm_get_1__hO__xAny(l_hashtable%%, FNjr_aget(l_objectArray%%, l_index%%))
     IF (jexc%% <> 0) THEN EXIT REPEAT
     l_textField%% = FNTextField__new_4(FNjm_getLabel_0(l_gameConfigurationTextInput%%), FNjm_getText_0(l_gameConfigurationTextInput%%), 30, FNTextField__sget_ANY)
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -118,7 +118,7 @@ DEF FNGameOptionsForm__m_addTextFields_0(this%%)
   = 0
 = 0
 DEF FNGameOptionsForm__m_addConfiguration_0(this%%)
-  LOCAL l_METHOD_NAME%%, l_NAME%%, l_list%%, l_GAUGE_CHANGE%%, l_stringMaker%%, l_size%%, l_gameConfiguration%%, l_gauge%%, l_index%%, jfirst_N83059%%, jt_0%%, jt_1%%, jt_2%%
+  LOCAL l_METHOD_NAME%%, l_NAME%%, l_list%%, l_GAUGE_CHANGE%%, l_stringMaker%%, l_size%%, l_gameConfiguration%%, l_gauge%%, l_index%%, jfirst_N84165%%, jt_0%%, jt_1%%, jt_2%%
   l_METHOD_NAME%% = FNjr_str(jls_edb8be92cd5cbd4c%%)
   l_NAME%% = FNjr_str(jls_ade219425cdcce27%%)
   l_list%% = FNjm_getOptionsBasicArrayList_0(FNGameConfigurationSingleton__s_getInstance_0)
@@ -132,12 +132,12 @@ DEF FNGameOptionsForm__m_addConfiguration_0(this%%)
   l_gameConfiguration%% = 0
   l_gauge%% = 0
   l_index%% = 0
-  jfirst_N83059%% = TRUE
+  jfirst_N84165%% = TRUE
   REPEAT
-    IF (NOT jfirst_N83059%%) THEN
+    IF (NOT jfirst_N84165%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N83059%% = FALSE
+    jfirst_N84165%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     l_gameConfiguration%% = FNjr_aget(FNjgetf_objectArray(l_list%%), l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -150,9 +150,9 @@ DEF FNGameOptionsForm__m_addConfiguration_0(this%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     l_gauge%% = FNGameConfigurationGauge__new_1(l_gameConfiguration%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
-    jv%% = FNjm_setDefaultCommand_1__hO(l_gauge%%, l_GAUGE_CHANGE%%)
+    jv%% = FNjm_setDefaultCommand_1__hO__xCommand(l_gauge%%, l_GAUGE_CHANGE%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
-    jv%% = FNjm_setItemCommandListener_1__hO(l_gauge%%, FNGameFeatureItemCommandListener__new_1(this%%))
+    jv%% = FNjm_setItemCommandListener_1__hO__xGameFeatureItemCommandListener(l_gauge%%, FNGameFeatureItemCommandListener__new_1(this%%))
     IF (jexc%% <> 0) THEN EXIT REPEAT
     jv%% = FNjm_appendItem_2__hOO(FNGameOptionsForm__uget_meUtil(this%%), this%%, l_gauge%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -171,32 +171,32 @@ DEF FNGameOptionsForm__m_initCommands_1__pO(this%%, p_cmdListener%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_addCommand_1__hU(this%%, FNjgetf_DEFAULT_OPTIONS(l_gameCommandsFactory%%))
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_setCommandListener_1__hO(this%%, l_cmdListener%%)
+  jv%% = FNjm_setCommandListener_1__hO__xCommandListener(this%%, l_cmdListener%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
 DEF FNGameOptionsForm__m_save_1__pO(this%%, p_abeClientInformation%%)
-  LOCAL l_abeClientInformation%%, l_size%%, l_item%%, l_index%%, jfirst_N83800%%, l_hashtable%%, l_SCALE%%, l_keyValuePersistance%%, l_list%%, l_size2%%, l_integer%%, jfirst_N84577%%
+  LOCAL l_abeClientInformation%%, l_size%%, l_item%%, l_index%%, jfirst_N84906%%, l_hashtable%%, l_SCALE%%, l_keyValuePersistance%%, l_list%%, l_size2%%, l_integer%%, jfirst_N85683%%
   l_abeClientInformation%% = p_abeClientInformation%%
   l_size%% = FNjm_size_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   l_item%% = 0
   l_index%% = 0
-  jfirst_N83800%% = TRUE
+  jfirst_N84906%% = TRUE
   REPEAT
-    IF (NOT jfirst_N83800%%) THEN
+    IF (NOT jfirst_N84906%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N83800%% = FALSE
+    jfirst_N84906%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     l_item%% = FNjm_get_1__hI(this%%, l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     IF FNjisa(FNjclass(l_item%%), jcid_GameConfigurationGauge%%) THEN
-      jv%% = FNjm_update_1__hO(FNGameConfigurationUtil__s_getInstance_0, l_item%%)
+      jv%% = FNjm_update_1__hO__xGameConfigurationGauge(FNGameConfigurationUtil__s_getInstance_0, l_item%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
     ELSE
       IF FNjisa(FNjclass(l_item%%), jcid_TextField%%) THEN
-        jv%% = FNGameConfigurationTextInput__s_update_1__hO(l_item%%)
+        jv%% = FNGameConfigurationTextInput__s_update_1__hO__xTextField(l_item%%)
         IF (jexc%% <> 0) THEN EXIT REPEAT
       ENDIF
     ENDIF
@@ -214,26 +214,26 @@ DEF FNGameOptionsForm__m_save_1__pO(this%%, p_abeClientInformation%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_clear_0(l_keyValuePersistance%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_loadAll_1__hO(l_keyValuePersistance%%, l_abeClientInformation%%)
+  jv%% = FNjm_loadAll_1__hO__xAbeClientInformationInterface(l_keyValuePersistance%%, l_abeClientInformation%%)
   IF (jexc%% <> 0) THEN = 0
   l_list%% = FNjm_getIds_0(l_keyValuePersistance%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_save_2__hOO(l_keyValuePersistance%%, l_abeClientInformation%%, l_hashtable%%)
+  jv%% = FNjm_save_2__hOO__xAbeClientInformationInterface_ABHashtable(l_keyValuePersistance%%, l_abeClientInformation%%, l_hashtable%%)
   IF (jexc%% <> 0) THEN = 0
   l_size2%% = FNjm_size_0(l_list%%)
   IF (jexc%% <> 0) THEN = 0
   l_integer%% = 0
   l_index%% = 0
-  jfirst_N84577%% = TRUE
+  jfirst_N85683%% = TRUE
   REPEAT
-    IF (NOT jfirst_N84577%%) THEN
+    IF (NOT jfirst_N85683%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N84577%% = FALSE
+    jfirst_N85683%% = FALSE
     IF (NOT (l_index%% < l_size2%%)) THEN EXIT REPEAT
     l_integer%% = FNjr_aget(FNjgetf_objectArray(l_list%%), l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
-    jv%% = FNjm_delete_2__hOI(l_keyValuePersistance%%, l_abeClientInformation%%, FNjm_intValue_0(l_integer%%))
+    jv%% = FNjm_delete_2__hOI__xAbeClientInformationInterface_int(l_keyValuePersistance%%, l_abeClientInformation%%, FNjm_intValue_0(l_integer%%))
     IF (jexc%% <> 0) THEN EXIT REPEAT
   UNTIL FALSE
   IF (jexc%% <> 0) THEN = 0

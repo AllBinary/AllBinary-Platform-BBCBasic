@@ -45,7 +45,7 @@ DEF FNProgressMidlet__m_exitProgress_1__pZ(this%%, p_isProgress%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     l_runnable%% = FNExitRunnable__new_3(this%%, l_processor%%, l_isProgress%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
-    jv%% = FNjm_runTask_1__hO(l_primaryThreadPool%%, l_runnable%%)
+    jv%% = FNjm_runTask_1__hO__xRunnable(l_primaryThreadPool%%, l_runnable%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     EXIT REPEAT
   UNTIL FALSE

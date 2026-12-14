@@ -53,7 +53,7 @@ DEF FNImageModifierUtil__m_setBasicColorP_1__pO(this%%, p_basicColor%%)
 = 0
 DEF FNImageModifierUtil__m_setColor_4__pOOIO(this%%, p_unusedOriginalImage%%, p_image%%, p_imageIndex%%, p_basicColor%%)
   LOCAL l_unusedOriginalImage%%, l_image%%, l_imageIndex%%, l_basicColor%%, l_newBufferedImage%%, l_swtImage%%, l_r%%, l_g%%, l_b%%, l_width%%, l_height%%, l_imageData%%
-  LOCAL l_rx%%, l_gx%%, l_bx%%, l_index3%%, l_index%%, jfirst_N74799%%, l_index2%%, jfirst_N74807%%
+  LOCAL l_rx%%, l_gx%%, l_bx%%, l_index3%%, l_index%%, jfirst_N75051%%, l_index2%%, jfirst_N75059%%
   l_unusedOriginalImage%% = p_unusedOriginalImage%%
   l_image%% = p_image%%
   l_imageIndex%% = p_imageIndex%%
@@ -83,20 +83,20 @@ DEF FNImageModifierUtil__m_setColor_4__pOOIO(this%%, p_unusedOriginalImage%%, p_
     l_bx%% = 0
     l_index3%% = 0
     l_index%% = 0
-    jfirst_N74799%% = TRUE
+    jfirst_N75051%% = TRUE
     REPEAT
-      IF (NOT jfirst_N74799%%) THEN
+      IF (NOT jfirst_N75051%%) THEN
         l_index%% = FNji((l_index%% + 1))
       ENDIF
-      jfirst_N74799%% = FALSE
+      jfirst_N75051%% = FALSE
       IF (NOT (l_index%% < l_width%%)) THEN EXIT REPEAT
       l_index2%% = 0
-      jfirst_N74807%% = TRUE
+      jfirst_N75059%% = TRUE
       REPEAT
-        IF (NOT jfirst_N74807%%) THEN
+        IF (NOT jfirst_N75059%%) THEN
           l_index2%% = FNji((l_index2%% + 1))
         ENDIF
-        jfirst_N74807%% = FALSE
+        jfirst_N75059%% = FALSE
         IF (NOT (l_index2%% < l_height%%)) THEN EXIT REPEAT
         l_index3%% = FNji((FNji((l_index2%% * FNjgetf_bytesPerLine(l_imageData%%))) + FNji((l_index%% * 4))))
         l_rx%% = FNjishl((FNjr_aget(FNjgetf_data(l_imageData%%), l_index3%%) AND 255), 16)
@@ -122,14 +122,14 @@ DEF FNImageModifierUtil__m_setColor_4__pOOIO(this%%, p_unusedOriginalImage%%, p_
 = 0
 DEF FNImageModifierUtil__m_changeColor_4__pOOIO(this%%, p_unusedOriginalImage%%, p_image%%, p_imageIndex%%, p_basicColor%%)
   LOCAL l_unusedOriginalImage%%, l_image%%, l_imageIndex%%, l_basicColor%%, l_openGLESImage%%, l_newBufferedImage%%, l_swtImage%%, l_MAX%%, l_r%%, l_g%%, l_b%%, l_rx%%, l_gx%%
-  LOCAL l_bx%%, l_imageData%%, l_size%%, l_index%%, jfirst_N76794%%
+  LOCAL l_bx%%, l_imageData%%, l_size%%, l_index%%, jfirst_N77046%%
   l_unusedOriginalImage%% = p_unusedOriginalImage%%
   l_image%% = p_image%%
   l_imageIndex%% = p_imageIndex%%
   l_basicColor%% = p_basicColor%%
   IF (FNjm_isFeature_1__hU(FNImageModifierUtil__uget_features(this%%), FNjgetf_OPENGL(FNOpenGLFeatureFactory__s_getInstance_0)) <> 0) THEN
     IF (FNjm_getType_0(l_image%%) >= FNOpenGLESImage__sget_TYPE) THEN
-      l_openGLESImage%% = FNSwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO(l_image%%)
+      l_openGLESImage%% = FNSwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage(l_image%%)
       IF (jexc%% <> 0) THEN = 0
       jv%% = FNjsetf_imageProcessor(l_openGLESImage%%, FNModifierOpenGLESImageProcessor__s_getInstance_0)
       IF (jexc%% <> 0) THEN = 0
@@ -164,12 +164,12 @@ DEF FNImageModifierUtil__m_changeColor_4__pOOIO(this%%, p_unusedOriginalImage%%,
   IF (FNjgetf_depth(l_imageData%%) = 24) THEN
     l_size%% = FNjr_alen(FNjgetf_data(l_imageData%%))
     l_index%% = 0
-    jfirst_N76794%% = TRUE
+    jfirst_N77046%% = TRUE
     REPEAT
-      IF (NOT jfirst_N76794%%) THEN
+      IF (NOT jfirst_N77046%%) THEN
         l_index%% = FNji((l_index%% + 4))
       ENDIF
-      jfirst_N76794%% = FALSE
+      jfirst_N77046%% = FALSE
       IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
       l_rx%% = FNjishl((FNjr_aget(FNjgetf_data(l_imageData%%), l_index%%) AND 255), 16)
       IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -199,7 +199,7 @@ DEF FNImageModifierUtil__m_setAlpha_4__pOOII(this%%, p_unusedOriginalImage%%, p_
   l_alphaInt%% = p_alphaInt%%
   IF (FNjm_isFeature_1__hU(FNImageModifierUtil__uget_features(this%%), FNjgetf_OPENGL(FNOpenGLFeatureFactory__s_getInstance_0)) <> 0) THEN
     IF (FNjm_getType_0(l_image%%) >= FNOpenGLESImage__sget_TYPE) THEN
-      l_openGLESImage%% = FNSwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO(l_image%%)
+      l_openGLESImage%% = FNSwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage(l_image%%)
       IF (jexc%% <> 0) THEN = 0
       jv%% = FNjsetf_imageProcessor(l_openGLESImage%%, FNModifierOpenGLESImageProcessor__s_getInstance_0)
       IF (jexc%% <> 0) THEN = 0
@@ -210,7 +210,7 @@ DEF FNImageModifierUtil__m_setAlpha_4__pOOII(this%%, p_unusedOriginalImage%%, p_
       = 0
     ENDIF
   ENDIF
-  jv%% = FNjm_setAlphaSWT_2__hOI(this%%, l_image%%, l_alphaInt%%)
+  jv%% = FNjm_setAlphaSWT_2__hOI__xImage_int(this%%, l_image%%, l_alphaInt%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
@@ -234,7 +234,7 @@ DEF FNImageModifierUtil__m_setAlphaSWT_2__pOI(this%%, p_image%%, p_alphaInt%%)
   = 0
 = 0
 DEF FNImageModifierUtil__m_getImageArray_1__pA(this%%, p_originalImageArray%%)
-  LOCAL l_originalImageArray%%, l_newImageArray%%, l_size%%, l_originalImage%%, l_index%%, jfirst_N78557%%, l_image%%, jt_0%%, l_e%%, l_commonStrings%%
+  LOCAL l_originalImageArray%%, l_newImageArray%%, l_size%%, l_originalImage%%, l_index%%, jfirst_N78809%%, l_image%%, jt_0%%, l_e%%, l_commonStrings%%
   l_originalImageArray%% = p_originalImageArray%%
   REPEAT
     l_newImageArray%% = FNjr_newArray(FNjr_alen(l_originalImageArray%%))
@@ -242,16 +242,16 @@ DEF FNImageModifierUtil__m_getImageArray_1__pA(this%%, p_originalImageArray%%)
     l_size%% = FNjr_alen(l_newImageArray%%)
     l_originalImage%% = 0
     l_index%% = 0
-    jfirst_N78557%% = TRUE
+    jfirst_N78809%% = TRUE
     REPEAT
-      IF (NOT jfirst_N78557%%) THEN
+      IF (NOT jfirst_N78809%%) THEN
         l_index%% = FNji((l_index%% + 1))
       ENDIF
-      jfirst_N78557%% = FALSE
+      jfirst_N78809%% = FALSE
       IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
       l_originalImage%% = FNjr_aget(l_originalImageArray%%, l_index%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
-      l_image%% = FNjm_createImage_1__hO(FNImageModifierUtil__uget_imageCopyUtil(this%%), l_originalImage%%)
+      l_image%% = FNjm_createImage_1__hO__xImage(FNImageModifierUtil__uget_imageCopyUtil(this%%), l_originalImage%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
       jv%% = FNjr_aset(l_newImageArray%%, l_index%%, l_image%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT

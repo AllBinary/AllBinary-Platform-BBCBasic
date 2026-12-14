@@ -20,7 +20,7 @@ DEF FNTrackingEvent__init_1(this%%, p_allBinaryLayerInterface%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNTrackingEvent__initFields(this%%)
   IF (l_allBinaryLayerInterface%% <> FNTrackingEventHandler__s_getInstance_0) THEN
-    jv%% = FNjm_setLayerInterface_1__hO(this%%, l_allBinaryLayerInterface%%)
+    jv%% = FNjm_setLayerInterface_1__hO__xAllBinaryLayer(this%%, l_allBinaryLayerInterface%%)
     IF (jexc%% <> 0) THEN = 0
   ENDIF
   = 0
@@ -36,7 +36,7 @@ DEF FNTrackingEvent__new_1(p_allBinaryLayerInterface%%)
 DEF FNTrackingEvent__m_init_1__pO(this%%, p_anyType%%)
   LOCAL l_anyType%%
   l_anyType%% = p_anyType%%
-  jv%% = FNjm_setSource_1__hO(this%%, l_anyType%%)
+  jv%% = FNjm_setSource_1__hO__xAny(this%%, l_anyType%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

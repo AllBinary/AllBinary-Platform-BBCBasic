@@ -60,9 +60,9 @@ DEF FNWaypointLayer__init_10(this%%, p_remoteInfo%%, p_parentLayer%%, p_groupInt
   jv%% = FNAdvancedRTSGameLayer__init_18(jt_15%%, jt_16%%, jt_17%%, jt_18%%, jt_19%%, jt_20%%, jt_21%%, jt_22%%, jt_23%%, jt_24%%, jt_25%%, jt_26%%, jt_27%%, jt_28%%, jt_29%%, jt_30%%, jt_31%%, jt_32%%, jt_8%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNWaypointLayer__initFields(this%%)
-  jv%% = FNjm_setCollidableInferface_1__hO(this%%, FNCollidableWaypointBehavior__new_1(1))
+  jv%% = FNjm_setCollidableInferface_1__hO__xCollidableWaypointBehavior(this%%, FNCollidableWaypointBehavior__new_1(1))
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_setWaypoint_1__hO(FNjm_getWaypointBehavior_0(this%%), FNWaypoint__new_2(this%%, FNAttackSound__s_getInstance_0))
+  jv%% = FNjm_setWaypoint_1__hO__xWaypoint(FNjm_getWaypointBehavior_0(this%%), FNWaypoint__new_2(this%%, FNAttackSound__s_getInstance_0))
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_setAnimationInterface_1__hU(this%%, FNWaypointLayer__uget_indexedButShouldBeRotationAnimationInterface(this%%))
   IF (jexc%% <> 0) THEN = 0
@@ -95,7 +95,7 @@ DEF FNWaypointLayer__m_construct_1__pO(this%%, p_rtsPlayerLayerInterface%%)
   LOCAL l_rtsPlayerLayerInterface%%
   l_rtsPlayerLayerInterface%% = p_rtsPlayerLayerInterface%%
   jv%% = FNWaypointLayer__uset_percentCompleteP(this%%, 100)
-  jv%% = FNjm_initVisibility_1__hO(this%%, l_rtsPlayerLayerInterface%%)
+  jv%% = FNjm_initVisibility_1__hO__xRTSPlayerLayerInterface(this%%, l_rtsPlayerLayerInterface%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
@@ -103,7 +103,7 @@ DEF FNWaypointLayer__m_paint_1__pO(this%%, p_graphics%%)
   LOCAL l_graphics%%
   l_graphics%% = p_graphics%%
   IF (FNjm_isVisible_0(this%%) <> 0) THEN
-    jv%% = FNAdvancedRTSGameLayer__m_paint_1__hO(this%%, l_graphics%%)
+    jv%% = FNAdvancedRTSGameLayer__m_paint_1__hO__xGraphics(this%%, l_graphics%%)
     IF (jexc%% <> 0) THEN = 0
   ENDIF
   = 0

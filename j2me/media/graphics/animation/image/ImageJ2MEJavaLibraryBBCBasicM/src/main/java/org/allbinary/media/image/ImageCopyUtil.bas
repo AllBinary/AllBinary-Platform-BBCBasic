@@ -58,7 +58,7 @@ DEF FNImageCopyUtil__new_0
 DEF FNImageCopyUtil__m_createImageForRotation_1__pO(this%%, p_originalImage%%)
   LOCAL l_originalImage%%
   l_originalImage%% = p_originalImage%%
-  = FNjm_createImage_1__hO(this%%, l_originalImage%%)
+  = FNjm_createImage_1__hO__xImage(this%%, l_originalImage%%)
   = 0
 = 0
 DEF FNImageCopyUtil__m_createImage_1__pO(this%%, p_originalImage%%)
@@ -81,7 +81,7 @@ DEF FNImageCopyUtil__m_createImage_1__pO(this%%, p_originalImage%%)
   l_image%% = FNjm_createImageWH_2__hII(FNImageCopyUtil__uget_imageCreationUtil(this%%), FNjm_getWidth_0(l_originalImage%%), FNjm_getHeight_0(l_originalImage%%))
   IF (jexc%% <> 0) THEN = 0
   IF (FNjm_isMutable_0(l_image%%) <> 0) THEN
-    jv%% = FNjm_drawImage_4__hOIII(FNjm_getGraphics_0(l_image%%), l_originalImage%%, 0, 0, FNImageCopyUtil__uget_anchor(this%%))
+    jv%% = FNjm_drawImage_4__hOIII__xImage_int_int_int(FNjm_getGraphics_0(l_image%%), l_originalImage%%, 0, 0, FNImageCopyUtil__uget_anchor(this%%))
     IF (jexc%% <> 0) THEN = 0
     = l_image%%
   ELSE
@@ -92,7 +92,7 @@ DEF FNImageCopyUtil__m_createImage_1__pO(this%%, p_originalImage%%)
 = 0
 DEF FNImageCopyUtil__m_createImageScale_3__pODZ(this%%, p_originalImage%%, p_canvasScale%%, p_resize%%)
   LOCAL l_originalImage%%, l_canvasScale%%, l_resize%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%, l_newWidth%%, l_newHeight%%, l_image%%, l_halfWidthDelta%%
-  LOCAL l_halfHeightDelta%%, l_graphics%%
+  LOCAL l_halfHeightDelta%%, l_graphics%%, jt_9%%, jt_10%%, jt_11%%, jt_12%%, jt_13%%
   l_originalImage%% = p_originalImage%%
   l_canvasScale%% = p_canvasScale%%
   l_resize%% = p_resize%%
@@ -131,7 +131,12 @@ DEF FNImageCopyUtil__m_createImageScale_3__pODZ(this%%, p_originalImage%%, p_can
     IF (jexc%% <> 0) THEN = 0
     l_graphics%% = FNjm_getGraphics_0(l_image%%)
     IF (jexc%% <> 0) THEN = 0
-    jv%% = FNjm_drawImage_4__hOIII(l_graphics%%, l_originalImage%%, l_halfWidthDelta%%, l_halfHeightDelta%%, FNImageCopyUtil__uget_anchor(this%%))
+    jt_10%% = l_graphics%%
+    jt_11%% = l_originalImage%%
+    jt_12%% = l_halfWidthDelta%%
+    jt_13%% = l_halfHeightDelta%%
+    jt_9%% = FNImageCopyUtil__uget_anchor(this%%)
+    jv%% = FNjm_drawImage_4__hOIII__xImage_int_int_int(jt_10%%, jt_11%%, jt_12%%, jt_13%%, jt_9%%)
     IF (jexc%% <> 0) THEN = 0
     = l_image%%
   ELSE

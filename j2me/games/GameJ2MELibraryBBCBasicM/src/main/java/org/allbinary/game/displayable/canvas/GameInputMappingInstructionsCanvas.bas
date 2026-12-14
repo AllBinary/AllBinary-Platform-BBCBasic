@@ -114,7 +114,7 @@ DEF FNGameInputMappingInstructionsCanvas__m_initCommands_1__pO(this%%, p_cmdList
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_addCommand_1__hO(this%%, FNGameInputMappingInstructionsCanvas__sget_CLOSE)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_setCommandListener_1__hO(this%%, l_cmdListener%%)
+  jv%% = FNjm_setCommandListener_1__hO__xCommandListener(this%%, l_cmdListener%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
@@ -122,9 +122,9 @@ DEF FNGameInputMappingInstructionsCanvas__m_paint_1__pO(this%%, p_graphics%%)
   LOCAL l_graphics%%, l_halfWidth%%, l_beginWidth%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%, jt_12%%, jt_13%%, jt_14%%
   LOCAL jt_15%%, jt_16%%, jt_17%%, jt_18%%
   l_graphics%% = p_graphics%%
-  jv%% = FNjm_process_1__hO(FNGameInputMappingInstructionsCanvas__uget_myFontProcessor(this%%), l_graphics%%)
+  jv%% = FNjm_process_1__hO__xGraphics(FNGameInputMappingInstructionsCanvas__uget_myFontProcessor(this%%), l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_paint_1__hO(FNGameInputMappingInstructionsCanvas__uget_colorFillPaintable(this%%), l_graphics%%)
+  jv%% = FNjm_paint_1__hO__xGraphics(FNGameInputMappingInstructionsCanvas__uget_colorFillPaintable(this%%), l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   l_halfWidth%% = FNjm_getLastHalfWidth_0(FNGameInputMappingInstructionsCanvas__uget_displayInfo(this%%))
   IF (jexc%% <> 0) THEN = 0
@@ -155,7 +155,7 @@ DEF FNGameInputMappingInstructionsCanvas__m_paint_1__pO(this%%, p_graphics%%)
   jt_12%% = FNji((3 * FNGameInputMappingInstructionsCanvas__uget_fontHeight(this%%)))
   jv%% = FNjm_drawCenterStrings_6__hOAIUIU(jt_13%%, jt_14%%, jt_15%%, jt_16%%, jt_17%%, jt_18%%, jt_12%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNGameCommandCanvas__m_paint_1__hO(this%%, l_graphics%%)
+  jv%% = FNGameCommandCanvas__m_paint_1__hO__xGraphics(this%%, l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

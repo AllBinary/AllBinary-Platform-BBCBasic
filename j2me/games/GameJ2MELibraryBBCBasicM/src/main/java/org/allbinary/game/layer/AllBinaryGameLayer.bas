@@ -100,7 +100,7 @@ DEF FNAllBinaryGameLayer__m_onChangeEvent_1__pO(this%%, p_layerManagerEvent%%)
 DEF FNAllBinaryGameLayer__m_paintFirst_1__pO(this%%, p_graphics%%)
   LOCAL l_graphics%%
   l_graphics%% = p_graphics%%
-  jv%% = FNjm_paint_1__hO(FNAllBinaryGameLayer__uget_paintable(this%%), l_graphics%%)
+  jv%% = FNjm_paint_1__hO__xGraphics(FNAllBinaryGameLayer__uget_paintable(this%%), l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

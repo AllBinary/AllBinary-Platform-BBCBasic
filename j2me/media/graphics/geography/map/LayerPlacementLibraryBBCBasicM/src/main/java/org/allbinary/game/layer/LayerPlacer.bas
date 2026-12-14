@@ -33,22 +33,22 @@ DEF FNLayerPlacer__new_2(p_layerInterfaceVisitor%%, p_dimension%%)
   = this%%
 = 0
 DEF FNLayerPlacer__m_processList_1__pO(this%%, p_list%%)
-  LOCAL l_list%%, l_size%%, l_layerPlacementInterface%%, l_index%%, jfirst_N70008%%
+  LOCAL l_list%%, l_size%%, l_layerPlacementInterface%%, l_index%%, jfirst_N70066%%
   l_list%% = p_list%%
   l_size%% = FNjm_size_0(l_list%%)
   IF (jexc%% <> 0) THEN = 0
   l_layerPlacementInterface%% = 0
   l_index%% = 0
-  jfirst_N70008%% = TRUE
+  jfirst_N70066%% = TRUE
   REPEAT
-    IF (NOT jfirst_N70008%%) THEN
+    IF (NOT jfirst_N70066%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N70008%% = FALSE
+    jfirst_N70066%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     l_layerPlacementInterface%% = FNjr_aget(FNjgetf_objectArray(l_list%%), l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
-    jv%% = FNjm_process_1__hO(this%%, l_layerPlacementInterface%%)
+    jv%% = FNjm_process_1__hO__xLayerPlacementInterface(this%%, l_layerPlacementInterface%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
   UNTIL FALSE
   IF (jexc%% <> 0) THEN = 0
@@ -57,7 +57,7 @@ DEF FNLayerPlacer__m_processList_1__pO(this%%, p_list%%)
 DEF FNLayerPlacer__m_process_1__pO(this%%, p_layerPlacementInterface%%)
   LOCAL l_layerPlacementInterface%%, l_relativePoint%%, l_layerInterfaceFactory%%, l_hashtable%%, l_enumeration%%, l_point%%, l_layerHashtable%%, l_x%%, l_y%%, l_z%%, l_layerInterface%%
   l_layerPlacementInterface%% = p_layerPlacementInterface%%
-  l_relativePoint%% = FNjm_getPoint_1__hO(this%%, l_layerPlacementInterface%%)
+  l_relativePoint%% = FNjm_getPoint_1__hO__xLayerPlacementInterface(this%%, l_layerPlacementInterface%%)
   IF (jexc%% <> 0) THEN = 0
   l_layerInterfaceFactory%% = FNLayerInterfaceFactory__s_getInstance_0
   IF (jexc%% <> 0) THEN = 0
@@ -71,10 +71,10 @@ DEF FNLayerPlacer__m_process_1__pO(this%%, p_layerPlacementInterface%%)
   l_y%% = 0
   l_z%% = 0
   l_layerInterface%% = 0
-  WHILE (FNjm_hasMoreElements_1__hO(FNLayerPlacer__uget_enumerationUtil(this%%), l_enumeration%%) <> 0)
-    l_point%% = FNjm_nextElement_1__hO(FNLayerPlacer__uget_enumerationUtil(this%%), l_enumeration%%)
+  WHILE (FNjm_hasMoreElements_1__hO__xEnumeration(FNLayerPlacer__uget_enumerationUtil(this%%), l_enumeration%%) <> 0)
+    l_point%% = FNjm_nextElement_1__hO__xEnumeration(FNLayerPlacer__uget_enumerationUtil(this%%), l_enumeration%%)
     IF (jexc%% <> 0) THEN EXIT WHILE
-    l_layerHashtable%% = FNjm_get_1__hO(l_hashtable%%, l_point%%)
+    l_layerHashtable%% = FNjm_get_1__hO__xGPoint(l_hashtable%%, l_point%%)
     IF (jexc%% <> 0) THEN EXIT WHILE
     l_x%% = FNji((FNjm_getX_0(l_point%%) + FNjm_getX_0(l_relativePoint%%)))
     IF (jexc%% <> 0) THEN EXIT WHILE
@@ -82,9 +82,9 @@ DEF FNLayerPlacer__m_process_1__pO(this%%, p_layerPlacementInterface%%)
     IF (jexc%% <> 0) THEN EXIT WHILE
     l_z%% = FNji((FNjm_getZ_0(l_point%%) + FNjm_getZ_0(l_relativePoint%%)))
     IF (jexc%% <> 0) THEN EXIT WHILE
-    l_layerInterface%% = FNjm_getNexInstance_4__hOIII(l_layerInterfaceFactory%%, l_layerHashtable%%, l_x%%, l_y%%, l_z%%)
+    l_layerInterface%% = FNjm_getNexInstance_4__hOIII__xABHashtable_int_int_int(l_layerInterfaceFactory%%, l_layerHashtable%%, l_x%%, l_y%%, l_z%%)
     IF (jexc%% <> 0) THEN EXIT WHILE
-    jv%% = FNjm_visit_1__hO(FNLayerPlacer__uget_layerInterfaceVisitor(this%%), l_layerInterface%%)
+    jv%% = FNjm_visit_1__hO__xAllBinaryLayer(FNLayerPlacer__uget_layerInterfaceVisitor(this%%), l_layerInterface%%)
     IF (jexc%% <> 0) THEN EXIT WHILE
   ENDWHILE
   IF (jexc%% <> 0) THEN = 0

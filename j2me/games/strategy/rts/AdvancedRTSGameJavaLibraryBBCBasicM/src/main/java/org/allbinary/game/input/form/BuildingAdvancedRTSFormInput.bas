@@ -50,7 +50,7 @@ DEF FNBuildingAdvancedRTSFormInput__new_2(p_groupInterface%%, p_isUnitProducer%%
 DEF FNBuildingAdvancedRTSFormInput__m_setAllBinaryGameLayerManager_1__pO(this%%, p_allBinaryGameLayerManager%%)
   LOCAL l_allBinaryGameLayerManager%%, l_geographicMapCompositeInterface%%, l_geographicMapInterface%%, jt_0%%, jt_1%%, jt_2%%
   l_allBinaryGameLayerManager%% = p_allBinaryGameLayerManager%%
-  jv%% = FNBuildingRTSFormInput__m_setAllBinaryGameLayerManager_1__hO(this%%, l_allBinaryGameLayerManager%%)
+  jv%% = FNBuildingRTSFormInput__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(this%%, l_allBinaryGameLayerManager%%)
   IF (jexc%% <> 0) THEN = 0
   l_geographicMapCompositeInterface%% = l_allBinaryGameLayerManager%%
   l_geographicMapInterface%% = FNjr_aget(FNjm_getGeographicMapInterface_0(l_geographicMapCompositeInterface%%), 0)
@@ -100,15 +100,15 @@ DEF FNBuildingAdvancedRTSFormInput__m_isBuildAttemptValid_2__pOO(this%%, p_rtsPl
     ENDIF
     = 0
   ENDIF
-  = FNBuildingRTSFormInput__m_isBuildAttemptValid_2__hOO(this%%, l_rtsPlayerLayerInterface%%, l_layerInterface%%)
+  = FNBuildingRTSFormInput__m_isBuildAttemptValid_2__hOO__xRTSPlayerLayerInterface_RTSLayer(this%%, l_rtsPlayerLayerInterface%%, l_layerInterface%%)
   = 0
 = 0
 DEF FNBuildingAdvancedRTSFormInput__m_add_3__pOOO(this%%, p_rtsPlayerLayerInterface%%, p_layerManager%%, p_layerInterface%%)
-  LOCAL l_rtsPlayerLayerInterface%%, l_layerManager%%, l_layerInterface%%, jt_0%%, jt_1%%, jt_2%%
+  LOCAL l_rtsPlayerLayerInterface%%, l_layerManager%%, l_layerInterface%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%
   l_rtsPlayerLayerInterface%% = p_rtsPlayerLayerInterface%%
   l_layerManager%% = p_layerManager%%
   l_layerInterface%% = p_layerInterface%%
-  jv%% = FNjm_setRtsLayer_1__hO(FNBuildingAdvancedRTSFormInput__uget_BUILD_BUILDING_RTS_LAYER_EVENT(this%%), l_layerInterface%%)
+  jv%% = FNjm_setRtsLayer_1__hO__xRTSLayer(FNBuildingAdvancedRTSFormInput__uget_BUILD_BUILDING_RTS_LAYER_EVENT(this%%), l_layerInterface%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_fireEvent_1__hO(FNBuildingEventHandler__s_getInstance_0, FNBuildingAdvancedRTSFormInput__uget_BUILD_BUILDING_RTS_LAYER_EVENT(this%%))
   IF (jexc%% <> 0) THEN = 0
@@ -119,7 +119,9 @@ DEF FNBuildingAdvancedRTSFormInput__m_add_3__pOOO(this%%, p_rtsPlayerLayerInterf
     jv%% = FNjm_fireEvent_1__hO(jt_2%%, jt_1%%)
     IF (jexc%% <> 0) THEN = 0
   ENDIF
-  jv%% = FNBuildingRTSFormInput__m_add_3__hOOO(this%%, l_rtsPlayerLayerInterface%%, l_layerManager%%, l_layerInterface%%)
+  jt_4%% = this%%
+  jt_3%% = l_rtsPlayerLayerInterface%%
+  jv%% = FNBuildingRTSFormInput__m_add_3__hOOO__xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer(jt_4%%, jt_3%%, l_layerManager%%, l_layerInterface%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

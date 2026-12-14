@@ -37,7 +37,7 @@ DEF FNBasicGeographicMapFactory__m_getInstance_5__pOOOOO(this%%, p_raceTrackInfo
   jt_10%% = jt_1%%
   jt_2%% = FNjm_getCellTypeIdToGeographicMapCellTypeArray_0(l_raceTrackData%%)
   jt_11%% = jt_2%%
-  jt_3%% = FNjm_getMiniInstance_1__hO(l_tiledLayerFactoryInterface%%, l_raceTrackData%%)
+  jt_3%% = FNjm_getMiniInstance_1__hO__xRaceTrackData(l_tiledLayerFactoryInterface%%, l_raceTrackData%%)
   jt_12%% = jt_3%%
   jt_4%% = FNjgetf_CLEAR_COLOR(FNBasicColorFactory__s_getInstance_0)
   jt_13%% = jt_4%%

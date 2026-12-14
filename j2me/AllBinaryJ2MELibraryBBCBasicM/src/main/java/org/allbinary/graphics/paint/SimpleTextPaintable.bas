@@ -58,7 +58,7 @@ DEF FNSimpleTextPaintable__m_updateMeasurement_1__pO(this%%, p_graphics%%)
 DEF FNSimpleTextPaintable__m_paint_1__pO(this%%, p_graphics%%)
   LOCAL l_graphics%%, jt_0%%, jt_1%%, jt_2%%, l_width%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%
   l_graphics%% = p_graphics%%
-  jv%% = FNjm_process_1__hO(FNSimpleTextPaintable__uget_myFontProcessor(this%%), l_graphics%%)
+  jv%% = FNjm_process_1__hO__xGraphics(FNSimpleTextPaintable__uget_myFontProcessor(this%%), l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   jt_0%% = FNjm_getLast_0(FNSimpleTextPaintable__uget_displayInfoSingleton(this%%))
   jt_2%% = jt_0%%

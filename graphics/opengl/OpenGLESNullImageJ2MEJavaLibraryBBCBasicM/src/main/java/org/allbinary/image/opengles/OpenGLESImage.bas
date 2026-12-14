@@ -62,7 +62,7 @@ DEF FNOpenGLESImage__init_3(this%%, p_image%%, p_bitmapFactory%%, p_textureFacto
   jv%% = FNObject__init_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNOpenGLESImage__initFields(this%%)
-  jv%% = FNOpenGLESImage__uset_openGLBitmap(this%%, FNjm_createBitmap_1__hO(l_bitmapFactory%%, l_image%%))
+  jv%% = FNOpenGLESImage__uset_openGLBitmap(this%%, FNjm_createBitmap_1__hO__xImage(l_bitmapFactory%%, l_image%%))
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNOpenGLESImage__uset_textureFactory(this%%, l_textureFactory%%)
   = 0

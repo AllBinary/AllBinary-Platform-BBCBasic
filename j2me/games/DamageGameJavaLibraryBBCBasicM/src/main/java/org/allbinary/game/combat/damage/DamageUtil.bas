@@ -83,7 +83,7 @@ DEF FNDamageUtil__m_debugDamage_2__pOO(this%%, p_collidableInterfaceCompositeInt
     jt_2%% = l_collidableInterfaceCompositeInterface1%%
     jt_6%% = jt_2%%
     jt_3%% = FNDamageUtil__uget_COLLIDE(this%%)
-    jv%% = FNjm_putF_3__hSOS(jt_4%%, jt_5%%, jt_6%%, jt_3%%)
+    jv%% = FNjm_putF_3__hSOS__xString_CollidableCompositeLayer_String(jt_4%%, jt_5%%, jt_6%%, jt_3%%)
     IF (jexc%% <> 0) THEN = 0
   ENDIF
   = 0

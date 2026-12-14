@@ -33,7 +33,7 @@ DEF FNAllBinaryRendererBase3__m_update_1__pO(this%%, p_gl%%)
     l_openGLESImage%% = FNjm_removeAt_1__hI(FNAllBinaryRendererBase3__uget_list(this%%), 0)
     IF (jexc%% <> 0) THEN EXIT WHILE
     IF (l_openGLESImage%% <> 0) THEN
-      jv%% = FNjm_set_1__hO(l_openGLESImage%%, l_gl%%)
+      jv%% = FNjm_set_1__hO__xGL10(l_openGLESImage%%, l_gl%%)
       IF (jexc%% <> 0) THEN EXIT WHILE
     ENDIF
   ENDWHILE
@@ -43,7 +43,7 @@ DEF FNAllBinaryRendererBase3__m_update_1__pO(this%%, p_gl%%)
 DEF FNAllBinaryRendererBase3__m_add_1__pO(this%%, p_image%%)
   LOCAL l_image%%
   l_image%% = p_image%%
-  jv%% = FNjm_add_1__hO(FNAllBinaryRendererBase3__uget_list(this%%), l_image%%)
+  jv%% = FNjm_add_1__hO__xImage(FNAllBinaryRendererBase3__uget_list(this%%), l_image%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

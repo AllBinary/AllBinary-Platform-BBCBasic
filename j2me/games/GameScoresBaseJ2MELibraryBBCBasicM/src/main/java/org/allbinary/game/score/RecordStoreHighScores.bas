@@ -77,7 +77,7 @@ DEF FNRecordStoreHighScores__s_getInstance_6__pOOSSSO(p_abeClientInformation%%, 
   l_heading%% = p_heading%%
   l_columnTwoHeading%% = p_columnTwoHeading%%
   l_recordComparatorInterface%% = p_recordComparatorInterface%%
-  l_highScoresCanBeNull%% = FNjm_get_1__hO(FNRecordStoreHighScores__sget_hashTable, l_highScoreName%%)
+  l_highScoresCanBeNull%% = FNjm_get_1__hO__xAny(FNRecordStoreHighScores__sget_hashTable, l_highScoreName%%)
   IF (jexc%% <> 0) THEN = 0
   IF (l_highScoresCanBeNull%% = 0) THEN
     jt_1%% = l_abeClientInformation%%
@@ -88,7 +88,7 @@ DEF FNRecordStoreHighScores__s_getInstance_6__pOOSSSO(p_abeClientInformation%%, 
     jt_0%% = l_recordComparatorInterface%%
     l_highScores%% = FNRecordStoreHighScores__new_6(jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_0%%)
     IF (jexc%% <> 0) THEN = 0
-    jv%% = FNjm_put_2__hSO(FNRecordStoreHighScores__sget_hashTable, FNjm_getName_0(l_highScores%%), l_highScores%%)
+    jv%% = FNjm_put_2__hSO__xString_HighScores(FNRecordStoreHighScores__sget_hashTable, FNjm_getName_0(l_highScores%%), l_highScores%%)
     IF (jexc%% <> 0) THEN = 0
     = l_highScores%%
   ENDIF
@@ -105,13 +105,13 @@ DEF FNRecordStoreHighScores__m_getRecordId_1__pO(this%%, p_abeClientInformation%
   jt_2%% = jt_0%%
   jt_1%% = FNRecordStoreHighScores__uget_RECORD_ID(this%%)
   jt_4%% = FNjm_toString_0(FNjm_append_1__hS(jt_2%%, jt_1%%))
-  = FNjm_getRecordId_2__hOS(jt_5%%, jt_6%%, jt_4%%)
+  = FNjm_getRecordId_2__hOS__xAbeClientInformationInterface_String(jt_5%%, jt_6%%, jt_4%%)
   = 0
 = 0
 DEF FNRecordStoreHighScores__m_addHighScore_1__pO(this%%, p_newHighScore%%)
   LOCAL l_newHighScore%%, l_recordStore%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%, l_highScoreBytes%%, l_recordId%%
   LOCAL jt_12%%, l_e%%, jt_13%%, jt_14%%, jt_15%%, jt_16%%, jt_17%%, jt_18%%, jt_19%%, jt_20%%, jt_21%%, jt_22%%, jt_23%%, jt_24%%, jt_25%%, jt_26%%, jt_27%%, jt_28%%, jt_29%%
-  LOCAL jt_30%%, jt_31%%, jt_32%%, jsave_N74206%%, jt_33%%, jt_34%%, jt_35%%, jt_36%%, jt_37%%, jt_38%%, jt_39%%
+  LOCAL jt_30%%, jt_31%%, jt_32%%, jsave_N74249%%, jt_33%%, jt_34%%, jt_35%%, jt_36%%, jt_37%%, jt_38%%, jt_39%%
   l_newHighScore%% = p_newHighScore%%
   l_recordStore%% = FNNullRecordStore__sget_NULL_RECORD_STORE
   REPEAT
@@ -195,7 +195,7 @@ DEF FNRecordStoreHighScores__m_addHighScore_1__pO(this%%, p_newHighScore%%)
       ENDIF
     ENDIF
   ENDIF
-  jsave_N74206%% = jexc%%
+  jsave_N74249%% = jexc%%
   jexc%% = 0
   REPEAT
     IF (l_recordStore%% <> 0) THEN
@@ -224,7 +224,7 @@ DEF FNRecordStoreHighScores__m_addHighScore_1__pO(this%%, p_newHighScore%%)
   ENDIF
   IF (jexc%% <> 0) THEN = 0
   IF (jexc%% = 0) THEN
-    jexc%% = jsave_N74206%%
+    jexc%% = jsave_N74249%%
   ENDIF
   IF (jexc%% <> 0) THEN = 0
   = 0
@@ -232,7 +232,7 @@ DEF FNRecordStoreHighScores__m_addHighScore_1__pO(this%%, p_newHighScore%%)
 DEF FNRecordStoreHighScores__m_removeLowestHighScore_0(this%%)
   LOCAL l_recordStore%%, l_recordEnum%%, l_scoreComparator%%, l_bestHighScore%%, l_recordAsBytes%%, l_byteArrayInputStream%%, l_inputStream%%, l_id%%, l_name%%, l_nextScore%%
   LOCAL l_nextCurrentHighScore%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%, l_e%%, jt_12%%, jt_13%%, jt_14%%, jt_15%%
-  LOCAL jt_16%%, jt_17%%, jt_18%%, jt_19%%, jt_20%%, jt_21%%, jt_22%%, jt_23%%, jt_24%%, jsave_N75288%%, jt_25%%, jt_26%%, jt_27%%, jt_28%%, jt_29%%, jt_30%%, jt_31%%
+  LOCAL jt_16%%, jt_17%%, jt_18%%, jt_19%%, jt_20%%, jt_21%%, jt_22%%, jt_23%%, jt_24%%, jsave_N75331%%, jt_25%%, jt_26%%, jt_27%%, jt_28%%, jt_29%%, jt_30%%, jt_31%%
   l_recordStore%% = FNNullRecordStore__sget_NULL_RECORD_STORE
   REPEAT
     l_recordStore%% = FNRecordStore__s_openRecordStore_2__hOZ(FNjm_getRecordId_1__hO(this%%, FNRecordStoreHighScores__uget_abeClientInformation(this%%)), 1)
@@ -248,7 +248,7 @@ DEF FNRecordStoreHighScores__m_removeLowestHighScore_0(this%%)
     WHILE (FNjm_hasNextElement_0(l_recordEnum%%) <> 0)
       l_id%% = FNjm_nextRecordId_0(l_recordEnum%%)
       IF (jexc%% <> 0) THEN EXIT WHILE
-      l_recordAsBytes%% = FNjm_getRecord_2__hOI(FNRecordStoreHighScores__uget_tsUtil(this%%), l_recordStore%%, l_id%%)
+      l_recordAsBytes%% = FNjm_getRecord_2__hOI__xRecordStore_int(FNRecordStoreHighScores__uget_tsUtil(this%%), l_recordStore%%, l_id%%)
       IF (jexc%% <> 0) THEN EXIT WHILE
       IF (l_recordAsBytes%% <> 0) THEN
         l_byteArrayInputStream%% = FNByteArrayInputStream__new_1(l_recordAsBytes%%)
@@ -319,7 +319,7 @@ DEF FNRecordStoreHighScores__m_removeLowestHighScore_0(this%%)
       IF (jexc%% <> 0) THEN = 0
     ENDIF
   ENDIF
-  jsave_N75288%% = jexc%%
+  jsave_N75331%% = jexc%%
   jexc%% = 0
   REPEAT
     IF (l_recordStore%% <> 0) THEN
@@ -348,21 +348,21 @@ DEF FNRecordStoreHighScores__m_removeLowestHighScore_0(this%%)
   ENDIF
   IF (jexc%% <> 0) THEN = 0
   IF (jexc%% = 0) THEN
-    jexc%% = jsave_N75288%%
+    jexc%% = jsave_N75331%%
   ENDIF
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
 DEF FNRecordStoreHighScores__m_load_0(this%%)
   LOCAL l_recordStore%%, l_recordEnum%%, l_recordAsBytes%%, l_byteArrayInputStream%%, l_inputStream%%, l_id%%, l_name%%, l_score%%, l_newHighScore%%, l_list%%, l_size%%, l_lastIndex%%
-  LOCAL l_index%%, jfirst_N77882%%, l_highScore%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, l_e%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%, jt_12%%, jt_13%%
+  LOCAL l_index%%, jfirst_N77925%%, l_highScore%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, l_e%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%, jt_12%%, jt_13%%
   LOCAL jt_14%%, jt_15%%, jt_16%%, jt_17%%, jt_18%%, jt_19%%, jt_20%%, jt_21%%, jt_22%%, jt_23%%, jt_24%%, jt_25%%, jt_26%%, jt_27%%, jt_28%%, jt_29%%, jt_30%%, jt_31%%, jt_32%%
-  LOCAL jt_33%%, jt_34%%, jt_35%%, jt_36%%, jt_37%%, jt_38%%, jt_39%%, jsave_N76851%%, jt_40%%, jt_41%%, jt_42%%, jt_43%%, jt_44%%, jt_45%%, jt_46%%
+  LOCAL jt_33%%, jt_34%%, jt_35%%, jt_36%%, jt_37%%, jt_38%%, jt_39%%, jsave_N76894%%, jt_40%%, jt_41%%, jt_42%%, jt_43%%, jt_44%%, jt_45%%, jt_46%%
   l_recordStore%% = FNNullRecordStore__sget_NULL_RECORD_STORE
   REPEAT
     l_recordStore%% = FNRecordStore__s_openRecordStore_2__hOZ(FNjm_getRecordId_1__hO(this%%, FNRecordStoreHighScores__uget_abeClientInformation(this%%)), 1)
     IF (jexc%% <> 0) THEN EXIT REPEAT
-    jv%% = FNjm_setList_1__hO(this%%, FNBasicArrayListD__new_0)
+    jv%% = FNjm_setList_1__hO__xBasicArrayListD(this%%, FNBasicArrayListD__new_0)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     l_recordEnum%% = FNjm_enumerateRecords_3__hUUZ(l_recordStore%%, FNNullRecordFilter__sget_NULL_RECORD_FILTER, FNNullRecordComparator__sget_NULL_RECORD_COMPARATOR, 1)
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -372,7 +372,7 @@ DEF FNRecordStoreHighScores__m_load_0(this%%)
     WHILE (FNjm_hasNextElement_0(l_recordEnum%%) <> 0)
       l_id%% = FNjm_nextRecordId_0(l_recordEnum%%)
       IF (jexc%% <> 0) THEN EXIT WHILE
-      l_recordAsBytes%% = FNjm_getRecord_2__hOI(FNRecordStoreHighScores__uget_tsUtil(this%%), l_recordStore%%, l_id%%)
+      l_recordAsBytes%% = FNjm_getRecord_2__hOI__xRecordStore_int(FNRecordStoreHighScores__uget_tsUtil(this%%), l_recordStore%%, l_id%%)
       IF (jexc%% <> 0) THEN EXIT WHILE
       IF (l_recordAsBytes%% <> 0) THEN
         l_byteArrayInputStream%% = FNByteArrayInputStream__new_1(l_recordAsBytes%%)
@@ -392,12 +392,12 @@ DEF FNRecordStoreHighScores__m_load_0(this%%)
           IF (jexc%% <> 0) THEN EXIT REPEAT
           l_lastIndex%% = l_size%%
           l_index%% = 0
-          jfirst_N77882%% = TRUE
+          jfirst_N77925%% = TRUE
           REPEAT
-            IF (NOT jfirst_N77882%%) THEN
+            IF (NOT jfirst_N77925%%) THEN
               l_index%% = FNji((l_index%% + 1))
             ENDIF
-            jfirst_N77882%% = FALSE
+            jfirst_N77925%% = FALSE
             IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
             l_highScore%% = FNjr_aget(FNjgetf_objectArray(l_list%%), l_index%%)
             IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -412,7 +412,7 @@ DEF FNRecordStoreHighScores__m_load_0(this%%)
             ENDIF
           UNTIL FALSE
           IF (jexc%% <> 0) THEN EXIT REPEAT
-          jv%% = FNjm_addAt_2__hIO(l_list%%, l_lastIndex%%, l_newHighScore%%)
+          jv%% = FNjm_addAt_2__hIO__xint_HighScore(l_list%%, l_lastIndex%%, l_newHighScore%%)
           IF (jexc%% <> 0) THEN EXIT REPEAT
           EXIT REPEAT
         UNTIL FALSE
@@ -507,7 +507,7 @@ DEF FNRecordStoreHighScores__m_load_0(this%%)
       ENDIF
     ENDIF
   ENDIF
-  jsave_N76851%% = jexc%%
+  jsave_N76894%% = jexc%%
   jexc%% = 0
   REPEAT
     IF (l_recordStore%% <> 0) THEN
@@ -536,7 +536,7 @@ DEF FNRecordStoreHighScores__m_load_0(this%%)
   ENDIF
   IF (jexc%% <> 0) THEN = 0
   IF (jexc%% = 0) THEN
-    jexc%% = jsave_N76851%%
+    jexc%% = jsave_N76894%%
   ENDIF
   IF (jexc%% <> 0) THEN = 0
   = 0
@@ -559,7 +559,7 @@ DEF FNRecordStoreHighScores__m_isTooManyHighScores_0(this%%)
   = 0
 = 0
 DEF FNRecordStoreHighScores__m_isBestScore_1__pO(this%%, p_newHighScore%%)
-  LOCAL l_newHighScore%%, l_list%%, l_size%%, l_index%%, jfirst_N79105%%, l_highScore%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, l_e%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%
+  LOCAL l_newHighScore%%, l_list%%, l_size%%, l_index%%, jfirst_N79148%%, l_highScore%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, l_e%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%
   LOCAL jt_10%%, jt_11%%
   l_newHighScore%% = p_newHighScore%%
   REPEAT
@@ -573,12 +573,12 @@ DEF FNRecordStoreHighScores__m_isBestScore_1__pO(this%%, p_newHighScore%%)
       l_size%% = FNjm_size_0(l_list%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
       l_index%% = 0
-      jfirst_N79105%% = TRUE
+      jfirst_N79148%% = TRUE
       REPEAT
-        IF (NOT jfirst_N79105%%) THEN
+        IF (NOT jfirst_N79148%%) THEN
           l_index%% = FNji((l_index%% + 1))
         ENDIF
-        jfirst_N79105%% = FALSE
+        jfirst_N79148%% = FALSE
         IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
         l_highScore%% = FNjr_aget(FNjgetf_objectArray(l_list%%), l_index%%)
         IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -622,7 +622,7 @@ DEF FNRecordStoreHighScores__m_isBestScore_1__pO(this%%, p_newHighScore%%)
   = 0
 = 0
 DEF FNRecordStoreHighScores__m_toString_0(this%%)
-  LOCAL l_stringBuffer%%, l_list%%, l_size%%, l_index%%, jfirst_N79856%%, l_highScore%%
+  LOCAL l_stringBuffer%%, l_list%%, l_size%%, l_index%%, jfirst_N79899%%, l_highScore%%
   l_stringBuffer%% = FNStringMaker__new_0
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_append_1__hS(l_stringBuffer%%, FNHighScores__m_toString_0(this%%))
@@ -632,12 +632,12 @@ DEF FNRecordStoreHighScores__m_toString_0(this%%)
   l_size%% = FNjm_size_0(l_list%%)
   IF (jexc%% <> 0) THEN = 0
   l_index%% = 0
-  jfirst_N79856%% = TRUE
+  jfirst_N79899%% = TRUE
   REPEAT
-    IF (NOT jfirst_N79856%%) THEN
+    IF (NOT jfirst_N79899%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N79856%% = FALSE
+    jfirst_N79899%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     l_highScore%% = FNjr_aget(FNjgetf_objectArray(l_list%%), l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT

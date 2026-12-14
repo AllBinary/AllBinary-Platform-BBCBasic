@@ -29,7 +29,7 @@ DEF FNSingleLayerLayerProcessor__m_process_1__pO(this%%, p_allBinaryLayerManager
   l_allBinaryLayerManager%% = p_allBinaryLayerManager%%
   l_layerManager%% = FNjm_getLayerManager_0(this%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_processAt_3__hOOI(this%%, l_allBinaryLayerManager%%, FNjm_getLayerAt_1__hI(l_layerManager%%, 0), 0)
+  jv%% = FNjm_processAt_3__hOOI__xAllBinaryLayerManager_AllBinaryLayer_int(this%%, l_allBinaryLayerManager%%, FNjm_getLayerAt_1__hI(l_layerManager%%, 0), 0)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

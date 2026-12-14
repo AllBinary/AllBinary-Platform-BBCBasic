@@ -82,7 +82,7 @@ DEF FNOpenGLESGL11ExtImage__m_set_1__pO(this%%, p_gl%%)
   jv%% = FNjm_onDisplayChangeEvent_1__hU(this%%, FNjgetf_displayChangeEvent(FNDisplayInfoSingleton__s_getInstance_0))
   IF (jexc%% <> 0) THEN = 0
   l_gl11%% = l_gl%%
-  IF (FNOpenGLESImage__m_initTexture_1__hO(this%%, l_gl11%%) <> 0) THEN
+  IF (FNOpenGLESImage__m_initTexture_1__hO__xGL11(this%%, l_gl11%%) <> 0) THEN
     jv%% = FNjm_load_6__hOIIOIZ(FNOpenGLESGL11ExtImage__uget_textureFactory(this%%), l_gl11%%, FNGL10__sget_GL_TEXTURE_2D, 0, this%%, 0, 1)
     IF (jexc%% <> 0) THEN = 0
     jt_3%% = l_gl11%%

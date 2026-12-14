@@ -36,7 +36,7 @@ DEF FNPlayerTopViewCharacterBehavior__m_terrainEvent_6__pOOIIAO(this%%, p_layer%
   l_geographicMapCellPosition%% = p_geographicMapCellPosition%%
   jt_0%% = FNTrackingEventHandler__s_getInstance_0
   jt_2%% = jt_0%%
-  jt_1%% = FNjm_getNextInstance_1__hO(FNTrackingEventCircularStaticPool__s_getInstance_0, l_layer%%)
+  jt_1%% = FNjm_getNextInstance_1__hO__xAllBinaryLayer(FNTrackingEventCircularStaticPool__s_getInstance_0, l_layer%%)
   jv%% = FNjm_fireEvent_1__hU(jt_2%%, jt_1%%)
   IF (jexc%% <> 0) THEN = 0
   = 0

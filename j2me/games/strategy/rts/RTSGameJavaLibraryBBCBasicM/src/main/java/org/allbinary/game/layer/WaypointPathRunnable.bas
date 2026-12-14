@@ -47,7 +47,7 @@ DEF FNWaypointPathRunnable__m_run_0(this%%)
     jt_3%% = FNjm_getWaypoint_0(FNjm_getWaypointBehavior_0(FNWaypointPathRunnable__uget_targetPathFindingLayer(this%%)))
     jt_5%% = jt_3%%
     jt_4%% = l_geographicMapCellPosition%%
-    jv%% = FNjm_setWaypointPathsList_1__hU(jt_6%%, FNjm_getPathsListRunnable_1__hO(jt_5%%, jt_4%%))
+    jv%% = FNjm_setWaypointPathsList_1__hU(jt_6%%, FNjm_getPathsListRunnable_1__hO__xGeographicMapCellPosition(jt_5%%, jt_4%%))
     IF (jexc%% <> 0) THEN EXIT REPEAT
     jt_7%% = FNjm_getWaypointRunnableLogHelper_0(FNWaypointPathRunnable__uget_pathFindingLayer(this%%))
     jt_9%% = jt_7%%

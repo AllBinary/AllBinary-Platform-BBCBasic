@@ -116,7 +116,7 @@ DEF FNHealthHudWidget__m_onHealthChange_0(this%%)
 DEF FNHealthHudWidget__m_paint_1__pO(this%%, p_graphics%%)
   LOCAL l_graphics%%, l_index%%, jfirst_N71174%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%
   l_graphics%% = p_graphics%%
-  jv%% = FNjm_process_1__hO(FNHealthHudWidget__uget_myFontProcessor(this%%), l_graphics%%)
+  jv%% = FNjm_process_1__hO__xGraphics(FNHealthHudWidget__uget_myFontProcessor(this%%), l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   l_index%% = 0
   jfirst_N71174%% = TRUE
@@ -131,7 +131,7 @@ DEF FNHealthHudWidget__m_paint_1__pO(this%%, p_graphics%%)
       jt_2%% = jt_0%%
       jt_3%% = l_graphics%%
       jt_1%% = FNjr_aget(FNHealthHudWidget__uget_xArray(this%%), l_index%%)
-      jv%% = FNjm_paintXY_3__hOII(jt_2%%, jt_3%%, jt_1%%, FNjm_getY_0(this%%))
+      jv%% = FNjm_paintXY_3__hOII__xGraphics_int_int(jt_2%%, jt_3%%, jt_1%%, FNjm_getY_0(this%%))
       IF (jexc%% <> 0) THEN EXIT REPEAT
     ENDIF
   UNTIL FALSE

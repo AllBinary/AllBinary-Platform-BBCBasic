@@ -48,37 +48,39 @@ DEF FNSystemHardwareFactory__new_0
   = this%%
 = 0
 DEF FNSystemHardwareFactory__m_getInstance_1__pO(this%%, p_operatingSystemInterface%%)
-  LOCAL l_operatingSystemInterface%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, l_e%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%, jt_12%%
+  LOCAL l_operatingSystemInterface%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%, l_e%%, jt_9%%, jt_10%%, jt_11%%, jt_12%%, jt_13%%, jt_14%%
   l_operatingSystemInterface%% = p_operatingSystemInterface%%
   REPEAT
     IF (FNSystemHardwareFactory__uget_hardwareInterface(this%%) = FNNoHardware__s_getInstance_0) THEN
-      jv%% = FNSystemHardwareFactory__uset_hardwareInterface(this%%, FNjm_getInstance_1__hO(FNHardwareFactory__s_getInstance_0, l_operatingSystemInterface%%))
+      jt_1%% = this%%
+      jt_0%% = FNjm_getInstance_1__hO__xGenericOperatingSystem(FNHardwareFactory__s_getInstance_0, l_operatingSystemInterface%%)
+      jv%% = FNSystemHardwareFactory__uset_hardwareInterface(jt_1%%, jt_0%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
     ENDIF
-    jt_0%% = FNSystemHardwareFactory__uget_logUtil(this%%)
-    jt_3%% = jt_0%%
-    jt_1%% = FNjr_str(jls_d93cf0ddf0db83b9%%)
-    jt_4%% = jt_1%%
-    jt_5%% = this%%
-    jt_2%% = FNjgetf_CONSTRUCTOR(FNSystemHardwareFactory__uget_commonStrings(this%%))
-    jv%% = FNjm_putF_3__hSOS(jt_3%%, jt_4%%, jt_5%%, jt_2%%)
+    jt_2%% = FNSystemHardwareFactory__uget_logUtil(this%%)
+    jt_5%% = jt_2%%
+    jt_3%% = FNjr_str(jls_d93cf0ddf0db83b9%%)
+    jt_6%% = jt_3%%
+    jt_7%% = this%%
+    jt_4%% = FNjgetf_CONSTRUCTOR(FNSystemHardwareFactory__uget_commonStrings(this%%))
+    jv%% = FNjm_putF_3__hSOS(jt_5%%, jt_6%%, jt_7%%, jt_4%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     EXIT REPEAT
   UNTIL FALSE
-  jt_6%% = (jexc%% <> 0)
-  IF jt_6%% THEN
-    jt_6%% = FNjr_catch(jcid_Exception%%)
+  jt_8%% = (jexc%% <> 0)
+  IF jt_8%% THEN
+    jt_8%% = FNjr_catch(jcid_Exception%%)
   ENDIF
-  IF jt_6%% THEN
+  IF jt_8%% THEN
     l_e%% = jexc%%
     jexc%% = 0
-    jt_7%% = FNSystemHardwareFactory__uget_logUtil(this%%)
-    jt_10%% = jt_7%%
-    jt_8%% = FNjgetf_EXCEPTION(FNSystemHardwareFactory__uget_commonStrings(this%%))
-    jt_11%% = jt_8%%
-    jt_12%% = this%%
-    jt_9%% = FNjgetf_CONSTRUCTOR(FNSystemHardwareFactory__uget_commonStrings(this%%))
-    jv%% = FNjm_put_4__hSOSU(jt_10%%, jt_11%%, jt_12%%, jt_9%%, l_e%%)
+    jt_9%% = FNSystemHardwareFactory__uget_logUtil(this%%)
+    jt_12%% = jt_9%%
+    jt_10%% = FNjgetf_EXCEPTION(FNSystemHardwareFactory__uget_commonStrings(this%%))
+    jt_13%% = jt_10%%
+    jt_14%% = this%%
+    jt_11%% = FNjgetf_CONSTRUCTOR(FNSystemHardwareFactory__uget_commonStrings(this%%))
+    jv%% = FNjm_put_4__hSOSU(jt_12%%, jt_13%%, jt_14%%, jt_11%%, l_e%%)
     IF (jexc%% <> 0) THEN = 0
   ENDIF
   IF (jexc%% <> 0) THEN = 0

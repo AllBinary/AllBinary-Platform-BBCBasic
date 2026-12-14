@@ -49,7 +49,7 @@ DEF FNPositionWidget__m_set_1__pI(this%%, p_position%%)
 DEF FNPositionWidget__m_paint_1__pO(this%%, p_graphics%%)
   LOCAL l_graphics%%
   l_graphics%% = p_graphics%%
-  jv%% = FNBasicHud__m_paintString_2__hOS(this%%, l_graphics%%, FNPositionWidget__uget_positionString(this%%))
+  jv%% = FNBasicHud__m_paintString_2__hOS__xGraphics_String(this%%, l_graphics%%, FNPositionWidget__uget_positionString(this%%))
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

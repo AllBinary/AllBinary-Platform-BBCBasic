@@ -61,7 +61,7 @@ DEF FNAnimationFactoryImageScaleUtil__m_createImage_5__pOIIII(this%%, p_image%%,
     ELSE
       l_scaledWidth%% = FNjr_d2i(FNjd2f(FNjd((FNjf(l_scaleX%%) * FNjf(FNjd2f(FNjl2d(l_width%%)))))))
       l_scaledHeight%% = FNjr_d2i(FNjd2f(FNjd((FNjf(l_scaleY%%) * FNjf(FNjd2f(FNjl2d(l_height%%)))))))
-      l_scaledImage%% = FNjm_scale_3__hOII(FNAnimationFactoryImageScaleUtil__uget_imageScaleUtil(this%%), l_image%%, l_scaledWidth%%, l_scaledHeight%%)
+      l_scaledImage%% = FNjm_scale_3__hOII__xImage_int_int(FNAnimationFactoryImageScaleUtil__uget_imageScaleUtil(this%%), l_image%%, l_scaledWidth%%, l_scaledHeight%%)
       IF (jexc%% <> 0) THEN = 0
     ENDIF
   ELSE

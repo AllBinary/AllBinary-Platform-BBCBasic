@@ -60,7 +60,7 @@ DEF FNHighScoresPaintable__m_paint_1__pO(this%%, p_graphics%%)
   LOCAL l_list%%, l_size%%, l_vectorIndex%%, l_highScore%%, l_nextScoreWidth%%, jt_19%%, jt_20%%, jt_21%%, jt_22%%, jt_23%%, jt_24%%, jt_25%%, jt_26%%, jt_27%%, jt_28%%, jt_29%%
   LOCAL jt_30%%, jt_31%%, jt_32%%
   l_graphics%% = p_graphics%%
-  jv%% = FNjm_process_1__hO(FNHighScoresPaintable__uget_myFontProcessor(this%%), l_graphics%%)
+  jv%% = FNjm_process_1__hO__xGraphics(FNHighScoresPaintable__uget_myFontProcessor(this%%), l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   l_width%% = FNjm_getLastWidth_0(FNHighScoresPaintable__uget_displayInfoSingleton(this%%))
   IF (jexc%% <> 0) THEN = 0

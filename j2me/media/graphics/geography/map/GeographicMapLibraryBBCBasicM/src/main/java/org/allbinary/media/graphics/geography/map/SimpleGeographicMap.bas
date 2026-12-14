@@ -34,9 +34,9 @@ DEF FNSimpleGeographicMap__init_6(this%%, p_id%%, p_name%%, p_cellTypeIdToGeogra
   jv%% = FNSimpleGeographicMap__uset_name(this%%, l_name%%)
   jv%% = FNSimpleGeographicMap__uset_cellTypeIdToGeographicMapCellType(this%%, l_cellTypeIdToGeographicMapCellType%%)
   jv%% = FNSimpleGeographicMap__uset_tiledLayer(this%%, l_tiledLayer%%)
-  jv%% = FNjm_setBackgroundBasicColor_1__hO(this%%, l_backgroundBasicColor%%)
+  jv%% = FNjm_setBackgroundBasicColor_1__hO__xBasicColor(this%%, l_backgroundBasicColor%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_setForegroundBasicColor_1__hO(this%%, l_foregroundBasicColor%%)
+  jv%% = FNjm_setForegroundBasicColor_1__hO__xBasicColor(this%%, l_foregroundBasicColor%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

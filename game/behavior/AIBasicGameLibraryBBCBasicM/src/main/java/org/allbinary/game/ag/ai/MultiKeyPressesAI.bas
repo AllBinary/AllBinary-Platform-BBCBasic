@@ -41,19 +41,19 @@ DEF FNMultiKeyPressesAI__m_processAI_1__pO(this%%, p_allBinaryLayerManager%%)
   = 0
 = 0
 DEF FNMultiKeyPressesAI__m_update_0(this%%)
-  LOCAL l_gameInput%%, l_keys%%, l_size%%, l_index%%, jfirst_N71785%%, l_key%%, jfirst_N71564%%
+  LOCAL l_gameInput%%, l_keys%%, l_size%%, l_index%%, jfirst_N71843%%, l_key%%, jfirst_N71622%%
   l_gameInput%% = FNjm_getGameInput_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   l_keys%% = FNMultiKeyPressesAI__uget_keys(this%%)
   l_size%% = FNjr_alen(l_keys%%)
   IF (FNjm_isOn_0(this%%) <> 0) THEN
     l_index%% = 0
-    jfirst_N71785%% = TRUE
+    jfirst_N71843%% = TRUE
     REPEAT
-      IF (NOT jfirst_N71785%%) THEN
+      IF (NOT jfirst_N71843%%) THEN
         l_index%% = FNji((l_index%% + 1))
       ENDIF
-      jfirst_N71785%% = FALSE
+      jfirst_N71843%% = FALSE
       IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
       l_key%% = FNjm_intValue_0(FNjr_aget(l_keys%%, l_index%%))
       IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -65,12 +65,12 @@ DEF FNMultiKeyPressesAI__m_update_0(this%%)
     IF (jexc%% <> 0) THEN = 0
   ELSE
     l_index%% = 0
-    jfirst_N71564%% = TRUE
+    jfirst_N71622%% = TRUE
     REPEAT
-      IF (NOT jfirst_N71564%%) THEN
+      IF (NOT jfirst_N71622%%) THEN
         l_index%% = FNji((l_index%% + 1))
       ENDIF
-      jfirst_N71564%% = FALSE
+      jfirst_N71622%% = FALSE
       IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
       l_key%% = FNjm_intValue_0(FNjr_aget(l_keys%%, l_index%%))
       IF (jexc%% <> 0) THEN EXIT REPEAT

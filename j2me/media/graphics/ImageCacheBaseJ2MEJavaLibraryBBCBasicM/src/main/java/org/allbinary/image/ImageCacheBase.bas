@@ -32,29 +32,29 @@ DEF FNImageCacheBase__initFields(this%%)
   = 0
 = 0
 DEF FNImageCacheBase__init_0(this%%)
-  LOCAL l_index%%, jfirst_N74824%%, jfirst_N74966%%
+  LOCAL l_index%%, jfirst_N74894%%, jfirst_N75036%%
   jv%% = FNObject__init_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNImageCacheBase__initFields(this%%)
   l_index%% = FNji((FNjr_alen(FNImageCacheBase__uget_listOfList(this%%)) - 1))
-  jfirst_N74824%% = TRUE
+  jfirst_N74894%% = TRUE
   REPEAT
-    IF (NOT jfirst_N74824%%) THEN
+    IF (NOT jfirst_N74894%%) THEN
       l_index%% = FNji((l_index%% - 1))
     ENDIF
-    jfirst_N74824%% = FALSE
+    jfirst_N74894%% = FALSE
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
     jv%% = FNjr_aset(FNImageCacheBase__uget_listOfList(this%%), l_index%%, FNBasicArrayListD__new_0)
     IF (jexc%% <> 0) THEN EXIT REPEAT
   UNTIL FALSE
   IF (jexc%% <> 0) THEN = 0
   l_index%% = FNji((FNjr_alen(FNImageCacheBase__uget_availableListOfList(this%%)) - 1))
-  jfirst_N74966%% = TRUE
+  jfirst_N75036%% = TRUE
   REPEAT
-    IF (NOT jfirst_N74966%%) THEN
+    IF (NOT jfirst_N75036%%) THEN
       l_index%% = FNji((l_index%% - 1))
     ENDIF
-    jfirst_N74966%% = FALSE
+    jfirst_N75036%% = FALSE
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
     jv%% = FNjr_aset(FNImageCacheBase__uget_availableListOfList(this%%), l_index%%, FNBasicArrayListD__new_0)
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -73,21 +73,21 @@ DEF FNImageCacheBase__new_0
 DEF FNImageCacheBase__m_getImage_1__pO(this%%, p_resourceId%%)
   LOCAL l_resourceId%%, l_imageCanBeNull%%
   l_resourceId%% = p_resourceId%%
-  l_imageCanBeNull%% = FNjm_get_1__hO(FNImageCacheBase__uget_hashtable(this%%), l_resourceId%%)
+  l_imageCanBeNull%% = FNjm_get_1__hO__xAny(FNImageCacheBase__uget_hashtable(this%%), l_resourceId%%)
   IF (jexc%% <> 0) THEN = 0
   IF (l_imageCanBeNull%% = 0) THEN = FNNullImage__sget_NULL_IMAGE
   = l_imageCanBeNull%%
   = 0
 = 0
 DEF FNImageCacheBase__m_releaseAll_0(this%%)
-  LOCAL l_index%%, jfirst_N75322%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%
+  LOCAL l_index%%, jfirst_N75392%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%
   l_index%% = FNji((FNjr_alen(FNImageCacheBase__uget_listOfList(this%%)) - 1))
-  jfirst_N75322%% = TRUE
+  jfirst_N75392%% = TRUE
   REPEAT
-    IF (NOT jfirst_N75322%%) THEN
+    IF (NOT jfirst_N75392%%) THEN
       l_index%% = FNji((l_index%% - 1))
     ENDIF
-    jfirst_N75322%% = FALSE
+    jfirst_N75392%% = FALSE
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
     jv%% = FNjm_clear_0(FNjr_aget(FNImageCacheBase__uget_availableListOfList(this%%), l_index%%))
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -109,18 +109,18 @@ DEF FNImageCacheBase__m_releaseAll_0(this%%)
   = 0
 = 0
 DEF FNImageCacheBase__m_getIndexWH_2__pII(this%%, p_width%%, p_height%%)
-  LOCAL l_width%%, l_height%%, l_foundIndex%%, l_size%%, l_index%%, jfirst_N75701%%, jt_0%%
+  LOCAL l_width%%, l_height%%, l_foundIndex%%, l_size%%, l_index%%, jfirst_N75771%%, jt_0%%
   l_width%% = p_width%%
   l_height%% = p_height%%
   l_foundIndex%% = (-1)
   l_size%% = FNjr_alen(FNImageCacheBase__uget_widths(this%%))
   l_index%% = 0
-  jfirst_N75701%% = TRUE
+  jfirst_N75771%% = TRUE
   REPEAT
-    IF (NOT jfirst_N75701%%) THEN
+    IF (NOT jfirst_N75771%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N75701%% = FALSE
+    jfirst_N75771%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     jt_0%% = (FNjr_aget(FNImageCacheBase__uget_widths(this%%), l_index%%) = l_width%%)
     IF jt_0%% THEN
@@ -178,20 +178,20 @@ DEF FNImageCacheBase__m_createImageFromInputStream_2__pOO(this%%, p_key%%, p_inp
   LOCAL l_key%%, l_inputStream%%
   l_key%% = p_key%%
   l_inputStream%% = p_inputStream%%
-  = FNjm_createImageFromInputStream_2__hOO(FNImageCacheBase__uget_imageFactory(this%%), l_key%%, l_inputStream%%)
+  = FNjm_createImageFromInputStream_2__hOO__xAny_InputStream(FNImageCacheBase__uget_imageFactory(this%%), l_key%%, l_inputStream%%)
   = 0
 = 0
 DEF FNImageCacheBase__m_toString_0(this%%)
-  LOCAL l_stringBuffer%%, l_index%%, jfirst_N76842%%, l_width%%, l_height%%, l_total%%, l_totalAvailable%%
+  LOCAL l_stringBuffer%%, l_index%%, jfirst_N76912%%, l_width%%, l_height%%, l_total%%, l_totalAvailable%%
   l_stringBuffer%% = FNStringMaker__new_0
   IF (jexc%% <> 0) THEN = 0
   l_index%% = FNji((FNImageCacheBase__uget_nextIndex(this%%) - 1))
-  jfirst_N76842%% = TRUE
+  jfirst_N76912%% = TRUE
   REPEAT
-    IF (NOT jfirst_N76842%%) THEN
+    IF (NOT jfirst_N76912%%) THEN
       l_index%% = FNji((l_index%% - 1))
     ENDIF
-    jfirst_N76842%% = FALSE
+    jfirst_N76912%% = FALSE
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
     l_width%% = FNjr_aget(FNImageCacheBase__uget_widths(this%%), l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT

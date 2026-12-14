@@ -113,9 +113,9 @@ DEF FNBuildingLayer__init_17(this%%, p_remoteInfo%%, p_buildingPropertiesFactory
   jv%% = FNAdvancedRTSGameLayer__init_18(jt_15%%, jt_16%%, jt_17%%, jt_18%%, jt_19%%, jt_20%%, jt_21%%, jt_22%%, jt_23%%, jt_24%%, jt_25%%, jt_26%%, jt_27%%, jt_28%%, jt_29%%, jt_30%%, jt_31%%, jt_32%%, jt_8%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNBuildingLayer__initFields(this%%)
-  jv%% = FNjm_setCollidableInferface_1__hO(this%%, FNCollidableRTSBehavior__new_1(1))
+  jv%% = FNjm_setCollidableInferface_1__hO__xCollidableRTSBehavior(this%%, FNCollidableRTSBehavior__new_1(1))
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_setWaypoint_1__hO(FNjm_getWaypointBehavior_0(this%%), FNWaypoint__new_2(this%%, FNSelectSound__s_getInstance_0))
+  jv%% = FNjm_setWaypoint_1__hO__xWaypoint(FNjm_getWaypointBehavior_0(this%%), FNWaypoint__new_2(this%%, FNSelectSound__s_getInstance_0))
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNBuildingLayer__uset_damageFloaters(this%%, FNjm_getDamageFloaters_1__hO(l_buildingPropertiesFactory%%, this%%))
   IF (jexc%% <> 0) THEN = 0
@@ -188,14 +188,14 @@ DEF FNBuildingLayer__m_initVisibility_1__pO(this%%, p_rtsPlayerLayerInterface%%)
   ELSE
     jv%% = FNBuildingLayer__uset_local(this%%, 0)
   ENDIF
-  jv%% = FNAdvancedRTSGameLayer__m_initVisibility_1__hO(this%%, l_rtsPlayerLayerInterface%%)
+  jv%% = FNAdvancedRTSGameLayer__m_initVisibility_1__hO__xRTSPlayerLayerInterface(this%%, l_rtsPlayerLayerInterface%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
 DEF FNBuildingLayer__m_construct_1__pO(this%%, p_rtsPlayerLayerInterface%%)
   LOCAL l_rtsPlayerLayerInterface%%
   l_rtsPlayerLayerInterface%% = p_rtsPlayerLayerInterface%%
-  jv%% = FNAdvancedRTSGameLayer__m_construct_1__hO(this%%, l_rtsPlayerLayerInterface%%)
+  jv%% = FNAdvancedRTSGameLayer__m_construct_1__hO__xRTSPlayerLayerInterface(this%%, l_rtsPlayerLayerInterface%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_addListenerInterface_1__hO(FNTrackingEventHandler__s_getInstance_0, this%%)
   IF (jexc%% <> 0) THEN = 0
@@ -273,7 +273,7 @@ DEF FNBuildingLayer__m_processBuiltTick_1__pO(this%%, p_allBinaryLayerManager%%)
       IF (jexc%% <> 0) THEN = 0
     ENDIF
   ELSE
-    jv%% = FNAdvancedRTSGameLayer__m_processBuiltTick_1__hO(this%%, l_allBinaryLayerManager%%)
+    jv%% = FNAdvancedRTSGameLayer__m_processBuiltTick_1__hO__xAllBinaryLayerManager(this%%, l_allBinaryLayerManager%%)
     IF (jexc%% <> 0) THEN = 0
   ENDIF
   jv%% = FNjm_nextFrame_0(FNBuildingLayer__uget_indexedButShouldBeRotationAnimationInterface(this%%))
@@ -375,7 +375,7 @@ DEF FNBuildingLayer__m_setEfficiency_1__pI(this%%, p_efficiency%%)
 = 0
 DEF FNBuildingLayer__m_generateMoveOutOfBuildAreaPaths_0(this%%)
   LOCAL l_occupyList%%, l_surroundList%%, l_NO_DIRECTION%%, l_geographicMapDirectionUtil%%, l_pathsList%%, l_occupyGeographicMapCellPosition%%, l_surroundGeographicMapCellPosition%%
-  LOCAL l_list%%, l_index2%%, jfirst_N90315%%, l_index%%, jfirst_N90408%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%
+  LOCAL l_list%%, l_index2%%, jfirst_N91561%%, l_index%%, jfirst_N91654%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%
   l_occupyList%% = FNjm_getOccupyingGeographicMapCellPositionList_0(FNBuildingLayer__uget_geographicMapCellPositionAreaBase(this%%))
   IF (jexc%% <> 0) THEN = 0
   l_surroundList%% = FNjm_getSurroundingGeographicMapCellPositionList_0(FNBuildingLayer__uget_geographicMapCellPositionAreaBase(this%%))
@@ -389,24 +389,24 @@ DEF FNBuildingLayer__m_generateMoveOutOfBuildAreaPaths_0(this%%)
   l_surroundGeographicMapCellPosition%% = 0
   l_list%% = 0
   l_index2%% = FNji((FNjm_size_0(l_occupyList%%) - 1))
-  jfirst_N90315%% = TRUE
+  jfirst_N91561%% = TRUE
   REPEAT
-    IF (NOT jfirst_N90315%%) THEN
+    IF (NOT jfirst_N91561%%) THEN
       l_index2%% = FNji((l_index2%% - 1))
     ENDIF
-    jfirst_N90315%% = FALSE
+    jfirst_N91561%% = FALSE
     IF (NOT (l_index2%% >= 0)) THEN EXIT REPEAT
     l_pathsList%% = FNBasicArrayListD__new_0
     IF (jexc%% <> 0) THEN EXIT REPEAT
     l_occupyGeographicMapCellPosition%% = FNjm_get_1__hI(l_occupyList%%, l_index2%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     l_index%% = FNji((FNjm_size_0(l_surroundList%%) - 1))
-    jfirst_N90408%% = TRUE
+    jfirst_N91654%% = TRUE
     REPEAT
-      IF (NOT jfirst_N90408%%) THEN
+      IF (NOT jfirst_N91654%%) THEN
         l_index%% = FNji((l_index%% - 1))
       ENDIF
-      jfirst_N90408%% = FALSE
+      jfirst_N91654%% = FALSE
       IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
       l_surroundGeographicMapCellPosition%% = FNjm_get_1__hI(l_surroundList%%, l_index%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -415,17 +415,21 @@ DEF FNBuildingLayer__m_generateMoveOutOfBuildAreaPaths_0(this%%)
       jt_1%% = l_surroundGeographicMapCellPosition%%
       jt_4%% = jt_1%%
       jt_2%% = l_occupyGeographicMapCellPosition%%
-      IF (FNjm_getEightDirectionFromCellPositionToAdjacentCellPosition_2__hOO(jt_3%%, jt_4%%, jt_2%%) <> l_NO_DIRECTION%%) THEN
+      jt_5%% = FNjm_getEightDirectionFromCellPositionToAdjacentCellPosition_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition(jt_3%%, jt_4%%, jt_2%%)
+      IF (jt_5%% <> l_NO_DIRECTION%%) THEN
         l_list%% = FNBasicArrayListS__new_1(1)
         IF (jexc%% <> 0) THEN EXIT REPEAT
-        jv%% = FNjm_add_1__hO(l_list%%, l_surroundGeographicMapCellPosition%%)
+        jv%% = FNjm_add_1__hO__xGeographicMapCellPosition(l_list%%, l_surroundGeographicMapCellPosition%%)
         IF (jexc%% <> 0) THEN EXIT REPEAT
-        jv%% = FNjm_add_1__hO(l_pathsList%%, l_list%%)
+        jv%% = FNjm_add_1__hO__xBasicArrayList(l_pathsList%%, l_list%%)
         IF (jexc%% <> 0) THEN EXIT REPEAT
       ENDIF
     UNTIL FALSE
     IF (jexc%% <> 0) THEN EXIT REPEAT
-    jv%% = FNjm_put_2__hOO(FNBuildingLayer__uget_pathsHashtable(this%%), l_occupyGeographicMapCellPosition%%, l_pathsList%%)
+    jt_6%% = FNBuildingLayer__uget_pathsHashtable(this%%)
+    jt_8%% = jt_6%%
+    jt_7%% = l_occupyGeographicMapCellPosition%%
+    jv%% = FNjm_put_2__hOO__xGeographicMapCellPosition_BasicArrayList(jt_8%%, jt_7%%, l_pathsList%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
   UNTIL FALSE
   IF (jexc%% <> 0) THEN = 0
@@ -434,7 +438,7 @@ DEF FNBuildingLayer__m_generateMoveOutOfBuildAreaPaths_0(this%%)
 DEF FNBuildingLayer__m_getMoveOutOfBuildAreaPath_1__pO(this%%, p_geographicMapCellPosition%%)
   LOCAL l_geographicMapCellPosition%%, l_pathsList%%
   l_geographicMapCellPosition%% = p_geographicMapCellPosition%%
-  l_pathsList%% = FNjm_get_1__hO(FNBuildingLayer__uget_pathsHashtable(this%%), l_geographicMapCellPosition%%)
+  l_pathsList%% = FNjm_get_1__hO__xGeographicMapCellPosition(FNBuildingLayer__uget_pathsHashtable(this%%), l_geographicMapCellPosition%%)
   IF (jexc%% <> 0) THEN = 0
   = l_pathsList%%
   = 0
@@ -451,11 +455,11 @@ DEF FNBuildingLayer__m_paint_1__pO(this%%, p_graphics%%)
   LOCAL l_graphics%%
   l_graphics%% = p_graphics%%
   IF (FNjm_isVisible_0(this%%) <> 0) THEN
-    jv%% = FNAdvancedRTSGameLayer__m_paint_1__hO(this%%, l_graphics%%)
+    jv%% = FNAdvancedRTSGameLayer__m_paint_1__hO__xGraphics(this%%, l_graphics%%)
     IF (jexc%% <> 0) THEN = 0
-    jv%% = FNjm_paint_1__hO(FNBuildingLayer__uget_damageFloatersPaintableInterface(this%%), l_graphics%%)
+    jv%% = FNjm_paint_1__hO__xGraphics(FNBuildingLayer__uget_damageFloatersPaintableInterface(this%%), l_graphics%%)
     IF (jexc%% <> 0) THEN = 0
-    jv%% = FNjm_paint_1__hO(FNBuildingLayer__uget_healthBar(this%%), l_graphics%%)
+    jv%% = FNjm_paint_1__hO__xGraphics(FNBuildingLayer__uget_healthBar(this%%), l_graphics%%)
     IF (jexc%% <> 0) THEN = 0
   ENDIF
   = 0
@@ -485,11 +489,11 @@ DEF FNBuildingLayer__m_addVisibility_0(this%%)
   l_geographicMapCellPositionArea%% = FNBuildingLayer__uget_geographicMapCellPositionAreaBase(this%%)
   l_occupyList%% = FNjm_getOccupyingGeographicMapCellPositionList_0(l_geographicMapCellPositionArea%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_addStationaryCellPositions_1__hO(FNVisibleCellPositionsSingleton__s_getInstance_0, l_occupyList%%)
+  jv%% = FNjm_addStationaryCellPositions_1__hO__xBasicArrayList(FNVisibleCellPositionsSingleton__s_getInstance_0, l_occupyList%%)
   IF (jexc%% <> 0) THEN = 0
   l_surroundList%% = FNjm_getSurroundingGeographicMapCellPositionList_0(l_geographicMapCellPositionArea%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_addStationaryCellPositions_1__hO(FNVisibleCellPositionsSingleton__s_getInstance_0, l_surroundList%%)
+  jv%% = FNjm_addStationaryCellPositions_1__hO__xBasicArrayList(FNVisibleCellPositionsSingleton__s_getInstance_0, l_surroundList%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
@@ -497,11 +501,11 @@ DEF FNBuildingLayer__m_removeVisibility_0(this%%)
   LOCAL l_occupyList%%, l_surroundList%%
   l_occupyList%% = FNjm_getOccupyingGeographicMapCellPositionList_0(FNBuildingLayer__uget_geographicMapCellPositionAreaBase(this%%))
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_removeStationaryCellPositions_1__hO(FNVisibleCellPositionsSingleton__s_getInstance_0, l_occupyList%%)
+  jv%% = FNjm_removeStationaryCellPositions_1__hO__xBasicArrayList(FNVisibleCellPositionsSingleton__s_getInstance_0, l_occupyList%%)
   IF (jexc%% <> 0) THEN = 0
   l_surroundList%% = FNjm_getSurroundingGeographicMapCellPositionList_0(FNBuildingLayer__uget_geographicMapCellPositionAreaBase(this%%))
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_removeStationaryCellPositions_1__hO(FNVisibleCellPositionsSingleton__s_getInstance_0, l_surroundList%%)
+  jv%% = FNjm_removeStationaryCellPositions_1__hO__xBasicArrayList(FNVisibleCellPositionsSingleton__s_getInstance_0, l_surroundList%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

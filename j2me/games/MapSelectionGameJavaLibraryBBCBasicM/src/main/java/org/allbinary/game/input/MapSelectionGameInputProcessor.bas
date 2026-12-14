@@ -65,7 +65,7 @@ DEF FNMapSelectionGameInputProcessor__m_onInput_1__pO(this%%, p_list%%)
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     l_anyType%% = FNjm_get_1__hI(l_list%%, l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
-    l_key%% = FNGameKeyEventUtil__s_getKey_1__hO(l_anyType%%)
+    l_key%% = FNGameKeyEventUtil__s_getKey_1__hO__xAny(l_anyType%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     jt_0%% = (l_key%% = FNCanvas__sget_LEFT)
     IF NOT jt_0%% THEN
@@ -99,7 +99,7 @@ DEF FNMapSelectionGameInputProcessor__m_onInput_1__pO(this%%, p_list%%)
           IF ((((FNjm_isRunning_0(FNMapSelectionGameInputProcessor__uget_abRunnable(this%%)) <> 0) = 0) AND 1) <> 0) THEN
             jv%% = FNjm_setRunning_1__hZ(FNMapSelectionGameInputProcessor__uget_abRunnable(this%%), 1)
             IF (jexc%% <> 0) THEN EXIT REPEAT
-            jv%% = FNjm_processThread_1__hO(FNThreadObjectUtil__s_getInstance_0, FNMapSelectionGameInputProcessor__uget_abRunnable(this%%))
+            jv%% = FNjm_processThread_1__hO__xABRunnable(FNThreadObjectUtil__s_getInstance_0, FNMapSelectionGameInputProcessor__uget_abRunnable(this%%))
             IF (jexc%% <> 0) THEN EXIT REPEAT
           ENDIF
           EXIT REPEAT
@@ -131,68 +131,66 @@ DEF FNMapSelectionGameInputProcessor__m_getPlayerGameInput_0(this%%)
   = FNMapSelectionGameInputProcessor__uget_playerGameInput(this%%)
   = 0
 = 0
-REM jclass MapSelectionRunnable extends Processor
+REM jclass MapSelectionRunnable extends ABRunnable
 REM jfield MapSelectionRunnable jouter inputProcessor
 REM jouter MapSelectionRunnable MapSelectionGameInputProcessor
 REM jglobal o_MapSelectionRunnable__sinit%% 0
 DEF FNMapSelectionRunnable__clinit
   IF (o_MapSelectionRunnable__sinit%% <> 0) THEN = 0
   o_MapSelectionRunnable__sinit%% = 1
-  jv%% = FNProcessor__clinit
+  jv%% = FNABRunnable__clinit
   = 0
 = 0
 DEF FNMapSelectionRunnable__initFields(this%%)
   = 0
 = 0
-DEF FNMapSelectionGameInputProcessor__init_1(this%%, p_inputProcessor%%)
+DEF FNMapSelectionRunnable__init_2(this%%, p_jouter%%, p_inputProcessor%%)
   LOCAL l_inputProcessor%%
+  jv%% = FNMapSelectionRunnable__uset_jouter(this%%, p_jouter%%)
   l_inputProcessor%% = p_inputProcessor%%
-  jv%% = FNProcessor__init_0(this%%)
+  jv%% = FNABRunnable__init_0(this%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNMapSelectionGameInputProcessor__initFields(this%%)
-  jv%% = FNMapSelectionGameInputProcessor__uset_inputProcessor(this%%, l_inputProcessor%%)
+  jv%% = FNMapSelectionRunnable__initFields(this%%)
+  jv%% = FNMapSelectionRunnable__uset_inputProcessor(this%%, l_inputProcessor%%)
   = 0
 = 0
-DEF FNMapSelectionGameInputProcessor__new_1(p_inputProcessor%%)
+DEF FNMapSelectionRunnable__new_2(p_jouter%%, p_inputProcessor%%)
   LOCAL this%%
-  jv%% = FNMapSelectionGameInputProcessor__clinit
-  this%% = FNjnew(jcid_MapSelectionGameInputProcessor%%, jsize_MapSelectionGameInputProcessor%%)
-  jv%% = FNMapSelectionGameInputProcessor__init_1(this%%, p_inputProcessor%%)
+  jv%% = FNMapSelectionRunnable__clinit
+  this%% = FNjnew(jcid_MapSelectionRunnable%%, jsize_MapSelectionRunnable%%)
+  jv%% = FNMapSelectionRunnable__init_2(this%%, p_jouter%%, p_inputProcessor%%)
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNMapSelectionGameInputProcessor__m_run_0(this%%)
-  LOCAL jt_0%%, l_track%%, jt_1%%, l_wave%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, l_e%%, l_logUtil%%, l_commonStrings%%
+DEF FNMapSelectionRunnable__m_run_0(this%%)
+  LOCAL jt_0%%, l_track%%, jt_1%%, l_wave%%, jt_2%%, jt_3%%, l_e%%, l_logUtil%%, l_commonStrings%%
   REPEAT
     jv%% = FNjm_setRunning_1__hZ(this%%, 1)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     jv%% = FNjm_add_1__hU(FNSecondaryPlayerQueueFactory__s_getInstance_0, FNSelectSound__s_getInstance_0)
     IF (jexc%% <> 0) THEN EXIT REPEAT
-    jt_0%% = FNjm_getPreGameSelectionForm_0(FNjgetf_preGameSelectorPaintable(FNMapSelectionGameInputProcessor__uget_inputProcessor(this%%)))
-    l_track%% = FNji((FNjm_getSelectedIndex_0(jt_0%%) + 1))
+    jt_0%% = FNjm_getSelectedIndex_0(FNjm_getPreGameSelectionForm_0(FNjgetf_preGameSelectorPaintable(FNMapSelectionRunnable__uget_inputProcessor(this%%))))
+    l_track%% = FNji((jt_0%% + 1))
     IF (jexc%% <> 0) THEN EXIT REPEAT
-    jt_1%% = FNjgetf_raceTrackGeographicMapInterfaceFactoryInterface(FNMapSelectionGameInputProcessor__uget_inputProcessor(this%%))
+    jt_1%% = FNjgetf_raceTrackGeographicMapInterfaceFactoryInterface(FNMapSelectionRunnable__uget_inputProcessor(this%%))
     l_wave%% = FNjm_getFirstWaveWithTrack_1__hI(jt_1%%, l_track%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
-    jt_2%% = FNjm_getGameInfo_0(FNjm_getLayerManager_0(FNjgetf_gameCanvas(FNMapSelectionGameInputProcessor__uget_inputProcessor(this%%))))
+    jt_2%% = FNjm_getGameInfo_0(FNjm_getLayerManager_0(FNjgetf_gameCanvas(FNMapSelectionRunnable__uget_inputProcessor(this%%))))
     jv%% = FNjm_setCurrentLevel_1__hI(jt_2%%, l_wave%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
-    jv%% = FNjm_buildGameInit_1__hZ(FNjgetf_gameCanvas(FNMapSelectionGameInputProcessor__uget_inputProcessor(this%%)), 0)
+    jv%% = FNjm_buildGameInit_1__hZ(FNjgetf_gameCanvas(FNMapSelectionRunnable__uget_inputProcessor(this%%)), 0)
     IF (jexc%% <> 0) THEN EXIT REPEAT
-    jt_3%% = FNGameKeyEventHandler__s_getInstance_0
-    jt_5%% = jt_3%%
-    jt_4%% = FNjm_getPlayerGameInput_0(FNMapSelectionGameInputProcessor__uget_inputProcessor(this%%))
-    jv%% = FNjm_removeListener_1__hU(jt_5%%, jt_4%%)
+    jv%% = FNjm_removeListener_1__hU(FNGameKeyEventHandler__s_getInstance_0, FNjm_getPlayerGameInput_0(FNMapSelectionRunnable__uget_inputProcessor(this%%)))
     IF (jexc%% <> 0) THEN EXIT REPEAT
     jv%% = FNjm_setRunning_1__hZ(this%%, 0)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     EXIT REPEAT
   UNTIL FALSE
-  jt_6%% = (jexc%% <> 0)
-  IF jt_6%% THEN
-    jt_6%% = FNjr_catch(jcid_Exception%%)
+  jt_3%% = (jexc%% <> 0)
+  IF jt_3%% THEN
+    jt_3%% = FNjr_catch(jcid_Exception%%)
   ENDIF
-  IF jt_6%% THEN
+  IF jt_3%% THEN
     l_e%% = jexc%%
     jexc%% = 0
     jv%% = FNjm_setRunning_1__hZ(this%%, 0)

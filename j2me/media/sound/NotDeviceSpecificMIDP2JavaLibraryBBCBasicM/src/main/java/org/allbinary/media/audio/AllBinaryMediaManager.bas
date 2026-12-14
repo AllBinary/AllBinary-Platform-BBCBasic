@@ -93,7 +93,7 @@ DEF FNAllBinaryMediaManager__s_createPlayer_1__pS(p_resource%%)
       jt_2%% = jt_0%%
       jt_3%% = l_inputStream%%
       jt_1%% = FNjm_getName_0(FNjgetf_MIME_AUDIO_WAV(FNAudioContentTypeDataFactory__s_getInstance_0))
-      = FNjm_createPlayerFromInputStream_2__hOS(jt_2%%, jt_3%%, jt_1%%)
+      = FNjm_createPlayerFromInputStream_2__hOS__xInputStream_String(jt_2%%, jt_3%%, jt_1%%)
     ENDIF
   ELSE
     = FNNoPlayer__sget_NO_PLAYER

@@ -50,14 +50,14 @@ DEF FNHashtableUtil__m_putAll_2__pOO(this%%, p_fromHashtable%%, p_hashtable%%)
   IF (jexc%% <> 0) THEN = 0
   l_keyCanBeNull%% = 0
   l_valueCanBeNull%% = 0
-  WHILE (FNjm_hasMoreElements_1__hO(FNHashtableUtil__uget_enumerationUtil(this%%), l_enumeration%%) <> 0)
-    l_keyCanBeNull%% = FNjm_nextElement_1__hO(FNHashtableUtil__uget_enumerationUtil(this%%), l_enumeration%%)
+  WHILE (FNjm_hasMoreElements_1__hO__xEnumeration(FNHashtableUtil__uget_enumerationUtil(this%%), l_enumeration%%) <> 0)
+    l_keyCanBeNull%% = FNjm_nextElement_1__hO__xEnumeration(FNHashtableUtil__uget_enumerationUtil(this%%), l_enumeration%%)
     IF (jexc%% <> 0) THEN EXIT WHILE
-    l_valueCanBeNull%% = FNjm_get_1__hO(l_hashtable%%, l_keyCanBeNull%%)
+    l_valueCanBeNull%% = FNjm_get_1__hO__xAny(l_hashtable%%, l_keyCanBeNull%%)
     IF (jexc%% <> 0) THEN EXIT WHILE
     IF (l_valueCanBeNull%% = 0) THEN
     ELSE
-      jv%% = FNjm_put_2__hOO(l_hashtable%%, l_keyCanBeNull%%, l_valueCanBeNull%%)
+      jv%% = FNjm_put_2__hOO__xAny_Any(l_hashtable%%, l_keyCanBeNull%%, l_valueCanBeNull%%)
       IF (jexc%% <> 0) THEN EXIT WHILE
     ENDIF
   ENDWHILE
@@ -72,11 +72,11 @@ DEF FNHashtableUtil__m_getKeysAsArray_1__pO(this%%, p_hashtable%%)
   l_index%% = 0
   l_enumeration%% = FNjm_keys_0(l_hashtable%%)
   IF (jexc%% <> 0) THEN = 0
-  WHILE (FNjm_hasMoreElements_1__hO(FNHashtableUtil__uget_enumerationUtil(this%%), l_enumeration%%) <> 0)
+  WHILE (FNjm_hasMoreElements_1__hO__xEnumeration(FNHashtableUtil__uget_enumerationUtil(this%%), l_enumeration%%) <> 0)
     jt_1%% = l_objectArray%%
     jt_0%% = l_index%%
     l_index%% = FNji(l_index%% + 1)
-    jv%% = FNjr_aset(jt_1%%, jt_0%%, FNjm_nextElement_1__hO(FNHashtableUtil__uget_enumerationUtil(this%%), l_enumeration%%))
+    jv%% = FNjr_aset(jt_1%%, jt_0%%, FNjm_nextElement_1__hO__xEnumeration(FNHashtableUtil__uget_enumerationUtil(this%%), l_enumeration%%))
     IF (jexc%% <> 0) THEN EXIT WHILE
   ENDWHILE
   IF (jexc%% <> 0) THEN = 0
@@ -90,8 +90,8 @@ DEF FNHashtableUtil__m_getKeysAsList_1__pO(this%%, p_hashtable%%)
   IF (jexc%% <> 0) THEN = 0
   l_enumeration%% = FNjm_keys_0(l_hashtable%%)
   IF (jexc%% <> 0) THEN = 0
-  WHILE (FNjm_hasMoreElements_1__hO(FNHashtableUtil__uget_enumerationUtil(this%%), l_enumeration%%) <> 0)
-    jv%% = FNjm_add_1__hU(l_list%%, FNjm_nextElement_1__hO(FNHashtableUtil__uget_enumerationUtil(this%%), l_enumeration%%))
+  WHILE (FNjm_hasMoreElements_1__hO__xEnumeration(FNHashtableUtil__uget_enumerationUtil(this%%), l_enumeration%%) <> 0)
+    jv%% = FNjm_add_1__hU(l_list%%, FNjm_nextElement_1__hO__xEnumeration(FNHashtableUtil__uget_enumerationUtil(this%%), l_enumeration%%))
     IF (jexc%% <> 0) THEN EXIT WHILE
   ENDWHILE
   IF (jexc%% <> 0) THEN = 0

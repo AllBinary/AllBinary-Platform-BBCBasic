@@ -193,7 +193,7 @@ DEF FNBasicGeographicMap__m_getCellPositionNoThrow_2__pIO(this%%, p_direction%%,
   = 0
 = 0
 DEF FNBasicGeographicMap__m_isOfFourDirections_2__pOO(this%%, p_oldGeographicMapCellPosition%%, p_newGeographicMapCellPosition%%)
-  LOCAL l_oldGeographicMapCellPosition%%, l_newGeographicMapCellPosition%%, l_index%%, jfirst_N70866%%
+  LOCAL l_oldGeographicMapCellPosition%%, l_newGeographicMapCellPosition%%, l_index%%, jfirst_N70866%%, jt_0%%, jt_1%%, jt_2%%
   l_oldGeographicMapCellPosition%% = p_oldGeographicMapCellPosition%%
   l_newGeographicMapCellPosition%% = p_newGeographicMapCellPosition%%
   l_index%% = 0
@@ -204,7 +204,10 @@ DEF FNBasicGeographicMap__m_isOfFourDirections_2__pOO(this%%, p_oldGeographicMap
     ENDIF
     jfirst_N70866%% = FALSE
     IF (NOT (l_index%% < 4)) THEN EXIT REPEAT
-    IF (l_newGeographicMapCellPosition%% = FNjm_getCellPositionNoThrow_2__hIO(this%%, l_index%%, l_oldGeographicMapCellPosition%%)) THEN = 1
+    jt_0%% = l_newGeographicMapCellPosition%%
+    jt_2%% = jt_0%%
+    jt_1%% = FNjm_getCellPositionNoThrow_2__hIO__xint_GeographicMapCellPosition(this%%, l_index%%, l_oldGeographicMapCellPosition%%)
+    IF (jt_2%% = jt_1%%) THEN = 1
   UNTIL FALSE
   IF (jexc%% <> 0) THEN = 0
   = 0
@@ -381,7 +384,7 @@ DEF FNBasicGeographicMap__m_getCellTypeAtXY_2__pII(this%%, p_x%%, p_y%%)
   l_y%% = p_y%%
   l_cellPosition%% = FNjm_getCellPositionAtXY_2__hII(this%%, l_x%%, l_y%%)
   IF (jexc%% <> 0) THEN = 0
-  = FNjm_getCellTypeAt_1__hO(this%%, l_cellPosition%%)
+  = FNjm_getCellTypeAt_1__hO__xGeographicMapCellPosition(this%%, l_cellPosition%%)
   = 0
 = 0
 DEF FNBasicGeographicMap__m_getGeographicMapCellPositionFactory_0(this%%)
@@ -422,7 +425,7 @@ DEF FNBasicGeographicMap__m_getCellTypeFromMapCellTypeInt_1__pI(this%%, p_cellTy
 DEF FNBasicGeographicMap__m_getCellTypeAt_1__pO(this%%, p_cellPosition%%)
   LOCAL l_cellPosition%%
   l_cellPosition%% = p_cellPosition%%
-  = FNSimpleGeographicMap__m_getCellTypeAt_1__hO(this%%, l_cellPosition%%)
+  = FNSimpleGeographicMap__m_getCellTypeAt_1__hO__xGeographicMapCellPosition(this%%, l_cellPosition%%)
   = 0
 = 0
 DEF FNBasicGeographicMap__m_getForegroundBasicColor_0(this%%)

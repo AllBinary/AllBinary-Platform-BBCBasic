@@ -30,9 +30,9 @@ DEF FNBufferedIOUtil__s_copy_2__pOO(p_backupFile%%, p_backupFileBak%%)
   l_backupFileBak%% = p_backupFileBak%%
   l_line%% = FNjgetf_EMPTY_STRING(FNStringUtil__s_getInstance_0)
   IF (jexc%% <> 0) THEN = 0
-  l_tmpOut%% = FNBufferedWriter__new_1(FNFileWriter__new_1(FNAbFileNativeUtil__s_get_1__hO(l_backupFileBak%%)))
+  l_tmpOut%% = FNBufferedWriter__new_1(FNFileWriter__new_1(FNAbFileNativeUtil__s_get_1__hO__xAbFile(l_backupFileBak%%)))
   IF (jexc%% <> 0) THEN = 0
-  l_tmpIn%% = FNBufferedReader__new_1(FNFileReader__new_1(FNAbFileNativeUtil__s_get_1__hO(l_backupFile%%)))
+  l_tmpIn%% = FNBufferedReader__new_1(FNFileReader__new_1(FNAbFileNativeUtil__s_get_1__hO__xAbFile(l_backupFile%%)))
   IF (jexc%% <> 0) THEN = 0
   WHILE (FNjm_ready_0(l_tmpIn%%) <> 0)
     l_line%% = FNjm_readLine_0(l_tmpIn%%)

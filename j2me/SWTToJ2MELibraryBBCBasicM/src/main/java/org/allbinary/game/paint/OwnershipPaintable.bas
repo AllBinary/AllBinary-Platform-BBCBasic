@@ -72,7 +72,7 @@ DEF FNOwnershipPaintable__m_getBasicColorP_0(this%%)
 DEF FNOwnershipPaintable__m_paint_1__pO(this%%, p_graphics%%)
   LOCAL l_graphics%%, l_halfWidth%%, l_height%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%
   l_graphics%% = p_graphics%%
-  jv%% = FNjm_process_1__hO(FNOwnershipPaintable__uget_myFontProcessor(this%%), l_graphics%%)
+  jv%% = FNjm_process_1__hO__xGraphics(FNOwnershipPaintable__uget_myFontProcessor(this%%), l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_setColor_1__hI(l_graphics%%, FNOwnershipPaintable__uget_color(this%%))
   IF (jexc%% <> 0) THEN = 0

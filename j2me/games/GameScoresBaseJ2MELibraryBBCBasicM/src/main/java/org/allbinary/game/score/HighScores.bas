@@ -57,7 +57,7 @@ DEF FNHighScores__m_getTotal_0(this%%)
 DEF FNHighScores__m_addHighScore_1__pO(this%%, p_newHighScore%%)
   LOCAL l_newHighScore%%
   l_newHighScore%% = p_newHighScore%%
-  jv%% = FNjm_add_1__hO(FNHighScores__uget_orderedHighScoresList(this%%), l_newHighScore%%)
+  jv%% = FNjm_add_1__hO__xHighScore(FNHighScores__uget_orderedHighScoresList(this%%), l_newHighScore%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

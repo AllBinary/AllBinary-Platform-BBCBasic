@@ -73,7 +73,7 @@ DEF FNRunnableCanvas__init_3(this%%, p_commandListener%%, p_childNameList%%, p_h
   jv%% = FNRunnableCanvas__uset_runnableCanvasRefreshHelper(this%%, FNRunnableCanvasRefreshHelper__new_1(this%%))
   IF (jexc%% <> 0) THEN = 0
   IF (l_commandListener%% <> 0) THEN
-    jv%% = FNjm_initCommands_1__hO(this%%, l_commandListener%%)
+    jv%% = FNjm_initCommands_1__hO__xCommandListener(this%%, l_commandListener%%)
     IF (jexc%% <> 0) THEN = 0
   ELSE
     IF (l_hasParam%% <> 0) THEN

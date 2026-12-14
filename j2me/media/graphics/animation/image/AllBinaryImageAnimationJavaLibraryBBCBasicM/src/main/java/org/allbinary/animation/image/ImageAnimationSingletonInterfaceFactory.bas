@@ -16,7 +16,7 @@ DEF FNImageAnimationSingletonInterfaceFactory__init_3(this%%, p_animationInterfa
   l_width%% = p_width%%
   l_height%% = p_height%%
   jt_3%% = this%%
-  jt_0%% = FNjm_getInstanceWH_3__hIIO(FNAnimationFrameToImageUtil__s_getInstance_0, l_width%%, l_height%%, l_animationInterface%%)
+  jt_0%% = FNjm_getInstanceWH_3__hIIO__xint_int_Animation(FNAnimationFrameToImageUtil__s_getInstance_0, l_width%%, l_height%%, l_animationInterface%%)
   jt_2%% = jt_0%%
   jt_1%% = FNAnimationBehavior__s_getInstance_0
   jv%% = FNSingletonAnimationInterfaceFactory__init_1(jt_3%%, FNImageAnimation__new_2(jt_2%%, jt_1%%))

@@ -81,7 +81,7 @@ DEF FNDiveAndDirectionalTrackingAI__m_processAI_1__pO(this%%, p_allBinaryLayerMa
     IF (jexc%% <> 0) THEN = 0
   ENDIF
   IF ((((FNDiveAndDirectionalTrackingAI__uget_diveP(this%%) <> 0) = 0) AND 1) <> 0) THEN
-    jv%% = FNjm_target_1__hO(this%%, l_allBinaryLayerManager%%)
+    jv%% = FNjm_target_1__hO__xAllBinaryLayerManager(this%%, l_allBinaryLayerManager%%)
     IF (jexc%% <> 0) THEN = 0
   ELSE
     jv%% = FNjm_dive_0(this%%)
@@ -103,7 +103,7 @@ DEF FNDiveAndDirectionalTrackingAI__m_init_0(this%%)
 = 0
 DEF FNDiveAndDirectionalTrackingAI__m_target_1__pO(this%%, p_allBinaryLayerManager%%)
   LOCAL l_allBinaryLayerManager%%, l_lastTrackingEvent%%, l_layerInterface%%, l_ownerLayerInterface%%, l_groupArray%%, l_ownerGroupArray%%, l_x%%, l_y%%, l_yDistance%%, l_xDistance%%
-  LOCAL l_directionFactory%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%
+  LOCAL l_directionFactory%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%
   l_allBinaryLayerManager%% = p_allBinaryLayerManager%%
   IF (FNjm_size_0(FNDiveAndDirectionalTrackingAI__uget_list(this%%)) = 0) THEN = 0
   l_lastTrackingEvent%% = FNjm_removeAt_1__hI(FNDiveAndDirectionalTrackingAI__uget_list(this%%), 0)
@@ -173,7 +173,10 @@ DEF FNDiveAndDirectionalTrackingAI__m_target_1__pO(this%%, p_allBinaryLayerManag
         jv%% = FNjm_horizontalTargeting_1__hI(this%%, l_y%%)
         IF (jexc%% <> 0) THEN = 0
       ELSE
-        jv%% = FNjm_processAI_1__hO(FNDiveAndDirectionalTrackingAI__uget_artificialIntelligenceInterface(this%%), l_allBinaryLayerManager%%)
+        jt_6%% = FNDiveAndDirectionalTrackingAI__uget_artificialIntelligenceInterface(this%%)
+        jt_8%% = jt_6%%
+        jt_7%% = l_allBinaryLayerManager%%
+        jv%% = FNjm_processAI_1__hO__xAllBinaryLayerManager(jt_8%%, jt_7%%)
         IF (jexc%% <> 0) THEN = 0
       ENDIF
     ENDIF
@@ -377,7 +380,7 @@ DEF FNDiveAndDirectionalTrackingAI__m_onEvent_1__pO(this%%, p_eventObject%%)
 DEF FNDiveAndDirectionalTrackingAI__m_onMovement_1__pO(this%%, p_trackingEvent%%)
   LOCAL l_trackingEvent%%
   l_trackingEvent%% = p_trackingEvent%%
-  jv%% = FNjm_add_1__hO(FNDiveAndDirectionalTrackingAI__uget_list(this%%), l_trackingEvent%%)
+  jv%% = FNjm_add_1__hO__xTrackingEvent(FNDiveAndDirectionalTrackingAI__uget_list(this%%), l_trackingEvent%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

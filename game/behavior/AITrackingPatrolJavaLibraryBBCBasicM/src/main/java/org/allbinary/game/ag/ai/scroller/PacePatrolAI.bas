@@ -82,7 +82,7 @@ DEF FNPacePatrolAI__m_processAI_1__pO(this%%, p_allBinaryLayerManager%%)
 = 0
 DEF FNPacePatrolAI__m_setFiringDirectionForTargetIfInRange_0(this%%)
   LOCAL l_directionFactory%%, l_ownerLayerInterface%%, l_direction%%, l_lastTrackingEvent%%, l_lastTrackingLayerInterface%%, l_directionCompositeInterface%%, l_size%%, l_index%%
-  LOCAL jfirst_N79276%%, l_x%%, l_y%%, l_yDistance%%, l_xDistance%%, l_absXDistance%%, l_absYDistance%%, jt_0%%, jt_1%%
+  LOCAL jfirst_N79412%%, l_x%%, l_y%%, l_yDistance%%, l_xDistance%%, l_absXDistance%%, l_absYDistance%%, jt_0%%, jt_1%%
   l_directionFactory%% = FNDirectionFactory__s_getInstance_0
   IF (jexc%% <> 0) THEN = 0
   l_ownerLayerInterface%% = FNjm_getOwnerLayerInterface_0(this%%)
@@ -94,12 +94,12 @@ DEF FNPacePatrolAI__m_setFiringDirectionForTargetIfInRange_0(this%%)
   l_size%% = FNjm_size_0(FNPacePatrolAI__uget_trackingList(this%%))
   IF (jexc%% <> 0) THEN = 0
   l_index%% = 0
-  jfirst_N79276%% = TRUE
+  jfirst_N79412%% = TRUE
   REPEAT
-    IF (NOT jfirst_N79276%%) THEN
+    IF (NOT jfirst_N79412%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N79276%% = FALSE
+    jfirst_N79412%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     l_lastTrackingEvent%% = FNjm_get_1__hI(FNPacePatrolAI__uget_trackingList(this%%), 0)
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -158,7 +158,7 @@ DEF FNPacePatrolAI__m_onMovement_1__pO(this%%, p_trackingEvent%%)
   l_trackingEvent%% = p_trackingEvent%%
   jv%% = FNjm_clear_0(FNPacePatrolAI__uget_trackingList(this%%))
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_add_1__hO(FNPacePatrolAI__uget_trackingList(this%%), l_trackingEvent%%)
+  jv%% = FNjm_add_1__hO__xTrackingEvent(FNPacePatrolAI__uget_trackingList(this%%), l_trackingEvent%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

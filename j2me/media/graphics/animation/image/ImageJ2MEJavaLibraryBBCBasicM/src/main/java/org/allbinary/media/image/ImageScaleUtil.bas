@@ -62,7 +62,7 @@ DEF FNImageScaleUtil__m_createImage2_7__pOODDDDZ(this%%, p_imageCache%%, p_origi
   jt_4%% = l_scaleNominatorY%%
   jt_11%% = jt_4%%
   jt_5%% = l_scaleDenominatorY%%
-  = FNjm_createImage3_8__hOODDDDZZ(jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%, jt_5%%, l_cached%%, 1)
+  = FNjm_createImage3_8__hOODDDDZZ__xImageCache_Image_float_float_float_float_boolean_boolean(jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%, jt_5%%, l_cached%%, 1)
   = 0
 = 0
 DEF FNImageScaleUtil__m_createImage3_8__pOODDDDZZ(this%%, p_imageCache%%, p_originalImage%%, p_scaleNominatorX%%, p_scaleDenominatorX%%, p_scaleNominatorY%%, p_scaleDenominatorY%%, p_cached%%, p_mutable%%)

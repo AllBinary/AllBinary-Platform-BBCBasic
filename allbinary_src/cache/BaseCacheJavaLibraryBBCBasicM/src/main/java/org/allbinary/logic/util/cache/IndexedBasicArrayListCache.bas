@@ -76,14 +76,14 @@ DEF FNIndexedBasicArrayListCache__m_addDefault_0(this%%)
 DEF FNIndexedBasicArrayListCache__m_addObject_1__pO(this%%, p_anyType%%)
   LOCAL l_anyType%%
   l_anyType%% = p_anyType%%
-  jv%% = FNjm_add_1__hO(FNIndexedBasicArrayListCache__uget_list(this%%), l_anyType%%)
+  jv%% = FNjm_add_1__hO__xAny(FNIndexedBasicArrayListCache__uget_list(this%%), l_anyType%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
 DEF FNIndexedBasicArrayListCache__m_add_1__pO(this%%, p_cacheableInterface%%)
   LOCAL l_cacheableInterface%%
   l_cacheableInterface%% = p_cacheableInterface%%
-  jv%% = FNjm_add_1__hO(FNIndexedBasicArrayListCache__uget_list(this%%), l_cacheableInterface%%)
+  jv%% = FNjm_add_1__hO__xCacheableInterface(FNIndexedBasicArrayListCache__uget_list(this%%), l_cacheableInterface%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

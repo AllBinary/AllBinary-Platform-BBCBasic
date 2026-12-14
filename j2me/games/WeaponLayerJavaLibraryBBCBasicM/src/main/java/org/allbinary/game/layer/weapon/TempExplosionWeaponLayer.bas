@@ -53,7 +53,7 @@ DEF FNTempExplosionWeaponLayer__m_processTick_1__pO(this%%, p_allBinaryLayerMana
     jv%% = FNTempExplosionWeaponLayer__uset_totalDamage(this%%, FNji((FNjm_getInitDamage_0(this%%) + 1)))
     IF (jexc%% <> 0) THEN = 0
   ENDIF
-  jv%% = FNSimpleWeaponLayer__m_processTick_1__hO(this%%, l_allBinaryLayerManager%%)
+  jv%% = FNSimpleWeaponLayer__m_processTick_1__hO__xAllBinaryLayerManager(this%%, l_allBinaryLayerManager%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

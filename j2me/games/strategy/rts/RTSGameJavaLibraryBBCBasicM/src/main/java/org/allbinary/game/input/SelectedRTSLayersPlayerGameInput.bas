@@ -130,7 +130,7 @@ DEF FNSelectedRTSLayersPlayerGameInput__m_setAllBinaryGameLayerManager_1__pO(thi
 DEF FNSelectedRTSLayersPlayerGameInput__m_isSelected_1__pO(this%%, p_rtsLayer%%)
   LOCAL l_rtsLayer%%
   l_rtsLayer%% = p_rtsLayer%%
-  IF (FNjm_contains_1__hO(FNSelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this%%), l_rtsLayer%%) <> 0) THEN
+  IF (FNjm_contains_1__hO__xRTSLayer(FNSelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this%%), l_rtsLayer%%) <> 0) THEN
     = 1
   ELSE
     = 0
@@ -138,15 +138,15 @@ DEF FNSelectedRTSLayersPlayerGameInput__m_isSelected_1__pO(this%%, p_rtsLayer%%)
   = 0
 = 0
 DEF FNSelectedRTSLayersPlayerGameInput__m_upgrade_0(this%%)
-  LOCAL l_anyChanged%%, l_index%%, jfirst_N90781%%, l_rtsLayer%%, l_capital%%, l_upgradeCost%%, l_rtsPlayerGameInput%%
+  LOCAL l_anyChanged%%, l_index%%, jfirst_N90874%%, l_rtsLayer%%, l_capital%%, l_upgradeCost%%, l_rtsPlayerGameInput%%
   l_anyChanged%% = 0
   l_index%% = FNji((FNjm_size_0(FNSelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this%%)) - 1))
-  jfirst_N90781%% = TRUE
+  jfirst_N90874%% = TRUE
   REPEAT
-    IF (NOT jfirst_N90781%%) THEN
+    IF (NOT jfirst_N90874%%) THEN
       l_index%% = FNji((l_index%% - 1))
     ENDIF
-    jfirst_N90781%% = FALSE
+    jfirst_N90874%% = FALSE
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
     l_rtsLayer%% = FNjm_get_1__hI(FNSelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this%%), l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -187,12 +187,12 @@ DEF FNSelectedRTSLayersPlayerGameInput__m_upgrade_0(this%%)
   = 0
 = 0
 DEF FNSelectedRTSLayersPlayerGameInput__m_downgrade_0(this%%)
-  LOCAL l_anyChanged%%, l_index%%, jfirst_N91596%%, l_rtsLayer%%, l_downgradeCost%%, l_capital%%, jt_0%%, jt_1%%, jt_2%%, l_rtsPlayerGameInput%%
+  LOCAL l_anyChanged%%, l_index%%, jfirst_N91689%%, l_rtsLayer%%, l_downgradeCost%%, l_capital%%, jt_0%%, jt_1%%, jt_2%%, l_rtsPlayerGameInput%%
   l_anyChanged%% = 0
   l_index%% = FNjm_size_0(FNSelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this%%))
-  jfirst_N91596%% = TRUE
+  jfirst_N91689%% = TRUE
   REPEAT
-    jfirst_N91596%% = FALSE
+    jfirst_N91689%% = FALSE
     l_index%% = FNji(l_index%% - 1)
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
     l_rtsLayer%% = FNjm_get_1__hI(FNSelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this%%), l_index%%)
@@ -260,19 +260,19 @@ DEF FNSelectedRTSLayersPlayerGameInput__m_processInputKey_1__pI(this%%, p_key%%)
   = 0
 = 0
 DEF FNSelectedRTSLayersPlayerGameInput__m_processInput_1__pO(this%%, p_layerManager%%)
-  LOCAL l_layerManager%%, l_size%%, l_key%%, l_index%%, jfirst_N92598%%, l_gameKeyEvent%%, jt_0%%, l_e%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%
+  LOCAL l_layerManager%%, l_size%%, l_key%%, l_index%%, jfirst_N92691%%, l_gameKeyEvent%%, jt_0%%, l_e%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%
   l_layerManager%% = p_layerManager%%
   REPEAT
     l_size%% = FNjm_size_0(FNSelectedRTSLayersPlayerGameInput__uget_list(this%%))
     IF (jexc%% <> 0) THEN EXIT REPEAT
     l_key%% = 0
     l_index%% = 0
-    jfirst_N92598%% = TRUE
+    jfirst_N92691%% = TRUE
     REPEAT
-      IF (NOT jfirst_N92598%%) THEN
+      IF (NOT jfirst_N92691%%) THEN
         l_index%% = FNji((l_index%% + 1))
       ENDIF
-      jfirst_N92598%% = FALSE
+      jfirst_N92691%% = FALSE
       IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
       l_gameKeyEvent%% = FNjm_get_1__hI(FNSelectedRTSLayersPlayerGameInput__uget_list(this%%), l_index%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -325,8 +325,8 @@ DEF FNSelectedRTSLayersPlayerGameInput__m_addSelectedRTSLayer_1__pO(this%%, p_se
     jv%% = FNjm_clear_0(FNSelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this%%))
     IF (jexc%% <> 0) THEN = 0
   ELSE
-    IF ((((FNjm_contains_1__hO(FNSelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this%%), l_selectedLayer%%) <> 0) = 0) AND 1) <> 0) THEN
-      jv%% = FNjm_add_1__hO(FNSelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this%%), l_selectedLayer%%)
+    IF ((((FNjm_contains_1__hO__xRTSLayer(FNSelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this%%), l_selectedLayer%%) <> 0) = 0) AND 1) <> 0) THEN
+      jv%% = FNjm_add_1__hO__xRTSLayer(FNSelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this%%), l_selectedLayer%%)
       IF (jexc%% <> 0) THEN = 0
     ENDIF
   ENDIF
@@ -334,8 +334,8 @@ DEF FNSelectedRTSLayersPlayerGameInput__m_addSelectedRTSLayer_1__pO(this%%, p_se
   = 0
 = 0
 DEF FNSelectedRTSLayersPlayerGameInput__m_setSelectedRTSLayer_1__pO(this%%, p_selectedLayer%%)
-  LOCAL l_selectedLayer%%, l_stringBuffer%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, l_tempList%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%, jt_12%%, jt_13%%
-  LOCAL jt_14%%
+  LOCAL l_selectedLayer%%, l_stringBuffer%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, l_tempList%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%, jt_12%%, jt_13%%
+  LOCAL jt_14%%, jt_15%%
   l_selectedLayer%% = p_selectedLayer%%
   l_stringBuffer%% = FNStringMaker__new_0
   IF (jexc%% <> 0) THEN = 0
@@ -355,7 +355,8 @@ DEF FNSelectedRTSLayersPlayerGameInput__m_setSelectedRTSLayer_1__pO(this%%, p_se
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNSelectedRTSLayersPlayerGameInput__uset_paintSelectedRTSLayersList(this%%, FNjm_getImmutableInstance_0(FNBasicArrayListUtil__s_getInstance_0))
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_visit_1__hO(FNSelectedRTSLayersPlayerGameInput__uget_selectRTSLayerVisitorInterface(this%%), l_selectedLayer%%)
+  jt_6%% = FNSelectedRTSLayersPlayerGameInput__uget_selectRTSLayerVisitorInterface(this%%)
+  jv%% = FNjm_visit_1__hO__xCollidableDestroyableDamageableLayer(jt_6%%, l_selectedLayer%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_deselectAll_0(this%%)
   IF (jexc%% <> 0) THEN = 0
@@ -366,20 +367,20 @@ DEF FNSelectedRTSLayersPlayerGameInput__m_setSelectedRTSLayer_1__pO(this%%, p_se
     IF (jexc%% <> 0) THEN = 0
     jv%% = FNSelectedRTSLayersPlayerGameInput__uset_preSelectedRTSLayersList(this%%, FNSelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this%%))
     jv%% = FNSelectedRTSLayersPlayerGameInput__uset_selectedRTSLayersList(this%%, l_tempList%%)
-    jt_9%% = FNSelectedRTSLayersPlayerGameInput__uget_logUtil(this%%)
-    jt_12%% = jt_9%%
-    jt_6%% = FNjm_append_1__hS(FNStringMaker__new_0, FNjr_str(jls_6c2848933d5da199%%))
-    jt_8%% = jt_6%%
-    jt_7%% = FNjm_toString_0(FNSelectedRTSLayersPlayerGameInput__uget_preSelectedRTSLayersList(this%%))
-    jt_10%% = FNjm_toString_0(FNjm_append_1__hS(jt_8%%, jt_7%%))
+    jt_10%% = FNSelectedRTSLayersPlayerGameInput__uget_logUtil(this%%)
     jt_13%% = jt_10%%
-    jt_14%% = this%%
-    jt_11%% = FNjr_str(jls_4245b608966df1ea%%)
-    jv%% = FNjm_putF_3__hSOS(jt_12%%, jt_13%%, jt_14%%, jt_11%%)
+    jt_7%% = FNjm_append_1__hS(FNStringMaker__new_0, FNjr_str(jls_6c2848933d5da199%%))
+    jt_9%% = jt_7%%
+    jt_8%% = FNjm_toString_0(FNSelectedRTSLayersPlayerGameInput__uget_preSelectedRTSLayersList(this%%))
+    jt_11%% = FNjm_toString_0(FNjm_append_1__hS(jt_9%%, jt_8%%))
+    jt_14%% = jt_11%%
+    jt_15%% = this%%
+    jt_12%% = FNjr_str(jls_4245b608966df1ea%%)
+    jv%% = FNjm_putF_3__hSOS(jt_13%%, jt_14%%, jt_15%%, jt_12%%)
     IF (jexc%% <> 0) THEN = 0
   ENDIF
   IF (l_selectedLayer%% <> FNCollidableDestroyableDamageableLayer__s_getNullInstance_0) THEN
-    jv%% = FNjm_add_1__hO(FNSelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this%%), l_selectedLayer%%)
+    jv%% = FNjm_add_1__hO__xCollidableDestroyableDamageableLayer(FNSelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this%%), l_selectedLayer%%)
     IF (jexc%% <> 0) THEN = 0
   ENDIF
   jv%% = FNSelectedRTSLayersPlayerGameInput__uset_paintSelectedRTSLayersList(this%%, FNSelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this%%))
@@ -398,7 +399,7 @@ DEF FNSelectedRTSLayersPlayerGameInput__m_getLastSelectedRtsLayer_0(this%%)
   = 0
 = 0
 DEF FNSelectedRTSLayersPlayerGameInput__m_selectAllPreselected_0(this%%)
-  LOCAL l_stringBuffer%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, l_index%%, jfirst_N94374%%, l_rtsLayer%%
+  LOCAL l_stringBuffer%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, l_index%%, jfirst_N94467%%, l_rtsLayer%%
   l_stringBuffer%% = FNStringMaker__new_0
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_append_1__hS(l_stringBuffer%%, FNjr_str(jls_bfca5363f6b499c6%%))
@@ -414,12 +415,12 @@ DEF FNSelectedRTSLayersPlayerGameInput__m_selectAllPreselected_0(this%%)
   jv%% = FNjm_putF_3__hSOS(jt_3%%, jt_4%%, jt_5%%, jt_2%%)
   IF (jexc%% <> 0) THEN = 0
   l_index%% = FNji((FNjm_size_0(FNSelectedRTSLayersPlayerGameInput__uget_preSelectedRTSLayersList(this%%)) - 1))
-  jfirst_N94374%% = TRUE
+  jfirst_N94467%% = TRUE
   REPEAT
-    IF (NOT jfirst_N94374%%) THEN
+    IF (NOT jfirst_N94467%%) THEN
       l_index%% = FNji((l_index%% - 1))
     ENDIF
-    jfirst_N94374%% = FALSE
+    jfirst_N94467%% = FALSE
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
     l_rtsLayer%% = FNjm_get_1__hI(FNSelectedRTSLayersPlayerGameInput__uget_preSelectedRTSLayersList(this%%), l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -430,7 +431,7 @@ DEF FNSelectedRTSLayersPlayerGameInput__m_selectAllPreselected_0(this%%)
   = 0
 = 0
 DEF FNSelectedRTSLayersPlayerGameInput__m_deselectAllPreselected_0(this%%)
-  LOCAL l_stringBuffer%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, l_index%%, jfirst_N94746%%, l_rtsLayer%%
+  LOCAL l_stringBuffer%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, l_index%%, jfirst_N94839%%, l_rtsLayer%%
   l_stringBuffer%% = FNStringMaker__new_0
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_append_1__hS(l_stringBuffer%%, FNjr_str(jls_8e322dadf282c5ff%%))
@@ -446,12 +447,12 @@ DEF FNSelectedRTSLayersPlayerGameInput__m_deselectAllPreselected_0(this%%)
   jv%% = FNjm_putF_3__hSOS(jt_3%%, jt_4%%, jt_5%%, jt_2%%)
   IF (jexc%% <> 0) THEN = 0
   l_index%% = FNji((FNjm_size_0(FNSelectedRTSLayersPlayerGameInput__uget_preSelectedRTSLayersList(this%%)) - 1))
-  jfirst_N94746%% = TRUE
+  jfirst_N94839%% = TRUE
   REPEAT
-    IF (NOT jfirst_N94746%%) THEN
+    IF (NOT jfirst_N94839%%) THEN
       l_index%% = FNji((l_index%% - 1))
     ENDIF
-    jfirst_N94746%% = FALSE
+    jfirst_N94839%% = FALSE
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
     l_rtsLayer%% = FNjm_get_1__hI(FNSelectedRTSLayersPlayerGameInput__uget_preSelectedRTSLayersList(this%%), l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -464,14 +465,14 @@ DEF FNSelectedRTSLayersPlayerGameInput__m_deselectAllPreselected_0(this%%)
   = 0
 = 0
 DEF FNSelectedRTSLayersPlayerGameInput__m_deselectAll_0(this%%)
-  LOCAL l_index%%, jfirst_N94977%%, l_rtsLayer%%
+  LOCAL l_index%%, jfirst_N95070%%, l_rtsLayer%%
   l_index%% = FNji((FNjm_size_0(FNSelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this%%)) - 1))
-  jfirst_N94977%% = TRUE
+  jfirst_N95070%% = TRUE
   REPEAT
-    IF (NOT jfirst_N94977%%) THEN
+    IF (NOT jfirst_N95070%%) THEN
       l_index%% = FNji((l_index%% - 1))
     ENDIF
-    jfirst_N94977%% = FALSE
+    jfirst_N95070%% = FALSE
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
     l_rtsLayer%% = FNjm_get_1__hI(FNSelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this%%), l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT

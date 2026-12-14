@@ -31,15 +31,15 @@ DEF FNHighScoreCommandsBaseFactory__new_1(p_HIGH_SCORE_COMMANDS%%)
   = this%%
 = 0
 DEF FNHighScoreCommandsBaseFactory__m_isHighScoreCommand_1__pO(this%%, p_command%%)
-  LOCAL l_command%%, l_index%%, jfirst_N69092%%
+  LOCAL l_command%%, l_index%%, jfirst_N69178%%
   l_command%% = p_command%%
   l_index%% = FNji((FNjr_alen(FNHighScoreCommandsBaseFactory__uget_HIGH_SCORE_COMMANDS(this%%)) - 1))
-  jfirst_N69092%% = TRUE
+  jfirst_N69178%% = TRUE
   REPEAT
-    IF (NOT jfirst_N69092%%) THEN
+    IF (NOT jfirst_N69178%%) THEN
       l_index%% = FNji((l_index%% - 1))
     ENDIF
-    jfirst_N69092%% = FALSE
+    jfirst_N69178%% = FALSE
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
     IF (l_command%% = FNjr_aget(FNHighScoreCommandsBaseFactory__uget_HIGH_SCORE_COMMANDS(this%%), l_index%%)) THEN = 1
   UNTIL FALSE
@@ -48,15 +48,15 @@ DEF FNHighScoreCommandsBaseFactory__m_isHighScoreCommand_1__pO(this%%, p_command
   = 0
 = 0
 DEF FNHighScoreCommandsBaseFactory__m_getIndex_1__pO(this%%, p_command%%)
-  LOCAL l_command%%, l_index%%, jfirst_N69295%%
+  LOCAL l_command%%, l_index%%, jfirst_N69381%%
   l_command%% = p_command%%
   l_index%% = FNji((FNjr_alen(FNHighScoreCommandsBaseFactory__uget_HIGH_SCORE_COMMANDS(this%%)) - 1))
-  jfirst_N69295%% = TRUE
+  jfirst_N69381%% = TRUE
   REPEAT
-    IF (NOT jfirst_N69295%%) THEN
+    IF (NOT jfirst_N69381%%) THEN
       l_index%% = FNji((l_index%% - 1))
     ENDIF
-    jfirst_N69295%% = FALSE
+    jfirst_N69381%% = FALSE
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
     IF (l_command%% = FNjr_aget(FNHighScoreCommandsBaseFactory__uget_HIGH_SCORE_COMMANDS(this%%), l_index%%)) THEN = l_index%%
   UNTIL FALSE

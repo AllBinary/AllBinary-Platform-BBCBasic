@@ -31,19 +31,23 @@ DEF FNCommonGameInitialization__new_2(p_resourceInitializationArray%%, p_portion
   = this%%
 = 0
 DEF FNCommonGameInitialization__m_init_3__pOOI(this%%, p_abeClientInformation%%, p_commandListener%%, p_level%%)
-  LOCAL l_abeClientInformation%%, l_commandListener%%, l_level%%, l_resourceLoadingLevelFactory%%, jt_0%%, l_progressCanvas%%, jt_1%%
+  LOCAL l_abeClientInformation%%, l_commandListener%%, l_level%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, l_resourceLoadingLevelFactory%%, jt_4%%, l_progressCanvas%%, jt_5%%
   l_abeClientInformation%% = p_abeClientInformation%%
   l_commandListener%% = p_commandListener%%
   l_level%% = p_level%%
-  jv%% = FNBaseGameInitialization__m_init_3__hOOI(this%%, l_abeClientInformation%%, l_commandListener%%, l_level%%)
+  jt_2%% = this%%
+  jt_0%% = l_abeClientInformation%%
+  jt_3%% = jt_0%%
+  jt_1%% = l_commandListener%%
+  jv%% = FNBaseGameInitialization__m_init_3__hOOI__xAbeClientInformationInterface_CommandListener_int(jt_2%%, jt_3%%, jt_1%%, l_level%%)
   IF (jexc%% <> 0) THEN = 0
   l_resourceLoadingLevelFactory%% = FNResourceLoadingLevelFactory__s_getInstance_0
   IF (jexc%% <> 0) THEN = 0
-  jt_0%% = ((((FNjm_isGameInitialized_0(this%%) <> 0) = 0) AND 1) <> 0)
-  IF jt_0%% THEN
-    jt_0%% = (l_level%% = FNjm_getLevel_0(FNjgetf_LOAD_ALL(l_resourceLoadingLevelFactory%%)))
+  jt_4%% = ((((FNjm_isGameInitialized_0(this%%) <> 0) = 0) AND 1) <> 0)
+  IF jt_4%% THEN
+    jt_4%% = (l_level%% = FNjm_getLevel_0(FNjgetf_LOAD_ALL(l_resourceLoadingLevelFactory%%)))
   ENDIF
-  IF jt_0%% THEN
+  IF jt_4%% THEN
     jv%% = FNjm_setGameInitialized_1__hZ(this%%, 1)
     IF (jexc%% <> 0) THEN = 0
     l_progressCanvas%% = FNProgressCanvasFactory__s_getInstance_0
@@ -62,8 +66,8 @@ DEF FNCommonGameInitialization__m_init_3__pOOI(this%%, p_abeClientInformation%%,
     IF (jexc%% <> 0) THEN = 0
     jv%% = FNjm_initGame_0(this%%)
     IF (jexc%% <> 0) THEN = 0
-    jt_1%% = FNjr_aget(FNCommonGameInitialization__uget_resourceInitializationArray(this%%), FNCommonGameInitialization__uget_GAME_RESOURCES(this%%))
-    jv%% = FNjm_init_0(jt_1%%)
+    jt_5%% = FNjr_aget(FNCommonGameInitialization__uget_resourceInitializationArray(this%%), FNCommonGameInitialization__uget_GAME_RESOURCES(this%%))
+    jv%% = FNjm_init_0(jt_5%%)
     IF (jexc%% <> 0) THEN = 0
   ENDIF
   jv%% = FNBaseGameInitialization__m_resourceInitialization_1__hI(this%%, l_level%%)

@@ -57,7 +57,7 @@ DEF FNImageFactory__m_createImageFromInputStream_2__pOO(this%%, p_key%%, p_input
   LOCAL l_key%%, l_inputStream%%, l_image%%
   l_key%% = p_key%%
   l_inputStream%% = p_inputStream%%
-  l_image%% = FNjm_createImageFromInputStream_1__hO(FNMIDPUtil__s_getInstance_0, l_inputStream%%)
+  l_image%% = FNjm_createImageFromInputStream_1__hO__xInputStream(FNMIDPUtil__s_getInstance_0, l_inputStream%%)
   IF (jexc%% <> 0) THEN = 0
   = l_image%%
   = 0
@@ -65,7 +65,7 @@ DEF FNImageFactory__m_createImageFromInputStream_2__pOO(this%%, p_key%%, p_input
 DEF FNImageFactory__m_createImageFromInputStream_1__pO(this%%, p_inputStream%%)
   LOCAL l_inputStream%%
   l_inputStream%% = p_inputStream%%
-  = FNjm_createImageFromInputStream_1__hO(FNMIDPUtil__s_getInstance_0, l_inputStream%%)
+  = FNjm_createImageFromInputStream_1__hO__xInputStream(FNMIDPUtil__s_getInstance_0, l_inputStream%%)
   = 0
 = 0
 

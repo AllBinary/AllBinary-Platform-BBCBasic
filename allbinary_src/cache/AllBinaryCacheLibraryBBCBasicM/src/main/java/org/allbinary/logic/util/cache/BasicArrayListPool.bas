@@ -39,7 +39,7 @@ DEF FNBasicArrayListPool__m_remove_1__pO(this%%, p_key%%)
   IF (l_size%% > 0) THEN
     = FNjm_removeAt_1__hI(FNBasicArrayListPool__uget_buffers(this%%), FNji((l_size%% - 1)))
   ELSE
-    = FNjm_getInstance_1__hO(FNBasicArrayListPool__uget_cacheableInterfaceFactoryInterface(this%%), l_key%%)
+    = FNjm_getInstance_1__hO__xAny(FNBasicArrayListPool__uget_cacheableInterfaceFactoryInterface(this%%), l_key%%)
   ENDIF
   = 0
 = 0
@@ -54,7 +54,7 @@ DEF FNBasicArrayListPool__m_addAll_1__pO(this%%, p_usedList%%)
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
     l_anyType%% = FNjr_aget(FNjgetf_objectArray(l_usedList%%), l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
-    jv%% = FNjm_add_1__hO(this%%, l_anyType%%)
+    jv%% = FNjm_add_1__hO__xCacheableInterface(this%%, l_anyType%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
   UNTIL FALSE
   IF (jexc%% <> 0) THEN = 0
@@ -76,7 +76,7 @@ DEF FNBasicArrayListPool__m_releaseUsedBackToPool_1__pO(this%%, p_usedList%%)
     IF (FNjm_size_0(l_list%%) = 0) THEN
       jv%% = FNjm_removeAt_1__hI(l_usedList%%, l_index%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
-      jv%% = FNjm_add_1__hO(this%%, l_list%%)
+      jv%% = FNjm_add_1__hO__xBasicArrayListCacheable(this%%, l_list%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
     ENDIF
   UNTIL FALSE

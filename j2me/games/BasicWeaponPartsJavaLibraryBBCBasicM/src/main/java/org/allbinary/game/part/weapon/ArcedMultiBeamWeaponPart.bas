@@ -63,7 +63,7 @@ DEF FNArcedMultiBeamWeaponPart__new_7(p_animationInterface%%, p_sourceLayerInter
 = 0
 DEF FNArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO(this%%, p_allbinaryLayerManager%%, p_angle%%, p_otherAngle%%, p_weaponProperties%%, p_scoreableInterface%%)
   LOCAL l_allbinaryLayerManager%%, l_angle%%, l_otherAngle%%, l_weaponProperties%%, l_scoreableInterface%%, l_increment%%, l_minAngle%%, l_next%%, l_weaponLayer%%, l_index%%
-  LOCAL jfirst_N73847%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%
+  LOCAL jfirst_N73862%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%
   l_allbinaryLayerManager%% = p_allbinaryLayerManager%%
   l_angle%% = p_angle%%
   l_otherAngle%% = p_otherAngle%%
@@ -74,12 +74,12 @@ DEF FNArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO(this%%, p_allbinaryLaye
   l_next%% = 0
   l_weaponLayer%% = 0
   l_index%% = 0
-  jfirst_N73847%% = TRUE
+  jfirst_N73862%% = TRUE
   REPEAT
-    IF (NOT jfirst_N73847%%) THEN
+    IF (NOT jfirst_N73862%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N73847%% = FALSE
+    jfirst_N73862%% = FALSE
     IF (NOT (l_index%% < FNArcedMultiBeamWeaponPart__uget_total(this%%))) THEN EXIT REPEAT
     jt_0%% = FNArcedMultiBeamWeaponPart__uget_weaponLayerCircularStaticPool(this%%)
     jt_5%% = jt_0%%

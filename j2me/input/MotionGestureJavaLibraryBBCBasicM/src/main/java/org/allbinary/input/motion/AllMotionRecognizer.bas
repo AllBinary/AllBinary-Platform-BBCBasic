@@ -57,7 +57,7 @@ DEF FNAllMotionRecognizer__new_0
   = this%%
 = 0
 DEF FNAllMotionRecognizer__m_processStartMotionEvent_4__pIIII(this%%, p_x%%, p_y%%, p_deviceId%%, p_modifiers%%)
-  LOCAL l_x%%, l_y%%, l_deviceId%%, l_modifiers%%, l_point%%
+  LOCAL l_x%%, l_y%%, l_deviceId%%, l_modifiers%%, l_point%%, jt_0%%
   l_x%% = p_x%%
   l_y%% = p_y%%
   l_deviceId%% = p_deviceId%%
@@ -72,13 +72,14 @@ DEF FNAllMotionRecognizer__m_processStartMotionEvent_4__pIIII(this%%, p_x%%, p_y
     IF (jexc%% <> 0) THEN = 0
     jv%% = FNjm_setY_1__hI(l_point%%, l_y%%)
     IF (jexc%% <> 0) THEN = 0
-    jv%% = FNjm_processPressedMotionEvent_3__hOII(FNAllMotionRecognizer__uget_motionGestureRecognizer(this%%), l_point%%, l_deviceId%%, l_modifiers%%)
+    jt_0%% = FNAllMotionRecognizer__uget_motionGestureRecognizer(this%%)
+    jv%% = FNjm_processPressedMotionEvent_3__hOII__xCustomGPoint_int_int(jt_0%%, l_point%%, l_deviceId%%, l_modifiers%%)
     IF (jexc%% <> 0) THEN = 0
   ENDIF
   = 0
 = 0
 DEF FNAllMotionRecognizer__m_processEndMotionEvent_4__pIIII(this%%, p_x%%, p_y%%, p_deviceId%%, p_modifiers%%)
-  LOCAL l_x%%, l_y%%, l_deviceId%%, l_modifiers%%, l_point%%
+  LOCAL l_x%%, l_y%%, l_deviceId%%, l_modifiers%%, l_point%%, jt_0%%
   l_x%% = p_x%%
   l_y%% = p_y%%
   l_deviceId%% = p_deviceId%%
@@ -92,7 +93,8 @@ DEF FNAllMotionRecognizer__m_processEndMotionEvent_4__pIIII(this%%, p_x%%, p_y%%
     IF (jexc%% <> 0) THEN = 0
     jv%% = FNjm_setY_1__hI(l_point%%, l_y%%)
     IF (jexc%% <> 0) THEN = 0
-    jv%% = FNjm_processReleasedMotionEvent_3__hOII(FNAllMotionRecognizer__uget_motionGestureRecognizer(this%%), l_point%%, l_deviceId%%, l_modifiers%%)
+    jt_0%% = FNAllMotionRecognizer__uget_motionGestureRecognizer(this%%)
+    jv%% = FNjm_processReleasedMotionEvent_3__hOII__xCustomGPoint_int_int(jt_0%%, l_point%%, l_deviceId%%, l_modifiers%%)
     IF (jexc%% <> 0) THEN = 0
   ENDIF
   IF (FNAllMotionRecognizer__uget_touchButtonProcessing(this%%) <> 0) THEN
@@ -101,7 +103,7 @@ DEF FNAllMotionRecognizer__m_processEndMotionEvent_4__pIIII(this%%, p_x%%, p_y%%
   = 0
 = 0
 DEF FNAllMotionRecognizer__m_processDraggedMotionEvent_4__pIIII(this%%, p_x%%, p_y%%, p_deviceId%%, p_modifiers%%)
-  LOCAL l_x%%, l_y%%, l_deviceId%%, l_modifiers%%, l_point%%
+  LOCAL l_x%%, l_y%%, l_deviceId%%, l_modifiers%%, l_point%%, jt_0%%
   l_x%% = p_x%%
   l_y%% = p_y%%
   l_deviceId%% = p_deviceId%%
@@ -117,13 +119,14 @@ DEF FNAllMotionRecognizer__m_processDraggedMotionEvent_4__pIIII(this%%, p_x%%, p
     IF (jexc%% <> 0) THEN = 0
     jv%% = FNjm_setY_1__hI(l_point%%, l_y%%)
     IF (jexc%% <> 0) THEN = 0
-    jv%% = FNjm_processDraggedMotionEvent_3__hOII(FNAllMotionRecognizer__uget_motionGestureRecognizer(this%%), l_point%%, l_deviceId%%, l_modifiers%%)
+    jt_0%% = FNAllMotionRecognizer__uget_motionGestureRecognizer(this%%)
+    jv%% = FNjm_processDraggedMotionEvent_3__hOII__xCustomGPoint_int_int(jt_0%%, l_point%%, l_deviceId%%, l_modifiers%%)
     IF (jexc%% <> 0) THEN = 0
   ENDIF
   = 0
 = 0
 DEF FNAllMotionRecognizer__m_processMovedMotionEvent_4__pIIII(this%%, p_x%%, p_y%%, p_deviceId%%, p_modifiers%%)
-  LOCAL l_x%%, l_y%%, l_deviceId%%, l_modifiers%%, jt_0%%, l_point%%
+  LOCAL l_x%%, l_y%%, l_deviceId%%, l_modifiers%%, jt_0%%, l_point%%, jt_1%%
   l_x%% = p_x%%
   l_y%% = p_y%%
   l_deviceId%% = p_deviceId%%
@@ -141,13 +144,14 @@ DEF FNAllMotionRecognizer__m_processMovedMotionEvent_4__pIIII(this%%, p_x%%, p_y
     IF (jexc%% <> 0) THEN = 0
     jv%% = FNjm_setY_1__hI(l_point%%, l_y%%)
     IF (jexc%% <> 0) THEN = 0
-    jv%% = FNjm_processMovedMotionEvent_3__hOII(FNAllMotionRecognizer__uget_motionGestureRecognizer(this%%), l_point%%, l_deviceId%%, l_modifiers%%)
+    jt_1%% = FNAllMotionRecognizer__uget_motionGestureRecognizer(this%%)
+    jv%% = FNjm_processMovedMotionEvent_3__hOII__xCustomGPoint_int_int(jt_1%%, l_point%%, l_deviceId%%, l_modifiers%%)
     IF (jexc%% <> 0) THEN = 0
   ENDIF
   = 0
 = 0
 DEF FNAllMotionRecognizer__m_processScrolledMotionEvent_4__pIIII(this%%, p_x%%, p_y%%, p_deviceId%%, p_modifiers%%)
-  LOCAL l_x%%, l_y%%, l_deviceId%%, l_modifiers%%, l_point%%
+  LOCAL l_x%%, l_y%%, l_deviceId%%, l_modifiers%%, l_point%%, jt_0%%
   l_x%% = p_x%%
   l_y%% = p_y%%
   l_deviceId%% = p_deviceId%%
@@ -158,7 +162,8 @@ DEF FNAllMotionRecognizer__m_processScrolledMotionEvent_4__pIIII(this%%, p_x%%, 
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_setY_1__hI(l_point%%, l_y%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_processScrolledMotionEvent_3__hOII(FNAllMotionRecognizer__uget_motionGestureRecognizer(this%%), l_point%%, l_deviceId%%, l_modifiers%%)
+  jt_0%% = FNAllMotionRecognizer__uget_motionGestureRecognizer(this%%)
+  jv%% = FNjm_processScrolledMotionEvent_3__hOII__xCustomGPoint_int_int(jt_0%%, l_point%%, l_deviceId%%, l_modifiers%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

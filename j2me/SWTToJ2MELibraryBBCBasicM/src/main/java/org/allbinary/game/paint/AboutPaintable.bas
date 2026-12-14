@@ -111,7 +111,7 @@ DEF FNAboutPaintable__m_paint_1__pO(this%%, p_graphics%%)
   LOCAL l_graphics%%, l_halfWidth%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, l_infoSize%%, l_index%%, jfirst_N71124%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%
   LOCAL jt_12%%, jt_13%%, jt_14%%, jt_15%%, l_size%%, jfirst_N71377%%, jt_16%%, jt_17%%, jt_18%%, jt_19%%, jt_20%%, jt_21%%, jt_22%%, jt_23%%
   l_graphics%% = p_graphics%%
-  jv%% = FNjm_process_1__hO(FNAboutPaintable__uget_myFontProcessor(this%%), l_graphics%%)
+  jv%% = FNjm_process_1__hO__xGraphics(FNAboutPaintable__uget_myFontProcessor(this%%), l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   l_halfWidth%% = FNjm_getLastHalfWidth_0(FNAboutPaintable__uget_displayInfoSingleton(this%%))
   IF (jexc%% <> 0) THEN = 0

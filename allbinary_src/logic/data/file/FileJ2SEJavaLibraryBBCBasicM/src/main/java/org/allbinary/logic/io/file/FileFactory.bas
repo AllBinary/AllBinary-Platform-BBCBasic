@@ -49,7 +49,7 @@ DEF FNFileFactory__m_getInstance_2__pOS(this%%, p_file%%, p_childFilePath%%)
   LOCAL l_file%%, l_childFilePath%%
   l_file%% = p_file%%
   l_childFilePath%% = p_childFilePath%%
-  = FNAbFile__s_createAbFileWithChild_2__hOS(l_file%%, l_childFilePath%%)
+  = FNAbFile__s_createAbFileWithChild_2__hOS__xAbFile_String(l_file%%, l_childFilePath%%)
   = 0
 = 0
 DEF FNFileFactory__m_isFile_1__pS(this%%, p_path%%)

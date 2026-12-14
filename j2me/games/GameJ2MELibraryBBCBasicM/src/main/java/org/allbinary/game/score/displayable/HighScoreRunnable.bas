@@ -57,7 +57,7 @@ DEF FNHighScoreRunnable__m_run_0(this%%)
     jt_1%% = FNjgetf_RUN(l_commonStrings%%)
     jv%% = FNjm_putF_3__hSOS(jt_2%%, jt_3%%, jt_4%%, jt_1%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
-    jv%% = FNjm_onChangeRepaint_1__hO(FNjgetf_repaintBehavior(l_highScoresCanvas%%), l_highScoresCanvas%%)
+    jv%% = FNjm_onChangeRepaint_1__hO__xHighScoresCanvas(FNjgetf_repaintBehavior(l_highScoresCanvas%%), l_highScoresCanvas%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     IF ((((l_isHTML%% <> 0) = 0) AND 1) <> 0) THEN
       WHILE ((((FNjgetf_hasPainted(l_highScoresCanvas%%) <> 0) = 0) AND 1) <> 0)

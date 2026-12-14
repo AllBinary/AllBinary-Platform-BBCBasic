@@ -56,7 +56,7 @@ DEF FNGameMidletStateFactory__m_setCurrentGameState_1__pO(this%%, p_currentGameS
   jt_6%% = jt_3%%
   jt_0%% = FNjm_append_1__hS(FNjm_append_1__hS(FNStringMaker__new_0, FNjgetf_CURRENT(FNCommonLabels__s_getInstance_0)), FNjr_str(jls_546d49effc3a47ee%%))
   jt_2%% = jt_0%%
-  jt_1%% = FNjm_toString_1__hO(FNStringUtil__s_getInstance_0, l_currentGameState%%)
+  jt_1%% = FNjm_toString_1__hO__xGameState(FNStringUtil__s_getInstance_0, l_currentGameState%%)
   jt_4%% = FNjm_toString_0(FNjm_append_1__hS(jt_2%%, jt_1%%))
   jt_7%% = jt_4%%
   jt_8%% = this%%

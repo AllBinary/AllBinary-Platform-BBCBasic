@@ -38,7 +38,7 @@ DEF FNTerrainEventListener__m_onTerrainEvent_1__pO(this%%, p_terrainEvent%%)
   l_terrainEvent%% = p_terrainEvent%%
   jv%% = FNjm_clear_0(FNTerrainEventListener__uget_list(this%%))
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_add_1__hO(FNTerrainEventListener__uget_list(this%%), l_terrainEvent%%)
+  jv%% = FNjm_add_1__hO__xTerrainEvent(FNTerrainEventListener__uget_list(this%%), l_terrainEvent%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

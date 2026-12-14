@@ -120,7 +120,7 @@ DEF FNStartCanvas__init_7(this%%, p_abeClientInformation%%, p_commandListener%%,
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNStartCanvas__uset_overlayPaintable(this%%, l_overlayPaintable%%)
   jv%% = FNStartCanvas__uset_highScoresFactoryInterface(this%%, l_highScoresFactoryInterface%%)
-  jv%% = FNjm_setDefaultPaintableInterface_1__hO(this%%, l_paintable%%)
+  jv%% = FNjm_setDefaultPaintableInterface_1__hO__xPaintable(this%%, l_paintable%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_setPaintableInterface_1__hO(this%%, FNjm_getDefaultPaintableInterface_0(this%%))
   IF (jexc%% <> 0) THEN = 0
@@ -170,7 +170,7 @@ DEF FNStartCanvas__m_onDisplayChangeEvent_1__pO(this%%, p_displayChangeEvent%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
       l_rectangle%% = FNjm_createFormRectangle_0(FNStartCanvas__uget_formUtil(this%%))
       IF (jexc%% <> 0) THEN EXIT REPEAT
-      jv%% = FNjm_init_2__hOO(l_scrollSelectionForm%%, l_rectangle%%, l_formType%%)
+      jv%% = FNjm_init_2__hOO__xRectangle_FormType(l_scrollSelectionForm%%, l_rectangle%%, l_formType%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
     ENDIF
     jv%% = FNjm_init_0(FNStartCanvas__uget_overlayPaintable(this%%))
@@ -221,7 +221,7 @@ DEF FNStartCanvas__m_getCustomCommands_0(this%%)
       IF (jexc%% <> 0) THEN = 0
       jt_1%% = (FNjm_size_0(l_list%%) > 0)
       IF jt_1%% THEN
-        jt_1%% = ((((FNjm_isPurchased_1__hO(l_inApplicationPurchaseFactory%%, FNjm_get_1__hI(l_list%%, 0)) <> 0) = 0) AND 1) <> 0)
+        jt_1%% = ((((FNjm_isPurchased_1__hO__xLockableFeature(l_inApplicationPurchaseFactory%%, FNjm_get_1__hI(l_list%%, 0)) <> 0) = 0) AND 1) <> 0)
       ENDIF
       IF jt_1%% THEN
         jv%% = FNjm_add_1__hU(l_commandList%%, FNjgetf_BUY_COMMAND(l_gameCommandsFactory%%))
@@ -266,7 +266,7 @@ DEF FNStartCanvas__m_getCustomCommands_0(this%%)
   = 0
 = 0
 DEF FNStartCanvas__m_initCommands_1__pO(this%%, p_cmdListener%%)
-  LOCAL l_cmdListener%%, l_commandArray%%, l_size%%, l_index%%, jfirst_N100178%%
+  LOCAL l_cmdListener%%, l_commandArray%%, l_size%%, l_index%%, jfirst_N100746%%
   l_cmdListener%% = p_cmdListener%%
   jv%% = FNjm_removeAllCommands_0(this%%)
   IF (jexc%% <> 0) THEN = 0
@@ -274,20 +274,20 @@ DEF FNStartCanvas__m_initCommands_1__pO(this%%, p_cmdListener%%)
   IF (jexc%% <> 0) THEN = 0
   l_size%% = FNjr_alen(l_commandArray%%)
   l_index%% = 0
-  jfirst_N100178%% = TRUE
+  jfirst_N100746%% = TRUE
   REPEAT
-    IF (NOT jfirst_N100178%%) THEN
+    IF (NOT jfirst_N100746%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N100178%% = FALSE
+    jfirst_N100746%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
-    jv%% = FNjm_addCommand_1__hO(this%%, FNjr_aget(l_commandArray%%, l_index%%))
+    jv%% = FNjm_addCommand_1__hO__xCommand(this%%, FNjr_aget(l_commandArray%%, l_index%%))
     IF (jexc%% <> 0) THEN EXIT REPEAT
   UNTIL FALSE
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNCustomGameMenuUtil__s_add_1__hO(this%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_setCommandListener_1__hO(this%%, l_cmdListener%%)
+  jv%% = FNjm_setCommandListener_1__hO__xCommandListener(this%%, l_cmdListener%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
@@ -389,7 +389,7 @@ DEF FNStartCanvas__m_addGameKeyEvent_2__pIZ(this%%, p_keyCode%%, p_repeated%%)
     IF (l_gameKey%% <> FNStartCanvas__uget_NONE(this%%)) THEN
       l_gameKeyEvent%% = FNjm_getInstanceForInput_2__hOO(FNStartCanvas__uget_gameKeyEventFactory(this%%), this%%, l_gameKey%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
-      jv%% = FNjm_fireEvent_1__hO(FNDownGameKeyEventHandler__s_getInstance_0, l_gameKeyEvent%%)
+      jv%% = FNjm_fireEvent_1__hO__xGameKeyEvent(FNDownGameKeyEventHandler__s_getInstance_0, l_gameKeyEvent%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
     ELSE
       jt_1%% = FNStartCanvas__uget_logUtil(this%%)
@@ -433,7 +433,7 @@ DEF FNStartCanvas__m_removeGameKeyEvent_2__pIZ(this%%, p_keyCode%%, p_repeated%%
     IF (l_gameKey%% <> FNStartCanvas__uget_NONE(this%%)) THEN
       l_gameKeyEvent%% = FNjm_getInstanceForInput_2__hOO(FNStartCanvas__uget_gameKeyEventFactory(this%%), this%%, l_gameKey%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
-      jv%% = FNjm_fireEvent_1__hO(FNUpGameKeyEventHandler__s_getInstance_0, l_gameKeyEvent%%)
+      jv%% = FNjm_fireEvent_1__hO__xGameKeyEvent(FNUpGameKeyEventHandler__s_getInstance_0, l_gameKeyEvent%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
     ELSE
       jt_1%% = FNStartCanvas__uget_logUtil(this%%)
@@ -526,26 +526,26 @@ DEF FNStartCanvas__m_setHighScoreSubmitted_1__pZ(this%%, p_isNotUsed%%)
 DEF FNStartCanvas__m_paint_1__pO(this%%, p_graphics%%)
   LOCAL l_graphics%%
   l_graphics%% = p_graphics%%
-  jv%% = FNjm_paint_1__hO(FNStartCanvas__uget_paintableInterface(this%%), l_graphics%%)
+  jv%% = FNjm_paint_1__hO__xGraphics(FNStartCanvas__uget_paintableInterface(this%%), l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_paintXY_3__hOII(FNStartCanvas__uget_paintedSpecialAnimationInterface(this%%), l_graphics%%, 0, 0)
+  jv%% = FNjm_paintXY_3__hOII__xGraphics_int_int(FNStartCanvas__uget_paintedSpecialAnimationInterface(this%%), l_graphics%%, 0, 0)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_paint_1__hO(FNStartCanvas__uget_highScoresPaintable(this%%), l_graphics%%)
+  jv%% = FNjm_paint_1__hO__xGraphics(FNStartCanvas__uget_highScoresPaintable(this%%), l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_paint_1__hO(FNjm_getBasicGameDemoPaintable_0(this%%), l_graphics%%)
+  jv%% = FNjm_paint_1__hO__xGraphics(FNjm_getBasicGameDemoPaintable_0(this%%), l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_paint_1__hO(FNStartCanvas__uget_overlayPaintable(this%%), l_graphics%%)
+  jv%% = FNjm_paint_1__hO__xGraphics(FNStartCanvas__uget_overlayPaintable(this%%), l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_paint_1__hO(FNStartCanvas__uget_progressPaintable(this%%), l_graphics%%)
+  jv%% = FNjm_paint_1__hO__xGraphics(FNStartCanvas__uget_progressPaintable(this%%), l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
 DEF FNStartCanvas__m_paintThreed_1__pO(this%%, p_graphics%%)
   LOCAL l_graphics%%
   l_graphics%% = p_graphics%%
-  jv%% = FNjm_paintThreed_1__hO(FNStartCanvas__uget_paintableInterface(this%%), l_graphics%%)
+  jv%% = FNjm_paintThreed_1__hO__xGraphics(FNStartCanvas__uget_paintableInterface(this%%), l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_paintThreedXYZ_4__hOIII(FNStartCanvas__uget_paintedSpecialAnimationInterface(this%%), l_graphics%%, 0, 0, 0)
+  jv%% = FNjm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(FNStartCanvas__uget_paintedSpecialAnimationInterface(this%%), l_graphics%%, 0, 0, 0)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
@@ -569,7 +569,7 @@ DEF FNStartCanvas__m_demoStateChange_0(this%%)
         IF (l_highScores%% = FNNullHighScoresSingletonFactory__s_getInstance_0) THEN
           l_newState%% = 0
         ELSE
-          jv%% = FNjm_setHighScores_1__hO(FNjm_getRealHighScoresPaintable_0(this%%), l_highScores%%)
+          jv%% = FNjm_setHighScores_1__hO__xHighScores(FNjm_getRealHighScoresPaintable_0(this%%), l_highScores%%)
           IF (jexc%% <> 0) THEN = 0
         ENDIF
       ENDIF

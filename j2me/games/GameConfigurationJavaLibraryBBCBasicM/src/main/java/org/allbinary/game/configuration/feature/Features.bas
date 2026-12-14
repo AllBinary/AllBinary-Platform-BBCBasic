@@ -58,25 +58,28 @@ DEF FNFeatures__new_0
 DEF FNFeatures__m_addDefault_1__pO(this%%, p_gameFeature%%)
   LOCAL l_gameFeature%%
   l_gameFeature%% = p_gameFeature%%
-  jv%% = FNjm_add_1__hO(this%%, l_gameFeature%%)
+  jv%% = FNjm_add_1__hO__xFeature(this%%, l_gameFeature%%)
   IF (jexc%% <> 0) THEN = 0
-  IF ((((FNjm_contains_1__hO(FNFeatures__uget_defaultList(this%%), l_gameFeature%%) <> 0) = 0) AND 1) <> 0) THEN
-    jv%% = FNjm_add_1__hO(FNFeatures__uget_defaultList(this%%), l_gameFeature%%)
+  IF ((((FNjm_contains_1__hO__xFeature(FNFeatures__uget_defaultList(this%%), l_gameFeature%%) <> 0) = 0) AND 1) <> 0) THEN
+    jv%% = FNjm_add_1__hO__xFeature(FNFeatures__uget_defaultList(this%%), l_gameFeature%%)
     IF (jexc%% <> 0) THEN = 0
   ENDIF
   = 0
 = 0
 DEF FNFeatures__m_add_1__pO(this%%, p_gameFeature%%)
-  LOCAL l_gameFeature%%, jt_0%%, jt_1%%
+  LOCAL l_gameFeature%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%
   l_gameFeature%% = p_gameFeature%%
-  IF ((((FNjm_contains_1__hO(FNFeatures__uget_list(this%%), l_gameFeature%%) <> 0) = 0) AND 1) <> 0) THEN
+  IF ((((FNjm_contains_1__hO__xFeature(FNFeatures__uget_list(this%%), l_gameFeature%%) <> 0) = 0) AND 1) <> 0) THEN
     jt_1%% = FNFeatures__uget_logUtil(this%%)
     jt_0%% = FNjm_append_1__hS(FNjm_append_1__hS(FNStringMaker__new_0, FNjgetf_START_LABEL(FNCommonLabels__s_getInstance_0)), FNjm_toString_0(l_gameFeature%%))
     jv%% = FNjm_putF_3__hSOS(jt_1%%, FNjm_toString_0(jt_0%%), this%%, FNjgetf_ADD(FNFeatures__uget_commonStrings(this%%)))
     IF (jexc%% <> 0) THEN = 0
-    jv%% = FNjm_add_1__hO(FNFeatures__uget_list(this%%), l_gameFeature%%)
+    jv%% = FNjm_add_1__hO__xFeature(FNFeatures__uget_list(this%%), l_gameFeature%%)
     IF (jexc%% <> 0) THEN = 0
-    jv%% = FNjm_fireEvent_1__hO(FNGameFeatureEventHandler__s_getInstance_0, FNGameFeatureEvent__new_2(l_gameFeature%%, FNjm_toString_0(l_gameFeature%%)))
+    jt_2%% = FNGameFeatureEventHandler__s_getInstance_0
+    jt_4%% = jt_2%%
+    jt_3%% = FNGameFeatureEvent__new_2(l_gameFeature%%, FNjm_toString_0(l_gameFeature%%))
+    jv%% = FNjm_fireEvent_1__hO__xGameFeatureEvent(jt_4%%, jt_3%%)
     IF (jexc%% <> 0) THEN = 0
   ENDIF
   = 0
@@ -88,16 +91,16 @@ DEF FNFeatures__m_removeDefault_1__pO(this%%, p_gameFeature%%)
   jt_0%% = FNjm_append_1__hS(FNjm_append_1__hS(FNStringMaker__new_0, FNjgetf_START_LABEL(FNCommonLabels__s_getInstance_0)), FNjm_toString_0(l_gameFeature%%))
   jv%% = FNjm_putF_3__hSOS(jt_1%%, FNjm_toString_0(jt_0%%), this%%, FNjr_str(jls_d1a550e80e06e49f%%))
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_remove_1__hO(this%%, l_gameFeature%%)
+  jv%% = FNjm_remove_1__hO__xFeature(this%%, l_gameFeature%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_remove_1__hO(FNFeatures__uget_defaultList(this%%), l_gameFeature%%)
+  jv%% = FNjm_remove_1__hO__xFeature(FNFeatures__uget_defaultList(this%%), l_gameFeature%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
 DEF FNFeatures__m_remove_1__pO(this%%, p_gameFeature%%)
-  LOCAL l_gameFeature%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%
+  LOCAL l_gameFeature%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%
   l_gameFeature%% = p_gameFeature%%
-  IF (FNjm_contains_1__hO(FNFeatures__uget_list(this%%), l_gameFeature%%) <> 0) THEN
+  IF (FNjm_contains_1__hO__xFeature(FNFeatures__uget_list(this%%), l_gameFeature%%) <> 0) THEN
     jt_0%% = FNFeatures__uget_logUtil(this%%)
     jt_3%% = jt_0%%
     jt_1%% = FNjgetf_START(FNFeatures__uget_commonStrings(this%%))
@@ -106,9 +109,12 @@ DEF FNFeatures__m_remove_1__pO(this%%, p_gameFeature%%)
     jt_2%% = FNjgetf_REMOVE(FNFeatures__uget_commonStrings(this%%))
     jv%% = FNjm_putF_3__hSOS(jt_3%%, jt_4%%, jt_5%%, jt_2%%)
     IF (jexc%% <> 0) THEN = 0
-    jv%% = FNjm_remove_1__hO(FNFeatures__uget_list(this%%), l_gameFeature%%)
+    jv%% = FNjm_remove_1__hO__xFeature(FNFeatures__uget_list(this%%), l_gameFeature%%)
     IF (jexc%% <> 0) THEN = 0
-    jv%% = FNjm_fireEvent_1__hO(FNGameFeatureEventHandler__s_getInstance_0, FNGameFeatureEvent__new_2(l_gameFeature%%, FNjm_toString_0(l_gameFeature%%)))
+    jt_6%% = FNGameFeatureEventHandler__s_getInstance_0
+    jt_8%% = jt_6%%
+    jt_7%% = FNGameFeatureEvent__new_2(l_gameFeature%%, FNjm_toString_0(l_gameFeature%%))
+    jv%% = FNjm_fireEvent_1__hO__xGameFeatureEvent(jt_8%%, jt_7%%)
     IF (jexc%% <> 0) THEN = 0
   ENDIF
   = 0
@@ -182,23 +188,23 @@ DEF FNFeatures__m_init_0(this%%)
 DEF FNFeatures__m_isDefault_1__pO(this%%, p_gameFeature%%)
   LOCAL l_gameFeature%%
   l_gameFeature%% = p_gameFeature%%
-  = FNjm_contains_1__hO(FNFeatures__uget_defaultList(this%%), l_gameFeature%%)
+  = FNjm_contains_1__hO__xFeature(FNFeatures__uget_defaultList(this%%), l_gameFeature%%)
   = 0
 = 0
 DEF FNFeatures__m_isFeature_1__pO(this%%, p_gameFeature%%)
   LOCAL l_gameFeature%%
   l_gameFeature%% = p_gameFeature%%
-  = FNjm_contains_1__hO(FNFeatures__uget_list(this%%), l_gameFeature%%)
+  = FNjm_contains_1__hO__xFeature(FNFeatures__uget_list(this%%), l_gameFeature%%)
   = 0
 = 0
 DEF FNFeatures__m_toggle_1__pO(this%%, p_gameFeature%%)
   LOCAL l_gameFeature%%
   l_gameFeature%% = p_gameFeature%%
-  IF (FNjm_isFeature_1__hO(this%%, l_gameFeature%%) <> 0) THEN
-    jv%% = FNjm_remove_1__hO(this%%, l_gameFeature%%)
+  IF (FNjm_isFeature_1__hO__xFeature(this%%, l_gameFeature%%) <> 0) THEN
+    jv%% = FNjm_remove_1__hO__xFeature(this%%, l_gameFeature%%)
     IF (jexc%% <> 0) THEN = 0
   ELSE
-    jv%% = FNjm_add_1__hO(this%%, l_gameFeature%%)
+    jv%% = FNjm_add_1__hO__xFeature(this%%, l_gameFeature%%)
     IF (jexc%% <> 0) THEN = 0
   ENDIF
   = 0

@@ -109,17 +109,17 @@ DEF FNBasicTouchInputFactory__m_init_1__pO(this%%, p_inputToGameKeyMapping%%)
     IF (jexc%% <> 0) THEN = 0
     jv%% = FNjm_add_1__hO(FNBasicTouchInputFactory__uget_list(this%%), FNBasicTouchInputFactory__uget_DOWN(this%%))
     IF (jexc%% <> 0) THEN = 0
-    jv%% = FNjm_add_1__hO(FNBasicTouchInputFactory__uget_list(this%%), FNBasicTouchInputFactory__uget_SPECIAL_BUTTON_TWO(this%%))
+    jv%% = FNjm_add_1__hO__xTouchButtonInput(FNBasicTouchInputFactory__uget_list(this%%), FNBasicTouchInputFactory__uget_SPECIAL_BUTTON_TWO(this%%))
     IF (jexc%% <> 0) THEN = 0
-    jv%% = FNjm_add_1__hO(FNBasicTouchInputFactory__uget_list(this%%), FNBasicTouchInputFactory__uget_SPECIAL_BUTTON_FOUR(this%%))
+    jv%% = FNjm_add_1__hO__xTouchButtonInput(FNBasicTouchInputFactory__uget_list(this%%), FNBasicTouchInputFactory__uget_SPECIAL_BUTTON_FOUR(this%%))
     IF (jexc%% <> 0) THEN = 0
-    jv%% = FNjm_add_1__hO(FNBasicTouchInputFactory__uget_list(this%%), FNBasicTouchInputFactory__uget_SPECIAL_BUTTON_THREE(this%%))
+    jv%% = FNjm_add_1__hO__xTouchButtonInput(FNBasicTouchInputFactory__uget_list(this%%), FNBasicTouchInputFactory__uget_SPECIAL_BUTTON_THREE(this%%))
     IF (jexc%% <> 0) THEN = 0
-    jv%% = FNjm_add_1__hO(FNBasicTouchInputFactory__uget_list(this%%), FNBasicTouchInputFactory__uget_SPECIAL_BUTTON_ONE(this%%))
+    jv%% = FNjm_add_1__hO__xTouchButtonInput(FNBasicTouchInputFactory__uget_list(this%%), FNBasicTouchInputFactory__uget_SPECIAL_BUTTON_ONE(this%%))
     IF (jexc%% <> 0) THEN = 0
-    jv%% = FNjm_add_1__hO(FNBasicTouchInputFactory__uget_list(this%%), FNBasicTouchInputFactory__uget_SPECIAL_BUTTON_FIVE(this%%))
+    jv%% = FNjm_add_1__hO__xTouchButtonInput(FNBasicTouchInputFactory__uget_list(this%%), FNBasicTouchInputFactory__uget_SPECIAL_BUTTON_FIVE(this%%))
     IF (jexc%% <> 0) THEN = 0
-    jv%% = FNjm_add_1__hO(FNBasicTouchInputFactory__uget_list(this%%), FNBasicTouchInputFactory__uget_SPECIAL_BUTTON_SIX(this%%))
+    jv%% = FNjm_add_1__hO__xTouchButtonInput(FNBasicTouchInputFactory__uget_list(this%%), FNBasicTouchInputFactory__uget_SPECIAL_BUTTON_SIX(this%%))
     IF (jexc%% <> 0) THEN = 0
     jv%% = FNjm_updateAllList_2__hOO(this%%, FNBasicTouchInputFactory__uget_list(this%%), l_inputToGameKeyMapping%%)
     IF (jexc%% <> 0) THEN = 0
@@ -151,7 +151,7 @@ DEF FNBasicTouchInputFactory__m_updateAllList_2__pOO(this%%, p_list%%, p_inputTo
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
     l_touchButtonInput%% = FNjm_get_1__hI(l_list%%, l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
-    jv%% = FNjm_update_1__hO(l_touchButtonInput%%, l_inputToGameKeyMapping%%)
+    jv%% = FNjm_update_1__hO__xInputToGameKeyMapping(l_touchButtonInput%%, l_inputToGameKeyMapping%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
   UNTIL FALSE
   IF (jexc%% <> 0) THEN = 0

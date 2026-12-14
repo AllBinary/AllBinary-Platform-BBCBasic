@@ -42,7 +42,7 @@ DEF FNAdvancedRTSLayerUtil__s_getInstance_0
 DEF FNAdvancedRTSLayerUtil__m_createFakeRTSLayerHashtable_1__pO(this%%, p_baseRaceTrackGeographicMap%%)
   LOCAL l_baseRaceTrackGeographicMap%%, l_hashtable%%
   l_baseRaceTrackGeographicMap%% = p_baseRaceTrackGeographicMap%%
-  l_hashtable%% = FNjm_createFakeRTSLayerHashtable_1__hO(FNRTSLayerUtil__s_getInstance_0, l_baseRaceTrackGeographicMap%%)
+  l_hashtable%% = FNjm_createFakeRTSLayerHashtable_1__hO__xBaseRaceTrackGeographicMap(FNRTSLayerUtil__s_getInstance_0, l_baseRaceTrackGeographicMap%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_put_2__hUU(l_hashtable%%, FNWorkWaypoint__sget_ID, FNjm_getAt_1__hI(FNSmallIntegerSingletonFactory__s_getInstance_0, 50))
   IF (jexc%% <> 0) THEN = 0

@@ -115,7 +115,7 @@ DEF FNAbFileSystem__m_readAsString_2__pSA(this%%, p_fileName%%, p_bytes%%)
   ENDIF
   jsave_N70261%% = jexc%%
   jexc%% = 0
-  jv%% = FNjm_close_1__hO(this%%, l_closeable%%)
+  jv%% = FNjm_close_1__hO__xAny(this%%, l_closeable%%)
   IF (jexc%% <> 0) THEN = 0
   IF (jexc%% = 0) THEN
     jexc%% = jsave_N70261%%

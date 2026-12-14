@@ -48,7 +48,7 @@ DEF FNAllBinaryJ2METiledLayer__new_4(p_dataId%%, p_tiledLayer%%, p_mapTwoDArray%
 DEF FNAllBinaryJ2METiledLayer__m_paint_1__pO(this%%, p_graphics%%)
   LOCAL l_graphics%%
   l_graphics%% = p_graphics%%
-  jv%% = FNjm_paint_1__hO(FNAllBinaryJ2METiledLayer__uget_tiledLayerP(this%%), l_graphics%%)
+  jv%% = FNjm_paint_1__hO__xGraphics(FNAllBinaryJ2METiledLayer__uget_tiledLayerP(this%%), l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
@@ -123,7 +123,7 @@ DEF FNAllBinaryJ2METiledLayer__m_paintDebug_1__pO(this%%, p_graphics%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
   UNTIL FALSE
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_setFont_1__hO(l_graphics%%, l_font%%)
+  jv%% = FNjm_setFont_1__hO__xFont(l_graphics%%, l_font%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

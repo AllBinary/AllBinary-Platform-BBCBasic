@@ -43,91 +43,91 @@ DEF FNAdvancedPlayerOwnedRTSLayers__new_0
 DEF FNAdvancedPlayerOwnedRTSLayers__m_addUnit_1__pO(this%%, p_rtsLayer%%)
   LOCAL l_rtsLayer%%
   l_rtsLayer%% = p_rtsLayer%%
-  jv%% = FNjm_add_1__hO(FNAdvancedPlayerOwnedRTSLayers__uget_unitsList(this%%), l_rtsLayer%%)
+  jv%% = FNjm_add_1__hO__xRTSLayer(FNAdvancedPlayerOwnedRTSLayers__uget_unitsList(this%%), l_rtsLayer%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_add_1__hO(FNAdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this%%), l_rtsLayer%%)
+  jv%% = FNjm_add_1__hO__xRTSLayer(FNAdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this%%), l_rtsLayer%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
 DEF FNAdvancedPlayerOwnedRTSLayers__m_addWaypoint_1__pO(this%%, p_rtsLayer%%)
   LOCAL l_rtsLayer%%
   l_rtsLayer%% = p_rtsLayer%%
-  jv%% = FNjm_add_1__hO(FNAdvancedPlayerOwnedRTSLayers__uget_waypointsList(this%%), l_rtsLayer%%)
+  jv%% = FNjm_add_1__hO__xRTSLayer(FNAdvancedPlayerOwnedRTSLayers__uget_waypointsList(this%%), l_rtsLayer%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_add_1__hO(FNAdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this%%), l_rtsLayer%%)
+  jv%% = FNjm_add_1__hO__xRTSLayer(FNAdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this%%), l_rtsLayer%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
 DEF FNAdvancedPlayerOwnedRTSLayers__m_addBase_1__pO(this%%, p_rtsLayer%%)
   LOCAL l_rtsLayer%%
   l_rtsLayer%% = p_rtsLayer%%
-  jv%% = FNjm_add_1__hO(FNAdvancedPlayerOwnedRTSLayers__uget_baseList(this%%), l_rtsLayer%%)
+  jv%% = FNjm_add_1__hO__xRTSLayer(FNAdvancedPlayerOwnedRTSLayers__uget_baseList(this%%), l_rtsLayer%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_add_1__hO(FNAdvancedPlayerOwnedRTSLayers__uget_buildingList(this%%), l_rtsLayer%%)
+  jv%% = FNjm_add_1__hO__xRTSLayer(FNAdvancedPlayerOwnedRTSLayers__uget_buildingList(this%%), l_rtsLayer%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_add_1__hO(FNAdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this%%), l_rtsLayer%%)
+  jv%% = FNjm_add_1__hO__xRTSLayer(FNAdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this%%), l_rtsLayer%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
 DEF FNAdvancedPlayerOwnedRTSLayers__m_addGarrison_1__pO(this%%, p_rtsLayer%%)
   LOCAL l_rtsLayer%%
   l_rtsLayer%% = p_rtsLayer%%
-  jv%% = FNjm_add_1__hO(FNAdvancedPlayerOwnedRTSLayers__uget_garrisonList(this%%), l_rtsLayer%%)
+  jv%% = FNjm_add_1__hO__xRTSLayer(FNAdvancedPlayerOwnedRTSLayers__uget_garrisonList(this%%), l_rtsLayer%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_add_1__hO(FNAdvancedPlayerOwnedRTSLayers__uget_buildingList(this%%), l_rtsLayer%%)
+  jv%% = FNjm_add_1__hO__xRTSLayer(FNAdvancedPlayerOwnedRTSLayers__uget_buildingList(this%%), l_rtsLayer%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_add_1__hO(FNAdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this%%), l_rtsLayer%%)
+  jv%% = FNjm_add_1__hO__xRTSLayer(FNAdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this%%), l_rtsLayer%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
 DEF FNAdvancedPlayerOwnedRTSLayers__m_addHouse_1__pO(this%%, p_rtsLayer%%)
   LOCAL l_rtsLayer%%
   l_rtsLayer%% = p_rtsLayer%%
-  jv%% = FNjm_add_1__hO(FNAdvancedPlayerOwnedRTSLayers__uget_houseList(this%%), l_rtsLayer%%)
+  jv%% = FNjm_add_1__hO__xRTSLayer(FNAdvancedPlayerOwnedRTSLayers__uget_houseList(this%%), l_rtsLayer%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_add_1__hO(FNAdvancedPlayerOwnedRTSLayers__uget_buildingList(this%%), l_rtsLayer%%)
+  jv%% = FNjm_add_1__hO__xRTSLayer(FNAdvancedPlayerOwnedRTSLayers__uget_buildingList(this%%), l_rtsLayer%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_add_1__hO(FNAdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this%%), l_rtsLayer%%)
+  jv%% = FNjm_add_1__hO__xRTSLayer(FNAdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this%%), l_rtsLayer%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
 DEF FNAdvancedPlayerOwnedRTSLayers__m_addLab_1__pO(this%%, p_rtsLayer%%)
   LOCAL l_rtsLayer%%
   l_rtsLayer%% = p_rtsLayer%%
-  jv%% = FNjm_add_1__hO(FNAdvancedPlayerOwnedRTSLayers__uget_labList(this%%), l_rtsLayer%%)
+  jv%% = FNjm_add_1__hO__xRTSLayer(FNAdvancedPlayerOwnedRTSLayers__uget_labList(this%%), l_rtsLayer%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_add_1__hO(FNAdvancedPlayerOwnedRTSLayers__uget_buildingList(this%%), l_rtsLayer%%)
+  jv%% = FNjm_add_1__hO__xRTSLayer(FNAdvancedPlayerOwnedRTSLayers__uget_buildingList(this%%), l_rtsLayer%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_add_1__hO(FNAdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this%%), l_rtsLayer%%)
+  jv%% = FNjm_add_1__hO__xRTSLayer(FNAdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this%%), l_rtsLayer%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
 DEF FNAdvancedPlayerOwnedRTSLayers__m_addFactory_1__pO(this%%, p_rtsLayer%%)
   LOCAL l_rtsLayer%%
   l_rtsLayer%% = p_rtsLayer%%
-  jv%% = FNjm_add_1__hO(FNAdvancedPlayerOwnedRTSLayers__uget_factoryList(this%%), l_rtsLayer%%)
+  jv%% = FNjm_add_1__hO__xRTSLayer(FNAdvancedPlayerOwnedRTSLayers__uget_factoryList(this%%), l_rtsLayer%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_add_1__hO(FNAdvancedPlayerOwnedRTSLayers__uget_buildingList(this%%), l_rtsLayer%%)
+  jv%% = FNjm_add_1__hO__xRTSLayer(FNAdvancedPlayerOwnedRTSLayers__uget_buildingList(this%%), l_rtsLayer%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_add_1__hO(FNAdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this%%), l_rtsLayer%%)
+  jv%% = FNjm_add_1__hO__xRTSLayer(FNAdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this%%), l_rtsLayer%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
 DEF FNAdvancedPlayerOwnedRTSLayers__m_removeUnit_1__pO(this%%, p_gameLayer%%)
   LOCAL l_gameLayer%%
   l_gameLayer%% = p_gameLayer%%
-  jv%% = FNjm_remove_1__hO(FNAdvancedPlayerOwnedRTSLayers__uget_unitsList(this%%), l_gameLayer%%)
+  jv%% = FNjm_remove_1__hO__xAllBinaryGameLayer(FNAdvancedPlayerOwnedRTSLayers__uget_unitsList(this%%), l_gameLayer%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_remove_1__hO(FNAdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this%%), l_gameLayer%%)
+  jv%% = FNjm_remove_1__hO__xAllBinaryGameLayer(FNAdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this%%), l_gameLayer%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
 DEF FNAdvancedPlayerOwnedRTSLayers__m_removeWaypoint_1__pO(this%%, p_gameLayer%%)
   LOCAL l_gameLayer%%
   l_gameLayer%% = p_gameLayer%%
-  jv%% = FNjm_remove_1__hO(FNAdvancedPlayerOwnedRTSLayers__uget_waypointsList(this%%), l_gameLayer%%)
+  jv%% = FNjm_remove_1__hO__xAllBinaryGameLayer(FNAdvancedPlayerOwnedRTSLayers__uget_waypointsList(this%%), l_gameLayer%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_remove_1__hO(FNAdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this%%), l_gameLayer%%)
+  jv%% = FNjm_remove_1__hO__xAllBinaryGameLayer(FNAdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this%%), l_gameLayer%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
@@ -173,26 +173,26 @@ DEF FNAdvancedPlayerOwnedRTSLayers__m_getTotalBuildings_0(this%%)
 DEF FNAdvancedPlayerOwnedRTSLayers__m_removeBuilding_1__pO(this%%, p_layerInterface%%)
   LOCAL l_layerInterface%%
   l_layerInterface%% = p_layerInterface%%
-  jv%% = FNjm_add_1__hO(FNAdvancedPlayerOwnedRTSLayers__uget_buildingList(this%%), l_layerInterface%%)
+  jv%% = FNjm_add_1__hO__xAllBinaryGameLayer(FNAdvancedPlayerOwnedRTSLayers__uget_buildingList(this%%), l_layerInterface%%)
   IF (jexc%% <> 0) THEN = 0
-  IF (FNjm_remove_1__hO(FNjm_getBaseList_0(this%%), l_layerInterface%%) <> 0) THEN
-    jv%% = FNjm_remove_1__hO(FNAdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this%%), l_layerInterface%%)
+  IF (FNjm_remove_1__hO__xAllBinaryGameLayer(FNjm_getBaseList_0(this%%), l_layerInterface%%) <> 0) THEN
+    jv%% = FNjm_remove_1__hO__xAllBinaryGameLayer(FNAdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this%%), l_layerInterface%%)
     IF (jexc%% <> 0) THEN = 0
   ELSE
-    IF (FNjm_remove_1__hO(FNjm_getFactoryList_0(this%%), l_layerInterface%%) <> 0) THEN
-      jv%% = FNjm_remove_1__hO(FNAdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this%%), l_layerInterface%%)
+    IF (FNjm_remove_1__hO__xAllBinaryGameLayer(FNjm_getFactoryList_0(this%%), l_layerInterface%%) <> 0) THEN
+      jv%% = FNjm_remove_1__hO__xAllBinaryGameLayer(FNAdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this%%), l_layerInterface%%)
       IF (jexc%% <> 0) THEN = 0
     ELSE
-      IF (FNjm_remove_1__hO(FNjm_getGarrisonList_0(this%%), l_layerInterface%%) <> 0) THEN
-        jv%% = FNjm_remove_1__hO(FNAdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this%%), l_layerInterface%%)
+      IF (FNjm_remove_1__hO__xAllBinaryGameLayer(FNjm_getGarrisonList_0(this%%), l_layerInterface%%) <> 0) THEN
+        jv%% = FNjm_remove_1__hO__xAllBinaryGameLayer(FNAdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this%%), l_layerInterface%%)
         IF (jexc%% <> 0) THEN = 0
       ELSE
-        IF (FNjm_remove_1__hO(FNjm_getLabList_0(this%%), l_layerInterface%%) <> 0) THEN
-          jv%% = FNjm_remove_1__hO(FNAdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this%%), l_layerInterface%%)
+        IF (FNjm_remove_1__hO__xAllBinaryGameLayer(FNjm_getLabList_0(this%%), l_layerInterface%%) <> 0) THEN
+          jv%% = FNjm_remove_1__hO__xAllBinaryGameLayer(FNAdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this%%), l_layerInterface%%)
           IF (jexc%% <> 0) THEN = 0
         ELSE
-          IF (FNjm_remove_1__hO(FNjm_getHouseList_0(this%%), l_layerInterface%%) <> 0) THEN
-            jv%% = FNjm_remove_1__hO(FNAdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this%%), l_layerInterface%%)
+          IF (FNjm_remove_1__hO__xAllBinaryGameLayer(FNjm_getHouseList_0(this%%), l_layerInterface%%) <> 0) THEN
+            jv%% = FNjm_remove_1__hO__xAllBinaryGameLayer(FNAdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this%%), l_layerInterface%%)
             IF (jexc%% <> 0) THEN = 0
           ENDIF
         ENDIF

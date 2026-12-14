@@ -31,7 +31,7 @@ DEF FNFormPaintable__new_1(p_form%%)
 DEF FNFormPaintable__m_paint_1__pO(this%%, p_graphics%%)
   LOCAL l_graphics%%
   l_graphics%% = p_graphics%%
-  jv%% = FNjm_paint_1__hO(FNFormPaintable__uget_form(this%%), l_graphics%%)
+  jv%% = FNjm_paint_1__hO__xGraphics(FNFormPaintable__uget_form(this%%), l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

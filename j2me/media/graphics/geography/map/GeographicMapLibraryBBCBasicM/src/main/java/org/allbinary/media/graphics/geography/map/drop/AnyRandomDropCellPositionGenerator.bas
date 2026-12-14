@@ -57,8 +57,8 @@ DEF FNAnyRandomDropCellPositionGenerator__m_update_2__pOO(this%%, p_allBinaryGam
     IF (jexc%% <> 0) THEN EXIT REPEAT
     l_geographicMapCellPosition%% = FNjm_getAt_2__hII(l_basicGeographicMapCellPositionFactory%%, l_randomColumn%%, l_randomRow%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
-    IF (FNjm_isDropAllowedAt_1__hO(this%%, l_geographicMapCellPosition%%) <> 0) THEN
-      jv%% = FNjm_add_1__hO(FNAnyRandomDropCellPositionGenerator__uget_list(this%%), l_geographicMapCellPosition%%)
+    IF (FNjm_isDropAllowedAt_1__hO__xGeographicMapCellPosition(this%%, l_geographicMapCellPosition%%) <> 0) THEN
+      jv%% = FNjm_add_1__hO__xGeographicMapCellPosition(FNAnyRandomDropCellPositionGenerator__uget_list(this%%), l_geographicMapCellPosition%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
     ENDIF
   UNTIL FALSE

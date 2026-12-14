@@ -43,7 +43,7 @@ DEF FNRTSGameLayerPositionFinder__new_0
 DEF FNRTSGameLayerPositionFinder__m_getLayerInterface_1__pO(this%%, p_geographicMapCellPosition%%)
   LOCAL l_geographicMapCellPosition%%
   l_geographicMapCellPosition%% = p_geographicMapCellPosition%%
-  = FNjm_getLayerInterface_1__hO(FNDropCellPositionHistory__s_getInstance_0, l_geographicMapCellPosition%%)
+  = FNjm_getLayerInterface_1__hO__xGeographicMapCellPosition(FNDropCellPositionHistory__s_getInstance_0, l_geographicMapCellPosition%%)
   = 0
 = 0
 

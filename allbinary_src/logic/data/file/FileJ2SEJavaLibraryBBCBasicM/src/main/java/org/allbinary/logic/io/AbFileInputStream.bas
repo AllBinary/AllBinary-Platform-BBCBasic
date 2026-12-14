@@ -30,7 +30,7 @@ DEF FNAbFileInputStream__s_createFromAbFile_1__pO(p_file%%)
   LOCAL l_file%%
   jv%% = FNAbFileInputStream__clinit
   l_file%% = p_file%%
-  = FNAbFileInputStream__new_1(FNjm_getPath_0(FNAbFileNativeUtil__s_get_1__hO(l_file%%)))
+  = FNAbFileInputStream__new_1(FNjm_getPath_0(FNAbFileNativeUtil__s_get_1__hO__xAbFile(l_file%%)))
   = 0
 = 0
 DEF FNAbFileInputStream__s_createFromFile_1__pO(p_file%%)

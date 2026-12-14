@@ -24,7 +24,7 @@ DEF FNAllAnalogControllerVisitor__new_0
   = this%%
 = 0
 DEF FNAllAnalogControllerVisitor__m_process_2__pOO(this%%, p_allbinaryLayerManager%%, p_analogLocationInputProcessor%%)
-  LOCAL l_allbinaryLayerManager%%, l_analogLocationInputProcessor%%, l_analogLocationInputList%%, l_analogLocationInput%%, l_index%%, jfirst_N68345%%
+  LOCAL l_allbinaryLayerManager%%, l_analogLocationInputProcessor%%, l_analogLocationInputList%%, l_analogLocationInput%%, l_index%%, jfirst_N68345%%, jt_0%%, jt_1%%, jt_2%%
   l_allbinaryLayerManager%% = p_allbinaryLayerManager%%
   l_analogLocationInputProcessor%% = p_analogLocationInputProcessor%%
   l_analogLocationInputList%% = FNjm_getList_0(FNAnalogLocationInputFactory__s_getInstance_0)
@@ -40,7 +40,10 @@ DEF FNAllAnalogControllerVisitor__m_process_2__pOO(this%%, p_allbinaryLayerManag
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
     l_analogLocationInput%% = FNjm_get_1__hI(l_analogLocationInputList%%, l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
-    jv%% = FNjm_process_2__hOO(l_analogLocationInputProcessor%%, l_allbinaryLayerManager%%, l_analogLocationInput%%)
+    jt_0%% = l_analogLocationInputProcessor%%
+    jt_2%% = jt_0%%
+    jt_1%% = l_allbinaryLayerManager%%
+    jv%% = FNjm_process_2__hOO__xAllBinaryLayerManager_AnalogLocationInput(jt_2%%, jt_1%%, l_analogLocationInput%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
   UNTIL FALSE
   IF (jexc%% <> 0) THEN = 0

@@ -23,7 +23,7 @@ DEF FNLineAnimation__init_1(this%%, p_basicColor%%)
   jv%% = FNAnimation__init_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNLineAnimation__initFields(this%%)
-  jv%% = FNjm_setBasicColorP_1__hO(this%%, l_basicColor%%)
+  jv%% = FNjm_setBasicColorP_1__hO__xBasicColor(this%%, l_basicColor%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
@@ -100,7 +100,7 @@ DEF FNLineAnimation__m_getBasicColorP_0(this%%)
 DEF FNLineAnimation__m_setBasicColorP_1__pO(this%%, p_basicColor%%)
   LOCAL l_basicColor%%
   l_basicColor%% = p_basicColor%%
-  jv%% = FNAnimation__m_setBasicColorP_1__hO(this%%, l_basicColor%%)
+  jv%% = FNAnimation__m_setBasicColorP_1__hO__xBasicColor(this%%, l_basicColor%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

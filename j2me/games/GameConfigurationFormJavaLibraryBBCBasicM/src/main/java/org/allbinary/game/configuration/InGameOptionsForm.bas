@@ -73,7 +73,7 @@ DEF FNInGameOptionsForm__init_4(this%%, p_commandListener%%, p_title%%, p_backgr
   jt_9%% = FNjm_get_0(FNInGameFeatureChoiceGroups__s_getMultipleInstance_0)
   jv%% = FNjm_addChoiceGroup_3__hOUI(jt_10%%, jt_11%%, jt_9%%, FNChoice__sget_MULTIPLE)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_initCommands_1__hO(this%%, l_commandListener%%)
+  jv%% = FNjm_initCommands_1__hO__xCommandListener(this%%, l_commandListener%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
@@ -94,7 +94,7 @@ DEF FNInGameOptionsForm__m_initCommands_1__pO(this%%, p_cmdListener%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_addCommand_1__hO(this%%, FNInGameOptionsForm__sget_DEFAULT)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_setCommandListener_1__hO(this%%, l_cmdListener%%)
+  jv%% = FNjm_setCommandListener_1__hO__xCommandListener(this%%, l_cmdListener%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

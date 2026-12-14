@@ -47,7 +47,7 @@ DEF FNDestroyedLayerProcessor__s_getInstance_0
   = 0
 = 0
 DEF FNDestroyedLayerProcessor__m_process_1__pO(this%%, p_allBinaryLayerManager%%)
-  LOCAL l_allBinaryLayerManager%%, l_list%%, l_size%%, l_destroyedEventHandler%%, l_destroyEventCircularStaticPool%%, l_destroyedEvent%%, l_layerInterface%%, l_index%%, jfirst_N74046%%
+  LOCAL l_allBinaryLayerManager%%, l_list%%, l_size%%, l_destroyedEventHandler%%, l_destroyEventCircularStaticPool%%, l_destroyedEvent%%, l_layerInterface%%, l_index%%, jfirst_N74061%%
   LOCAL l_layerInterfaceCanBeNull%%, l_commonStrings%%
   l_allBinaryLayerManager%% = p_allBinaryLayerManager%%
   l_list%% = FNjm_getList_0(this%%)
@@ -61,22 +61,22 @@ DEF FNDestroyedLayerProcessor__m_process_1__pO(this%%, p_allBinaryLayerManager%%
   l_destroyedEvent%% = 0
   l_layerInterface%% = 0
   l_index%% = 0
-  jfirst_N74046%% = TRUE
+  jfirst_N74061%% = TRUE
   REPEAT
-    IF (NOT jfirst_N74046%%) THEN
+    IF (NOT jfirst_N74061%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N74046%% = FALSE
+    jfirst_N74061%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     l_layerInterfaceCanBeNull%% = FNjr_aget(FNjgetf_objectArray(l_list%%), l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     IF (l_layerInterfaceCanBeNull%% <> 0) THEN
       l_layerInterface%% = l_layerInterfaceCanBeNull%%
-      jv%% = FNjm_remove_1__hO(l_allBinaryLayerManager%%, l_layerInterface%%)
+      jv%% = FNjm_remove_1__hO__xAllBinaryLayer(l_allBinaryLayerManager%%, l_layerInterface%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
-      l_destroyedEvent%% = FNjm_getInstanceForLayer_1__hO(l_destroyEventCircularStaticPool%%, l_layerInterface%%)
+      l_destroyedEvent%% = FNjm_getInstanceForLayer_1__hO__xAllBinaryLayer(l_destroyEventCircularStaticPool%%, l_layerInterface%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
-      jv%% = FNjm_fireEvent_1__hO(l_destroyedEventHandler%%, l_destroyedEvent%%)
+      jv%% = FNjm_fireEvent_1__hO__xDestroyedEvent(l_destroyedEventHandler%%, l_destroyedEvent%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
     ELSE
       l_commonStrings%% = FNCommonStrings__s_getInstance_0

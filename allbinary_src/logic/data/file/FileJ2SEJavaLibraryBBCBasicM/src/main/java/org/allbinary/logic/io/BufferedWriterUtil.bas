@@ -100,7 +100,7 @@ DEF FNBufferedWriterUtil__m_overwrite_2__pSS(this%%, p_path%%, p_data%%)
       IF (jexc%% <> 0) THEN = 0
     ENDIF
   ENDIF
-  jv%% = FNjm_write_2__hOS(this%%, l_abFile%%, l_data%%)
+  jv%% = FNjm_write_2__hOS__xAbFile_String(this%%, l_abFile%%, l_data%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
@@ -154,7 +154,7 @@ DEF FNBufferedWriterUtil__m_overwrite_2__pOS(this%%, p_abFile%%, p_data%%)
       IF (jexc%% <> 0) THEN = 0
     ENDIF
   ENDIF
-  jv%% = FNjm_write_2__hOS(this%%, l_abFile%%, l_data%%)
+  jv%% = FNjm_write_2__hOS__xAbFile_String(this%%, l_abFile%%, l_data%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
@@ -162,7 +162,7 @@ DEF FNBufferedWriterUtil__m_write_2__pOS(this%%, p_abFile%%, p_data%%)
   LOCAL l_abFile%%, l_data%%, l_fileOut%%
   l_abFile%% = p_abFile%%
   l_data%% = p_data%%
-  l_fileOut%% = FNBufferedWriter__new_1(FNFileWriter__new_1(FNAbFileNativeUtil__s_get_1__hO(l_abFile%%)))
+  l_fileOut%% = FNBufferedWriter__new_1(FNFileWriter__new_1(FNAbFileNativeUtil__s_get_1__hO__xAbFile(l_abFile%%)))
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_write_3__hSII(l_fileOut%%, l_data%%, 0, FNjm_length_0(l_data%%))
   IF (jexc%% <> 0) THEN = 0

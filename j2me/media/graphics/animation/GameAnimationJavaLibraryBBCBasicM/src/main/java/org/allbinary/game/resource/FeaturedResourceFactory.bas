@@ -157,14 +157,14 @@ DEF FNFeaturedResourceFactory__m_add_1__pO(this%%, p_featureInterface%%)
   jt_6%% = jt_3%%
   jt_0%% = FNjm_append_1__hS(FNStringMaker__new_0, FNjgetf_START_LABEL(FNCommonLabels__s_getInstance_0))
   jt_2%% = jt_0%%
-  jt_1%% = FNjm_toString_1__hO(FNStringUtil__s_getInstance_0, l_featureInterface%%)
+  jt_1%% = FNjm_toString_1__hO__xGameFeatureControlledInterface(FNStringUtil__s_getInstance_0, l_featureInterface%%)
   jt_4%% = FNjm_toString_0(FNjm_append_1__hS(jt_2%%, jt_1%%))
   jt_7%% = jt_4%%
   jt_8%% = this%%
   jt_5%% = FNjgetf_ADD(FNFeaturedResourceFactory__uget_commonStrings(this%%))
   jv%% = FNjm_putF_3__hSOS(jt_6%%, jt_7%%, jt_8%%, jt_5%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_add_1__hO(FNFeaturedResourceFactory__uget_list(this%%), l_featureInterface%%)
+  jv%% = FNjm_add_1__hO__xGameFeatureControlledInterface(FNFeaturedResourceFactory__uget_list(this%%), l_featureInterface%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

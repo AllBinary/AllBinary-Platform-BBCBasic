@@ -100,7 +100,7 @@ DEF FNGameGraphicsResourceUtil__m_getString_0(this%%)
       ENDIF
     ENDIF
   ENDIF
-  = FNjm_getStringForFeature_1__hO(this%%, l_graphicsFeature%%)
+  = FNjm_getStringForFeature_1__hO__xGraphicsFeature(this%%, l_graphicsFeature%%)
   = 0
 = 0
 DEF FNGameGraphicsResourceUtil__m_getStringForFeature_1__pO(this%%, p_graphicsFeature%%)

@@ -19,7 +19,7 @@ DEF FNGameScrollMenuPaintable__init_4(this%%, p_mainDemoStatePaintable%%, p_owne
   jv%% = FNBasicGameDemoPaintable__init_3(this%%, l_mainDemoStatePaintable%%, l_ownershipPaintable%%, l_helpPaintableInterface%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNGameScrollMenuPaintable__initFields(this%%)
-  jv%% = FNjm_setColor_1__hO(this%%, l_basicColor%%)
+  jv%% = FNjm_setColor_1__hO__xBasicColor(this%%, l_basicColor%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_addListenerInterface_1__hO(FNColorChangeEventHandler__s_getInstance_0, this%%)
   IF (jexc%% <> 0) THEN = 0
@@ -46,7 +46,7 @@ DEF FNGameScrollMenuPaintable__m_onEvent_1__pO(this%%, p_eventObject%%)
   = 0
 = 0
 DEF FNGameScrollMenuPaintable__m_setColor_1__pO(this%%, p_basicColor%%)
-  LOCAL l_basicColor%%, l_mainGameDemoStatePaintable%%, l_formPaintable%%, l_scrollSelectionForm%%, l_item%%, l_stringComponent%%, l_index%%, jfirst_N74560%%
+  LOCAL l_basicColor%%, l_mainGameDemoStatePaintable%%, l_formPaintable%%, l_scrollSelectionForm%%, l_item%%, l_stringComponent%%, l_index%%, jfirst_N74595%%
   l_basicColor%% = p_basicColor%%
   l_mainGameDemoStatePaintable%% = FNjm_getMainDemoStatePaintable_0(this%%)
   IF (jexc%% <> 0) THEN = 0
@@ -54,26 +54,26 @@ DEF FNGameScrollMenuPaintable__m_setColor_1__pO(this%%, p_basicColor%%)
   IF (jexc%% <> 0) THEN = 0
   l_scrollSelectionForm%% = FNjm_getForm_0(l_formPaintable%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_setBasicColorP_1__hO(FNjm_getOwnershipPaintableInterface_0(l_mainGameDemoStatePaintable%%), l_basicColor%%)
+  jv%% = FNjm_setBasicColorP_1__hO__xBasicColor(FNjm_getOwnershipPaintableInterface_0(l_mainGameDemoStatePaintable%%), l_basicColor%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_setButtonBasicColor_1__hO(l_scrollSelectionForm%%, l_basicColor%%)
+  jv%% = FNjm_setButtonBasicColor_1__hO__xBasicColor(l_scrollSelectionForm%%, l_basicColor%%)
   IF (jexc%% <> 0) THEN = 0
   l_item%% = 0
   l_stringComponent%% = 0
   l_index%% = FNji((FNjm_size_0(l_scrollSelectionForm%%) - 1))
-  jfirst_N74560%% = TRUE
+  jfirst_N74595%% = TRUE
   REPEAT
-    IF (NOT jfirst_N74560%%) THEN
+    IF (NOT jfirst_N74595%%) THEN
       l_index%% = FNji((l_index%% - 1))
     ENDIF
-    jfirst_N74560%% = FALSE
+    jfirst_N74595%% = FALSE
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
     l_item%% = FNjm_get_1__hI(l_scrollSelectionForm%%, l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     l_stringComponent%% = FNjm_getLabelStringComponent_0(l_item%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     IF (l_stringComponent%% <> 0) THEN
-      jv%% = FNjm_setForegroundBasicColor_1__hO(l_stringComponent%%, l_basicColor%%)
+      jv%% = FNjm_setForegroundBasicColor_1__hO__xBasicColor(l_stringComponent%%, l_basicColor%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
     ENDIF
   UNTIL FALSE

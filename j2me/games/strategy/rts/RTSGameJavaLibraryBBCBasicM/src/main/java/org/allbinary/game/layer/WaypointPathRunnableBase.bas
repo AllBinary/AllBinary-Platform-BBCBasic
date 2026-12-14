@@ -56,11 +56,12 @@ DEF FNWaypointPathRunnableBase__m_setTargetLayer_1__pO(this%%, p_waypointLayer%%
   = 0
 = 0
 DEF FNWaypointPathRunnableBase__m_setPriority_0(this%%)
-  LOCAL l_pathFindingLayer%%, l_targetLayer%%, l_distance%%, l_distanceCategory%%
+  LOCAL l_pathFindingLayer%%, l_targetLayer%%, jt_0%%, l_distance%%, l_distanceCategory%%
   l_pathFindingLayer%% = FNWaypointPathRunnableBase__uget_pathFindingLayer(this%%)
   l_targetLayer%% = FNWaypointPathRunnableBase__uget_targetPathFindingLayer(this%%)
   IF (l_targetLayer%% <> 0) THEN
-    l_distance%% = FNjm_getDistance_2__hOO(FNWaypointPathRunnableBase__uget_layerDistanceUtil(this%%), l_targetLayer%%, l_pathFindingLayer%%)
+    jt_0%% = FNWaypointPathRunnableBase__uget_layerDistanceUtil(this%%)
+    l_distance%% = FNjm_getDistance_2__hOO__xAllBinaryLayer_AllBinaryLayer(jt_0%%, l_targetLayer%%, l_pathFindingLayer%%)
     IF (jexc%% <> 0) THEN = 0
     l_distanceCategory%% = FNjidiv(l_distance%%, 70)
     jv%% = FNWaypointPathRunnableBase__uset_priorityP(this%%, l_distanceCategory%%)

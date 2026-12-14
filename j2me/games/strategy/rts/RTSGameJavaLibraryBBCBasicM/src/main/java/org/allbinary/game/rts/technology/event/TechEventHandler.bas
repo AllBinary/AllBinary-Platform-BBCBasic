@@ -45,7 +45,7 @@ DEF FNTechEventHandler__m_process_2__pOO(this%%, p_eventObject%%, p_eventListene
   l_eventObject%% = p_eventObject%%
   l_eventListenerInterface%% = p_eventListenerInterface%%
   l_techEventListenerInterface%% = l_eventListenerInterface%%
-  jv%% = FNjm_onTechEvent_1__hO(l_techEventListenerInterface%%, l_eventObject%%)
+  jv%% = FNjm_onTechEvent_1__hO__xAllBinaryEventObject(l_techEventListenerInterface%%, l_eventObject%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

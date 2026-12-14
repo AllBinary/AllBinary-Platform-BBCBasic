@@ -89,7 +89,7 @@ DEF FNCollidableCompositeLayer__m_toStringAppend_1__pO(this%%, p_stringBuffer%%)
   l_stringBuffer%% = p_stringBuffer%%
   l_commonSeps%% = FNCommonSeps__s_getInstance_0
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNAllBinaryGameLayer__m_toStringAppend_1__hO(this%%, l_stringBuffer%%)
+  jv%% = FNAllBinaryGameLayer__m_toStringAppend_1__hO__xStringMaker(this%%, l_stringBuffer%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_append_1__hS(l_stringBuffer%%, FNjgetf_NEW_LINE(l_commonSeps%%))
   IF (jexc%% <> 0) THEN = 0
@@ -101,7 +101,7 @@ DEF FNCollidableCompositeLayer__m_toString_0(this%%)
   LOCAL l_stringBuffer%%
   l_stringBuffer%% = FNStringMaker__new_0
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_toStringAppend_1__hO(this%%, l_stringBuffer%%)
+  jv%% = FNjm_toStringAppend_1__hO__xStringMaker(this%%, l_stringBuffer%%)
   IF (jexc%% <> 0) THEN = 0
   = FNjm_toString_0(l_stringBuffer%%)
   = 0
