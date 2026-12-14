@@ -63,7 +63,7 @@
         <module>../../../../workbbcbasic/j2me/media/graphics/FormJSEJavaLibraryBBCBasicM</module>
         -->
 
-        <!--<module>../../media/sound/J2SEMediaMIDPMinimalJavaLibraryBBCBasicM</module>-->
+        <module>../../media/sound/J2SEMediaMIDPMinimalJavaLibraryBBCBasicM</module>
 <!--        <module>../../media/sound/NotDeviceSpecificMIDP2JavaLibraryBBCBasicM</module>-->
         <!--<module>../../media/sound/MediaMIDP2ForHTMLJavaLibraryBBCBasicM</module>-->
 

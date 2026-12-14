@@ -92,7 +92,7 @@
         </dependency>
         -->
 
-        <!-- BBCBasic: AndroidUtil of J2MEForJ2MEJavaLibraryBBCBasic is used by a dependency (an optional dependency of a dependency is not transitive, and the BBCBasic check of a module requires every file of its dependencies) -->
+        <!-- BBC BASIC: AndroidUtil of J2MEForJ2MEJavaLibraryBBCBasic is used by a dependency (an optional dependency of a dependency is not transitive, and the BBC BASIC check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>J2MEForJ2MEJavaLibraryBBCBasic</artifactId>
@@ -101,7 +101,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- BBCBasic: Features of GameConfigurationJavaLibraryBBCBasic is used by a dependency (an optional dependency of a dependency is not transitive, and the BBCBasic check of a module requires every file of its dependencies) -->
+        <!-- BBC BASIC: Features of GameConfigurationJavaLibraryBBCBasic is used by a dependency (an optional dependency of a dependency is not transitive, and the BBC BASIC check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>GameConfigurationJavaLibraryBBCBasic</artifactId>
@@ -110,7 +110,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- BBCBasic: HardwareFactory of NoHardwareJavaLibraryBBCBasic is used by a dependency (an optional dependency of a dependency is not transitive, and the BBCBasic check of a module requires every file of its dependencies) -->
+        <!-- BBC BASIC: HardwareFactory of NoHardwareJavaLibraryBBCBasic is used by a dependency (an optional dependency of a dependency is not transitive, and the BBC BASIC check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>NoHardwareJavaLibraryBBCBasic</artifactId>
@@ -119,7 +119,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- BBCBasic: LogFormatUtil of LogJ2MEJavaLibraryBBCBasic is used by a dependency (an optional dependency of a dependency is not transitive, and the BBCBasic check of a module requires every file of its dependencies) -->
+        <!-- BBC BASIC: LogFormatUtil of LogJ2MEJavaLibraryBBCBasic is used by a dependency (an optional dependency of a dependency is not transitive, and the BBC BASIC check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>LogJ2MEJavaLibraryBBCBasic</artifactId>
@@ -128,7 +128,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- BBCBasic: Memory of ApplicationStatisticsJ2MELibraryBBCBasic is used by a dependency (an optional dependency of a dependency is not transitive, and the BBCBasic check of a module requires every file of its dependencies) -->
+        <!-- BBC BASIC: Memory of ApplicationStatisticsJ2MELibraryBBCBasic is used by a dependency (an optional dependency of a dependency is not transitive, and the BBC BASIC check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>ApplicationStatisticsJ2MELibraryBBCBasic</artifactId>
@@ -137,7 +137,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- BBCBasic: OpenGLFeatureUtil of OpenGLNoneOtherJavaLibraryBBCBasic is used by a dependency (an optional dependency of a dependency is not transitive, and the BBCBasic check of a module requires every file of its dependencies) -->
+        <!-- BBC BASIC: OpenGLFeatureUtil of OpenGLNoneOtherJavaLibraryBBCBasic is used by a dependency (an optional dependency of a dependency is not transitive, and the BBC BASIC check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>OpenGLNoneOtherJavaLibraryBBCBasic</artifactId>
@@ -146,7 +146,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- BBCBasic: OperatingSystemFactory of NoSystemJavaLibraryBBCBasic is used by a dependency (an optional dependency of a dependency is not transitive, and the BBCBasic check of a module requires every file of its dependencies) -->
+        <!-- BBC BASIC: OperatingSystemFactory of NoSystemJavaLibraryBBCBasic is used by a dependency (an optional dependency of a dependency is not transitive, and the BBC BASIC check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>NoSystemJavaLibraryBBCBasic</artifactId>
@@ -155,7 +155,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- BBCBasic: ThreadObjectUtil of ThreadJ2MELibraryBBCBasic is used by a dependency (an optional dependency of a dependency is not transitive, and the BBCBasic check of a module requires every file of its dependencies) -->
+        <!-- BBC BASIC: ThreadObjectUtil of ThreadJ2MELibraryBBCBasic is used by a dependency (an optional dependency of a dependency is not transitive, and the BBC BASIC check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>ThreadJ2MELibraryBBCBasic</artifactId>
@@ -164,7 +164,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- BBCBasic: ABCustomGaugeItem of NullCustomUIPreJavaLibraryBBCBasic is used by a dependency (an optional dependency of a dependency is not transitive, and the BBCBasic check of a module requires every file of its dependencies) -->
+        <!-- BBC BASIC: ABCustomGaugeItem of NullCustomUIPreJavaLibraryBBCBasic is used by a dependency (an optional dependency of a dependency is not transitive, and the BBC BASIC check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>NullCustomUIPreJavaLibraryBBCBasic</artifactId>
@@ -173,7 +173,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- BBCBasic: ImageCache of ImageCacheJ2MEJavaLibraryBBCBasic is used by a dependency (an optional dependency of a dependency is not transitive, and the BBCBasic check of a module requires every file of its dependencies) -->
+        <!-- BBC BASIC: ImageCache of ImageCacheJ2MEJavaLibraryBBCBasic is used by a dependency (an optional dependency of a dependency is not transitive, and the BBC BASIC check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>ImageCacheJ2MEJavaLibraryBBCBasic</artifactId>
@@ -182,7 +182,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- BBCBasic: KeyValuePersistance of GameConfigurationJ2MEJavaLibraryBBCBasic is used by a dependency (an optional dependency of a dependency is not transitive, and the BBCBasic check of a module requires every file of its dependencies) -->
+        <!-- BBC BASIC: KeyValuePersistance of GameConfigurationJ2MEJavaLibraryBBCBasic is used by a dependency (an optional dependency of a dependency is not transitive, and the BBC BASIC check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>GameConfigurationJ2MEJavaLibraryBBCBasic</artifactId>
@@ -191,7 +191,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- BBCBasic: MIDPUtil of J2MEOnlyJavaLibraryBBCBasic is used by a dependency (an optional dependency of a dependency is not transitive, and the BBCBasic check of a module requires every file of its dependencies) -->
+        <!-- BBC BASIC: MIDPUtil of J2MEOnlyJavaLibraryBBCBasic is used by a dependency (an optional dependency of a dependency is not transitive, and the BBC BASIC check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>J2MEOnlyJavaLibraryBBCBasic</artifactId>
@@ -200,7 +200,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- BBCBasic: MultiPlayerGameFeatureFactory of TempJavaLibraryBBCBasic is used by a dependency (an optional dependency of a dependency is not transitive, and the BBCBasic check of a module requires every file of its dependencies) -->
+        <!-- BBC BASIC: MultiPlayerGameFeatureFactory of TempJavaLibraryBBCBasic is used by a dependency (an optional dependency of a dependency is not transitive, and the BBC BASIC check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>TempJavaLibraryBBCBasic</artifactId>
@@ -209,7 +209,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- BBCBasic: TouchJ2ME of TouchJ2MENoneJavaLibraryBBCBasic is used by a dependency (an optional dependency of a dependency is not transitive, and the BBCBasic check of a module requires every file of its dependencies) -->
+        <!-- BBC BASIC: TouchJ2ME of TouchJ2MENoneJavaLibraryBBCBasic is used by a dependency (an optional dependency of a dependency is not transitive, and the BBC BASIC check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>TouchJ2MENoneJavaLibraryBBCBasic</artifactId>
@@ -218,7 +218,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- BBCBasic: GDResources of GameResourceNoneJavaLibraryBBCBasic is used by a dependency (an optional dependency of a dependency is not transitive, and the BBCBasic check of a module requires every file of its dependencies) -->
+        <!-- BBC BASIC: GDResources of GameResourceNoneJavaLibraryBBCBasic is used by a dependency (an optional dependency of a dependency is not transitive, and the BBC BASIC check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary.game</groupId>
             <artifactId>GameResourceNoneJavaLibraryBBCBasic</artifactId>
@@ -227,7 +227,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- BBCBasic: ResourceUtil of PCResourceLibraryBBCBasic is used by a dependency (an optional dependency of a dependency is not transitive, and the BBCBasic check of a module requires every file of its dependencies) -->
+        <!-- BBC BASIC: ResourceUtil of PCResourceLibraryBBCBasic is used by a dependency (an optional dependency of a dependency is not transitive, and the BBC BASIC check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>PCResourceLibraryBBCBasic</artifactId>
