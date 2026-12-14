@@ -18,6 +18,9 @@
 # last line is checked to be loaded, and the static initializer of every class runs (a BBC BASIC error such as No such
 # variable, No such FN/PROC or Incorrect arguments quits with 1; the program must print "BBC BASIC program initialized" and
 # quit with 0). stdin of the interpreter is the LOAD/RUN/QUIT text only and the run has a timeout (the flags: seconds).
+# Integration s1 (2026-12-14, Kit/Hare/Wave standard): the generator's exit status and its "generator findings: 0",
+# "static initializers to run: N" and per-generation random "check key" lines are required; the run must end with exactly
+# the key line and "BBC BASIC static initializers run: N (K left an exception)" (K = reset lines printed) and exit 0.
 # This project's sources are written to <output>/src.
 # Arguments: source_dir output_dir object_dir dependency_dir runtime_dir compiler "flags" artifactId fail_on_error
 
@@ -113,30 +116,67 @@ short_tree="$(mktemp -d /tmp/bbcXXXXXX)"
 trap 'rm -rf "$short_tree"' EXIT
 cp -R "$tree/." "$short_tree/"
 cd "$short_tree" || exit 1
-generated="$(java -Xmx2g "$generator" . jprogram.bas -clinits)" || { echo "$generated"; exit 1; }
-echo "$generated"
+# BBC BASIC integration s1 (2026-12-14, Kit/Hare/Wave check): the generator's output goes to a file and its own exit status
+# is checked (no command substitution), CR stripped
+generator="${BBCBASIC_GENERATOR:-$generator}"
+java -Xmx2g "$generator" . jprogram.bas -clinits > "$object_dir/generator.raw" 2>&1
+gstatus=$?
+tr -d '\r' < "$object_dir/generator.raw" > "$object_dir/generator.out"
+cat "$object_dir/generator.out"
+if [ "$gstatus" != "0" ] || [ ! -f jprogram.bas ]; then
+    echo "BBC BASIC generator failed: $artifact (exit $gstatus)"
+    echo "BBC BASIC build failed: $artifact" >&2
+    exit 1
+fi
 # The classes the program has, so an optional dependency adder adds only classes no file defines
-grep -h -o -E "^REM j(class|interface) [A-Za-z0-9_]+" -r --include='*.bas' . | sed 's/^.* //' | sort -u > "$object_dir/defined.txt"
+grep -h -o -E "^REM j(class|interface) [A-Za-z0-9_]+" -r --include='*.bas' . | while read -r rem kind name; do echo "$name"; done | sort -u > "$object_dir/defined.txt"
 cp jprogram.bas "$object_dir/"
 
 errors=0
 # A class no file of the program defines (an optional dependency of a dependency or a Java library class the runtime
 # does not have), a member or virtual method no class of the program has, an FN no line defines or called with another
-# argument count, an undeclared variable, a syntax error or a too long line: the module fails
-findings="$(echo "$generated" | grep -c -E '^BBC BASIC (missing class|unresolved|undefined|arity|undeclared|syntax|line|duplicate|findings):')"
+# argument count, an undeclared variable, a syntax error or a too long line: the module fails. The generator also prints
+# the total of its findings ("BBC BASIC generator findings: F"); it must be there and 0.
+findings="$(grep -c -E '^BBC BASIC (missing class|unresolved|undefined|arity|undeclared|syntax|line|duplicate|findings):' "$object_dir/generator.out")"
 errors=$((errors + findings))
-# The run: LOAD, RUN (main program: runtime, literals, every static initializer), QUIT 2 if it returns to the prompt
-output="$(printf 'LOAD "jprogram.bas"\r\nRUN\r\nQUIT 2\r\n' | timeout "$run_seconds" "$compiler" 2>&1)"
-status=$?
-# Tier 3 (2026-12-08): the program (generator -clinits) runs the static initializer of every class: a reset line for each
-# one that leaves an exception, then "BBC BASIC static initializers run: N (K left an exception)" and "BBC BASIC program
-# initialized". The run output is kept in <object>/run.out; the module passes only with exit 0 and both lines.
-echo "$output" | tr -d '\r' | grep -v -E '^>(LOAD .*|RUN|QUIT 2)?$|^BBC BASIC for |^\(C\) Copyright' > "$object_dir/run.out"
-grep -E '^BBC BASIC static initializer .* left exception .* \(reset\)$' "$object_dir/run.out" | head -2000
-grep -v -E '^BBC BASIC static initializer .* left exception .* \(reset\)$' "$object_dir/run.out" | head -50
-if [ "$status" != "0" ] || ! grep -q '^BBC BASIC static initializers run: ' "$object_dir/run.out" || ! grep -q '^BBC BASIC program initialized$' "$object_dir/run.out"; then
-    echo "BBC BASIC static initializer run failed: $artifact (exit $status, $(wc -l < "$object_dir/run.out") output lines; last: $(tail -1 "$object_dir/run.out"))"
+if [ "$(grep -c -x 'BBC BASIC generator findings: 0' "$object_dir/generator.out")" != "1" ]; then
+    echo "BBC BASIC check: generator findings line missing or not 0: $artifact"
     errors=$((errors + 1))
+fi
+# The static initializer count and the random key of this generation (each exactly once)
+to_run_lines="$(grep -c -E '^BBC BASIC static initializers to run: [0-9]+$' "$object_dir/generator.out")"
+key_lines="$(grep -c -E '^BBC BASIC check key: [0-9a-f]{32}$' "$object_dir/generator.out")"
+if [ "$to_run_lines" != "1" ] || [ "$key_lines" != "1" ]; then
+    echo "BBC BASIC check: generator to-run/key line missing ($to_run_lines/$key_lines): $artifact"
+    echo "BBC BASIC build failed: $artifact" >&2
+    exit 1
+fi
+to_run="$(grep -E '^BBC BASIC static initializers to run: [0-9]+$' "$object_dir/generator.out")"
+to_run="${to_run##* }"
+key_line="$(grep -E '^BBC BASIC check key: [0-9a-f]{32}$' "$object_dir/generator.out")"
+# The run: LOAD, RUN (main program: runtime, literals, every static initializer), QUIT 2 if it returns to the prompt;
+# output to a file, the interpreter's own exit status, timeout (then killed 10 s later), no retries
+printf 'LOAD "jprogram.bas"\r\nRUN\r\nQUIT 2\r\n' | timeout -k 10 "$run_seconds" "$compiler" > "$object_dir/run.raw" 2>&1
+status=${PIPESTATUS[1]}
+# Tier 3 (2026-12-08) + integration s1 (2026-12-14): the program (generator -clinits) runs the static initializer of every
+# class: a reset line for each one that leaves a Java throwable (reported, the run goes on), then "BBC BASIC program
+# initialized", the key line and "BBC BASIC static initializers run: N (K left an exception)" as its last output (QUIT 0).
+# The module passes only with exit 0, no BBC BASIC error line, and the last two non-empty output lines exactly the key line
+# and the count line with N = the generator's to-run count and K = the reset lines printed. A BBC BASIC error (ON ERROR ->
+# QUIT 1), a crash, a timeout, a QUIT/exit or END/STOP inside an initializer, a missing or fake count line: the module fails.
+# The run output is kept in <object>/run.out.
+tr -d '\r' < "$object_dir/run.raw" | grep -v -E '^>(LOAD .*|RUN|QUIT 2)?$|^BBC BASIC for |^\(C\) Copyright' > "$object_dir/run.out"
+grep -E '^BBC BASIC static initializer [A-Za-z0-9_]+ left exception ' "$object_dir/run.out" | head -2000
+grep -v -E '^BBC BASIC static initializer [A-Za-z0-9_]+ left exception ' "$object_dir/run.out" | head -50
+reports="$(grep -c -E '^BBC BASIC static initializer [A-Za-z0-9_]+ left exception ' "$object_dir/run.out")"
+bbc_errors="$(grep -c -E '^BBC BASIC (error|runtime set up left|program truncated)' "$object_dir/run.out")"
+last_two="$(grep -v -E '^[[:space:]]*$' "$object_dir/run.out" | tail -2)"
+expected_two="$key_line"$'\n'"BBC BASIC static initializers run: $to_run ($reports left an exception)"
+if [ "$status" != "0" ] || [ "$bbc_errors" != "0" ] || [ "$last_two" != "$expected_two" ]; then
+    echo "BBC BASIC static initializer run failed: $artifact (exit $status, BBC BASIC error lines $bbc_errors, $(wc -l < "$object_dir/run.out") output lines; expected last lines: key + count $to_run ($reports left an exception); last: $(tail -1 "$object_dir/run.out"))"
+    errors=$((errors + 1))
+else
+    echo "BBC BASIC run checked: $artifact ($to_run static initializers, $reports left an exception)"
 fi
 if [ "$errors" = "0" ]; then
     echo "BBC BASIC checked: $artifact"
