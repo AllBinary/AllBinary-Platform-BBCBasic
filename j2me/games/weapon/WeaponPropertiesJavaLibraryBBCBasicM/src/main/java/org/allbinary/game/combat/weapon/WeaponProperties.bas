@@ -152,7 +152,7 @@ DEF FNWeaponProperties__m_getSpeed_0(this%%)
   = FNWeaponProperties__uget_speed(this%%)
   = 0
 = 0
-DEF FNWeaponProperties__m_setSpeed_1__pO(this%%, p_speed%%)
+DEF FNWeaponProperties__m_setSpeed_1__pO__xBasicDecimal(this%%, p_speed%%)
   LOCAL l_speed%%
   l_speed%% = p_speed%%
   jv%% = FNWeaponProperties__uset_speed(this%%, l_speed%%)

@@ -65,7 +65,7 @@ DEF FNPaintableForm__new_4(p_title%%, p_items%%, p_backgroundBasicColor%%, p_for
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNPaintableForm__m_init_2__pOO(this%%, p_rectangle%%, p_formType%%)
+DEF FNPaintableForm__m_init_2__pOO__xRectangle_FormType(this%%, p_rectangle%%, p_formType%%)
   LOCAL l_rectangle%%, l_formType%%, l_point%%
   l_rectangle%% = p_rectangle%%
   l_formType%% = p_formType%%

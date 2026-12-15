@@ -31,7 +31,7 @@ DEF FNHorizontalManeuverAI__new_2(p_ownerLayerInterface%%, p_gameInput%%)
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNHorizontalManeuverAI__m_processAI_1__pO(this%%, p_allBinaryLayerManager%%)
+DEF FNHorizontalManeuverAI__m_processAI_1__pO__xAllBinaryLayerManager(this%%, p_allBinaryLayerManager%%)
   LOCAL l_allBinaryLayerManager%%, l_ownerLayerInterface%%, l_x%%, jt_0%%, jt_1%%, jt_2%%
   l_allBinaryLayerManager%% = p_allBinaryLayerManager%%
   l_ownerLayerInterface%% = FNjm_getOwnerLayerInterface_0(this%%)

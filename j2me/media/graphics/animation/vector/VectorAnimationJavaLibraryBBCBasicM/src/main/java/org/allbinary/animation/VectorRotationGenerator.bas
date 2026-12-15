@@ -47,7 +47,7 @@ DEF FNVectorRotationGenerator__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNVectorRotationGenerator__m_getInstance_1__pO(this%%, p_vectorRotationInfo%%)
+DEF FNVectorRotationGenerator__m_getInstance_1__pO__xVectorInfo(this%%, p_vectorRotationInfo%%)
   LOCAL l_vectorRotationInfo%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%
   l_vectorRotationInfo%% = p_vectorRotationInfo%%
   jt_4%% = this%%
@@ -58,13 +58,13 @@ DEF FNVectorRotationGenerator__m_getInstance_1__pO(this%%, p_vectorRotationInfo%
   jt_2%% = FNjm_getPoints_0(l_vectorRotationInfo%%)
   jt_7%% = jt_2%%
   jt_3%% = FNjm_getTotalFrames_0(l_vectorRotationInfo%%)
-  = FNjm_getInstanceFrames_4__hIIUI(jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_3%%)
+  = FNjm_getInstanceFrames_4__hIIUI__xint_int_intAA_int(jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_3%%)
   = 0
 = 0
-DEF FNVectorRotationGenerator__m_getInstanceFrames_4__pIIAI(this%%, p_width%%, p_height%%, p_points%%, p_frames%%)
+DEF FNVectorRotationGenerator__m_getInstanceFrames_4__pIIAI__xint_int_intAA_int(this%%, p_width%%, p_height%%, p_points%%, p_frames%%)
   LOCAL l_width%%, l_height%%, l_points%%, l_frames%%, l_totalAngle%%, l_angleIncrement%%, l_pointsBasicArrayList%%, l_pointBasicArrayList%%, l_pointFactory%%, l_size%%, l_index%%
-  LOCAL jfirst_N69311%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%, l_newPoints%%, jt_12%%, l_e%%, l_commonStrings%%
-  LOCAL jt_13%%, jt_14%%, jt_15%%, jt_16%%, jt_17%%, jt_18%%
+  LOCAL jfirst_N68043%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%, l_newPoints%%, jreturn_N68474%%, jt_12%%, l_e%%
+  LOCAL l_commonStrings%%, jt_13%%, jt_14%%, jt_15%%, jt_16%%, jt_17%%, jt_18%%
   l_width%% = p_width%%
   l_height%% = p_height%%
   l_points%% = p_points%%
@@ -80,16 +80,16 @@ DEF FNVectorRotationGenerator__m_getInstanceFrames_4__pIIAI(this%%, p_width%%, p
     IF (jexc%% <> 0) THEN EXIT REPEAT
     l_size%% = FNjr_alen(l_points%%)
     l_index%% = 0
-    jfirst_N69311%% = TRUE
+    jfirst_N68043%% = TRUE
     REPEAT
-      IF (NOT jfirst_N69311%%) THEN
+      IF (NOT jfirst_N68043%%) THEN
         l_index%% = FNji((l_index%% + 1))
       ENDIF
-      jfirst_N69311%% = FALSE
+      jfirst_N68043%% = FALSE
       IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
       jt_1%% = l_pointBasicArrayList%%
       jt_0%% = FNjm_createXY_2__hUU(l_pointFactory%%, FNjr_aget(FNjr_aget(l_points%%, l_index%%), 0), FNjr_aget(FNjr_aget(l_points%%, l_index%%), 1))
-      jv%% = FNjm_add_1__hU(jt_1%%, jt_0%%)
+      jv%% = FNjm_add_1__hU__xGPoint(jt_1%%, jt_0%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
     UNTIL FALSE
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -101,7 +101,7 @@ DEF FNVectorRotationGenerator__m_getInstanceFrames_4__pIIAI(this%%, p_width%%, p
       jt_5%% = l_height%%
       jt_6%% = l_pointBasicArrayList%%
       jt_2%% = FNjm_getAt_1__hI(FNVectorRotationGenerator__uget_angleFactory(this%%), l_index%%)
-      jv%% = FNjm_add_1__hO(jt_7%%, FNjm_getListAtAngle_4__hIIOU(jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_2%%))
+      jv%% = FNjm_add_1__hO(jt_7%%, FNjm_getListAtAngle_4__hIIOU__xint_int_BasicArrayList_Angle(jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_2%%))
       IF (jexc%% <> 0) THEN EXIT WHILE
       l_index%% = FNji((l_index%% + l_angleIncrement%%))
     ENDWHILE
@@ -112,7 +112,9 @@ DEF FNVectorRotationGenerator__m_getInstanceFrames_4__pIIAI(this%%, p_width%%, p
     jt_9%% = FNjm_size_0(l_pointBasicArrayList%%)
     l_newPoints%% = FNjm_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__hOI__xBasicArrayList_int(jt_10%%, jt_11%%, jt_9%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
-    = l_newPoints%%
+    jreturn_N68474%% = l_newPoints%%
+    IF (jexc%% <> 0) THEN EXIT REPEAT
+    = jreturn_N68474%%
     EXIT REPEAT
   UNTIL FALSE
   jt_12%% = (jexc%% <> 0)
@@ -137,7 +139,7 @@ DEF FNVectorRotationGenerator__m_getInstanceFrames_4__pIIAI(this%%, p_width%%, p
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNVectorRotationGenerator__m_getListAtAngle_4__pIIOO(this%%, p_width%%, p_height%%, p_pointBasicArrayList%%, p_angle%%)
+DEF FNVectorRotationGenerator__m_getListAtAngle_4__pIIOO__xint_int_BasicArrayList_Angle(this%%, p_width%%, p_height%%, p_pointBasicArrayList%%, p_angle%%)
   LOCAL l_width%%, l_height%%, l_pointBasicArrayList%%, l_angle%%, l_graphicsPipe%%
   l_width%% = p_width%%
   l_height%% = p_height%%

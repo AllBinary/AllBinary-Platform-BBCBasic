@@ -50,7 +50,7 @@ DEF FNShaderManager__new_2(p_GL_VERTEX_SHADER%%, p_GL_FRAGMENT_SHADER%%)
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNShaderManager__m_load_4__pOSAI(this%%, p_gl%%, p_resource%%, p_shaderAsStringArray%%, p_shaderType%%)
+DEF FNShaderManager__m_load_4__pOSAI__xGL10_String_StringA_int(this%%, p_gl%%, p_resource%%, p_shaderAsStringArray%%, p_shaderType%%)
   LOCAL l_gl%%, l_resource%%, l_shaderAsStringArray%%, l_shaderType%%
   l_gl%% = p_gl%%
   l_resource%% = p_resource%%
@@ -59,7 +59,7 @@ DEF FNShaderManager__m_load_4__pOSAI(this%%, p_gl%%, p_resource%%, p_shaderAsStr
   = (-1)
   = 0
 = 0
-DEF FNShaderManager__m_loadShader_4__pOSOI(this%%, p_gl%%, p_resource%%, p_stringList%%, p_shaderType%%)
+DEF FNShaderManager__m_loadShader_4__pOSOI__xGL10_String_BasicArrayList_int(this%%, p_gl%%, p_resource%%, p_stringList%%, p_shaderType%%)
   LOCAL l_gl%%, l_resource%%, l_stringList%%, l_shaderType%%
   l_gl%% = p_gl%%
   l_resource%% = p_resource%%

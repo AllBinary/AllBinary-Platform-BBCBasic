@@ -40,7 +40,7 @@ DEF FNImageBaseRotationAnimation__m_getAnimationSize_0(this%%)
   = FNjm_getSize_0(this%%)
   = 0
 = 0
-DEF FNImageBaseRotationAnimation__m_setSequence_1__pA(this%%, p_sequence%%)
+DEF FNImageBaseRotationAnimation__m_setSequence_1__pA__xintA(this%%, p_sequence%%)
   LOCAL l_sequence%%
   l_sequence%% = p_sequence%%
   = 0
@@ -49,7 +49,7 @@ DEF FNImageBaseRotationAnimation__m_getSequence_0(this%%)
   = FNPrimitiveIntUtil__s_getArrayInstance_0
   = 0
 = 0
-DEF FNImageBaseRotationAnimation__m_paintXY_3__pOII(this%%, p_graphics%%, p_x%%, p_y%%)
+DEF FNImageBaseRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int(this%%, p_graphics%%, p_x%%, p_y%%)
   LOCAL l_graphics%%, l_x%%, l_y%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%
   l_graphics%% = p_graphics%%
   l_x%% = p_x%%

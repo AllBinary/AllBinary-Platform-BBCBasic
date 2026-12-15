@@ -42,7 +42,7 @@ DEF FNLayerDistanceUtil__s_getInstance_0
   = FNLayerDistanceUtil__sget_instance
   = 0
 = 0
-DEF FNLayerDistanceUtil__m_getDistance_2__pOO(this%%, p_layerInterface%%, p_layerInterface2%%)
+DEF FNLayerDistanceUtil__m_getDistance_2__pOO__xAllBinaryLayer_AllBinaryLayer(this%%, p_layerInterface%%, p_layerInterface2%%)
   LOCAL l_layerInterface%%, l_layerInterface2%%, jt_0%%, jt_1%%, jt_2%%, l_dx%%, jt_3%%, jt_4%%, jt_5%%, l_dy%%
   l_layerInterface%% = p_layerInterface%%
   l_layerInterface2%% = p_layerInterface2%%
@@ -59,7 +59,7 @@ DEF FNLayerDistanceUtil__m_getDistance_2__pOO(this%%, p_layerInterface%%, p_laye
   = FNjm_sqrt_1__hI(FNLayerDistanceUtil__uget_mathUtil(this%%), FNji((FNji((l_dx%% * l_dx%%)) + FNji((l_dy%% * l_dy%%)))))
   = 0
 = 0
-DEF FNLayerDistanceUtil__m_getDistance3D_2__pOO(this%%, p_layerInterface%%, p_layerInterface2%%)
+DEF FNLayerDistanceUtil__m_getDistance3D_2__pOO__xAllBinaryLayer_AllBinaryLayer(this%%, p_layerInterface%%, p_layerInterface2%%)
   LOCAL l_layerInterface%%, l_layerInterface2%%, jt_0%%, jt_1%%, jt_2%%, l_dx%%, jt_3%%, jt_4%%, jt_5%%, l_dy%%, jt_6%%, jt_7%%, jt_8%%, l_dz%%, jt_9%%, jt_10%%, jt_11%%
   l_layerInterface%% = p_layerInterface%%
   l_layerInterface2%% = p_layerInterface2%%
@@ -84,7 +84,7 @@ DEF FNLayerDistanceUtil__m_getDistance3D_2__pOO(this%%, p_layerInterface%%, p_la
   = FNjm_sqrt_1__hI(jt_11%%, jt_10%%)
   = 0
 = 0
-DEF FNLayerDistanceUtil__m_getDistanceAt_2__pOO(this%%, p_layerInterface%%, p_point%%)
+DEF FNLayerDistanceUtil__m_getDistanceAt_2__pOO__xAllBinaryLayer_GPoint(this%%, p_layerInterface%%, p_point%%)
   LOCAL l_layerInterface%%, l_point%%, l_dx%%, l_dy%%
   l_layerInterface%% = p_layerInterface%%
   l_point%% = p_point%%

@@ -24,7 +24,7 @@ DEF FNJ2MEGameInputMapping__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNJ2MEGameInputMapping__m_init_1__pO(this%%, p_abeClientInformation%%)
+DEF FNJ2MEGameInputMapping__m_init_1__pO__xAbeClientInformationInterface(this%%, p_abeClientInformation%%)
   LOCAL l_abeClientInformation%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%
   l_abeClientInformation%% = p_abeClientInformation%%
   jt_0%% = FNJ2MEGameInputMapping__uget_logUtil(this%%)
@@ -51,7 +51,7 @@ DEF FNJ2MEGameInputMapping__m_init_1__pO(this%%, p_abeClientInformation%%)
   ENDIF
   = 0
 = 0
-DEF FNJ2MEGameInputMapping__m_isDelete_1__pO(this%%, p_input%%)
+DEF FNJ2MEGameInputMapping__m_isDelete_1__pO__xInput(this%%, p_input%%)
   LOCAL l_input%%
   l_input%% = p_input%%
   IF (l_input%% = FNjgetf_GAME_D(FNGameKeyFactory__s_getInstance_0)) THEN
@@ -61,7 +61,7 @@ DEF FNJ2MEGameInputMapping__m_isDelete_1__pO(this%%, p_input%%)
   ENDIF
   = 0
 = 0
-DEF FNJ2MEGameInputMapping__m_isSystemInput_1__pO(this%%, p_input%%)
+DEF FNJ2MEGameInputMapping__m_isSystemInput_1__pO__xInput(this%%, p_input%%)
   LOCAL l_input%%
   l_input%% = p_input%%
   = 0

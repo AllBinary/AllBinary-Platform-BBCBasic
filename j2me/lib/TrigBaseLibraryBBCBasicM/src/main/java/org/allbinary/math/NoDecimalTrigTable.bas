@@ -2236,7 +2236,7 @@ DEF FNNoDecimalTrigTable__m_tan_1__pI(this%%, p_angle%%)
   = 0
 = 0
 DEF FNNoDecimalTrigTable__m_antiTan_2__pII(this%%, p_dx%%, p_dy%%)
-  LOCAL l_dx%%, l_dy%%, l_MAX_VALUE%%, l_MIN_VALUE%%, l_ratio%%, l_dxl%%, l_index%%, jfirst_N106635%%, jfirst_N106432%%, jt_0%%, jfirst_N106089%%, jfirst_N105886%%, jt_1%%
+  LOCAL l_dx%%, l_dy%%, l_MAX_VALUE%%, l_MIN_VALUE%%, l_ratio%%, l_dxl%%, l_index%%, jfirst_N106110%%, jfirst_N105907%%, jt_0%%, jfirst_N105564%%, jfirst_N105361%%, jt_1%%
   LOCAL l_stringBuffer%%
   l_dx%% = p_dx%%
   l_dy%% = p_dy%%
@@ -2253,12 +2253,12 @@ DEF FNNoDecimalTrigTable__m_antiTan_2__pII(this%%, p_dx%%, p_dy%%)
   ENDIF
   IF ((l_dx%% >= 0) AND (l_dy%% < 0)) THEN
     l_index%% = 180
-    jfirst_N106635%% = TRUE
+    jfirst_N106110%% = TRUE
     REPEAT
-      IF (NOT jfirst_N106635%%) THEN
+      IF (NOT jfirst_N106110%%) THEN
         l_index%% = FNji((l_index%% - 1))
       ENDIF
-      jfirst_N106635%% = FALSE
+      jfirst_N106110%% = FALSE
       IF (NOT (l_index%% > 90)) THEN EXIT REPEAT
       IF (l_ratio%% <= FNjr_aget(FNNoDecimalTrigTable__uget_noDecimalTan(this%%), l_index%%)) THEN
         IF (l_ratio%% > FNjr_aget(FNNoDecimalTrigTable__uget_noDecimalTan(this%%), FNji((l_index%% - 1)))) THEN
@@ -2272,12 +2272,12 @@ DEF FNNoDecimalTrigTable__m_antiTan_2__pII(this%%, p_dx%%, p_dy%%)
   ELSE
     IF ((l_dx%% < 0) AND (l_dy%% <= 0)) THEN
       l_index%% = 270
-      jfirst_N106432%% = TRUE
+      jfirst_N105907%% = TRUE
       REPEAT
-        IF (NOT jfirst_N106432%%) THEN
+        IF (NOT jfirst_N105907%%) THEN
           l_index%% = FNji((l_index%% - 1))
         ENDIF
-        jfirst_N106432%% = FALSE
+        jfirst_N105907%% = FALSE
         IF (NOT (l_index%% > 180)) THEN EXIT REPEAT
         jt_0%% = (l_ratio%% < FNjr_aget(FNNoDecimalTrigTable__uget_noDecimalTan(this%%), l_index%%))
         IF jt_0%% THEN
@@ -2289,12 +2289,12 @@ DEF FNNoDecimalTrigTable__m_antiTan_2__pII(this%%, p_dx%%, p_dy%%)
     ELSE
       IF ((l_dx%% < 0) AND (l_dy%% > 0)) THEN
         l_index%% = FNji((FNjr_alen(FNNoDecimalTrigTable__uget_noDecimalTan(this%%)) - 1))
-        jfirst_N106089%% = TRUE
+        jfirst_N105564%% = TRUE
         REPEAT
-          IF (NOT jfirst_N106089%%) THEN
+          IF (NOT jfirst_N105564%%) THEN
             l_index%% = FNji((l_index%% - 1))
           ENDIF
-          jfirst_N106089%% = FALSE
+          jfirst_N105564%% = FALSE
           IF (NOT (l_index%% > 270)) THEN EXIT REPEAT
           IF (l_ratio%% < FNjr_aget(FNNoDecimalTrigTable__uget_noDecimalTan(this%%), l_index%%)) THEN
             IF (l_ratio%% >= FNjr_aget(FNNoDecimalTrigTable__uget_noDecimalTan(this%%), FNji((l_index%% - 1)))) THEN
@@ -2308,12 +2308,12 @@ DEF FNNoDecimalTrigTable__m_antiTan_2__pII(this%%, p_dx%%, p_dy%%)
       ELSE
         IF ((l_dx%% >= 0) AND (l_dy%% >= 0)) THEN
           l_index%% = 90
-          jfirst_N105886%% = TRUE
+          jfirst_N105361%% = TRUE
           REPEAT
-            IF (NOT jfirst_N105886%%) THEN
+            IF (NOT jfirst_N105361%%) THEN
               l_index%% = FNji((l_index%% - 1))
             ENDIF
-            jfirst_N105886%% = FALSE
+            jfirst_N105361%% = FALSE
             IF (NOT (l_index%% > 0)) THEN EXIT REPEAT
             jt_1%% = (l_ratio%% < FNjr_aget(FNNoDecimalTrigTable__uget_noDecimalTan(this%%), l_index%%))
             IF jt_1%% THEN
@@ -2350,7 +2350,7 @@ DEF FNNoDecimalTrigTable__m_antiTan_2__pII(this%%, p_dx%%, p_dy%%)
 = 0
 DEF FNNoDecimalTrigTable__m_antiTanDebug_4__pIIII(this%%, p_screenX%%, p_screenY%%, p_targetX%%, p_targetY%%)
   LOCAL l_screenX%%, l_screenY%%, l_targetX%%, l_targetY%%, l_METHOD_NAME%%, l_TARGET_ANGLE%%, l_stringMaker%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, l_targetX2%%, l_targetY2%%
-  LOCAL l_screenX2%%, l_screenY2%%, l_dx%%, l_dy%%, l_angleOfTarget%%, l_angleFactory%%, l_angle%%, l_index%%, jfirst_N108493%%, l_index2%%, jfirst_N108501%%, jt_5%%, jt_6%%
+  LOCAL l_screenX2%%, l_screenY2%%, l_dx%%, l_dy%%, l_angleOfTarget%%, l_angleFactory%%, l_angle%%, l_index%%, jfirst_N107968%%, l_index2%%, jfirst_N107976%%, jt_5%%, jt_6%%
   LOCAL jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%, jt_12%%, jt_13%%, jt_14%%, jt_15%%, jt_16%%, jt_17%%
   l_screenX%% = p_screenX%%
   l_screenY%% = p_screenY%%
@@ -2396,20 +2396,20 @@ DEF FNNoDecimalTrigTable__m_antiTanDebug_4__pIIII(this%%, p_screenX%%, p_screenY
   IF (jexc%% <> 0) THEN = 0
   l_angle%% = 0
   l_index%% = 0
-  jfirst_N108493%% = TRUE
+  jfirst_N107968%% = TRUE
   REPEAT
-    IF (NOT jfirst_N108493%%) THEN
+    IF (NOT jfirst_N107968%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N108493%% = FALSE
+    jfirst_N107968%% = FALSE
     IF (NOT (l_index%% < FNjr_alen(l_dx%%))) THEN EXIT REPEAT
     l_index2%% = 0
-    jfirst_N108501%% = TRUE
+    jfirst_N107976%% = TRUE
     REPEAT
-      IF (NOT jfirst_N108501%%) THEN
+      IF (NOT jfirst_N107976%%) THEN
         l_index2%% = FNji((l_index2%% + 1))
       ENDIF
-      jfirst_N108501%% = FALSE
+      jfirst_N107976%% = FALSE
       IF (NOT (l_index2%% < FNjr_alen(l_dy%%))) THEN EXIT REPEAT
       l_angleOfTarget%% = FNjm_antiTan_2__hII(this%%, FNjr_aget(l_dx%%, l_index%%), FNjr_aget(l_dy%%, l_index2%%))
       IF (jexc%% <> 0) THEN EXIT REPEAT

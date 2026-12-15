@@ -30,17 +30,17 @@ DEF FNArrayAI__new_3(p_artificialIntelligenceInterface%%, p_ownerLayerInterface%
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNArrayAI__m_processAI_1__pO(this%%, p_allBinaryLayerManager%%)
-  LOCAL l_allBinaryLayerManager%%, l_size%%, l_index%%, jfirst_N70209%%, jt_0%%, jt_1%%, jt_2%%
+DEF FNArrayAI__m_processAI_1__pO__xAllBinaryLayerManager(this%%, p_allBinaryLayerManager%%)
+  LOCAL l_allBinaryLayerManager%%, l_size%%, l_index%%, jfirst_N72106%%, jt_0%%, jt_1%%, jt_2%%
   l_allBinaryLayerManager%% = p_allBinaryLayerManager%%
   l_size%% = FNjr_alen(FNArrayAI__uget_artificialIntelligenceInterfaceArray(this%%))
   l_index%% = 0
-  jfirst_N70209%% = TRUE
+  jfirst_N72106%% = TRUE
   REPEAT
-    IF (NOT jfirst_N70209%%) THEN
+    IF (NOT jfirst_N72106%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N70209%% = FALSE
+    jfirst_N72106%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     jt_0%% = FNjr_aget(FNArrayAI__uget_artificialIntelligenceInterfaceArray(this%%), l_index%%)
     jt_2%% = jt_0%%

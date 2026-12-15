@@ -42,7 +42,7 @@ DEF FNSpriteFactory__s_getInstance_0
   = FNSpriteFactory__sget_instance
   = 0
 = 0
-DEF FNSpriteFactory__m_createSprite_3__pOII(this%%, p_image%%, p_frameWidth%%, p_frameHeight%%)
+DEF FNSpriteFactory__m_createSprite_3__pOII__xImage_int_int(this%%, p_image%%, p_frameWidth%%, p_frameHeight%%)
   LOCAL l_image%%, l_frameWidth%%, l_frameHeight%%
   l_image%% = p_image%%
   l_frameWidth%% = p_frameWidth%%

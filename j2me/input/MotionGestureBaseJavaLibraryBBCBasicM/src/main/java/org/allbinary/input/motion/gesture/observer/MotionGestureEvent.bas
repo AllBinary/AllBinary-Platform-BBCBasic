@@ -66,7 +66,7 @@ DEF FNMotionGestureEvent__m_getMotionGesture_0(this%%)
   = FNMotionGestureEvent__uget_motionGesture(this%%)
   = 0
 = 0
-DEF FNMotionGestureEvent__m_setMotionGesture_1__pO(this%%, p_motionGesture%%)
+DEF FNMotionGestureEvent__m_setMotionGesture_1__pO__xMotionGestureInput(this%%, p_motionGesture%%)
   LOCAL l_motionGesture%%
   l_motionGesture%% = p_motionGesture%%
   jv%% = FNMotionGestureEvent__uset_motionGesture(this%%, l_motionGesture%%)
@@ -76,7 +76,7 @@ DEF FNMotionGestureEvent__m_getPreviousPoint_0(this%%)
   = FNMotionGestureEvent__uget_previousPoint(this%%)
   = 0
 = 0
-DEF FNMotionGestureEvent__m_setPreviousPoint_1__pO(this%%, p_previousPoint%%)
+DEF FNMotionGestureEvent__m_setPreviousPoint_1__pO__xGPoint(this%%, p_previousPoint%%)
   LOCAL l_previousPoint%%
   l_previousPoint%% = p_previousPoint%%
   jv%% = FNMotionGestureEvent__uset_previousPoint(this%%, l_previousPoint%%)
@@ -86,7 +86,7 @@ DEF FNMotionGestureEvent__m_getCurrentPoint_0(this%%)
   = FNMotionGestureEvent__uget_currentPoint(this%%)
   = 0
 = 0
-DEF FNMotionGestureEvent__m_setCurrentPoint_1__pO(this%%, p_currentPoint%%)
+DEF FNMotionGestureEvent__m_setCurrentPoint_1__pO__xGPoint(this%%, p_currentPoint%%)
   LOCAL l_currentPoint%%
   l_currentPoint%% = p_currentPoint%%
   jv%% = FNMotionGestureEvent__uset_currentPoint(this%%, l_currentPoint%%)

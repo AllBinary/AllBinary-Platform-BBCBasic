@@ -34,7 +34,7 @@ DEF FNNullXmlRpcHandler__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNNullXmlRpcHandler__m_execute_2__pSO(this%%, p_method%%, p_params%%)
+DEF FNNullXmlRpcHandler__m_execute_2__pSO__xString_BasicArrayList(this%%, p_method%%, p_params%%)
   LOCAL l_method%%, l_params%%
   l_method%% = p_method%%
   l_params%% = p_params%%

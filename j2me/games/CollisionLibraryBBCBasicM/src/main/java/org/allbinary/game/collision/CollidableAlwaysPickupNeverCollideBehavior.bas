@@ -24,7 +24,7 @@ DEF FNCollidableAlwaysPickupNeverCollideBehavior__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNCollidableAlwaysPickupNeverCollideBehavior__m_getCollisionTypeWith_1__pO(this%%, p_layerInterface%%)
+DEF FNCollidableAlwaysPickupNeverCollideBehavior__m_getCollisionTypeWith_1__pO__xAllBinaryLayer(this%%, p_layerInterface%%)
   LOCAL l_layerInterface%%
   l_layerInterface%% = p_layerInterface%%
   = FNjgetf_PICKUP(FNCollisionTypeFactory__s_getInstance_0)

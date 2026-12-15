@@ -111,7 +111,7 @@ DEF FNLayer__m_isVisible_0(this%%)
   = FNLayer__uget_visible(this%%)
   = 0
 = 0
-DEF FNLayer__m_paint_1__pO(this%%, p_graphics%%)
+DEF FNLayer__m_paint_1__pO__xGraphics(this%%, p_graphics%%)
   LOCAL l_graphics%%, l_commonStrings%%, l_canvasStrings%%
   l_graphics%% = p_graphics%%
   l_commonStrings%% = FNCommonStrings__s_getInstance_0
@@ -142,7 +142,7 @@ DEF FNLayer__m_setLayerHeight_1__pI(this%%, p_height%%)
   jv%% = FNLayer__uset_height(this%%, l_height%%)
   = 0
 = 0
-DEF FNLayer__m_toStringAppend_1__pO(this%%, p_stringBuffer%%)
+DEF FNLayer__m_toStringAppend_1__pO__xStringMaker(this%%, p_stringBuffer%%)
   LOCAL l_stringBuffer%%
   l_stringBuffer%% = p_stringBuffer%%
   = 0

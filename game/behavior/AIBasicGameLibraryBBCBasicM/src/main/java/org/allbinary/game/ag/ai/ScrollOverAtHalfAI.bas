@@ -27,7 +27,7 @@ DEF FNScrollOverAtHalfAI__new_2(p_ownerLayerInterface%%, p_gameInput%%)
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNScrollOverAtHalfAI__m_processAI_1__pO(this%%, p_allBinaryLayerManager%%)
+DEF FNScrollOverAtHalfAI__m_processAI_1__pO__xAllBinaryLayerManager(this%%, p_allBinaryLayerManager%%)
   LOCAL l_allBinaryLayerManager%%, l_ownerLayerInterface%%, l_x%%, l_y%%, l_halfWidth%%, l_halfHeight%%, l_displayInfo%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%
   LOCAL jt_7%%, jt_8%%, jt_9%%
   l_allBinaryLayerManager%% = p_allBinaryLayerManager%%

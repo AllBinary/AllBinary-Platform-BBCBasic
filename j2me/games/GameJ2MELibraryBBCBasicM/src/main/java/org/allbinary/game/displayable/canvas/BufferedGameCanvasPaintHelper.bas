@@ -74,7 +74,7 @@ DEF FNBufferedGameCanvasPaintHelper__m_process_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNBufferedGameCanvasPaintHelper__m_paint_1__pO(this%%, p_graphics%%)
+DEF FNBufferedGameCanvasPaintHelper__m_paint_1__pO__xGraphics(this%%, p_graphics%%)
   LOCAL l_graphics%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%
   l_graphics%% = p_graphics%%
   jt_3%% = this%%

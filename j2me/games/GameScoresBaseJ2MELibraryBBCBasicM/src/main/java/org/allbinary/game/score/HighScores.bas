@@ -36,7 +36,7 @@ DEF FNHighScores__new_3(p_name%%, p_heading%%, p_columnTwoHeading%%)
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNHighScores__m_setList_1__pO(this%%, p_orderedHighScoresList%%)
+DEF FNHighScores__m_setList_1__pO__xBasicArrayList(this%%, p_orderedHighScoresList%%)
   LOCAL l_orderedHighScoresList%%
   l_orderedHighScoresList%% = p_orderedHighScoresList%%
   jv%% = FNHighScores__uset_orderedHighScoresList(this%%, l_orderedHighScoresList%%)
@@ -54,7 +54,7 @@ DEF FNHighScores__m_getTotal_0(this%%)
   = FNjm_size_0(FNjm_getList_0(this%%))
   = 0
 = 0
-DEF FNHighScores__m_addHighScore_1__pO(this%%, p_newHighScore%%)
+DEF FNHighScores__m_addHighScore_1__pO__xHighScore(this%%, p_newHighScore%%)
   LOCAL l_newHighScore%%
   l_newHighScore%% = p_newHighScore%%
   jv%% = FNjm_add_1__hO__xHighScore(FNHighScores__uget_orderedHighScoresList(this%%), l_newHighScore%%)
@@ -73,7 +73,7 @@ DEF FNHighScores__m_getColumnTwoHeading_0(this%%)
   = FNHighScores__uget_columnTwoHeading(this%%)
   = 0
 = 0
-DEF FNHighScores__m_isBestScore_1__pO(this%%, p_newHighScore%%)
+DEF FNHighScores__m_isBestScore_1__pO__xHighScore(this%%, p_newHighScore%%)
   LOCAL l_newHighScore%%
   l_newHighScore%% = p_newHighScore%%
   = 0

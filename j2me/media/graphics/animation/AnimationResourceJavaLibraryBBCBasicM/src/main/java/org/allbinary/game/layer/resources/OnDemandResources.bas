@@ -44,7 +44,7 @@ DEF FNOnDemandResources__m_waitFor_0(this%%)
 DEF FNOnDemandResources__m_init_0(this%%)
   = 0
 = 0
-DEF FNOnDemandResources__m_initAt_5__pOOISI(this%%, p_imageCache%%, p_resourceAnimationInterfaceFactoryInterfaceFactory%%, p_portion%%, p_loadingString%%, p_index%%)
+DEF FNOnDemandResources__m_initAt_5__pOOISI__xImageCache_BaseResourceAnimationInterfaceFactoryInterfaceFactory_int_String_int(this%%, p_imageCache%%, p_resourceAnimationInterfaceFactoryInterfaceFactory%%, p_portion%%, p_loadingString%%, p_index%%)
   LOCAL l_imageCache%%, l_resourceAnimationInterfaceFactoryInterfaceFactory%%, l_portion%%, l_loadingString%%, l_index%%
   l_imageCache%% = p_imageCache%%
   l_resourceAnimationInterfaceFactoryInterfaceFactory%% = p_resourceAnimationInterfaceFactoryInterfaceFactory%%

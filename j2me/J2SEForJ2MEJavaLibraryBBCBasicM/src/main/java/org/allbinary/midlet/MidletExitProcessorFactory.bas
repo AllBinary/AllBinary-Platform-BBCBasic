@@ -39,7 +39,7 @@ DEF FNMidletExitProcessorFactory__s_getInstance_0
   = FNMidletExitProcessorFactory__sget_instance
   = 0
 = 0
-DEF FNMidletExitProcessorFactory__m_getExitInstance_1__pO(this%%, p_midlet%%)
+DEF FNMidletExitProcessorFactory__m_getExitInstance_1__pO__xMIDlet(this%%, p_midlet%%)
   LOCAL l_midlet%%, jt_0%%
   l_midlet%% = p_midlet%%
   jt_0%% = (FNAppletUtil__s_isAppletLoader_1__hO__xMIDlet(l_midlet%%) <> 0)

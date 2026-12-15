@@ -26,7 +26,7 @@ DEF FNOverScanColorFillPaintable__new_1(p_basicColor%%)
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNOverScanColorFillPaintable__m_paint_1__pO(this%%, p_graphics%%)
+DEF FNOverScanColorFillPaintable__m_paint_1__pO__xGraphics(this%%, p_graphics%%)
   LOCAL l_graphics%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%
   l_graphics%% = p_graphics%%
   jv%% = FNjm_setColor_1__hU(l_graphics%%, FNOverScanColorFillPaintable__uget_colorP(this%%))

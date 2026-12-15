@@ -49,14 +49,14 @@ DEF FNTouchButtonsPaintableComposite__new_2(p_inputMappingInterface%%, p_basicCo
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNTouchButtonsPaintableComposite__m_onEvent_1__pO(this%%, p_eventObject%%)
+DEF FNTouchButtonsPaintableComposite__m_onEvent_1__pO__xAllBinaryEventObject(this%%, p_eventObject%%)
   LOCAL l_eventObject%%
   l_eventObject%% = p_eventObject%%
   jv%% = FNForcedLogUtil__s_log_2__hSO(FNjgetf_PERFORMANCE_MESSAGE(FNEventStrings__s_getInstance_0), this%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNTouchButtonsPaintableComposite__m_onCompleteMotionGestureInputEvent_1__pO(this%%, p_completeMotionGestureInputEvent%%)
+DEF FNTouchButtonsPaintableComposite__m_onCompleteMotionGestureInputEvent_1__pO__xCompleteMotionGestureInputEvent(this%%, p_completeMotionGestureInputEvent%%)
   LOCAL l_completeMotionGestureInputEvent%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, l_touchMotionGestureFactory%%, l_gameKeyCompleteMotionGestureInputEvent%%, l_gameKey%%
   LOCAL l_motionGestureInput%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%, jt_12%%, jt_13%%, jt_14%%, jt_15%%, jt_16%%, jt_17%%, jt_18%%, jt_19%%, jt_20%%, jt_21%%
   LOCAL jt_22%%, jt_23%%, jt_24%%, jt_25%%, jt_26%%, jt_27%%, jt_28%%, jt_29%%, jt_30%%, jt_31%%, jt_32%%, jt_33%%, jt_34%%, jt_35%%, jt_36%%, jt_37%%, jt_38%%, l_e%%, jt_39%%

@@ -44,7 +44,7 @@ DEF FNJ2MEKeyFactory__new_0
   = this%%
 = 0
 DEF FNJ2MEKeyFactory__m_init_0(this%%)
-  LOCAL jt_0%%, l_gameKeyArray%%, l_inputFactory%%, l_index%%, jfirst_N67387%%
+  LOCAL jt_0%%, l_gameKeyArray%%, l_inputFactory%%, l_index%%, jfirst_N67042%%
   jt_0%% = FNjr_newArray(24)
   jv%% = FNjr_aput(jt_0%%, 0, FNjgetf_DOWN(FNJ2MEKeyFactory__uget_gameKeyFactory(this%%)))
   jv%% = FNjr_aput(jt_0%%, 1, FNjgetf_FIRE(FNJ2MEKeyFactory__uget_gameKeyFactory(this%%)))
@@ -74,9 +74,9 @@ DEF FNJ2MEKeyFactory__m_init_0(this%%)
   l_inputFactory%% = FNInputFactory__s_getInstance_0
   IF (jexc%% <> 0) THEN = 0
   l_index%% = FNjr_alen(l_gameKeyArray%%)
-  jfirst_N67387%% = TRUE
+  jfirst_N67042%% = TRUE
   REPEAT
-    jfirst_N67387%% = FALSE
+    jfirst_N67042%% = FALSE
     l_index%% = FNji(l_index%% - 1)
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
     jv%% = FNjm_add_2__hIO(l_inputFactory%%, FNjm_getId_0(FNjr_aget(l_gameKeyArray%%, l_index%%)), FNjr_aget(l_gameKeyArray%%, l_index%%))
@@ -85,55 +85,55 @@ DEF FNJ2MEKeyFactory__m_init_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNJ2MEKeyFactory__m_isSubmission_1__pO(this%%, p_input%%)
+DEF FNJ2MEKeyFactory__m_isSubmission_1__pO__xInput(this%%, p_input%%)
   LOCAL l_input%%
   l_input%% = p_input%%
   IF (l_input%% = FNjgetf_FIRE(FNJ2MEKeyFactory__uget_gameKeyFactory(this%%))) THEN = 1
   = 0
   = 0
 = 0
-DEF FNJ2MEKeyFactory__m_isDelete_1__pO(this%%, p_input%%)
+DEF FNJ2MEKeyFactory__m_isDelete_1__pO__xInput(this%%, p_input%%)
   LOCAL l_input%%
   l_input%% = p_input%%
   IF (l_input%% = FNjgetf_GAME_D(FNJ2MEKeyFactory__uget_gameKeyFactory(this%%))) THEN = 1
   = 0
   = 0
 = 0
-DEF FNJ2MEKeyFactory__m_isBackSpace_1__pO(this%%, p_input%%)
+DEF FNJ2MEKeyFactory__m_isBackSpace_1__pO__xInput(this%%, p_input%%)
   LOCAL l_input%%
   l_input%% = p_input%%
   = 0
   = 0
 = 0
-DEF FNJ2MEKeyFactory__m_isUp_1__pO(this%%, p_input%%)
+DEF FNJ2MEKeyFactory__m_isUp_1__pO__xInput(this%%, p_input%%)
   LOCAL l_input%%
   l_input%% = p_input%%
   IF (l_input%% = FNjgetf_UP(FNJ2MEKeyFactory__uget_gameKeyFactory(this%%))) THEN = 1
   = 0
   = 0
 = 0
-DEF FNJ2MEKeyFactory__m_isDown_1__pO(this%%, p_input%%)
+DEF FNJ2MEKeyFactory__m_isDown_1__pO__xInput(this%%, p_input%%)
   LOCAL l_input%%
   l_input%% = p_input%%
   IF (l_input%% = FNjgetf_DOWN(FNJ2MEKeyFactory__uget_gameKeyFactory(this%%))) THEN = 1
   = 0
   = 0
 = 0
-DEF FNJ2MEKeyFactory__m_isLeft_1__pO(this%%, p_input%%)
+DEF FNJ2MEKeyFactory__m_isLeft_1__pO__xInput(this%%, p_input%%)
   LOCAL l_input%%
   l_input%% = p_input%%
   IF (l_input%% = FNjgetf_LEFT(FNJ2MEKeyFactory__uget_gameKeyFactory(this%%))) THEN = 1
   = 0
   = 0
 = 0
-DEF FNJ2MEKeyFactory__m_isRight_1__pO(this%%, p_input%%)
+DEF FNJ2MEKeyFactory__m_isRight_1__pO__xInput(this%%, p_input%%)
   LOCAL l_input%%
   l_input%% = p_input%%
   IF (l_input%% = FNjgetf_RIGHT(FNJ2MEKeyFactory__uget_gameKeyFactory(this%%))) THEN = 1
   = 0
   = 0
 = 0
-DEF FNJ2MEKeyFactory__m_isEnter_1__pO(this%%, p_input%%)
+DEF FNJ2MEKeyFactory__m_isEnter_1__pO__xInput(this%%, p_input%%)
   LOCAL l_input%%
   l_input%% = p_input%%
   IF (l_input%% = FNjgetf_FIRE(FNJ2MEKeyFactory__uget_gameKeyFactory(this%%))) THEN = 1

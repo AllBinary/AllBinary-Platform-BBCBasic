@@ -39,7 +39,7 @@ DEF FNAllBinaryRenderer__s_getInstance_0
   = FNAllBinaryRenderer__sget_instance
   = 0
 = 0
-DEF FNAllBinaryRenderer__m_setRunnable_1__pO(this%%, p_runnable%%)
+DEF FNAllBinaryRenderer__m_setRunnable_1__pO__xRunnable(this%%, p_runnable%%)
   LOCAL l_runnable%%
   l_runnable%% = p_runnable%%
   = 0

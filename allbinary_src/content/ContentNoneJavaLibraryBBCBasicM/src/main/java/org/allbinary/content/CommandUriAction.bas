@@ -42,13 +42,13 @@ DEF FNCommandUriAction__s_getInstance_0
   = FNCommandUriAction__sget_instance
   = 0
 = 0
-DEF FNCommandUriAction__m_add_2__pOS(this%%, p_command%%, p_url%%)
+DEF FNCommandUriAction__m_add_2__pOS__xCommand_String(this%%, p_command%%, p_url%%)
   LOCAL l_command%%, l_url%%
   l_command%% = p_command%%
   l_url%% = p_url%%
   = 0
 = 0
-DEF FNCommandUriAction__m_process_1__pO(this%%, p_command%%)
+DEF FNCommandUriAction__m_process_1__pO__xCommand(this%%, p_command%%)
   LOCAL l_command%%
   l_command%% = p_command%%
   = 0

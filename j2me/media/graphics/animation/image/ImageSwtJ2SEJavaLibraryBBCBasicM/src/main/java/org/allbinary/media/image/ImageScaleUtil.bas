@@ -53,7 +53,7 @@ DEF FNImageScaleUtil__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNImageScaleUtil__m_createImage2_7__pOODDDDZ(this%%, p_imageCache%%, p_originalImage%%, p_scaleNominatorX%%, p_scaleDenominatorX%%, p_scaleNominatorY%%, p_scaleDenominatorY%%, p_cached%%)
+DEF FNImageScaleUtil__m_createImage2_7__pOODDDDZ__xImageCache_Image_float_float_float_float_boolean(this%%, p_imageCache%%, p_originalImage%%, p_scaleNominatorX%%, p_scaleDenominatorX%%, p_scaleNominatorY%%, p_scaleDenominatorY%%, p_cached%%)
   LOCAL l_imageCache%%, l_originalImage%%, l_scaleNominatorX%%, l_scaleDenominatorX%%, l_scaleNominatorY%%, l_scaleDenominatorY%%, l_cached%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%
   LOCAL jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%
   l_imageCache%% = p_imageCache%%
@@ -78,7 +78,7 @@ DEF FNImageScaleUtil__m_createImage2_7__pOODDDDZ(this%%, p_imageCache%%, p_origi
   = FNjm_createImage3_8__hOODDDDZZ__xImageCache_Image_float_float_float_float_boolean_boolean(jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%, jt_5%%, l_cached%%, 1)
   = 0
 = 0
-DEF FNImageScaleUtil__m_createImage3_8__pOODDDDZZ(this%%, p_imageCache%%, p_originalImage%%, p_scaleNominatorX%%, p_scaleDenominatorX%%, p_scaleNominatorY%%, p_scaleDenominatorY%%, p_cached%%, p_mutable%%)
+DEF FNImageScaleUtil__m_createImage3_8__pOODDDDZZ__xImageCache_Image_float_float_float_float_boolean_boolean(this%%, p_imageCache%%, p_originalImage%%, p_scaleNominatorX%%, p_scaleDenominatorX%%, p_scaleNominatorY%%, p_scaleDenominatorY%%, p_cached%%, p_mutable%%)
   LOCAL l_imageCache%%, l_originalImage%%, l_scaleNominatorX%%, l_scaleDenominatorX%%, l_scaleNominatorY%%, l_scaleDenominatorY%%, l_cached%%, l_mutable%%, jt_0%%, jt_1%%
   LOCAL jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%, l_width%%, l_height%%, l_scaleX%%, l_scaleY%%, jt_9%%, jt_10%%, jt_11%%, jt_12%%, jt_13%%, jt_14%%, l_scaledImage%%
   l_imageCache%% = p_imageCache%%
@@ -120,7 +120,7 @@ DEF FNImageScaleUtil__m_createImage3_8__pOODDDDZZ(this%%, p_imageCache%%, p_orig
   = l_scaledImage%%
   = 0
 = 0
-DEF FNImageScaleUtil__m_scale2_8__pOAAIDDDD(this%%, p_originalImage%%, p_originalImageArray%%, p_ximageToShowArray%%, p_unused%%, p_scaleX%%, p_scaleY%%, p_maxScaleX%%, p_maxScaleY%%)
+DEF FNImageScaleUtil__m_scale2_8__pOAAIDDDD__xImage_ImageA_ImageA_int_float_float_float_float(this%%, p_originalImage%%, p_originalImageArray%%, p_ximageToShowArray%%, p_unused%%, p_scaleX%%, p_scaleY%%, p_maxScaleX%%, p_maxScaleY%%)
   LOCAL l_originalImage%%, l_originalImageArray%%, l_ximageToShowArray%%, l_unused%%, l_scaleX%%, l_scaleY%%, l_maxScaleX%%, l_maxScaleY%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%
   LOCAL jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%, jt_12%%
   l_originalImage%% = p_originalImage%%
@@ -144,11 +144,11 @@ DEF FNImageScaleUtil__m_scale2_8__pOAAIDDDD(this%%, p_originalImage%%, p_origina
   jt_3%% = l_maxScaleX%%
   jt_12%% = jt_3%%
   jt_4%% = l_maxScaleY%%
-  jv%% = FNjm_scale_9__hOAAIDDDDZ(jt_5%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%, jt_12%%, jt_4%%, 1)
+  jv%% = FNjm_scale_9__hOAAIDDDDZ__xImage_ImageA_ImageA_int_float_float_float_float_boolean(jt_5%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%, jt_12%%, jt_4%%, 1)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNImageScaleUtil__m_scale_9__pOAAIDDDDZ(this%%, p_originalImage%%, p_originalImageArray%%, p_ximageToShowArray%%, p_unused%%, p_scaleX%%, p_scaleY%%, p_maxScaleX%%, p_maxScaleY%%, p_mutable%%)
+DEF FNImageScaleUtil__m_scale_9__pOAAIDDDDZ__xImage_ImageA_ImageA_int_float_float_float_float_boolean(this%%, p_originalImage%%, p_originalImageArray%%, p_ximageToShowArray%%, p_unused%%, p_scaleX%%, p_scaleY%%, p_maxScaleX%%, p_maxScaleY%%, p_mutable%%)
   LOCAL l_originalImage%%, l_originalImageArray%%, l_ximageToShowArray%%, l_unused%%, l_scaleX%%, l_scaleY%%, l_maxScaleX%%, l_maxScaleY%%, l_mutable%%, l_width%%, l_height%%
   LOCAL jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, l_scaledImage%%
   l_originalImage%% = p_originalImage%%

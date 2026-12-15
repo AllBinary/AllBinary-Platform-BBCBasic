@@ -40,7 +40,7 @@ DEF FNTouchButtonInput__new_2(p_id%%, p_name%%)
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNTouchButtonInput__m_update_1__pO(this%%, p_inputToGameKeyMapping%%)
+DEF FNTouchButtonInput__m_update_1__pO__xInputToGameKeyMapping(this%%, p_inputToGameKeyMapping%%)
   LOCAL l_inputToGameKeyMapping%%, l_gameKey%%, jt_0%%, jt_1%%, jt_2%%, l_e%%, l_commonStrings%%
   l_inputToGameKeyMapping%% = p_inputToGameKeyMapping%%
   REPEAT

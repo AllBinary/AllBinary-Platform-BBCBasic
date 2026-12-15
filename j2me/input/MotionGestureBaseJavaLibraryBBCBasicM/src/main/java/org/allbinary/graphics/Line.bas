@@ -62,7 +62,7 @@ DEF FNLine__m_getP2_0(this%%)
   = FNLine__uget_p2(this%%)
   = 0
 = 0
-DEF FNLine__m_setP1_1__pO(this%%, p_p1%%)
+DEF FNLine__m_setP1_1__pO__xGPoint(this%%, p_p1%%)
   LOCAL l_p1%%
   l_p1%% = p_p1%%
   jv%% = FNLine__uset_p1(this%%, l_p1%%)
@@ -70,7 +70,7 @@ DEF FNLine__m_setP1_1__pO(this%%, p_p1%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNLine__m_setP2_1__pO(this%%, p_p2%%)
+DEF FNLine__m_setP2_1__pO__xGPoint(this%%, p_p2%%)
   LOCAL l_p2%%
   l_p2%% = p_p2%%
   jv%% = FNLine__uset_p2(this%%, l_p2%%)

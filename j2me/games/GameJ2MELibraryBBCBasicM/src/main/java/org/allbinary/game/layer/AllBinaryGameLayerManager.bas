@@ -86,7 +86,7 @@ DEF FNAllBinaryGameLayerManager__m_getBackgroundBasicColor_0(this%%)
   = FNAllBinaryGameLayerManager__uget_backgroundBasicColor(this%%)
   = 0
 = 0
-DEF FNAllBinaryGameLayerManager__m_setBackgroundBasicColor_1__pO(this%%, p_backgroundBasicColor%%)
+DEF FNAllBinaryGameLayerManager__m_setBackgroundBasicColor_1__pO__xBasicColor(this%%, p_backgroundBasicColor%%)
   LOCAL l_backgroundBasicColor%%
   l_backgroundBasicColor%% = p_backgroundBasicColor%%
   jv%% = FNAllBinaryGameLayerManager__uset_backgroundBasicColor(this%%, l_backgroundBasicColor%%)
@@ -98,7 +98,7 @@ DEF FNAllBinaryGameLayerManager__m_getForegroundBasicColor_0(this%%)
   = FNAllBinaryGameLayerManager__uget_foregroundBasicColor(this%%)
   = 0
 = 0
-DEF FNAllBinaryGameLayerManager__m_setForegroundBasicColor_1__pO(this%%, p_foregroundBasicColor%%)
+DEF FNAllBinaryGameLayerManager__m_setForegroundBasicColor_1__pO__xBasicColor(this%%, p_foregroundBasicColor%%)
   LOCAL l_foregroundBasicColor%%
   l_foregroundBasicColor%% = p_foregroundBasicColor%%
   jv%% = FNAllBinaryGameLayerManager__uset_foregroundBasicColor(this%%, l_foregroundBasicColor%%)
@@ -110,35 +110,35 @@ DEF FNAllBinaryGameLayerManager__m_getGameInfo_0(this%%)
   = FNAllBinaryGameLayerManager__uget_gameInfo(this%%)
   = 0
 = 0
-DEF FNAllBinaryGameLayerManager__m_setGameInfo_1__pO(this%%, p_gameInfo%%)
+DEF FNAllBinaryGameLayerManager__m_setGameInfo_1__pO__xGameInfo(this%%, p_gameInfo%%)
   LOCAL l_gameInfo%%
   l_gameInfo%% = p_gameInfo%%
   jv%% = FNAllBinaryGameLayerManager__uset_gameInfo(this%%, l_gameInfo%%)
   = 0
 = 0
-DEF FNAllBinaryGameLayerManager__m_setLayerProcessorList_1__pO(this%%, p_list%%)
-  LOCAL l_list%%, l_layerProcessorInterfaceArray%%, l_size%%, l_index%%, jfirst_N71323%%
+DEF FNAllBinaryGameLayerManager__m_setLayerProcessorList_1__pO__xBasicArrayList(this%%, p_list%%)
+  LOCAL l_list%%, l_layerProcessorInterfaceArray%%, l_size%%, l_index%%, jfirst_N70221%%
   l_list%% = p_list%%
   l_layerProcessorInterfaceArray%% = FNjr_newArray(FNjm_size_0(l_list%%))
   IF (jexc%% <> 0) THEN = 0
   l_size%% = FNjr_alen(l_layerProcessorInterfaceArray%%)
   l_index%% = 0
-  jfirst_N71323%% = TRUE
+  jfirst_N70221%% = TRUE
   REPEAT
-    IF (NOT jfirst_N71323%%) THEN
+    IF (NOT jfirst_N70221%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N71323%% = FALSE
+    jfirst_N70221%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     jv%% = FNjr_aset(l_layerProcessorInterfaceArray%%, l_index%%, FNjr_aget(FNjgetf_objectArray(l_list%%), l_index%%))
     IF (jexc%% <> 0) THEN EXIT REPEAT
   UNTIL FALSE
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_setLayerProcessorArray_1__hA(this%%, l_layerProcessorInterfaceArray%%)
+  jv%% = FNjm_setLayerProcessorArray_1__hA__xLayerProcessorA(this%%, l_layerProcessorInterfaceArray%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNAllBinaryGameLayerManager__m_setPlayerGameInputCompositeInterface_1__pO(this%%, p_playerGameInputCompositeInterface%%)
+DEF FNAllBinaryGameLayerManager__m_setPlayerGameInputCompositeInterface_1__pO__xPlayerGameInputCompositeInterface(this%%, p_playerGameInputCompositeInterface%%)
   LOCAL l_playerGameInputCompositeInterface%%
   l_playerGameInputCompositeInterface%% = p_playerGameInputCompositeInterface%%
   jv%% = FNAllBinaryGameLayerManager__uset_playerGameInputCompositeInterface(this%%, l_playerGameInputCompositeInterface%%)

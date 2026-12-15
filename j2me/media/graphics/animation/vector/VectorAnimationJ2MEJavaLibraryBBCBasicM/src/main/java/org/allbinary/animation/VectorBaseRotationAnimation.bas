@@ -25,7 +25,7 @@ DEF FNVectorBaseRotationAnimation__init_4(this%%, p_angleInfo%%, p_currentPoints
   jv%% = FNRotationAnimation__init_3(jt_1%%, jt_2%%, jt_0%%, l_animationBehavior%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNVectorBaseRotationAnimation__initFields(this%%)
-  jv%% = FNjm_setPoints_1__hA(this%%, l_currentPoints%%)
+  jv%% = FNjm_setPoints_1__hA__xintAAA(this%%, l_currentPoints%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_setBasicColorP_1__hO__xBasicColor(this%%, l_basicColor%%)
   IF (jexc%% <> 0) THEN = 0
@@ -68,7 +68,7 @@ DEF FNVectorBaseRotationAnimation__m_getSize_0(this%%)
   = FNjr_alen(FNVectorBaseRotationAnimation__uget_currentPoints(this%%))
   = 0
 = 0
-DEF FNVectorBaseRotationAnimation__m_setSequence_1__pA(this%%, p_sequence%%)
+DEF FNVectorBaseRotationAnimation__m_setSequence_1__pA__xintA(this%%, p_sequence%%)
   LOCAL l_sequence%%
   l_sequence%% = p_sequence%%
   = 0
@@ -77,7 +77,7 @@ DEF FNVectorBaseRotationAnimation__m_getSequence_0(this%%)
   = FNPrimitiveIntUtil__s_getArrayInstance_0
   = 0
 = 0
-DEF FNVectorBaseRotationAnimation__m_paintXY_3__pOII(this%%, p_graphics%%, p_x%%, p_y%%)
+DEF FNVectorBaseRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int(this%%, p_graphics%%, p_x%%, p_y%%)
   LOCAL l_graphics%%, l_x%%, l_y%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, l_nextPointX%%, l_nextPointY%%, l_nextPoint%%, l_point%%, l_currentPointsFrame%%, l_size%%, l_index%%
   LOCAL jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%, jt_12%%, l_e%%, jt_13%%, jt_14%%, jt_15%%, jt_16%%, jt_17%%, jt_18%%
   l_graphics%% = p_graphics%%
@@ -152,7 +152,7 @@ DEF FNVectorBaseRotationAnimation__m_getPoints_1__pI(this%%, p_frame%%)
   = FNjr_aget(FNVectorBaseRotationAnimation__uget_currentPoints(this%%), l_frame%%)
   = 0
 = 0
-DEF FNVectorBaseRotationAnimation__m_setPoints_1__pA(this%%, p_currentPoints%%)
+DEF FNVectorBaseRotationAnimation__m_setPoints_1__pA__xintAAA(this%%, p_currentPoints%%)
   LOCAL l_currentPoints%%, jt_0%%, jt_1%%
   l_currentPoints%% = p_currentPoints%%
   jv%% = FNVectorBaseRotationAnimation__uset_currentPoints(this%%, l_currentPoints%%)
@@ -166,7 +166,7 @@ DEF FNVectorBaseRotationAnimation__m_getBasicColorP_0(this%%)
   = FNRotationAnimation__m_getBasicColorP_0(this%%)
   = 0
 = 0
-DEF FNVectorBaseRotationAnimation__m_setBasicColorP_1__pO(this%%, p_basicColor%%)
+DEF FNVectorBaseRotationAnimation__m_setBasicColorP_1__pO__xBasicColor(this%%, p_basicColor%%)
   LOCAL l_basicColor%%
   l_basicColor%% = p_basicColor%%
   jv%% = FNRotationAnimation__m_setBasicColorP_1__hO__xBasicColor(this%%, l_basicColor%%)

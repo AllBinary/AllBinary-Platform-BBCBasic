@@ -24,7 +24,7 @@ DEF FNTextItemVisitor__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNTextItemVisitor__m_visit_1__pO(this%%, p_anyType%%)
+DEF FNTextItemVisitor__m_visit_1__pO__xAny(this%%, p_anyType%%)
   LOCAL l_anyType%%, l_value%%
   l_anyType%% = p_anyType%%
   l_value%% = l_anyType%%

@@ -43,11 +43,13 @@ DEF FNHardwareFactory__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNHardwareFactory__m_getInstance_1__pO(this%%, p_os%%)
-  LOCAL l_os%%, jt_0%%, l_e%%
+DEF FNHardwareFactory__m_getInstance_1__pO__xOperatingSystemInterface(this%%, p_os%%)
+  LOCAL l_os%%, jreturn_N66049%%, jt_0%%, l_e%%
   l_os%% = p_os%%
   REPEAT
-    = FNHardwareFactory__uget_SINGLETON(this%%)
+    jreturn_N66049%% = FNHardwareFactory__uget_SINGLETON(this%%)
+    IF (jexc%% <> 0) THEN EXIT REPEAT
+    = jreturn_N66049%%
     EXIT REPEAT
   UNTIL FALSE
   jt_0%% = (jexc%% <> 0)

@@ -23,20 +23,20 @@ DEF FNAllAnalogControllerVisitor__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNAllAnalogControllerVisitor__m_process_2__pOO(this%%, p_allbinaryLayerManager%%, p_analogLocationInputProcessor%%)
-  LOCAL l_allbinaryLayerManager%%, l_analogLocationInputProcessor%%, l_analogLocationInputList%%, l_analogLocationInput%%, l_index%%, jfirst_N68345%%, jt_0%%, jt_1%%, jt_2%%
+DEF FNAllAnalogControllerVisitor__m_process_2__pOO__xAllBinaryLayerManager_AnalogLocationInputProcessor(this%%, p_allbinaryLayerManager%%, p_analogLocationInputProcessor%%)
+  LOCAL l_allbinaryLayerManager%%, l_analogLocationInputProcessor%%, l_analogLocationInputList%%, l_analogLocationInput%%, l_index%%, jfirst_N67777%%, jt_0%%, jt_1%%, jt_2%%
   l_allbinaryLayerManager%% = p_allbinaryLayerManager%%
   l_analogLocationInputProcessor%% = p_analogLocationInputProcessor%%
   l_analogLocationInputList%% = FNjm_getList_0(FNAnalogLocationInputFactory__s_getInstance_0)
   IF (jexc%% <> 0) THEN = 0
   l_analogLocationInput%% = 0
   l_index%% = FNji((FNjm_size_0(l_analogLocationInputList%%) - 1))
-  jfirst_N68345%% = TRUE
+  jfirst_N67777%% = TRUE
   REPEAT
-    IF (NOT jfirst_N68345%%) THEN
+    IF (NOT jfirst_N67777%%) THEN
       l_index%% = FNji((l_index%% - 1))
     ENDIF
-    jfirst_N68345%% = FALSE
+    jfirst_N67777%% = FALSE
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
     l_analogLocationInput%% = FNjm_get_1__hI(l_analogLocationInputList%%, l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT

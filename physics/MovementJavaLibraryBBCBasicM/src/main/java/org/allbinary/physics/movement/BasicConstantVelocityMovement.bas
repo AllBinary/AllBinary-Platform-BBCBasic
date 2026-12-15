@@ -35,7 +35,7 @@ DEF FNBasicConstantVelocityMovement__new_2(p_basicDecimal%%, p_velocityPropertie
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNBasicConstantVelocityMovement__m_init_3__pOII(this%%, p_speedBasicDecimal%%, p_angle%%, p_otherAngle%%)
+DEF FNBasicConstantVelocityMovement__m_init_3__pOII__xBasicDecimal_int_int(this%%, p_speedBasicDecimal%%, p_angle%%, p_otherAngle%%)
   LOCAL l_speedBasicDecimal%%, l_angle%%, l_otherAngle%%, l_angleFactory%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%
   l_speedBasicDecimal%% = p_speedBasicDecimal%%
   l_angle%% = p_angle%%
@@ -49,11 +49,11 @@ DEF FNBasicConstantVelocityMovement__m_init_3__pOII(this%%, p_speedBasicDecimal%
   jt_1%% = FNjm_getAt_1__hI(l_angleFactory%%, l_angle%%)
   jt_5%% = jt_1%%
   jt_2%% = FNjm_getAt_1__hI(l_angleFactory%%, l_otherAngle%%)
-  jv%% = FNjm_setVelocityWithBigDecimal_3__hOUU(jt_3%%, jt_4%%, jt_5%%, jt_2%%)
+  jv%% = FNjm_setVelocityWithBigDecimal_3__hOUU__xBasicDecimal_Angle_Angle(jt_3%%, jt_4%%, jt_5%%, jt_2%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNBasicConstantVelocityMovement__m_moveOutsideRadius_4__pOLII(this%%, p_layer%%, p_radius%%, p_angle%%, p_otherAngle%%)
+DEF FNBasicConstantVelocityMovement__m_moveOutsideRadius_4__pOLII__xAllBinaryLayer_long_int_int(this%%, p_layer%%, p_radius%%, p_angle%%, p_otherAngle%%)
   LOCAL l_layer%%, l_radius%%, l_angle%%, l_otherAngle%%, l_scaleFactorValue%%, l_xVector%%, l_yVector%%, jt_0%%, l_zVector%%
   l_layer%% = p_layer%%
   l_radius%% = p_radius%%
@@ -72,7 +72,7 @@ DEF FNBasicConstantVelocityMovement__m_moveOutsideRadius_4__pOLII(this%%, p_laye
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNBasicConstantVelocityMovement__m_process_1__pO(this%%, p_layer%%)
+DEF FNBasicConstantVelocityMovement__m_process_1__pO__xAllBinaryGameLayer(this%%, p_layer%%)
   LOCAL l_layer%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%
   l_layer%% = p_layer%%
   jt_3%% = l_layer%%
@@ -98,13 +98,13 @@ DEF FNBasicConstantVelocityMovement__m_getVelocityProperties_0(this%%)
   = FNBasicConstantVelocityMovement__uget_velocityProperties(this%%)
   = 0
 = 0
-DEF FNBasicConstantVelocityMovement__m_setVelocityProperties_1__pO(this%%, p_velocityProperties%%)
+DEF FNBasicConstantVelocityMovement__m_setVelocityProperties_1__pO__xBasicVelocityProperties(this%%, p_velocityProperties%%)
   LOCAL l_velocityProperties%%
   l_velocityProperties%% = p_velocityProperties%%
   jv%% = FNBasicConstantVelocityMovement__uset_velocityProperties(this%%, l_velocityProperties%%)
   = 0
 = 0
-DEF FNBasicConstantVelocityMovement__m_setSpeedBasicDecimal_1__pO(this%%, p_speedBasicDecimal%%)
+DEF FNBasicConstantVelocityMovement__m_setSpeedBasicDecimal_1__pO__xBasicDecimal(this%%, p_speedBasicDecimal%%)
   LOCAL l_speedBasicDecimal%%
   l_speedBasicDecimal%% = p_speedBasicDecimal%%
   jv%% = FNBasicConstantVelocityMovement__uset_speedBasicDecimal(this%%, l_speedBasicDecimal%%)

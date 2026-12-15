@@ -39,7 +39,7 @@ DEF FNAnalogInputBuilder__s_getInstance_0
   = FNAnalogInputBuilder__sget_instance
   = 0
 = 0
-DEF FNAnalogInputBuilder__m_disable_2__pAO(this%%, p_inputProcessorArray%%, p_collidableDestroyableDamageableLayer%%)
+DEF FNAnalogInputBuilder__m_disable_2__pAO__xGameInputProcessorA_CollidableDestroyableDamageableLayer(this%%, p_inputProcessorArray%%, p_collidableDestroyableDamageableLayer%%)
   LOCAL l_inputProcessorArray%%, l_collidableDestroyableDamageableLayer%%
   l_inputProcessorArray%% = p_inputProcessorArray%%
   l_collidableDestroyableDamageableLayer%% = p_collidableDestroyableDamageableLayer%%
@@ -57,7 +57,7 @@ DEF FNAnalogInputBuilder__m_disable_2__pAO(this%%, p_inputProcessorArray%%, p_co
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNAnalogInputBuilder__m_enable_2__pAO(this%%, p_inputProcessorArray%%, p_collidableDestroyableDamageableLayer%%)
+DEF FNAnalogInputBuilder__m_enable_2__pAO__xGameInputProcessorA_CollidableDestroyableDamageableLayer(this%%, p_inputProcessorArray%%, p_collidableDestroyableDamageableLayer%%)
   LOCAL l_inputProcessorArray%%, l_collidableDestroyableDamageableLayer%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%
   l_inputProcessorArray%% = p_inputProcessorArray%%
   l_collidableDestroyableDamageableLayer%% = p_collidableDestroyableDamageableLayer%%

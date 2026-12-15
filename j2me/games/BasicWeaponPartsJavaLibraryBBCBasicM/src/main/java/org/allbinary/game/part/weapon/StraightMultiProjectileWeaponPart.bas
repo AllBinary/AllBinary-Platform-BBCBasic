@@ -79,9 +79,9 @@ DEF FNStraightMultiProjectileWeaponPart__new_7(p_animationInterface%%, p_sourceL
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNStraightMultiProjectileWeaponPart__m_processScore_5__pOIIOO(this%%, p_allbinaryLayerManager%%, p_angle%%, p_otherAngle%%, p_weaponProperties%%, p_scoreableInterface%%)
+DEF FNStraightMultiProjectileWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerManager_short_short_WeaponProperties_ScoreableInterface(this%%, p_allbinaryLayerManager%%, p_angle%%, p_otherAngle%%, p_weaponProperties%%, p_scoreableInterface%%)
   LOCAL l_allbinaryLayerManager%%, l_angle%%, l_otherAngle%%, l_weaponProperties%%, l_scoreableInterface%%, l_sourceLayerInterface%%, l_reducedWidth%%, l_halfWidth%%, l_x%%
-  LOCAL l_y%%, l_sine%%, l_beamX%%, l_cosine%%, l_beamY%%, l_weaponLayer%%, l_increment%%, l_next%%, l_index%%, jfirst_N74369%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%
+  LOCAL l_y%%, l_sine%%, l_beamX%%, l_cosine%%, l_beamY%%, l_weaponLayer%%, l_increment%%, l_next%%, l_index%%, jfirst_N75768%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%
   LOCAL jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%, jt_12%%, jt_13%%
   l_allbinaryLayerManager%% = p_allbinaryLayerManager%%
   l_angle%% = p_angle%%
@@ -105,12 +105,12 @@ DEF FNStraightMultiProjectileWeaponPart__m_processScore_5__pOIIOO(this%%, p_allb
   l_increment%% = FNjidiv(l_reducedWidth%%, FNji((FNStraightMultiProjectileWeaponPart__uget_total(this%%) - 1)))
   l_next%% = FNji((0 - l_halfWidth%%))
   l_index%% = 0
-  jfirst_N74369%% = TRUE
+  jfirst_N75768%% = TRUE
   REPEAT
-    IF (NOT jfirst_N74369%%) THEN
+    IF (NOT jfirst_N75768%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N74369%% = FALSE
+    jfirst_N75768%% = FALSE
     IF (NOT (l_index%% < FNStraightMultiProjectileWeaponPart__uget_total(this%%))) THEN EXIT REPEAT
     l_sine%% = FNjlmul(l_next%%, FNjm_sin_1__hI(FNStraightMultiProjectileWeaponPart__uget_noDecimalTrigTable(this%%), l_angle%%))
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -134,7 +134,7 @@ DEF FNStraightMultiProjectileWeaponPart__m_processScore_5__pOIIOO(this%%, p_allb
     jt_6%% = l_scoreableInterface%%
     l_weaponLayer%% = FNjm_getInstanceWeaponLayer_8__hOIIIIIOO__xAllBinaryLayer_int_int_int_int_int_WeaponProperties_ScoreableInterface(jt_7%%, jt_8%%, jt_9%%, jt_10%%, 0, jt_11%%, jt_12%%, jt_13%%, jt_6%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
-    jv%% = FNjm_append_1(l_allbinaryLayerManager%%, FNjr_strOf(l_weaponLayer%%))
+    jv%% = FNjm_append_1__hO__xWeaponLayer(l_allbinaryLayerManager%%, l_weaponLayer%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     l_next%% = FNji((l_next%% + l_increment%%))
   UNTIL FALSE

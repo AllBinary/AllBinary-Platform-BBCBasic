@@ -34,7 +34,7 @@ DEF FNAllBinaryVisualDebugVibration__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNAllBinaryVisualDebugVibration__m_updateMeasurement_1__pO(this%%, p_graphics%%)
+DEF FNAllBinaryVisualDebugVibration__m_updateMeasurement_1__pO__xGraphics(this%%, p_graphics%%)
   LOCAL l_graphics%%, l_font%%
   l_graphics%% = p_graphics%%
   l_font%% = FNjm_getFont_0(l_graphics%%)
@@ -53,7 +53,7 @@ DEF FNAllBinaryVisualDebugVibration__m_vibrate_3__pIII(this%%, p_duration%%, p_t
   jv%% = FNjsetf_delay(FNAllBinaryVisualDebugVibration__uget_timeDelayHelper(this%%), l_duration%%)
   = 0
 = 0
-DEF FNAllBinaryVisualDebugVibration__m_paint_1__pO(this%%, p_graphics%%)
+DEF FNAllBinaryVisualDebugVibration__m_paint_1__pO__xGraphics(this%%, p_graphics%%)
   LOCAL l_graphics%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%
   l_graphics%% = p_graphics%%
   IF (FNjm_isTimeTNT_0(FNAllBinaryVisualDebugVibration__uget_timeDelayHelper(this%%)) <> 0) THEN

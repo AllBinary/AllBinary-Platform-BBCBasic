@@ -26,8 +26,8 @@ DEF FNMultitouchReleaseHelper__new_1(p_touchButtonRecognizer%%)
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNMultitouchReleaseHelper__m_release_2__pOI(this%%, p_touchButtonInput%%, p_deviceId%%)
-  LOCAL l_touchButtonInput%%, l_deviceId%%, l_cancelTouchButtonInput%%, l_nextTouchButtonInput%%, l_gameKeyEvent%%, l_index%%, jfirst_N67291%%, jt_0%%
+DEF FNMultitouchReleaseHelper__m_release_2__pOI__xTouchButtonInput_int(this%%, p_touchButtonInput%%, p_deviceId%%)
+  LOCAL l_touchButtonInput%%, l_deviceId%%, l_cancelTouchButtonInput%%, l_nextTouchButtonInput%%, l_gameKeyEvent%%, l_index%%, jfirst_N66872%%, jt_0%%
   l_touchButtonInput%% = p_touchButtonInput%%
   l_deviceId%% = p_deviceId%%
   l_cancelTouchButtonInput%% = FNjm_getCancel_1__hO__xTouchButtonInput(FNCancelTouchButtonInputFactory__s_getInstance_0, l_touchButtonInput%%)
@@ -35,12 +35,12 @@ DEF FNMultitouchReleaseHelper__m_release_2__pOI(this%%, p_touchButtonInput%%, p_
   l_nextTouchButtonInput%% = 0
   l_gameKeyEvent%% = 0
   l_index%% = FNji((FNjm_size_0(FNjgetf_currentlyPressedTouchButtonSingleton(FNMultitouchReleaseHelper__uget_touchButtonRecognizer(this%%))) - 1))
-  jfirst_N67291%% = TRUE
+  jfirst_N66872%% = TRUE
   REPEAT
-    IF (NOT jfirst_N67291%%) THEN
+    IF (NOT jfirst_N66872%%) THEN
       l_index%% = FNji((l_index%% - 1))
     ENDIF
-    jfirst_N67291%% = FALSE
+    jfirst_N66872%% = FALSE
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
     l_nextTouchButtonInput%% = FNjm_get_1__hI(FNjgetf_currentlyPressedTouchButtonSingleton(FNMultitouchReleaseHelper__uget_touchButtonRecognizer(this%%)), l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT

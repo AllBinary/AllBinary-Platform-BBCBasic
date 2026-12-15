@@ -38,14 +38,14 @@ DEF FNPlayerComposite__new_2(p_player%%, p_repeatTime%%)
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNPlayerComposite__m_addPlayerListener_1__pO(this%%, p_playerListener%%)
+DEF FNPlayerComposite__m_addPlayerListener_1__pO__xPlayerListener(this%%, p_playerListener%%)
   LOCAL l_playerListener%%
   l_playerListener%% = p_playerListener%%
   jv%% = FNjm_addPlayerListener_1__hO__xPlayerListener(FNPlayerComposite__uget_player(this%%), l_playerListener%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNPlayerComposite__m_removePlayerListener_1__pO(this%%, p_playerListener%%)
+DEF FNPlayerComposite__m_removePlayerListener_1__pO__xPlayerListener(this%%, p_playerListener%%)
   LOCAL l_playerListener%%
   l_playerListener%% = p_playerListener%%
   jv%% = FNjm_removePlayerListener_1__hO__xPlayerListener(FNPlayerComposite__uget_player(this%%), l_playerListener%%)
@@ -138,10 +138,12 @@ DEF FNPlayerComposite__m_setLoopCount_1__pI(this%%, p_count%%)
   = 0
 = 0
 DEF FNPlayerComposite__m_setMediaTime_1__pL(this%%, p_now%%)
-  LOCAL l_now%%, jt_0%%, l_e%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%
+  LOCAL l_now%%, jreturn_N78861%%, jt_0%%, l_e%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%
   l_now%% = p_now%%
   REPEAT
-    = FNjm_setMediaTime_1__hL(FNPlayerComposite__uget_player(this%%), l_now%%)
+    jreturn_N78861%% = FNjm_setMediaTime_1__hL(FNPlayerComposite__uget_player(this%%), l_now%%)
+    IF (jexc%% <> 0) THEN EXIT REPEAT
+    = jreturn_N78861%%
     EXIT REPEAT
   UNTIL FALSE
   jt_0%% = (jexc%% <> 0)

@@ -23,12 +23,12 @@ DEF FNSingleSensorGameUpdateProcessor__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNSingleSensorGameUpdateProcessor__m_process_1__pO(this%%, p_anyType%%)
+DEF FNSingleSensorGameUpdateProcessor__m_process_1__pO__xAny(this%%, p_anyType%%)
   LOCAL l_anyType%%
   l_anyType%% = p_anyType%%
   = 0
 = 0
-DEF FNSingleSensorGameUpdateProcessor__m_sendNotifications_1__pO(this%%, p_anyType%%)
+DEF FNSingleSensorGameUpdateProcessor__m_sendNotifications_1__pO__xAny(this%%, p_anyType%%)
   LOCAL l_anyType%%
   l_anyType%% = p_anyType%%
   = 0

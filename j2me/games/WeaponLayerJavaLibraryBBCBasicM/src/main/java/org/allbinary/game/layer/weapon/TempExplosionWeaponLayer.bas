@@ -44,7 +44,7 @@ DEF FNTempExplosionWeaponLayer__new_6(p_name%%, p_movement%%, p_animationInterfa
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNTempExplosionWeaponLayer__m_processTick_1__pO(this%%, p_allBinaryLayerManager%%)
+DEF FNTempExplosionWeaponLayer__m_processTick_1__pO__xAllBinaryLayerManager(this%%, p_allBinaryLayerManager%%)
   LOCAL l_allBinaryLayerManager%%
   l_allBinaryLayerManager%% = p_allBinaryLayerManager%%
   IF (FNjm_isTime_1__hL(FNTempExplosionWeaponLayer__uget_timeDelayHelper(this%%), FNjgetf_startTime(FNGameTickTimeDelayHelperFactory__s_getInstance_0)) <> 0) THEN

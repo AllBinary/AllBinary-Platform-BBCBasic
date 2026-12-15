@@ -22,7 +22,7 @@ DEF FNBasicGameDemoPaintable__init_3(this%%, p_mainDemoStatePaintable%%, p_owner
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNBasicGameDemoPaintable__initFields(this%%)
   jv%% = FNBasicGameDemoPaintable__uset_mainDemoStatePaintable(this%%, l_mainDemoStatePaintable%%)
-  jv%% = FNjm_setCurrentStatePaintable_1__hU(this%%, FNNullPaintable__s_getInstance_0)
+  jv%% = FNjm_setCurrentStatePaintable_1__hU__xPaintable(this%%, FNNullPaintable__s_getInstance_0)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNBasicGameDemoPaintable__uset_ownershipPaintable(this%%, l_ownershipPaintable%%)
   jv%% = FNBasicGameDemoPaintable__uset_helpPaintableInterface(this%%, l_helpPaintableInterface%%)
@@ -53,7 +53,7 @@ DEF FNBasicGameDemoPaintable__m_setState_1__pI(this%%, p_state%%)
   ENDIF
   = 0
 = 0
-DEF FNBasicGameDemoPaintable__m_paint_1__pO(this%%, p_graphics%%)
+DEF FNBasicGameDemoPaintable__m_paint_1__pO__xGraphics(this%%, p_graphics%%)
   LOCAL l_graphics%%
   l_graphics%% = p_graphics%%
   jv%% = FNjm_paint_1__hO__xGraphics(FNjm_getCurrentStatePaintable_0(this%%), l_graphics%%)
@@ -64,7 +64,7 @@ DEF FNBasicGameDemoPaintable__m_getHelpPaintableInterface_0(this%%)
   = FNBasicGameDemoPaintable__uget_helpPaintableInterface(this%%)
   = 0
 = 0
-DEF FNBasicGameDemoPaintable__m_setCurrentStatePaintable_1__pO(this%%, p_currentStatePaintable%%)
+DEF FNBasicGameDemoPaintable__m_setCurrentStatePaintable_1__pO__xPaintable(this%%, p_currentStatePaintable%%)
   LOCAL l_currentStatePaintable%%
   l_currentStatePaintable%% = p_currentStatePaintable%%
   jv%% = FNBasicGameDemoPaintable__uset_currentStatePaintable(this%%, l_currentStatePaintable%%)

@@ -30,7 +30,7 @@ DEF FNSpinnerAI__new_3(p_direction%%, p_ownerLayerInterface%%, p_gameInput%%)
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNSpinnerAI__m_processAI_1__pO(this%%, p_allBinaryLayerManager%%)
+DEF FNSpinnerAI__m_processAI_1__pO__xAllBinaryLayerManager(this%%, p_allBinaryLayerManager%%)
   LOCAL l_allBinaryLayerManager%%
   l_allBinaryLayerManager%% = p_allBinaryLayerManager%%
   IF (FNSpinnerAI__uget_isEven(this%%) <> 0) THEN

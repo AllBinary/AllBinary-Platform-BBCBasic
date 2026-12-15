@@ -36,7 +36,7 @@ DEF FNUpDownVectorAI__new_2(p_ownerLayerInterface%%, p_gameInput%%)
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNUpDownVectorAI__m_processAI_1__pO(this%%, p_allBinaryLayerManager%%)
+DEF FNUpDownVectorAI__m_processAI_1__pO__xAllBinaryLayerManager(this%%, p_allBinaryLayerManager%%)
   LOCAL l_allBinaryLayerManager%%, l_y%%, l_basicDecimal%%
   l_allBinaryLayerManager%% = p_allBinaryLayerManager%%
   l_y%% = FNji((FNjm_getHeight_0(FNjm_getOwnerLayerInterface_0(this%%)) * 270))

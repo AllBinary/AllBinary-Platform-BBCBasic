@@ -51,7 +51,7 @@ DEF FNAboutPaintableFactory__init_0(this%%)
   jv%% = FNjr_aput(jt_1%%, 1, FNjr_str(jls_f46b5a29667d9239%%))
   l_DEVELOPERS%% = jt_1%%
   jt_3%% = this%%
-  jt_2%% = FNjm_getPaintableArrayInstance_0(FNAboutPaintable__s_getInstance_2__hAA(l_INFO%%, l_DEVELOPERS%%))
+  jt_2%% = FNjm_getPaintableArrayInstance_0(FNAboutPaintable__s_getInstance_2__hAA__xStringA_StringA(l_INFO%%, l_DEVELOPERS%%))
   jv%% = FNAboutPaintableFactory__uset_paintableArray(jt_3%%, jt_2%%)
   IF (jexc%% <> 0) THEN = 0
   = 0

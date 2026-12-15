@@ -61,7 +61,7 @@ DEF FNGameOptionsForm__new_4(p_commandListener%%, p_title%%, p_backgrounBasicCol
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNGameOptionsForm__m_closeClientInformation_1__pO(this%%, p_abeClientInformation%%)
+DEF FNGameOptionsForm__m_closeClientInformation_1__pO__xAbeClientInformationInterface(this%%, p_abeClientInformation%%)
   LOCAL l_abeClientInformation%%
   l_abeClientInformation%% = p_abeClientInformation%%
   jv%% = FNCommandForm__m_close_0(this%%)
@@ -90,7 +90,7 @@ DEF FNGameOptionsForm__m_addTextFieldsIfSimulated_0(this%%)
   = 0
 = 0
 DEF FNGameOptionsForm__m_addTextFields_0(this%%)
-  LOCAL l_hashtable%%, l_size%%, l_objectArray%%, l_gameConfigurationTextInput%%, l_textField%%, l_index%%, jfirst_N83527%%
+  LOCAL l_hashtable%%, l_size%%, l_objectArray%%, l_gameConfigurationTextInput%%, l_textField%%, l_index%%, jfirst_N79774%%
   l_hashtable%% = FNGameConfigurationTextInput__s_getHashtable_0
   IF (jexc%% <> 0) THEN = 0
   l_size%% = FNjm_size_0(l_hashtable%%)
@@ -100,12 +100,12 @@ DEF FNGameOptionsForm__m_addTextFields_0(this%%)
   l_gameConfigurationTextInput%% = 0
   l_textField%% = 0
   l_index%% = 0
-  jfirst_N83527%% = TRUE
+  jfirst_N79774%% = TRUE
   REPEAT
-    IF (NOT jfirst_N83527%%) THEN
+    IF (NOT jfirst_N79774%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N83527%% = FALSE
+    jfirst_N79774%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     l_gameConfigurationTextInput%% = FNjm_get_1__hO__xAny(l_hashtable%%, FNjr_aget(l_objectArray%%, l_index%%))
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -118,7 +118,7 @@ DEF FNGameOptionsForm__m_addTextFields_0(this%%)
   = 0
 = 0
 DEF FNGameOptionsForm__m_addConfiguration_0(this%%)
-  LOCAL l_METHOD_NAME%%, l_NAME%%, l_list%%, l_GAUGE_CHANGE%%, l_stringMaker%%, l_size%%, l_gameConfiguration%%, l_gauge%%, l_index%%, jfirst_N84165%%, jt_0%%, jt_1%%, jt_2%%
+  LOCAL l_METHOD_NAME%%, l_NAME%%, l_list%%, l_GAUGE_CHANGE%%, l_stringMaker%%, l_size%%, l_gameConfiguration%%, l_gauge%%, l_index%%, jfirst_N80412%%, jt_0%%, jt_1%%, jt_2%%
   l_METHOD_NAME%% = FNjr_str(jls_edb8be92cd5cbd4c%%)
   l_NAME%% = FNjr_str(jls_ade219425cdcce27%%)
   l_list%% = FNjm_getOptionsBasicArrayList_0(FNGameConfigurationSingleton__s_getInstance_0)
@@ -132,12 +132,12 @@ DEF FNGameOptionsForm__m_addConfiguration_0(this%%)
   l_gameConfiguration%% = 0
   l_gauge%% = 0
   l_index%% = 0
-  jfirst_N84165%% = TRUE
+  jfirst_N80412%% = TRUE
   REPEAT
-    IF (NOT jfirst_N84165%%) THEN
+    IF (NOT jfirst_N80412%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N84165%% = FALSE
+    jfirst_N80412%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     l_gameConfiguration%% = FNjr_aget(FNjgetf_objectArray(l_list%%), l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -160,7 +160,7 @@ DEF FNGameOptionsForm__m_addConfiguration_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNGameOptionsForm__m_initCommands_1__pO(this%%, p_cmdListener%%)
+DEF FNGameOptionsForm__m_initCommands_1__pO__xCommandListener(this%%, p_cmdListener%%)
   LOCAL l_cmdListener%%, l_gameCommandsFactory%%
   l_cmdListener%% = p_cmdListener%%
   l_gameCommandsFactory%% = FNGameCommandsFactory__s_getInstance_0
@@ -175,19 +175,19 @@ DEF FNGameOptionsForm__m_initCommands_1__pO(this%%, p_cmdListener%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNGameOptionsForm__m_save_1__pO(this%%, p_abeClientInformation%%)
-  LOCAL l_abeClientInformation%%, l_size%%, l_item%%, l_index%%, jfirst_N84906%%, l_hashtable%%, l_SCALE%%, l_keyValuePersistance%%, l_list%%, l_size2%%, l_integer%%, jfirst_N85683%%
+DEF FNGameOptionsForm__m_save_1__pO__xAbeClientInformationInterface(this%%, p_abeClientInformation%%)
+  LOCAL l_abeClientInformation%%, l_size%%, l_item%%, l_index%%, jfirst_N81153%%, l_hashtable%%, l_SCALE%%, l_keyValuePersistance%%, l_list%%, l_size2%%, l_integer%%, jfirst_N81930%%
   l_abeClientInformation%% = p_abeClientInformation%%
   l_size%% = FNjm_size_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   l_item%% = 0
   l_index%% = 0
-  jfirst_N84906%% = TRUE
+  jfirst_N81153%% = TRUE
   REPEAT
-    IF (NOT jfirst_N84906%%) THEN
+    IF (NOT jfirst_N81153%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N84906%% = FALSE
+    jfirst_N81153%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     l_item%% = FNjm_get_1__hI(this%%, l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -224,12 +224,12 @@ DEF FNGameOptionsForm__m_save_1__pO(this%%, p_abeClientInformation%%)
   IF (jexc%% <> 0) THEN = 0
   l_integer%% = 0
   l_index%% = 0
-  jfirst_N85683%% = TRUE
+  jfirst_N81930%% = TRUE
   REPEAT
-    IF (NOT jfirst_N85683%%) THEN
+    IF (NOT jfirst_N81930%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N85683%% = FALSE
+    jfirst_N81930%% = FALSE
     IF (NOT (l_index%% < l_size2%%)) THEN EXIT REPEAT
     l_integer%% = FNjr_aget(FNjgetf_objectArray(l_list%%), l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT

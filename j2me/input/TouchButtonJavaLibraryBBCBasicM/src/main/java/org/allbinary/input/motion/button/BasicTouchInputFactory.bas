@@ -84,7 +84,7 @@ DEF FNBasicTouchInputFactory__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNBasicTouchInputFactory__m_init_1__pO(this%%, p_inputToGameKeyMapping%%)
+DEF FNBasicTouchInputFactory__m_init_1__pO__xInputToGameKeyMapping(this%%, p_inputToGameKeyMapping%%)
   LOCAL l_inputToGameKeyMapping%%
   l_inputToGameKeyMapping%% = p_inputToGameKeyMapping%%
   IF ((((FNBasicTouchInputFactory__uget_initialized(this%%) <> 0) = 0) AND 1) <> 0) THEN
@@ -120,15 +120,15 @@ DEF FNBasicTouchInputFactory__m_init_1__pO(this%%, p_inputToGameKeyMapping%%)
   ENDIF
   = 0
 = 0
-DEF FNBasicTouchInputFactory__m_updateAll_1__pO(this%%, p_inputToGameKeyMapping%%)
+DEF FNBasicTouchInputFactory__m_updateAll_1__pO__xInputToGameKeyMapping(this%%, p_inputToGameKeyMapping%%)
   LOCAL l_inputToGameKeyMapping%%
   l_inputToGameKeyMapping%% = p_inputToGameKeyMapping%%
   jv%% = FNjm_updateAllFromList_2__hOO(this%%, FNBasicTouchInputFactory__uget_list(this%%), l_inputToGameKeyMapping%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNBasicTouchInputFactory__m_updateAllFromList_2__pOO(this%%, p_list%%, p_inputToGameKeyMapping%%)
-  LOCAL l_list%%, l_inputToGameKeyMapping%%, jt_0%%, jt_1%%, l_touchButtonInput%%, l_index%%, jfirst_N71622%%
+DEF FNBasicTouchInputFactory__m_updateAllFromList_2__pOO__xBasicArrayList_InputToGameKeyMapping(this%%, p_list%%, p_inputToGameKeyMapping%%)
+  LOCAL l_list%%, l_inputToGameKeyMapping%%, jt_0%%, jt_1%%, l_touchButtonInput%%, l_index%%, jfirst_N70232%%
   l_list%% = p_list%%
   l_inputToGameKeyMapping%% = p_inputToGameKeyMapping%%
   jt_1%% = FNBasicTouchInputFactory__uget_logUtil(this%%)
@@ -137,12 +137,12 @@ DEF FNBasicTouchInputFactory__m_updateAllFromList_2__pOO(this%%, p_list%%, p_inp
   IF (jexc%% <> 0) THEN = 0
   l_touchButtonInput%% = 0
   l_index%% = FNji((FNjm_size_0(l_list%%) - 1))
-  jfirst_N71622%% = TRUE
+  jfirst_N70232%% = TRUE
   REPEAT
-    IF (NOT jfirst_N71622%%) THEN
+    IF (NOT jfirst_N70232%%) THEN
       l_index%% = FNji((l_index%% - 1))
     ENDIF
-    jfirst_N71622%% = FALSE
+    jfirst_N70232%% = FALSE
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
     l_touchButtonInput%% = FNjr_aget(FNjgetf_objectArray(l_list%%), l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT

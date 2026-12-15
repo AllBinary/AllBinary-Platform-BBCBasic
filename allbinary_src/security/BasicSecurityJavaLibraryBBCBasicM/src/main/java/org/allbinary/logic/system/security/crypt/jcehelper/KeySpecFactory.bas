@@ -47,18 +47,22 @@ DEF FNKeySpecFactory__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNKeySpecFactory__m_getInstance_2__pSA(this%%, p_algorithm%%, p_keyData%%)
-  LOCAL l_algorithm%%, l_keyData%%, l_tsUtil%%, jt_0%%, l_e%%, l_commonStrings%%
+DEF FNKeySpecFactory__m_getInstance_2__pSA__xString_byteA(this%%, p_algorithm%%, p_keyData%%)
+  LOCAL l_algorithm%%, l_keyData%%, l_tsUtil%%, jreturn_N66726%%, jreturn_N66691%%, jt_0%%, l_e%%, l_commonStrings%%
   l_algorithm%% = p_algorithm%%
   l_keyData%% = p_keyData%%
   REPEAT
     l_tsUtil%% = FNTsUtil__s_getInstance_0
     IF (jexc%% <> 0) THEN EXIT REPEAT
     IF (FNjm_compareTo_2__hSS(l_tsUtil%%, l_algorithm%%, FNKeySpecFactory__uget_DES(this%%)) = 0) THEN
-      = FNDESKeySpec__new_1(l_keyData%%)
+      jreturn_N66726%% = FNDESKeySpec__new_1(l_keyData%%)
+      IF (jexc%% <> 0) THEN EXIT REPEAT
+      = jreturn_N66726%%
     ELSE
       IF (FNjm_compareTo_2__hSS(l_tsUtil%%, l_algorithm%%, FNKeySpecFactory__uget_DESEDE(this%%)) = 0) THEN
-        = FNDESedeKeySpec__new_1(l_keyData%%)
+        jreturn_N66691%% = FNDESedeKeySpec__new_1(l_keyData%%)
+        IF (jexc%% <> 0) THEN EXIT REPEAT
+        = jreturn_N66691%%
       ELSE
         jv%% = FNjthrow(FNRuntimeException__new_0)
         IF (jexc%% <> 0) THEN EXIT REPEAT

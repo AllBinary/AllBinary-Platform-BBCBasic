@@ -42,7 +42,7 @@ DEF FNSimpleTextPaintable__new_2(p_text%%, p_basicColor%%)
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNSimpleTextPaintable__m_updateMeasurement_1__pO(this%%, p_graphics%%)
+DEF FNSimpleTextPaintable__m_updateMeasurement_1__pO__xGraphics(this%%, p_graphics%%)
   LOCAL l_graphics%%, l_font%%
   l_graphics%% = p_graphics%%
   l_font%% = FNjm_getFont_0(l_graphics%%)
@@ -55,7 +55,7 @@ DEF FNSimpleTextPaintable__m_updateMeasurement_1__pO(this%%, p_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNSimpleTextPaintable__m_paint_1__pO(this%%, p_graphics%%)
+DEF FNSimpleTextPaintable__m_paint_1__pO__xGraphics(this%%, p_graphics%%)
   LOCAL l_graphics%%, jt_0%%, jt_1%%, jt_2%%, l_width%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%
   l_graphics%% = p_graphics%%
   jv%% = FNjm_process_1__hO__xGraphics(FNSimpleTextPaintable__uget_myFontProcessor(this%%), l_graphics%%)
@@ -79,7 +79,7 @@ DEF FNSimpleTextPaintable__m_paint_1__pO(this%%, p_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNSimpleTextPaintable__m_setBasicColorP_1__pO(this%%, p_basicColor%%)
+DEF FNSimpleTextPaintable__m_setBasicColorP_1__pO__xBasicColor(this%%, p_basicColor%%)
   LOCAL l_basicColor%%
   l_basicColor%% = p_basicColor%%
   jv%% = FNSimpleTextPaintable__uset_basicColor(this%%, l_basicColor%%)

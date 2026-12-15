@@ -47,7 +47,7 @@ DEF FNLayerManagerEventHandler__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNLayerManagerEventHandler__m_addListener_1__pO(this%%, p_layerManagerEventListener%%)
+DEF FNLayerManagerEventHandler__m_addListener_1__pO__xLayerManagerEventListener(this%%, p_layerManagerEventListener%%)
   LOCAL l_layerManagerEventListener%%
   l_layerManagerEventListener%% = p_layerManagerEventListener%%
   IF ((((FNjm_contains_1__hO__xLayerManagerEventListener(FNLayerManagerEventHandler__uget_list(this%%), l_layerManagerEventListener%%) <> 0) = 0) AND 1) <> 0) THEN
@@ -63,7 +63,7 @@ DEF FNLayerManagerEventHandler__m_removeAllListeners_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNLayerManagerEventHandler__m_removeListener_1__pO(this%%, p_eventListenerInterface%%)
+DEF FNLayerManagerEventHandler__m_removeListener_1__pO__xEventListenerInterface(this%%, p_eventListenerInterface%%)
   LOCAL l_eventListenerInterface%%
   l_eventListenerInterface%% = p_eventListenerInterface%%
   jv%% = FNjm_remove_1__hO__xEventListenerInterface(FNLayerManagerEventHandler__uget_list(this%%), l_eventListenerInterface%%)
@@ -72,13 +72,13 @@ DEF FNLayerManagerEventHandler__m_removeListener_1__pO(this%%, p_eventListenerIn
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNLayerManagerEventHandler__m_fireEvent_1__pO(this%%, p_eventObject%%)
-  LOCAL l_eventObject%%, l_index%%, jfirst_N68378%%, l_layerManagerEventListener%%, jt_0%%, l_e%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%
+DEF FNLayerManagerEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject(this%%, p_eventObject%%)
+  LOCAL l_eventObject%%, l_index%%, jfirst_N67938%%, l_layerManagerEventListener%%, jt_0%%, l_e%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%
   l_eventObject%% = p_eventObject%%
   l_index%% = FNjm_size_0(FNLayerManagerEventHandler__uget_list(this%%))
-  jfirst_N68378%% = TRUE
+  jfirst_N67938%% = TRUE
   REPEAT
-    jfirst_N68378%% = FALSE
+    jfirst_N67938%% = FALSE
     l_index%% = FNji(l_index%% - 1)
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
     REPEAT
@@ -111,14 +111,14 @@ DEF FNLayerManagerEventHandler__m_fireEvent_1__pO(this%%, p_eventObject%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNLayerManagerEventHandler__m_fireDeleteEvent_1__pO(this%%, p_eventObject%%)
-  LOCAL l_eventObject%%, l_index%%, jfirst_N68870%%, l_layerManagerEventListener%%, jt_0%%, l_e%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, l_eventListenerInterfaceList%%
+DEF FNLayerManagerEventHandler__m_fireDeleteEvent_1__pO__xAllBinaryEventObject(this%%, p_eventObject%%)
+  LOCAL l_eventObject%%, l_index%%, jfirst_N68430%%, l_layerManagerEventListener%%, jt_0%%, l_e%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, l_eventListenerInterfaceList%%
   LOCAL l_eventListenerInterface%%, l_layerManagerEventListenerInterface%%, l_listenerIndex%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%, jt_12%%, jt_13%%
   l_eventObject%% = p_eventObject%%
   l_index%% = FNjm_size_0(FNLayerManagerEventHandler__uget_list(this%%))
-  jfirst_N68870%% = TRUE
+  jfirst_N68430%% = TRUE
   REPEAT
-    jfirst_N68870%% = FALSE
+    jfirst_N68430%% = FALSE
     l_index%% = FNji(l_index%% - 1)
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
     REPEAT
@@ -182,7 +182,7 @@ DEF FNLayerManagerEventHandler__m_fireDeleteEvent_1__pO(this%%, p_eventObject%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNLayerManagerEventHandler__m_process_2__pOO(this%%, p_eventObject%%, p_eventListenerInterface%%)
+DEF FNLayerManagerEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface(this%%, p_eventObject%%, p_eventListenerInterface%%)
   LOCAL l_eventObject%%, l_eventListenerInterface%%, l_layerManagerEventListenerInterface%%
   l_eventObject%% = p_eventObject%%
   l_eventListenerInterface%% = p_eventListenerInterface%%

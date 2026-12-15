@@ -66,7 +66,7 @@ DEF FNGroupFactory__m_getNextGroupByName_1__pS(this%%, p_name%%)
   = l_group%%
   = 0
 = 0
-DEF FNGroupFactory__m_init_2__pIA(this%%, p_groups%%, p_nameArray%%)
+DEF FNGroupFactory__m_init_2__pIA__xshort_StringA(this%%, p_groups%%, p_nameArray%%)
   LOCAL l_groups%%, l_nameArray%%, l_stringMaker%%, l_stringUtil%%, l_TEAM%%, l_size%%, l_name%%
   l_groups%% = p_groups%%
   l_nameArray%% = p_nameArray%%

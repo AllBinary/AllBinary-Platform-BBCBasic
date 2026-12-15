@@ -40,7 +40,7 @@ DEF FNDestroyableBaseBehavior__s_getInstance_0
   = 0
 = 0
 DEF FNDestroyableBaseBehavior__m_getName_0(this%%)
-  = FNjr_classNameOf(this%%)
+  = FNjm_getName_0(FNjr_classOfObject(this%%))
   = 0
 = 0
 DEF FNDestroyableBaseBehavior__m_isDestroyed_0(this%%)

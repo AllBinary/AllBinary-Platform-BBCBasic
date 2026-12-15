@@ -58,7 +58,7 @@ DEF FNCurrentlyPressedTouchButtonSingletonDebug__s_getInstance_0
   = FNCurrentlyPressedTouchButtonSingletonDebug__sget_instanceC
   = 0
 = 0
-DEF FNCurrentlyPressedTouchButtonSingletonDebug__m_appendTouchButtonInput_2__pSO(this%%, p_append%%, p_touchButtonInput%%)
+DEF FNCurrentlyPressedTouchButtonSingletonDebug__m_appendTouchButtonInput_2__pSO__xString_TouchButtonInput(this%%, p_append%%, p_touchButtonInput%%)
   LOCAL l_append%%, l_touchButtonInput%%, l_stringBuffer%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%
   l_append%% = p_append%%
   l_touchButtonInput%% = p_touchButtonInput%%
@@ -118,7 +118,7 @@ DEF FNCurrentlyPressedTouchButtonSingletonDebug__m_releaseAndNotFired_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNCurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFired_1__pO(this%%, p_touchButtonInput%%)
+DEF FNCurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFired_1__pO__xTouchButtonInput(this%%, p_touchButtonInput%%)
   LOCAL l_touchButtonInput%%, jt_0%%, jt_1%%
   l_touchButtonInput%% = p_touchButtonInput%%
   jt_1%% = this%%
@@ -127,7 +127,7 @@ DEF FNCurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFired_1__pO(this%%,
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNCurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFired2_1__pO(this%%, p_touchButtonInput%%)
+DEF FNCurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFired2_1__pO__xTouchButtonInput(this%%, p_touchButtonInput%%)
   LOCAL l_touchButtonInput%%, jt_0%%, jt_1%%
   l_touchButtonInput%% = p_touchButtonInput%%
   jt_1%% = this%%
@@ -136,7 +136,7 @@ DEF FNCurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFired2_1__pO(this%%
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNCurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFiredAssociated_1__pO(this%%, p_touchButtonInput%%)
+DEF FNCurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFiredAssociated_1__pO__xTouchButtonInput(this%%, p_touchButtonInput%%)
   LOCAL l_touchButtonInput%%, jt_0%%, jt_1%%
   l_touchButtonInput%% = p_touchButtonInput%%
   jt_1%% = this%%
@@ -145,7 +145,7 @@ DEF FNCurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFiredAssociated_1__
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNCurrentlyPressedTouchButtonSingletonDebug__m_pressedAndFired_1__pO(this%%, p_touchButtonInput%%)
+DEF FNCurrentlyPressedTouchButtonSingletonDebug__m_pressedAndFired_1__pO__xTouchButtonInput(this%%, p_touchButtonInput%%)
   LOCAL l_touchButtonInput%%, jt_0%%, jt_1%%
   l_touchButtonInput%% = p_touchButtonInput%%
   jt_1%% = this%%
@@ -154,7 +154,7 @@ DEF FNCurrentlyPressedTouchButtonSingletonDebug__m_pressedAndFired_1__pO(this%%,
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNCurrentlyPressedTouchButtonSingletonDebug__m_pressedAndNotFired_1__pO(this%%, p_touchButtonInput%%)
+DEF FNCurrentlyPressedTouchButtonSingletonDebug__m_pressedAndNotFired_1__pO__xTouchButtonInput(this%%, p_touchButtonInput%%)
   LOCAL l_touchButtonInput%%, jt_0%%, jt_1%%
   l_touchButtonInput%% = p_touchButtonInput%%
   jt_1%% = this%%
@@ -181,7 +181,7 @@ DEF FNCurrentlyPressedTouchButtonSingletonDebug__m_removeAt_1__pI(this%%, p_inde
   = l_touchButtonInput%%
   = 0
 = 0
-DEF FNCurrentlyPressedTouchButtonSingletonDebug__m_remove_1__pO(this%%, p_touchButtonInput%%)
+DEF FNCurrentlyPressedTouchButtonSingletonDebug__m_remove_1__pO__xTouchButtonInput(this%%, p_touchButtonInput%%)
   LOCAL l_touchButtonInput%%, l_isRemoved%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%
   l_touchButtonInput%% = p_touchButtonInput%%
   l_isRemoved%% = FNCurrentlyPressedTouchButtonSingleton__m_remove_1__hO__xTouchButtonInput(this%%, l_touchButtonInput%%)
@@ -199,7 +199,7 @@ DEF FNCurrentlyPressedTouchButtonSingletonDebug__m_remove_1__pO(this%%, p_touchB
   = l_isRemoved%%
   = 0
 = 0
-DEF FNCurrentlyPressedTouchButtonSingletonDebug__m_add_1__pO(this%%, p_touchButtonInput%%)
+DEF FNCurrentlyPressedTouchButtonSingletonDebug__m_add_1__pO__xTouchButtonInput(this%%, p_touchButtonInput%%)
   LOCAL l_touchButtonInput%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%
   l_touchButtonInput%% = p_touchButtonInput%%
   jv%% = FNCurrentlyPressedTouchButtonSingleton__m_add_1__hO__xTouchButtonInput(this%%, l_touchButtonInput%%)

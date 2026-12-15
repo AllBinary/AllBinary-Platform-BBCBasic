@@ -44,7 +44,7 @@ DEF FNGravityUtil__s_getInstance_0
   = FNGravityUtil__sget_instance
   = 0
 = 0
-DEF FNGravityUtil__m_process_2__pOI(this%%, p_velocityProperties%%, p_customGravity%%)
+DEF FNGravityUtil__m_process_2__pOI__xBasicVelocityProperties_int(this%%, p_velocityProperties%%, p_customGravity%%)
   LOCAL l_velocityProperties%%, l_customGravity%%
   l_velocityProperties%% = p_velocityProperties%%
   l_customGravity%% = p_customGravity%%

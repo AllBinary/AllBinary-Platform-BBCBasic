@@ -41,7 +41,7 @@ DEF FNOpenGLESGL11ExtImage__new_3(p_image%%, p_bitmapFactory%%, p_textureFactory
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNOpenGLESGL11ExtImage__m_onDisplayChangeEvent_1__pO(this%%, p_displayChangeEvent%%)
+DEF FNOpenGLESGL11ExtImage__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent(this%%, p_displayChangeEvent%%)
   LOCAL l_displayChangeEvent%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, l_e%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%, jt_12%%
   l_displayChangeEvent%% = p_displayChangeEvent%%
   REPEAT
@@ -76,7 +76,7 @@ DEF FNOpenGLESGL11ExtImage__m_onDisplayChangeEvent_1__pO(this%%, p_displayChange
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNOpenGLESGL11ExtImage__m_set_1__pO(this%%, p_gl%%)
+DEF FNOpenGLESGL11ExtImage__m_set_1__pO__xGL(this%%, p_gl%%)
   LOCAL l_gl%%, l_gl11%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%
   l_gl%% = p_gl%%
   jv%% = FNjm_onDisplayChangeEvent_1__hU(this%%, FNjgetf_displayChangeEvent(FNDisplayInfoSingleton__s_getInstance_0))
@@ -100,7 +100,7 @@ DEF FNOpenGLESGL11ExtImage__m_set_1__pO(this%%, p_gl%%)
   ENDIF
   = 0
 = 0
-DEF FNOpenGLESGL11ExtImage__m_draw_4__pOIII(this%%, p_gl%%, p_x%%, p_y%%, p_z%%)
+DEF FNOpenGLESGL11ExtImage__m_draw_4__pOIII__xGL10_int_int_int(this%%, p_gl%%, p_x%%, p_y%%, p_z%%)
   LOCAL l_gl%%, l_x%%, l_y%%, l_z%%, l_gl11Ext%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%
   l_gl%% = p_gl%%
   l_x%% = p_x%%

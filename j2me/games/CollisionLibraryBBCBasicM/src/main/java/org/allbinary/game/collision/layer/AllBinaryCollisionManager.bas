@@ -40,8 +40,8 @@ DEF FNAllBinaryCollisionManager__s_getInstance_0
   = FNAllBinaryCollisionManager__sget_allBinaryCollisionManager
   = 0
 = 0
-DEF FNAllBinaryCollisionManager__m_process_3__pOOI(this%%, p_layerManager%%, p_collidableInterfaceCompositeInterface%%, p_startIndex%%)
-  LOCAL l_layerManager%%, l_collidableInterfaceCompositeInterface%%, l_startIndex%%, l_size%%, l_index%%, jfirst_N69978%%, l_collidableInterfaceCompositeInterface2%%, jt_0%%
+DEF FNAllBinaryCollisionManager__m_process_3__pOOI__xLayerManager_CollidableInterfaceCompositeInterface_int(this%%, p_layerManager%%, p_collidableInterfaceCompositeInterface%%, p_startIndex%%)
+  LOCAL l_layerManager%%, l_collidableInterfaceCompositeInterface%%, l_startIndex%%, l_size%%, l_index%%, jfirst_N71866%%, l_collidableInterfaceCompositeInterface2%%, jt_0%%
   LOCAL jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%
   l_layerManager%% = p_layerManager%%
   l_collidableInterfaceCompositeInterface%% = p_collidableInterfaceCompositeInterface%%
@@ -49,12 +49,12 @@ DEF FNAllBinaryCollisionManager__m_process_3__pOOI(this%%, p_layerManager%%, p_c
   l_size%% = FNjm_getSize_0(l_layerManager%%)
   IF (jexc%% <> 0) THEN = 0
   l_index%% = FNji((l_startIndex%% + 1))
-  jfirst_N69978%% = TRUE
+  jfirst_N71866%% = TRUE
   REPEAT
-    IF (NOT jfirst_N69978%%) THEN
+    IF (NOT jfirst_N71866%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N69978%% = FALSE
+    jfirst_N71866%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     l_collidableInterfaceCompositeInterface2%% = FNjm_getLayerAt_1__hI(l_layerManager%%, l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -70,7 +70,7 @@ DEF FNAllBinaryCollisionManager__m_process_3__pOOI(this%%, p_layerManager%%, p_c
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNAllBinaryCollisionManager__m_collide_3__pOOO(this%%, p_layerManager%%, p_collidableInterfaceCompositeInterface%%, p_collidableInterfaceCompositeInterface2%%)
+DEF FNAllBinaryCollisionManager__m_collide_3__pOOO__xLayerManager_CollidableInterfaceCompositeInterface_CollidableInterfaceCompositeInterface(this%%, p_layerManager%%, p_collidableInterfaceCompositeInterface%%, p_collidableInterfaceCompositeInterface2%%)
   LOCAL l_layerManager%%, l_collidableInterfaceCompositeInterface%%, l_collidableInterfaceCompositeInterface2%%, l_collidableBase2%%, l_collidableBase%%, jt_0%%, jt_1%%, jt_2%%
   LOCAL jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%
   l_layerManager%% = p_layerManager%%

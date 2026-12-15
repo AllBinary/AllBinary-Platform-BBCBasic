@@ -40,7 +40,7 @@ DEF FNGameInitializedEventHandler__s_getInstance_0
   = FNGameInitializedEventHandler__sget_gameKeyEventHandler
   = 0
 = 0
-DEF FNGameInitializedEventHandler__m_process_2__pOO(this%%, p_eventObject%%, p_eventListenerInterface%%)
+DEF FNGameInitializedEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface(this%%, p_eventObject%%, p_eventListenerInterface%%)
   LOCAL l_eventObject%%, l_eventListenerInterface%%, l_gameInitializedListenerInterface%%
   l_eventObject%% = p_eventObject%%
   l_eventListenerInterface%% = p_eventListenerInterface%%

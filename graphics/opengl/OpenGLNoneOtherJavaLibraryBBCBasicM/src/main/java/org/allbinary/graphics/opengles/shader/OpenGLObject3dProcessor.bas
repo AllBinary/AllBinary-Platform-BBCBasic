@@ -26,13 +26,13 @@ DEF FNOpenGLObject3dProcessor__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNOpenGLObject3dProcessor__m_process_2__pOO(this%%, p_gl%%, p_object3d%%)
+DEF FNOpenGLObject3dProcessor__m_process_2__pOO__xGL10_Any(this%%, p_gl%%, p_object3d%%)
   LOCAL l_gl%%, l_object3d%%
   l_gl%% = p_gl%%
   l_object3d%% = p_object3d%%
   = 0
 = 0
-DEF FNOpenGLObject3dProcessor__m_process_3__pOOI(this%%, p_gl%%, p_object3d%%, p_index%%)
+DEF FNOpenGLObject3dProcessor__m_process_3__pOOI__xGL10_Any_int(this%%, p_gl%%, p_object3d%%, p_index%%)
   LOCAL l_gl%%, l_object3d%%, l_index%%
   l_gl%% = p_gl%%
   l_object3d%% = p_object3d%%

@@ -79,7 +79,7 @@ DEF FNTouchButton__new_7(p_touchButtonInput%%, p_animationInterface%%, p_hintAni
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNTouchButton__m_paintHint_1__pO(this%%, p_graphics%%)
+DEF FNTouchButton__m_paintHint_1__pO__xGraphics(this%%, p_graphics%%)
   LOCAL l_graphics%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%
   l_graphics%% = p_graphics%%
   jt_0%% = FNTouchButton__uget_hintAnimationInterface(this%%)
@@ -92,7 +92,7 @@ DEF FNTouchButton__m_paintHint_1__pO(this%%, p_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNTouchButton__m_paint_1__pO(this%%, p_graphics%%)
+DEF FNTouchButton__m_paint_1__pO__xGraphics(this%%, p_graphics%%)
   LOCAL l_graphics%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%
   l_graphics%% = p_graphics%%
   jt_0%% = FNTouchButton__uget_animationInterface(this%%)

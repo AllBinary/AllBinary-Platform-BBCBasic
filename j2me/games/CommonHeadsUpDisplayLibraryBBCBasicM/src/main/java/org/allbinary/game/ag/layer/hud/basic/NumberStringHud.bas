@@ -45,7 +45,7 @@ DEF FNNumberStringHud__new_6(p_prependString%%, p_max%%, p_location%%, p_directi
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNNumberStringHud__m_updateMeasurement_1__pO(this%%, p_graphics%%)
+DEF FNNumberStringHud__m_updateMeasurement_1__pO__xGraphics(this%%, p_graphics%%)
   LOCAL l_graphics%%, l_font%%, jt_0%%, jt_1%%
   l_graphics%% = p_graphics%%
   l_font%% = FNjm_getFont_0(l_graphics%%)
@@ -91,7 +91,7 @@ DEF FNNumberStringHud__m_reduce_1__pI(this%%, p_value%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNNumberStringHud__m_paint_1__pO(this%%, p_graphics%%)
+DEF FNNumberStringHud__m_paint_1__pO__xGraphics(this%%, p_graphics%%)
   LOCAL l_graphics%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%
   l_graphics%% = p_graphics%%
   jt_5%% = this%%
@@ -109,8 +109,8 @@ DEF FNNumberStringHud__m_paint_1__pO(this%%, p_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNNumberStringHud__m_paintXY_3__pOII(this%%, p_graphics%%, p_x%%, p_y%%)
-  LOCAL l_graphics%%, l_x%%, l_y%%, l_charArray%%, l_len%%, l_charArray2%%, l_len2%%
+DEF FNNumberStringHud__m_paintXY_3__pOII__xGraphics_int_int(this%%, p_graphics%%, p_x%%, p_y%%)
+  LOCAL l_graphics%%, l_x%%, l_y%%, l_charArray%%, l_len%%, l_charArray2%%, l_len2%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%
   l_graphics%% = p_graphics%%
   l_x%% = p_x%%
   l_y%% = p_y%%
@@ -122,13 +122,17 @@ DEF FNNumberStringHud__m_paintXY_3__pOII(this%%, p_graphics%%, p_x%%, p_y%%)
   l_len2%% = FNNumberStringHud__uget_valueTotalDigits(this%%)
   jv%% = FNjm_setBasicColorP_2__hOU(FNNumberStringHud__uget_basicSetColorUtil(this%%), l_graphics%%, FNjm_getBasicColorP_0(this%%))
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_drawChars_6__hAIIIII(l_graphics%%, l_charArray%%, 0, l_len%%, l_x%%, l_y%%, 0)
+  jv%% = FNjm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int(l_graphics%%, l_charArray%%, 0, l_len%%, l_x%%, l_y%%, 0)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_drawChars_6__hAIIIII(l_graphics%%, l_charArray2%%, 0, l_len2%%, FNji((l_x%% - FNNumberStringHud__uget_offset(this%%))), l_y%%, 0)
+  jt_1%% = l_graphics%%
+  jt_2%% = l_charArray2%%
+  jt_3%% = l_len2%%
+  jt_0%% = FNji((l_x%% - FNNumberStringHud__uget_offset(this%%)))
+  jv%% = FNjm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int(jt_1%%, jt_2%%, 0, jt_3%%, jt_0%%, l_y%%, 0)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNNumberStringHud__m_paintThreed_1__pO(this%%, p_graphics%%)
+DEF FNNumberStringHud__m_paintThreed_1__pO__xGraphics(this%%, p_graphics%%)
   LOCAL l_graphics%%
   l_graphics%% = p_graphics%%
   = 0

@@ -24,7 +24,7 @@ DEF FNCollidableInterfaceLayerProcessor__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNCollidableInterfaceLayerProcessor__m_processAt_3__pOOI(this%%, p_allBinaryLayerManager%%, p_layerInterface%%, p_index%%)
+DEF FNCollidableInterfaceLayerProcessor__m_processAt_3__pOOI__xAllBinaryLayerManager_AllBinaryLayer_int(this%%, p_allBinaryLayerManager%%, p_layerInterface%%, p_index%%)
   LOCAL l_allBinaryLayerManager%%, l_layerInterface%%, l_index%%, l_collidableInterfaceCompositeInterface%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%
   l_allBinaryLayerManager%% = p_allBinaryLayerManager%%
   l_layerInterface%% = p_layerInterface%%
@@ -44,7 +44,7 @@ DEF FNCollidableInterfaceLayerProcessor__m_processAt_3__pOOI(this%%, p_allBinary
   ENDIF
   = 0
 = 0
-DEF FNCollidableInterfaceLayerProcessor__m_isProcessorLayer_1__pO(this%%, p_layerInterface%%)
+DEF FNCollidableInterfaceLayerProcessor__m_isProcessorLayer_1__pO__xAllBinaryLayer(this%%, p_layerInterface%%)
   LOCAL l_layerInterface%%
   l_layerInterface%% = p_layerInterface%%
   IF (FNjm_implmentsCollidableInterface_0(l_layerInterface%%) <> 0) THEN

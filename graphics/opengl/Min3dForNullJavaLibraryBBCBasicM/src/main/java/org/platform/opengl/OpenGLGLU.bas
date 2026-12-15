@@ -39,7 +39,7 @@ DEF FNOpenGLGLU__s_getInstance_0
   = FNOpenGLGLU__sget_instance
   = 0
 = 0
-DEF FNOpenGLGLU__m_gluLookAt_10__pODDDDDDDDD(this%%, p_gl%%, p_eyeX%%, p_eyeY%%, p_eyeZ%%, p_centerX%%, p_centerY%%, p_centerZ%%, p_upX%%, p_upY%%, p_upZ%%)
+DEF FNOpenGLGLU__m_gluLookAt_10__pODDDDDDDDD__xGL10_float_float_float_float_float_float_float_float_float(this%%, p_gl%%, p_eyeX%%, p_eyeY%%, p_eyeZ%%, p_centerX%%, p_centerY%%, p_centerZ%%, p_upX%%, p_upY%%, p_upZ%%)
   LOCAL l_gl%%, l_eyeX%%, l_eyeY%%, l_eyeZ%%, l_centerX%%, l_centerY%%, l_centerZ%%, l_upX%%, l_upY%%, l_upZ%%
   l_gl%% = p_gl%%
   l_eyeX%% = p_eyeX%%
@@ -55,7 +55,7 @@ DEF FNOpenGLGLU__m_gluLookAt_10__pODDDDDDDDD(this%%, p_gl%%, p_eyeX%%, p_eyeY%%,
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNOpenGLGLU__m_gluProject_12__pODDDAIAIAIAI(this%%, p_gl%%, p_objX%%, p_objY%%, p_objZ%%, p_model%%, p_modelOffset%%, p_project%%, p_projectOffset%%, p_view%%, p_viewOffset%%, p_win%%, p_winOffset%%)
+DEF FNOpenGLGLU__m_gluProject_12__pODDDAIAIAIAI__xGL10_float_float_float_floatA_int_floatA_int_intA_int_floatA_int(this%%, p_gl%%, p_objX%%, p_objY%%, p_objZ%%, p_model%%, p_modelOffset%%, p_project%%, p_projectOffset%%, p_view%%, p_viewOffset%%, p_win%%, p_winOffset%%)
   LOCAL l_gl%%, l_objX%%, l_objY%%, l_objZ%%, l_model%%, l_modelOffset%%, l_project%%, l_projectOffset%%, l_view%%, l_viewOffset%%, l_win%%, l_winOffset%%
   l_gl%% = p_gl%%
   l_objX%% = p_objX%%
@@ -73,7 +73,7 @@ DEF FNOpenGLGLU__m_gluProject_12__pODDDAIAIAIAI(this%%, p_gl%%, p_objX%%, p_objY
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNOpenGLGLU__m_gluUnProject_12__pODDDAIAIAIAI(this%%, p_gl%%, p_winX%%, p_winY%%, p_winZ%%, p_model%%, p_modelOffset%%, p_project%%, p_projectOffset%%, p_view%%, p_viewOffset%%, p_obj%%, p_objOffset%%)
+DEF FNOpenGLGLU__m_gluUnProject_12__pODDDAIAIAIAI__xGL10_float_float_float_floatA_int_floatA_int_intA_int_floatA_int(this%%, p_gl%%, p_winX%%, p_winY%%, p_winZ%%, p_model%%, p_modelOffset%%, p_project%%, p_projectOffset%%, p_view%%, p_viewOffset%%, p_obj%%, p_objOffset%%)
   LOCAL l_gl%%, l_winX%%, l_winY%%, l_winZ%%, l_model%%, l_modelOffset%%, l_project%%, l_projectOffset%%, l_view%%, l_viewOffset%%, l_obj%%, l_objOffset%%
   l_gl%% = p_gl%%
   l_winX%% = p_winX%%
@@ -91,7 +91,7 @@ DEF FNOpenGLGLU__m_gluUnProject_12__pODDDAIAIAIAI(this%%, p_gl%%, p_winX%%, p_wi
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNOpenGLGLU__m_glFrustumf_7__pODDDDDD(this%%, p_gl%%, p_lt%%, p_rt%%, p_btm%%, p_top%%, p_zNear%%, p_zFar%%)
+DEF FNOpenGLGLU__m_glFrustumf_7__pODDDDDD__xGL10_float_float_float_float_float_float(this%%, p_gl%%, p_lt%%, p_rt%%, p_btm%%, p_top%%, p_zNear%%, p_zFar%%)
   LOCAL l_gl%%, l_lt%%, l_rt%%, l_btm%%, l_top%%, l_zNear%%, l_zFar%%
   l_gl%% = p_gl%%
   l_lt%% = p_lt%%

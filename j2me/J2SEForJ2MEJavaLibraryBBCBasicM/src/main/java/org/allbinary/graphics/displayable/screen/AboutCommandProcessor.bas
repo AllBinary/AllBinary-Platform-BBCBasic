@@ -39,7 +39,7 @@ DEF FNAboutCommandProcessor__s_getInstance_0
   = FNAboutCommandProcessor__sget_instance
   = 0
 = 0
-DEF FNAboutCommandProcessor__m_process_3__pOOO(this%%, p_midletCommandListener%%, p_command%%, p_canvas%%)
+DEF FNAboutCommandProcessor__m_process_3__pOOO__xCommandListener_Command_Canvas(this%%, p_midletCommandListener%%, p_command%%, p_canvas%%)
   LOCAL l_midletCommandListener%%, l_command%%, l_canvas%%
   l_midletCommandListener%% = p_midletCommandListener%%
   l_command%% = p_command%%

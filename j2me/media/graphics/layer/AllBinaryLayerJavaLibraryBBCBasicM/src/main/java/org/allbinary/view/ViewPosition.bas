@@ -60,7 +60,7 @@ DEF FNViewPosition__m_getZ2_0(this%%)
   = FNji(FNjladd(FNjm_getZ_0(this%%), FNjm_getDepth_0(FNViewPosition__uget_allbinaryLayer(this%%))))
   = 0
 = 0
-DEF FNViewPosition__m_setAllbinaryLayer_1__pO(this%%, p_allbinaryLayer%%)
+DEF FNViewPosition__m_setAllbinaryLayer_1__pO__xAny(this%%, p_allbinaryLayer%%)
   LOCAL l_allbinaryLayer%%
   l_allbinaryLayer%% = p_allbinaryLayer%%
   jv%% = FNViewPosition__uset_allbinaryLayer(this%%, l_allbinaryLayer%%)

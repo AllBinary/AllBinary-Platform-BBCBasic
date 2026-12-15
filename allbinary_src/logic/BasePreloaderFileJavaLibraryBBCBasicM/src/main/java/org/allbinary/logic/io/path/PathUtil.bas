@@ -45,25 +45,25 @@ DEF FNPathUtil__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNPathUtil__m_getExtensionWithAbFilePath_1__pO(this%%, p_abFilePath%%)
+DEF FNPathUtil__m_getExtensionWithAbFilePath_1__pO__xAbFilePath(this%%, p_abFilePath%%)
   LOCAL l_abFilePath%%
   l_abFilePath%% = p_abFilePath%%
   = FNjm_getExtension_1__hS(FNPathUtil__uget_abPathData(this%%), FNjm_toString_0(l_abFilePath%%))
   = 0
 = 0
-DEF FNPathUtil__m_getExtensionWithAbPath_1__pO(this%%, p_abPath%%)
+DEF FNPathUtil__m_getExtensionWithAbPath_1__pO__xAbPath(this%%, p_abPath%%)
   LOCAL l_abPath%%
   l_abPath%% = p_abPath%%
   = FNjm_getExtension_1__hS(FNPathUtil__uget_abPathData(this%%), FNjm_toString_0(l_abPath%%))
   = 0
 = 0
-DEF FNPathUtil__m_getWithoutExtensionWithAbFilePath_1__pO(this%%, p_abFilePath%%)
+DEF FNPathUtil__m_getWithoutExtensionWithAbFilePath_1__pO__xAbFilePath(this%%, p_abFilePath%%)
   LOCAL l_abFilePath%%
   l_abFilePath%% = p_abFilePath%%
   = FNjm_getWithoutExtension_1__hS(this%%, FNjm_toString_0(l_abFilePath%%))
   = 0
 = 0
-DEF FNPathUtil__m_getWithoutExtensionWithAbPath_1__pO(this%%, p_abPath%%)
+DEF FNPathUtil__m_getWithoutExtensionWithAbPath_1__pO__xAbPath(this%%, p_abPath%%)
   LOCAL l_abPath%%
   l_abPath%% = p_abPath%%
   = FNjm_getWithoutExtension_1__hS(this%%, FNjm_toString_0(l_abPath%%))

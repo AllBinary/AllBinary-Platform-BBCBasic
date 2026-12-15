@@ -46,7 +46,7 @@ DEF FNBouncyCastleProvider__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNBouncyCastleProvider__m_setParameter_2__pSO(this%%, p_parameterName%%, p_parameter%%)
+DEF FNBouncyCastleProvider__m_setParameter_2__pSO__xString_Any(this%%, p_parameterName%%, p_parameter%%)
   LOCAL l_parameterName%%, l_parameter%%
   l_parameterName%% = p_parameterName%%
   l_parameter%% = p_parameter%%

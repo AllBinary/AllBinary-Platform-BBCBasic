@@ -42,7 +42,7 @@ DEF FNFontDebugBase__s_getInstance_0
   = FNFontDebugBase__sget_instanceBase
   = 0
 = 0
-DEF FNFontDebugBase__m_debugMetrics_4__pODOO(this%%, p_currentFont%%, p_convertedTextSize%%, p_displayMetrics%%, p_stringBuffer%%)
+DEF FNFontDebugBase__m_debugMetrics_4__pODOO__xFont_float_Any_StringMaker(this%%, p_currentFont%%, p_convertedTextSize%%, p_displayMetrics%%, p_stringBuffer%%)
   LOCAL l_currentFont%%, l_convertedTextSize%%, l_displayMetrics%%, l_stringBuffer%%
   l_currentFont%% = p_currentFont%%
   l_convertedTextSize%% = p_convertedTextSize%%
@@ -50,13 +50,13 @@ DEF FNFontDebugBase__m_debugMetrics_4__pODOO(this%%, p_currentFont%%, p_converte
   l_stringBuffer%% = p_stringBuffer%%
   = 0
 = 0
-DEF FNFontDebugBase__m_debugDpi_2__pIO(this%%, p_densityDpi%%, p_stringBuffer%%)
+DEF FNFontDebugBase__m_debugDpi_2__pIO__xint_StringMaker(this%%, p_densityDpi%%, p_stringBuffer%%)
   LOCAL l_densityDpi%%, l_stringBuffer%%
   l_densityDpi%% = p_densityDpi%%
   l_stringBuffer%% = p_stringBuffer%%
   = 0
 = 0
-DEF FNFontDebugBase__m_debugDimension_4__pODIO(this%%, p_currentFont%%, p_convertedTextSize%%, p_longestDimensionTotalPixels%%, p_stringBuffer%%)
+DEF FNFontDebugBase__m_debugDimension_4__pODIO__xFont_float_int_StringMaker(this%%, p_currentFont%%, p_convertedTextSize%%, p_longestDimensionTotalPixels%%, p_stringBuffer%%)
   LOCAL l_currentFont%%, l_convertedTextSize%%, l_longestDimensionTotalPixels%%, l_stringBuffer%%
   l_currentFont%% = p_currentFont%%
   l_convertedTextSize%% = p_convertedTextSize%%

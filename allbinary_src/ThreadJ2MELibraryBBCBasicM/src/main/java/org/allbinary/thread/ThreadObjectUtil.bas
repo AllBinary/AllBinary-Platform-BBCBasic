@@ -42,21 +42,21 @@ DEF FNThreadObjectUtil__s_getInstance_0
   = FNThreadObjectUtil__sget_instance
   = 0
 = 0
-DEF FNThreadObjectUtil__m_notifyObject_1__pO(this%%, p_anyType%%)
+DEF FNThreadObjectUtil__m_notifyObject_1__pO__xAny(this%%, p_anyType%%)
   LOCAL l_anyType%%
   l_anyType%% = p_anyType%%
   jv%% = FNjm_notify_0(l_anyType%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNThreadObjectUtil__m_waitObject_1__pO(this%%, p_anyType%%)
+DEF FNThreadObjectUtil__m_waitObject_1__pO__xAny(this%%, p_anyType%%)
   LOCAL l_anyType%%
   l_anyType%% = p_anyType%%
   jv%% = FNjm_wait_0(l_anyType%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNThreadObjectUtil__m_waitObjectFor_2__pOL(this%%, p_anyType%%, p_delay%%)
+DEF FNThreadObjectUtil__m_waitObjectFor_2__pOL__xAny_long(this%%, p_anyType%%, p_delay%%)
   LOCAL l_anyType%%, l_delay%%
   l_anyType%% = p_anyType%%
   l_delay%% = p_delay%%
@@ -64,7 +64,7 @@ DEF FNThreadObjectUtil__m_waitObjectFor_2__pOL(this%%, p_anyType%%, p_delay%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNThreadObjectUtil__m_processThread_1__pO(this%%, p_runnable%%)
+DEF FNThreadObjectUtil__m_processThread_1__pO__xRunnable(this%%, p_runnable%%)
   LOCAL l_runnable%%, l_thread%%
   l_runnable%% = p_runnable%%
   l_thread%% = FNThread__new_1(l_runnable%%)

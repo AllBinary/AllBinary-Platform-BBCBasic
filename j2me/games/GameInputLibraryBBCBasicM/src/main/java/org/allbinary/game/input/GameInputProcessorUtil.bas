@@ -24,7 +24,7 @@ DEF FNGameInputProcessorUtil__new_0
   = this%%
 = 0
 DEF FNGameInputProcessorUtil__s_init_1__pA(p_inputProcessorArray%%)
-  LOCAL l_inputProcessorArray%%, l_noInputProcessor%%, l_total%%, l_index%%, jfirst_N66597%%, l_inputProcessorCanBeNull%%
+  LOCAL l_inputProcessorArray%%, l_noInputProcessor%%, l_total%%, l_index%%, jfirst_N66252%%, l_inputProcessorCanBeNull%%
   jv%% = FNGameInputProcessorUtil__clinit
   l_inputProcessorArray%% = p_inputProcessorArray%%
   l_noInputProcessor%% = FNGameInputProcessor__s_getInstance_0
@@ -32,12 +32,12 @@ DEF FNGameInputProcessorUtil__s_init_1__pA(p_inputProcessorArray%%)
   l_total%% = FNjgetf_MAX(FNInputFactory__s_getInstance_0)
   IF (jexc%% <> 0) THEN = 0
   l_index%% = 0
-  jfirst_N66597%% = TRUE
+  jfirst_N66252%% = TRUE
   REPEAT
-    IF (NOT jfirst_N66597%%) THEN
+    IF (NOT jfirst_N66252%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N66597%% = FALSE
+    jfirst_N66252%% = FALSE
     IF (NOT (l_index%% < l_total%%)) THEN EXIT REPEAT
     l_inputProcessorCanBeNull%% = FNjr_aget(l_inputProcessorArray%%, l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT

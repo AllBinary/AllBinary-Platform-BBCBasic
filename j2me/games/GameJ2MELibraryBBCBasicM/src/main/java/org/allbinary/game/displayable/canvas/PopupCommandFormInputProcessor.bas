@@ -36,7 +36,7 @@ DEF FNPopupCommandFormInputProcessor__m_processInput_1__pI(this%%, p_key%%)
   = FNCommandFormInputProcessor__m_processInput_1__hI(this%%, l_key%%)
   = 0
 = 0
-DEF FNPopupCommandFormInputProcessor__m_processMotionInput_1__pO(this%%, p_motionGestureEvent%%)
+DEF FNPopupCommandFormInputProcessor__m_processMotionInput_1__pO__xMotionGestureEvent(this%%, p_motionGestureEvent%%)
   LOCAL l_motionGestureEvent%%
   l_motionGestureEvent%% = p_motionGestureEvent%%
   jv%% = FNCommandFormInputProcessor__m_processMotionInput_1__hO__xMotionGestureEvent(this%%, l_motionGestureEvent%%)

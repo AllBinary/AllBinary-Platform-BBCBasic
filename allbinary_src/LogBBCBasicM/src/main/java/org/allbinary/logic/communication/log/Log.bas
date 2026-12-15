@@ -56,7 +56,7 @@ DEF FNLog__m_toString_0(this%%)
   LOCAL l_className%%, l_clazz%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%
   l_className%% = FNjgetf_EMPTY(FNCommonStrings__s_getInstance_0)
   IF (jexc%% <> 0) THEN = 0
-  l_clazz%% = FNjr_classNameOf(FNLog__uget_anyType(this%%))
+  l_clazz%% = FNjr_classOfObject(FNLog__uget_anyType(this%%))
   IF (jexc%% <> 0) THEN = 0
   IF (FNjm_getName_0(l_clazz%%) <> 0) THEN
     l_className%% = FNjm_getName_0(l_clazz%%)

@@ -51,7 +51,7 @@ DEF FNTrackingEventCircularStaticPool__m_init_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNTrackingEventCircularStaticPool__m_getNextInstance_1__pO(this%%, p_layerInterface%%)
+DEF FNTrackingEventCircularStaticPool__m_getNextInstance_1__pO__xAllBinaryLayer(this%%, p_layerInterface%%)
   LOCAL l_layerInterface%%, l_trackingEvent%%
   l_layerInterface%% = p_layerInterface%%
   l_trackingEvent%% = FNjm_getNextInstance_0(FNTrackingEventCircularStaticPool__uget_EVENT_POOL(this%%))

@@ -49,16 +49,16 @@ DEF FNSpriteIndexedAnimation__m_getAnimationSize_0(this%%)
   = FNjm_getSize_0(this%%)
   = 0
 = 0
-DEF FNSpriteIndexedAnimation__m_setBasicColorP_1__pO(this%%, p_basicColor%%)
-  LOCAL l_basicColor%%, l_index%%, jfirst_N73789%%
+DEF FNSpriteIndexedAnimation__m_setBasicColorP_1__pO__xBasicColor(this%%, p_basicColor%%)
+  LOCAL l_basicColor%%, l_index%%, jfirst_N71474%%
   l_basicColor%% = p_basicColor%%
   l_index%% = 0
-  jfirst_N73789%% = TRUE
+  jfirst_N71474%% = TRUE
   REPEAT
-    IF (NOT jfirst_N73789%%) THEN
+    IF (NOT jfirst_N71474%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N73789%% = FALSE
+    jfirst_N71474%% = FALSE
     IF (NOT (l_index%% < FNjr_alen(FNSpriteIndexedAnimation__uget_basicColorArray(this%%)))) THEN EXIT REPEAT
     IF (l_basicColor%% = FNjr_aget(FNSpriteIndexedAnimation__uget_basicColorArray(this%%), l_index%%)) THEN
       jv%% = FNjm_setFrame_1__hI(this%%, l_index%%)
@@ -77,7 +77,7 @@ DEF FNSpriteIndexedAnimation__m_getBasicColorP_0(this%%)
   ENDIF
   = 0
 = 0
-DEF FNSpriteIndexedAnimation__m_paintFrame_4__pOIII(this%%, p_graphics%%, p_frame%%, p_x%%, p_y%%)
+DEF FNSpriteIndexedAnimation__m_paintFrame_4__pOIII__xGraphics_int_int_int(this%%, p_graphics%%, p_frame%%, p_x%%, p_y%%)
   LOCAL l_graphics%%, l_frame%%, l_x%%, l_y%%
   l_graphics%% = p_graphics%%
   l_frame%% = p_frame%%
@@ -91,7 +91,7 @@ DEF FNSpriteIndexedAnimation__m_paintFrame_4__pOIII(this%%, p_graphics%%, p_fram
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNSpriteIndexedAnimation__m_paintXY_3__pOII(this%%, p_graphics%%, p_x%%, p_y%%)
+DEF FNSpriteIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int(this%%, p_graphics%%, p_x%%, p_y%%)
   LOCAL l_graphics%%, l_x%%, l_y%%
   l_graphics%% = p_graphics%%
   l_x%% = p_x%%
@@ -102,7 +102,7 @@ DEF FNSpriteIndexedAnimation__m_paintXY_3__pOII(this%%, p_graphics%%, p_x%%, p_y
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNSpriteIndexedAnimation__m_paint_1__pO(this%%, p_graphics%%)
+DEF FNSpriteIndexedAnimation__m_paint_1__pO__xGraphics(this%%, p_graphics%%)
   LOCAL l_graphics%%
   l_graphics%% = p_graphics%%
   jv%% = FNjm_paint_1__hO__xGraphics(FNSpriteIndexedAnimation__uget_sprite(this%%), l_graphics%%)
@@ -146,7 +146,7 @@ DEF FNSpriteIndexedAnimation__m_getLastFrame_0(this%%)
   = FNjm_getSize_0(this%%)
   = 0
 = 0
-DEF FNSpriteIndexedAnimation__m_setSequence_1__pA(this%%, p_sequence%%)
+DEF FNSpriteIndexedAnimation__m_setSequence_1__pA__xintA(this%%, p_sequence%%)
   LOCAL l_sequence%%
   l_sequence%% = p_sequence%%
   = 0

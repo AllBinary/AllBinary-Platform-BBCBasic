@@ -36,7 +36,7 @@ DEF FNRectangle__m_getPoint_0(this%%)
   = FNRectangle__uget_point(this%%)
   = 0
 = 0
-DEF FNRectangle__m_setPoint_1__pO(this%%, p_point%%)
+DEF FNRectangle__m_setPoint_1__pO__xGPoint(this%%, p_point%%)
   LOCAL l_point%%
   l_point%% = p_point%%
   jv%% = FNRectangle__uset_point(this%%, l_point%%)

@@ -23,7 +23,7 @@ DEF FNSpinnerAIFactory__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNSpinnerAIFactory__m_getInstance_3__pOOO(this%%, p_hashtable%%, p_ownerLayerInterface%%, p_gameInput%%)
+DEF FNSpinnerAIFactory__m_getInstance_3__pOOO__xABHashtable_AllBinaryLayer_GameInput(this%%, p_hashtable%%, p_ownerLayerInterface%%, p_gameInput%%)
   LOCAL l_hashtable%%, l_ownerLayerInterface%%, l_gameInput%%, jt_0%%, l_direction%%
   l_hashtable%% = p_hashtable%%
   l_ownerLayerInterface%% = p_ownerLayerInterface%%

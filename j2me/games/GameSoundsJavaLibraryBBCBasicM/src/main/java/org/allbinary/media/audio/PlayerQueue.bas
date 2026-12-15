@@ -43,7 +43,7 @@ DEF FNPlayerQueue__new_1(p_max%%)
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNPlayerQueue__m_add_1__pO(this%%, p_sound%%)
+DEF FNPlayerQueue__m_add_1__pO__xSound(this%%, p_sound%%)
   LOCAL l_sound%%, jt_0%%, l_e%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%
   l_sound%% = p_sound%%
   REPEAT
@@ -71,7 +71,7 @@ DEF FNPlayerQueue__m_add_1__pO(this%%, p_sound%%)
   = 0
 = 0
 DEF FNPlayerQueue__m_process_0(this%%)
-  LOCAL l_sound%%, l_played%%, jt_0%%, l_e%%, l_resource%%, jt_1%%
+  LOCAL l_sound%%, l_played%%, jreturn_N67701%%, jt_0%%, l_e%%, l_resource%%, jt_1%%
   l_sound%% = FNNoSound__s_getInstance_0
   IF (jexc%% <> 0) THEN = 0
   REPEAT
@@ -90,7 +90,9 @@ DEF FNPlayerQueue__m_process_0(this%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
       l_played%% = 1
     ENDIF
-    = l_played%%
+    jreturn_N67701%% = l_played%%
+    IF (jexc%% <> 0) THEN EXIT REPEAT
+    = jreturn_N67701%%
     EXIT REPEAT
   UNTIL FALSE
   jt_0%% = (jexc%% <> 0)

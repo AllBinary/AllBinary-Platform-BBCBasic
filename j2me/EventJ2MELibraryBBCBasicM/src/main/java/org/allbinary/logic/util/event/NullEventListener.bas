@@ -34,7 +34,7 @@ DEF FNNullEventListener__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNNullEventListener__m_onEvent_1__pO(this%%, p_eventObject%%)
+DEF FNNullEventListener__m_onEvent_1__pO__xAllBinaryEventObject(this%%, p_eventObject%%)
   LOCAL l_eventObject%%
   l_eventObject%% = p_eventObject%%
   = 0

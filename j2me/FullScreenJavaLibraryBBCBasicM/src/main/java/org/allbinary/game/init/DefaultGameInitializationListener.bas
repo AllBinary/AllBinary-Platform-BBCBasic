@@ -38,14 +38,14 @@ DEF FNDefaultGameInitializationListener__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNDefaultGameInitializationListener__m_onEvent_1__pO(this%%, p_eventObject%%)
+DEF FNDefaultGameInitializationListener__m_onEvent_1__pO__xAllBinaryEventObject(this%%, p_eventObject%%)
   LOCAL l_eventObject%%
   l_eventObject%% = p_eventObject%%
   jv%% = FNForcedLogUtil__s_log_2__hSO(FNjgetf_PERFORMANCE_MESSAGE(FNEventStrings__s_getInstance_0), this%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNDefaultGameInitializationListener__m_onGameInitialized_1__pO(this%%, p_gameInitializedEvent%%)
+DEF FNDefaultGameInitializationListener__m_onGameInitialized_1__pO__xGameInitializedEvent(this%%, p_gameInitializedEvent%%)
   LOCAL l_gameInitializedEvent%%, l_ON_GAME_INITIALIZED%%, l_commonStrings%%, jt_0%%, l_e%%, jt_1%%, jt_2%%, jt_3%%
   l_gameInitializedEvent%% = p_gameInitializedEvent%%
   l_ON_GAME_INITIALIZED%% = FNjr_str(jls_5c69d90127290c53%%)

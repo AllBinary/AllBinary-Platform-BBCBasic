@@ -80,7 +80,7 @@ DEF FNMotionGestureRecognizer__new_1(p_id%%)
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNMotionGestureRecognizer__m_processPressedMotionEvent_3__pOII(this%%, p_current%%, p_deviceId%%, p_button%%)
+DEF FNMotionGestureRecognizer__m_processPressedMotionEvent_3__pOII__xGPoint_int_int(this%%, p_current%%, p_deviceId%%, p_button%%)
   LOCAL l_current%%, l_deviceId%%, l_button%%, jt_0%%, jt_1%%, jt_2%%, l_event%%
   l_current%% = p_current%%
   l_deviceId%% = p_deviceId%%
@@ -101,7 +101,7 @@ DEF FNMotionGestureRecognizer__m_processPressedMotionEvent_3__pOII(this%%, p_cur
   = 1
   = 0
 = 0
-DEF FNMotionGestureRecognizer__m_processReleasedMotionEvent_3__pOII(this%%, p_current%%, p_deviceId%%, p_button%%)
+DEF FNMotionGestureRecognizer__m_processReleasedMotionEvent_3__pOII__xGPoint_int_int(this%%, p_current%%, p_deviceId%%, p_button%%)
   LOCAL l_current%%, l_deviceId%%, l_button%%, jt_0%%, jt_1%%, jt_2%%, l_event%%
   l_current%% = p_current%%
   l_deviceId%% = p_deviceId%%
@@ -120,9 +120,9 @@ DEF FNMotionGestureRecognizer__m_processReleasedMotionEvent_3__pOII(this%%, p_cu
   = 1
   = 0
 = 0
-DEF FNMotionGestureRecognizer__m_processDraggedMotionEvent_3__pOII(this%%, p_current%%, p_deviceId%%, p_buttonMask%%)
-  LOCAL l_current%%, l_deviceId%%, l_buttonMask%%, jt_0%%, l_minimumMotionGesture%%, jt_1%%, jt_2%%, jt_3%%, l_gradient%%, l_absGradient%%, l_conf%%, l_touchMotionGestureFactory%%
-  LOCAL l_newMotionGesture%%, l_diagonalToleranceHigher%%, l_diagonalToleranceLower%%, l_event%%
+DEF FNMotionGestureRecognizer__m_processDraggedMotionEvent_3__pOII__xGPoint_int_int(this%%, p_current%%, p_deviceId%%, p_buttonMask%%)
+  LOCAL l_current%%, l_deviceId%%, l_buttonMask%%, jt_0%%, l_minimumMotionGesture%%, jt_1#, jt_2#, jt_3#, jt_4#, jt_5#, jt_6#, jt_7%%, l_gradient%%, l_absGradient%%, l_conf%%
+  LOCAL l_touchMotionGestureFactory%%, l_newMotionGesture%%, l_diagonalToleranceHigher%%, l_diagonalToleranceLower%%, l_event%%
   l_current%% = p_current%%
   l_deviceId%% = p_deviceId%%
   l_buttonMask%% = p_buttonMask%%
@@ -141,19 +141,23 @@ DEF FNMotionGestureRecognizer__m_processDraggedMotionEvent_3__pOII(this%%, p_cur
   IF (jexc%% <> 0) THEN = 0
   l_minimumMotionGesture%% = FNjm_getMinimumMotionGesture_0(FNMotionGestureConfigurationFactory__s_getInstance_0)
   IF (jexc%% <> 0) THEN = 0
-  jt_1%% = FNjm_abs_1__hD(FNMotionGestureRecognizer__uget_j2seMath(this%%), FNjd2f(FNjm_getDeltaX_0(FNMotionGestureRecognizer__uget_line(this%%))))
-  jt_3%% = (jt_1%% < l_minimumMotionGesture%%)
-  IF jt_3%% THEN
-    jt_2%% = FNjm_abs_1__hD(FNMotionGestureRecognizer__uget_j2seMath(this%%), FNjd2f(FNjm_getDeltaY_0(FNMotionGestureRecognizer__uget_line(this%%))))
-    jt_3%% = (jt_2%% < l_minimumMotionGesture%%)
+  jt_1# = FNjf(FNjm_abs_1__hD(FNMotionGestureRecognizer__uget_j2seMath(this%%), FNjd2f(FNjm_getDeltaX_0(FNMotionGestureRecognizer__uget_line(this%%)))))
+  jt_3# = jt_1#
+  jt_2# = FNjf(FNjd2f(FNjl2d(l_minimumMotionGesture%%)))
+  jt_7%% = (jt_3# < jt_2#)
+  IF jt_7%% THEN
+    jt_4# = FNjf(FNjm_abs_1__hD(FNMotionGestureRecognizer__uget_j2seMath(this%%), FNjd2f(FNjm_getDeltaY_0(FNMotionGestureRecognizer__uget_line(this%%)))))
+    jt_6# = jt_4#
+    jt_5# = FNjf(FNjd2f(FNjl2d(l_minimumMotionGesture%%)))
+    jt_7%% = (jt_6# < jt_5#)
   ENDIF
-  IF jt_3%% THEN
+  IF jt_7%% THEN
     jv%% = FNMotionGestureRecognizer__uset_intermediate(this%%, l_current%%)
     = 0
   ENDIF
   l_gradient%% = FNjm_getGradient_0(FNMotionGestureRecognizer__uget_line(this%%))
   IF (jexc%% <> 0) THEN = 0
-  l_absGradient%% = FNjl2d(FNjm_abs_1__hD(FNMotionGestureRecognizer__uget_j2seMath(this%%), FNjd2f(l_gradient%%)))
+  l_absGradient%% = FNjm_abs_1__hD(FNMotionGestureRecognizer__uget_j2seMath(this%%), FNjd2f(l_gradient%%))
   IF (jexc%% <> 0) THEN = 0
   l_conf%% = FNMotionGestureConfigurationFactory__s_getInstance_0
   IF (jexc%% <> 0) THEN = 0
@@ -210,7 +214,7 @@ DEF FNMotionGestureRecognizer__m_processDraggedMotionEvent_3__pOII(this%%, p_cur
   = 0
   = 0
 = 0
-DEF FNMotionGestureRecognizer__m_processMovedMotionEvent_3__pOII(this%%, p_current%%, p_deviceId%%, p_button%%)
+DEF FNMotionGestureRecognizer__m_processMovedMotionEvent_3__pOII__xGPoint_int_int(this%%, p_current%%, p_deviceId%%, p_button%%)
   LOCAL l_current%%, l_deviceId%%, l_button%%, jt_0%%, jt_1%%, jt_2%%, l_event%%
   l_current%% = p_current%%
   l_deviceId%% = p_deviceId%%
@@ -229,7 +233,7 @@ DEF FNMotionGestureRecognizer__m_processMovedMotionEvent_3__pOII(this%%, p_curre
   = 1
   = 0
 = 0
-DEF FNMotionGestureRecognizer__m_processScrolledMotionEvent_3__pOII(this%%, p_current%%, p_deviceId%%, p_button%%)
+DEF FNMotionGestureRecognizer__m_processScrolledMotionEvent_3__pOII__xGPoint_int_int(this%%, p_current%%, p_deviceId%%, p_button%%)
   LOCAL l_current%%, l_deviceId%%, l_button%%, l_touchMotionGestureFactory%%, l_newMotionGesture%%, l_event%%
   l_current%% = p_current%%
   l_deviceId%% = p_deviceId%%

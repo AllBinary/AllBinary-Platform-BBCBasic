@@ -32,13 +32,13 @@ DEF FNGenericOperatingSystem__init_0(this%%)
     jv%% = FNGenericOperatingSystem__uset_osName(this%%, FNjm_getName_0(l_systemProperties%%))
     IF (jexc%% <> 0) THEN = 0
   ENDIF
-  IF (FNjm_isEmpty_1__hU(l_stringValidationUtil%%, FNjm_getArch_0(l_systemProperties%%)) <> 0) THEN
+  IF (FNjm_isEmpty_1__hU__xString(l_stringValidationUtil%%, FNjm_getArch_0(l_systemProperties%%)) <> 0) THEN
     jv%% = FNGenericOperatingSystem__uset_osArch(this%%, l_EMPTY_STRING%%)
   ELSE
     jv%% = FNGenericOperatingSystem__uset_osArch(this%%, FNjm_getArch_0(l_systemProperties%%))
     IF (jexc%% <> 0) THEN = 0
   ENDIF
-  IF (FNjm_isEmpty_1__hU(l_stringValidationUtil%%, FNjm_getVersion_0(l_systemProperties%%)) <> 0) THEN
+  IF (FNjm_isEmpty_1__hU__xString(l_stringValidationUtil%%, FNjm_getVersion_0(l_systemProperties%%)) <> 0) THEN
     jv%% = FNGenericOperatingSystem__uset_osVersion(this%%, l_EMPTY_STRING%%)
   ELSE
     jv%% = FNGenericOperatingSystem__uset_osVersion(this%%, FNjm_getVersion_0(l_systemProperties%%))
@@ -102,11 +102,11 @@ DEF FNGenericOperatingSystem__m_toString_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_append_1__hS(l_osBuffer%%, l_NEW_LINE%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_append_1(l_osBuffer%%, FNjr_strOf(FNjm_getArch_0(this%%)))
+  jv%% = FNjm_append_1__hO(l_osBuffer%%, FNjm_getArch_0(this%%))
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_append_1__hS(l_osBuffer%%, l_NEW_LINE%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_append_1(l_osBuffer%%, FNjr_strOf(FNjm_getVersion_0(this%%)))
+  jv%% = FNjm_append_1__hO(l_osBuffer%%, FNjm_getVersion_0(this%%))
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_append_1__hS(l_osBuffer%%, l_NEW_LINE%%)
   IF (jexc%% <> 0) THEN = 0

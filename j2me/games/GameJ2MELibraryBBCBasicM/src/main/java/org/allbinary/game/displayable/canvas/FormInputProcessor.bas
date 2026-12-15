@@ -88,7 +88,7 @@ DEF FNFormInputProcessor__m_keyPressedByDevice_2__pII(this%%, p_keyCode%%, p_dev
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNFormInputProcessor__m_keyReleasedByDevice_3__pOII(this%%, p_canvas%%, p_keyCode%%, p_deviceId%%)
+DEF FNFormInputProcessor__m_keyReleasedByDevice_3__pOII__xCanvas_int_int(this%%, p_canvas%%, p_keyCode%%, p_deviceId%%)
   LOCAL l_canvas%%, l_keyCode%%, l_deviceId%%, l_input%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, l_gameKey%%, l_gameKeyEventSourceInterface%%, jt_8%%
   LOCAL jt_9%%, jt_10%%, l_gameKeyEvent%%, jt_11%%, jt_12%%, l_e%%, jt_13%%, jt_14%%, jt_15%%, jt_16%%, jt_17%%, jt_18%%
   l_canvas%% = p_canvas%%

@@ -169,7 +169,7 @@ DEF FNHealth__m_getHealth_0(this%%)
   = FNHealth__uget_health(this%%)
   = 0
 = 0
-DEF FNHealth__m_addListener_1__pO(this%%, p_healthGraphic%%)
+DEF FNHealth__m_addListener_1__pO__xHealthListenerInterface(this%%, p_healthGraphic%%)
   LOCAL l_healthGraphic%%
   l_healthGraphic%% = p_healthGraphic%%
   jv%% = FNHealth__uset_healthListenerInterface(this%%, l_healthGraphic%%)

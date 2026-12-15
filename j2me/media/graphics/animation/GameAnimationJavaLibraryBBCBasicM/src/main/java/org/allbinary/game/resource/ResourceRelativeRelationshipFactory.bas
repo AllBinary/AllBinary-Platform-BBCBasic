@@ -44,7 +44,7 @@ DEF FNResourceRelativeRelationshipFactory__m_getResourceRelativeRelationshipList
   = l_listCanBeNull%%
   = 0
 = 0
-DEF FNResourceRelativeRelationshipFactory__m_addResourceRelativeRelationship_2__pSO(this%%, p_resource%%, p_hardPoint%%)
+DEF FNResourceRelativeRelationshipFactory__m_addResourceRelativeRelationship_2__pSO__xString_RelativeRelationship(this%%, p_resource%%, p_hardPoint%%)
   LOCAL l_resource%%, l_hardPoint%%, l_list%%
   l_resource%% = p_resource%%
   l_hardPoint%% = p_hardPoint%%

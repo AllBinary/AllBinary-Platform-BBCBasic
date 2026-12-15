@@ -47,7 +47,7 @@ DEF FNOverlayPaintable__m_update_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNOverlayPaintable__m_paint_1__pO(this%%, p_graphics%%)
+DEF FNOverlayPaintable__m_paint_1__pO__xGraphics(this%%, p_graphics%%)
   LOCAL l_graphics%%
   l_graphics%% = p_graphics%%
   = 0

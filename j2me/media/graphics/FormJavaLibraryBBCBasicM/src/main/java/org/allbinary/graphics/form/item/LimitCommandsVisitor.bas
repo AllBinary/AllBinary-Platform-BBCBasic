@@ -43,7 +43,7 @@ DEF FNLimitCommandsVisitor__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNLimitCommandsVisitor__m_visit_1__pO(this%%, p_anyType%%)
+DEF FNLimitCommandsVisitor__m_visit_1__pO__xAny(this%%, p_anyType%%)
   LOCAL l_anyType%%, l_command%%, l_booleanFactory%%, jt_0%%, jt_1%%, jt_2%%
   l_anyType%% = p_anyType%%
   l_command%% = l_anyType%%

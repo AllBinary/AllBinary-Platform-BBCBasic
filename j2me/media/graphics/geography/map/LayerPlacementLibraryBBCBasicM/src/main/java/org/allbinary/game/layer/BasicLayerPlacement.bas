@@ -44,7 +44,7 @@ DEF FNBasicLayerPlacement__m_getLayerType_0(this%%)
   = FNBasicLayerPlacement__uget_layerType(this%%)
   = 0
 = 0
-DEF FNBasicLayerPlacement__m_setLayerType_1__pO(this%%, p_layerType%%)
+DEF FNBasicLayerPlacement__m_setLayerType_1__pO__xLayerPlacementType(this%%, p_layerType%%)
   LOCAL l_layerType%%
   l_layerType%% = p_layerType%%
   jv%% = FNBasicLayerPlacement__uset_layerType(this%%, l_layerType%%)

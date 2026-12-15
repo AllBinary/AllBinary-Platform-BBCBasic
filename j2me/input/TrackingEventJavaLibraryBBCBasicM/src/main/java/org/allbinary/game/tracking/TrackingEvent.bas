@@ -33,7 +33,7 @@ DEF FNTrackingEvent__new_1(p_allBinaryLayerInterface%%)
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNTrackingEvent__m_init_1__pO(this%%, p_anyType%%)
+DEF FNTrackingEvent__m_init_1__pO__xAny(this%%, p_anyType%%)
   LOCAL l_anyType%%
   l_anyType%% = p_anyType%%
   jv%% = FNjm_setSource_1__hO__xAny(this%%, l_anyType%%)
@@ -44,13 +44,13 @@ DEF FNTrackingEvent__m_getLayerInterface_0(this%%)
   = FNTrackingEvent__uget_layerInterface(this%%)
   = 0
 = 0
-DEF FNTrackingEvent__m_setLayerInterface_1__pO(this%%, p_layerInterface%%)
+DEF FNTrackingEvent__m_setLayerInterface_1__pO__xAllBinaryLayer(this%%, p_layerInterface%%)
   LOCAL l_layerInterface%%
   l_layerInterface%% = p_layerInterface%%
   jv%% = FNTrackingEvent__uset_layerInterface(this%%, l_layerInterface%%)
   = 0
 = 0
-DEF FNTrackingEvent__m_setLayerInterfaceForCircularStaticPool_1__pO(this%%, p_layerInterface%%)
+DEF FNTrackingEvent__m_setLayerInterfaceForCircularStaticPool_1__pO__xAllBinaryLayer(this%%, p_layerInterface%%)
   LOCAL l_layerInterface%%
   l_layerInterface%% = p_layerInterface%%
   jv%% = FNTrackingEvent__uset_layerInterface(this%%, l_layerInterface%%)

@@ -47,7 +47,7 @@ DEF FNArtificialIntelligenceInterfaceFactoryInterfaceFactory__s_getInstance_0
   = FNArtificialIntelligenceInterfaceFactoryInterfaceFactory__sget_SINGLETON
   = 0
 = 0
-DEF FNArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_getInstanceFromCollection_1__pO(this%%, p_hashtable%%)
+DEF FNArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_getInstanceFromCollection_1__pO__xABHashtable(this%%, p_hashtable%%)
   LOCAL l_hashtable%%, l_typeInteger%%, l_type%%, l_artificialIntelligenceInterfaceFactoryInterface%%
   l_hashtable%% = p_hashtable%%
   l_typeInteger%% = FNjm_get_1__hO__xAny(l_hashtable%%, FNBasicAI__sget_ID)
@@ -59,7 +59,7 @@ DEF FNArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_getInstanceFromC
   = l_artificialIntelligenceInterfaceFactoryInterface%%
   = 0
 = 0
-DEF FNArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_add_1__pO(this%%, p_artificialIntelligenceInterfaceFactoryInterface%%)
+DEF FNArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_add_1__pO__xArtificialIntelligenceInterfaceFactoryInterface(this%%, p_artificialIntelligenceInterfaceFactoryInterface%%)
   LOCAL l_artificialIntelligenceInterfaceFactoryInterface%%, jt_0%%, jt_1%%, jt_2%%
   l_artificialIntelligenceInterfaceFactoryInterface%% = p_artificialIntelligenceInterfaceFactoryInterface%%
   jt_0%% = FNArtificialIntelligenceInterfaceFactoryInterfaceFactory__uget_list(this%%)

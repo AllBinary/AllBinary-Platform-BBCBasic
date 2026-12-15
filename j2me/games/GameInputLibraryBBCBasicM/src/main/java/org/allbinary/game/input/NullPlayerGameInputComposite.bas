@@ -38,7 +38,7 @@ DEF FNNullPlayerGameInputComposite__m_getName_0(this%%)
   = FNjgetf_EMPTY_STRING(FNStringUtil__s_getInstance_0)
   = 0
 = 0
-DEF FNNullPlayerGameInputComposite__m_processInput_1__pO(this%%, p_layerManager%%)
+DEF FNNullPlayerGameInputComposite__m_processInput_1__pO__xAllBinaryLayerManager(this%%, p_layerManager%%)
   LOCAL l_layerManager%%
   l_layerManager%% = p_layerManager%%
   = 0

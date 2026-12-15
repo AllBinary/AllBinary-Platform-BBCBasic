@@ -45,7 +45,7 @@ DEF FNVirtualKeyboardEventHandler__s_getInstance_0
   = FNVirtualKeyboardEventHandler__sget_gameKeyEventHandler
   = 0
 = 0
-DEF FNVirtualKeyboardEventHandler__m_process_2__pOO(this%%, p_eventObject%%, p_eventListenerInterface%%)
+DEF FNVirtualKeyboardEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface(this%%, p_eventObject%%, p_eventListenerInterface%%)
   LOCAL l_eventObject%%, l_eventListenerInterface%%, l_virtualKeyboardEventListenerInterface%%
   l_eventObject%% = p_eventObject%%
   l_eventListenerInterface%% = p_eventListenerInterface%%

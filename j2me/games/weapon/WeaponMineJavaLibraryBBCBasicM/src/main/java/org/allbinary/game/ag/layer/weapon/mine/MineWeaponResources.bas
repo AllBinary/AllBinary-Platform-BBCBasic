@@ -55,7 +55,7 @@ DEF FNMineWeaponResources__init_0(this%%)
   jv%% = FNjr_aput(jt_0%%, 3, l_SIZE_FIVE%%)
   jv%% = FNjr_aput(jt_0%%, 4, l_SIZE_SIX%%)
   l_SIZE%% = jt_0%%
-  jv%% = FNBasicGameResources__m_init_2__hSA(this%%, l_ROOT%%, l_SIZE%%)
+  jv%% = FNBasicGameResources__m_init_2__hSA__xString_StringA(this%%, l_ROOT%%, l_SIZE%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

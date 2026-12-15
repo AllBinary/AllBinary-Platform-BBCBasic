@@ -30,7 +30,7 @@ DEF FNAdvertisements__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNAdvertisements__m_addPage_1__pO(this%%, p_advertisementProcessorInterface%%)
+DEF FNAdvertisements__m_addPage_1__pO__xAdvertisementProcessorInterface(this%%, p_advertisementProcessorInterface%%)
   LOCAL l_advertisementProcessorInterface%%
   l_advertisementProcessorInterface%% = p_advertisementProcessorInterface%%
   IF ((((FNjm_contains_1__hO__xAdvertisementProcessorInterface(FNAdvertisements__uget_pageList(this%%), l_advertisementProcessorInterface%%) <> 0) = 0) AND 1) <> 0) THEN
@@ -70,11 +70,11 @@ DEF FNAdvertisements__m_processRandomPage_0(this%%)
   = 0
 = 0
 DEF FNAdvertisements__m_stopAllPage_0(this%%)
-  LOCAL l_index%%, jfirst_N67521%%, l_advertisementProcessorInterface%%
+  LOCAL l_index%%, jfirst_N67133%%, l_advertisementProcessorInterface%%
   l_index%% = FNjm_size_0(FNAdvertisements__uget_pageList(this%%))
-  jfirst_N67521%% = TRUE
+  jfirst_N67133%% = TRUE
   REPEAT
-    jfirst_N67521%% = FALSE
+    jfirst_N67133%% = FALSE
     l_index%% = FNji(l_index%% - 1)
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
     l_advertisementProcessorInterface%% = FNjr_aget(FNjgetf_objectArray(FNAdvertisements__uget_pageList(this%%)), l_index%%)
@@ -85,7 +85,7 @@ DEF FNAdvertisements__m_stopAllPage_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNAdvertisements__m_addBanner_1__pO(this%%, p_advertisementProcessorInterface%%)
+DEF FNAdvertisements__m_addBanner_1__pO__xAdvertisementProcessorInterface(this%%, p_advertisementProcessorInterface%%)
   LOCAL l_advertisementProcessorInterface%%
   l_advertisementProcessorInterface%% = p_advertisementProcessorInterface%%
   IF ((((FNjm_contains_1__hO__xAdvertisementProcessorInterface(FNAdvertisements__uget_bannerList(this%%), l_advertisementProcessorInterface%%) <> 0) = 0) AND 1) <> 0) THEN
@@ -95,11 +95,11 @@ DEF FNAdvertisements__m_addBanner_1__pO(this%%, p_advertisementProcessorInterfac
   = 0
 = 0
 DEF FNAdvertisements__m_startAll_0(this%%)
-  LOCAL l_index%%, jfirst_N67835%%, l_advertisementProcessorInterface%%
+  LOCAL l_index%%, jfirst_N67447%%, l_advertisementProcessorInterface%%
   l_index%% = FNjm_size_0(FNAdvertisements__uget_bannerList(this%%))
-  jfirst_N67835%% = TRUE
+  jfirst_N67447%% = TRUE
   REPEAT
-    jfirst_N67835%% = FALSE
+    jfirst_N67447%% = FALSE
     l_index%% = FNji(l_index%% - 1)
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
     l_advertisementProcessorInterface%% = FNjr_aget(FNjgetf_objectArray(FNAdvertisements__uget_bannerList(this%%)), l_index%%)
@@ -111,11 +111,11 @@ DEF FNAdvertisements__m_startAll_0(this%%)
   = 0
 = 0
 DEF FNAdvertisements__m_stopAllBanner_0(this%%)
-  LOCAL l_index%%, jfirst_N68024%%, l_advertisementProcessorInterface%%
+  LOCAL l_index%%, jfirst_N67636%%, l_advertisementProcessorInterface%%
   l_index%% = FNjm_size_0(FNAdvertisements__uget_bannerList(this%%))
-  jfirst_N68024%% = TRUE
+  jfirst_N67636%% = TRUE
   REPEAT
-    jfirst_N68024%% = FALSE
+    jfirst_N67636%% = FALSE
     l_index%% = FNji(l_index%% - 1)
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
     l_advertisementProcessorInterface%% = FNjr_aget(FNjgetf_objectArray(FNAdvertisements__uget_bannerList(this%%)), l_index%%)

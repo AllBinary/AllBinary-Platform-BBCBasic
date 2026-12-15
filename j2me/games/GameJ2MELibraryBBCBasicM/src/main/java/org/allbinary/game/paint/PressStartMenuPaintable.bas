@@ -50,7 +50,7 @@ DEF FNPressStartMenuPaintable__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNPressStartMenuPaintable__m_updateMeasurement_1__pO(this%%, p_graphics%%)
+DEF FNPressStartMenuPaintable__m_updateMeasurement_1__pO__xGraphics(this%%, p_graphics%%)
   LOCAL l_graphics%%, l_font%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%
   l_graphics%% = p_graphics%%
   l_font%% = FNjm_getFont_0(l_graphics%%)
@@ -67,7 +67,7 @@ DEF FNPressStartMenuPaintable__m_updateMeasurement_1__pO(this%%, p_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNPressStartMenuPaintable__m_paint_1__pO(this%%, p_graphics%%)
+DEF FNPressStartMenuPaintable__m_paint_1__pO__xGraphics(this%%, p_graphics%%)
   LOCAL l_graphics%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%
   l_graphics%% = p_graphics%%
   IF (FNjm_isTimeTNT_0(FNPressStartMenuPaintable__uget_timeDelayHelper(this%%)) <> 0) THEN

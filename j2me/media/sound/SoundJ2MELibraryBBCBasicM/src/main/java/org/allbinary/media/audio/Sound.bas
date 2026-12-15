@@ -38,7 +38,7 @@ DEF FNSound__m_getPlayerP_0(this%%)
   = FNSound__uget_player(this%%)
   = 0
 = 0
-DEF FNSound__m_setPlayerP_1__pO(this%%, p_player%%)
+DEF FNSound__m_setPlayerP_1__pO__xPlayer(this%%, p_player%%)
   LOCAL l_player%%
   l_player%% = p_player%%
   jv%% = FNSound__uset_player(this%%, l_player%%)

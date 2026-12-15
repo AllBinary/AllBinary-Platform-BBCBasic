@@ -40,7 +40,7 @@ DEF FNBaseAnimationInterfaceFactoryInterfaceComposite__m_getBasicAnimationInterf
   = FNBaseAnimationInterfaceFactoryInterfaceComposite__uget_basicAnimationInterfaceFactoryInterfaceArray(this%%)
   = 0
 = 0
-DEF FNBaseAnimationInterfaceFactoryInterfaceComposite__m_setBasicAnimationInterfaceFactoryInterfaceArray_1__pA(this%%, p_basicAnimationInterfaceFactoryInterfaceArray%%)
+DEF FNBaseAnimationInterfaceFactoryInterfaceComposite__m_setBasicAnimationInterfaceFactoryInterfaceArray_1__pA__xBasicAnimationInterfaceFactoryInterfaceA(this%%, p_basicAnimationInterfaceFactoryInterfaceArray%%)
   LOCAL l_basicAnimationInterfaceFactoryInterfaceArray%%, jt_0%%, jt_1%%
   l_basicAnimationInterfaceFactoryInterfaceArray%% = p_basicAnimationInterfaceFactoryInterfaceArray%%
   jt_1%% = this%%
@@ -48,7 +48,7 @@ DEF FNBaseAnimationInterfaceFactoryInterfaceComposite__m_setBasicAnimationInterf
   jv%% = FNBaseAnimationInterfaceFactoryInterfaceComposite__uset_basicAnimationInterfaceFactoryInterfaceArray(jt_1%%, jt_0%%)
   = 0
 = 0
-DEF FNBaseAnimationInterfaceFactoryInterfaceComposite__m_setInitialScale_1__pO(this%%, p_scaleProperties%%)
+DEF FNBaseAnimationInterfaceFactoryInterfaceComposite__m_setInitialScale_1__pO__xScaleProperties(this%%, p_scaleProperties%%)
   LOCAL l_scaleProperties%%
   l_scaleProperties%% = p_scaleProperties%%
   = 0

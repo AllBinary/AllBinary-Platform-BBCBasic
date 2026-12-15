@@ -25,7 +25,7 @@ DEF FNRectangleCollisionPointUtil__new_0
   = this%%
 = 0
 DEF FNRectangleCollisionPointUtil__s_allPointsInside_5__pIIIIO(p_rectX1%%, p_rectY1%%, p_rectX2%%, p_rectY2%%, p_list%%)
-  LOCAL l_rectX1%%, l_rectY1%%, l_rectX2%%, l_rectY2%%, l_list%%, l_rectangleCollisionUtil%%, l_point%%, l_index%%, jfirst_N66480%%
+  LOCAL l_rectX1%%, l_rectY1%%, l_rectX2%%, l_rectY2%%, l_list%%, l_rectangleCollisionUtil%%, l_point%%, l_index%%, jfirst_N66193%%
   jv%% = FNRectangleCollisionPointUtil__clinit
   l_rectX1%% = p_rectX1%%
   l_rectY1%% = p_rectY1%%
@@ -36,9 +36,9 @@ DEF FNRectangleCollisionPointUtil__s_allPointsInside_5__pIIIIO(p_rectX1%%, p_rec
   IF (jexc%% <> 0) THEN = 0
   l_point%% = 0
   l_index%% = FNjm_size_0(l_list%%)
-  jfirst_N66480%% = TRUE
+  jfirst_N66193%% = TRUE
   REPEAT
-    jfirst_N66480%% = FALSE
+    jfirst_N66193%% = FALSE
     l_index%% = FNji(l_index%% - 1)
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
     l_point%% = FNjr_aget(FNjgetf_objectArray(l_list%%), l_index%%)
@@ -50,7 +50,7 @@ DEF FNRectangleCollisionPointUtil__s_allPointsInside_5__pIIIIO(p_rectX1%%, p_rec
   = 0
 = 0
 DEF FNRectangleCollisionPointUtil__s_allPointsInsideCell_7__pIIIIOII(p_rectX1%%, p_rectY1%%, p_rectX2%%, p_rectY2%%, p_list%%, p_xCellSize%%, p_yCellSize%%)
-  LOCAL l_rectX1%%, l_rectY1%%, l_rectX2%%, l_rectY2%%, l_list%%, l_xCellSize%%, l_yCellSize%%, l_rectangleCollisionUtil%%, l_point%%, l_index%%, jfirst_N66902%%, jt_0%%
+  LOCAL l_rectX1%%, l_rectY1%%, l_rectX2%%, l_rectY2%%, l_list%%, l_xCellSize%%, l_yCellSize%%, l_rectangleCollisionUtil%%, l_point%%, l_index%%, jfirst_N66615%%, jt_0%%
   LOCAL jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%
   jv%% = FNRectangleCollisionPointUtil__clinit
   l_rectX1%% = p_rectX1%%
@@ -64,9 +64,9 @@ DEF FNRectangleCollisionPointUtil__s_allPointsInsideCell_7__pIIIIOII(p_rectX1%%,
   IF (jexc%% <> 0) THEN = 0
   l_point%% = 0
   l_index%% = FNjm_size_0(l_list%%)
-  jfirst_N66902%% = TRUE
+  jfirst_N66615%% = TRUE
   REPEAT
-    jfirst_N66902%% = FALSE
+    jfirst_N66615%% = FALSE
     l_index%% = FNji(l_index%% - 1)
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
     l_point%% = FNjr_aget(FNjgetf_objectArray(l_list%%), l_index%%)

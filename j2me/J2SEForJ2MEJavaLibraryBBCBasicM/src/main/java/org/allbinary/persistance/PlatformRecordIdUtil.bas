@@ -42,7 +42,7 @@ DEF FNPlatformRecordIdUtil__s_getInstance_0
   = FNPlatformRecordIdUtil__sget_instance
   = 0
 = 0
-DEF FNPlatformRecordIdUtil__m_getRecordId_2__pOS(this%%, p_abeClientInformation%%, p_baseRecordId%%)
+DEF FNPlatformRecordIdUtil__m_getRecordId_2__pOS__xAbeClientInformationInterface_String(this%%, p_abeClientInformation%%, p_baseRecordId%%)
   LOCAL l_abeClientInformation%%, l_baseRecordId%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%
   l_abeClientInformation%% = p_abeClientInformation%%
   l_baseRecordId%% = p_baseRecordId%%

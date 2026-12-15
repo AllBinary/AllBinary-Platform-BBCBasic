@@ -110,7 +110,7 @@ DEF FNDirectionalAnalogLocationInputProcessor__new_1(p_inputProcessorArray%%)
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNDirectionalAnalogLocationInputProcessor__m_process_2__pOO(this%%, p_allbinaryLayerManager%%, p_analogLocationInput%%)
+DEF FNDirectionalAnalogLocationInputProcessor__m_process_2__pOO__xAllBinaryLayerManager_AnalogLocationInput(this%%, p_allbinaryLayerManager%%, p_analogLocationInput%%)
   LOCAL l_allbinaryLayerManager%%, l_analogLocationInput%%, l_customGPoint%%, l_x%%, l_y%%, l_leftTrigger%%, l_rightTrigger%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%
   LOCAL jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%, jt_12%%, jt_13%%, jt_14%%, jt_15%%, jt_16%%, jt_17%%, jt_18%%, jt_19%%, jt_20%%, jt_21%%, jt_22%%, jt_23%%, jt_24%%
   LOCAL jt_25%%, jt_26%%, jt_27%%, jt_28%%, jt_29%%, jt_30%%, jt_31%%, jt_32%%, jt_33%%, jt_34%%, jt_35%%, jt_36%%, jt_37%%, jt_38%%, jt_39%%, jt_40%%, jt_41%%, jt_42%%, jt_43%%

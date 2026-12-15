@@ -46,7 +46,7 @@ DEF FNBasicCryptUtil__s_getInstance_0
   = FNBasicCryptUtil__sget_instance
   = 0
 = 0
-DEF FNBasicCryptUtil__m_getDecryptedInputStream_2__pOO(this%%, p_inputStream%%, p_cryptInterface%%)
+DEF FNBasicCryptUtil__m_getDecryptedInputStream_2__pOO__xInputStream_CryptInterface(this%%, p_inputStream%%, p_cryptInterface%%)
   LOCAL l_inputStream%%, l_cryptInterface%%, l_buffer%%, l_ch%%, l_decrypted%%, l_decryptedString%%, l_index%%
   l_inputStream%% = p_inputStream%%
   l_cryptInterface%% = p_cryptInterface%%

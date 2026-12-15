@@ -109,7 +109,7 @@ DEF FNCollidableDestroyableDamageableLayer__m_initPositionXYZ_3__pIII(this%%, p_
   jv%% = FNCollidableDestroyableDamageableLayer__uset_initZ(this%%, l_z%%)
   = 0
 = 0
-DEF FNCollidableDestroyableDamageableLayer__m_paint_1__pO(this%%, p_graphics%%)
+DEF FNCollidableDestroyableDamageableLayer__m_paint_1__pO__xGraphics(this%%, p_graphics%%)
   LOCAL l_graphics%%
   l_graphics%% = p_graphics%%
   jv%% = FNCollidableCompositeLayer__m_paint_1__hO__xGraphics(this%%, l_graphics%%)
@@ -140,13 +140,13 @@ DEF FNCollidableDestroyableDamageableLayer__m_getGroupInterface_0(this%%)
   = FNCollidableDestroyableDamageableLayer__uget_groupInterface(this%%)
   = 0
 = 0
-DEF FNCollidableDestroyableDamageableLayer__m_setGroupInterface_1__pA(this%%, p_teamInterface%%)
+DEF FNCollidableDestroyableDamageableLayer__m_setGroupInterface_1__pA__xGroupA(this%%, p_teamInterface%%)
   LOCAL l_teamInterface%%
   l_teamInterface%% = p_teamInterface%%
   jv%% = FNCollidableDestroyableDamageableLayer__uset_groupInterface(this%%, l_teamInterface%%)
   = 0
 = 0
-DEF FNCollidableDestroyableDamageableLayer__m_setAllBinaryGameLayerManager_1__pO(this%%, p_allBinaryGameLayerManager%%)
+DEF FNCollidableDestroyableDamageableLayer__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager(this%%, p_allBinaryGameLayerManager%%)
   LOCAL l_allBinaryGameLayerManager%%
   l_allBinaryGameLayerManager%% = p_allBinaryGameLayerManager%%
   jv%% = FNCollidableDestroyableDamageableLayer__uset_allBinaryGameLayerManagerP(this%%, l_allBinaryGameLayerManager%%)
@@ -200,37 +200,37 @@ DEF FNCollidableDestroyableDamageableLayer__m_strafeLeft_0(this%%)
 DEF FNCollidableDestroyableDamageableLayer__m_strafeRight_0(this%%)
   = 0
 = 0
-DEF FNCollidableDestroyableDamageableLayer__m_fire_2__pOO(this%%, p_layerManager%%, p_gameKeyEvent%%)
+DEF FNCollidableDestroyableDamageableLayer__m_fire_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this%%, p_layerManager%%, p_gameKeyEvent%%)
   LOCAL l_layerManager%%, l_gameKeyEvent%%
   l_layerManager%% = p_layerManager%%
   l_gameKeyEvent%% = p_gameKeyEvent%%
   = 0
 = 0
-DEF FNCollidableDestroyableDamageableLayer__m_special1_2__pOO(this%%, p_layerManager%%, p_gameKeyEvent%%)
+DEF FNCollidableDestroyableDamageableLayer__m_special1_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this%%, p_layerManager%%, p_gameKeyEvent%%)
   LOCAL l_layerManager%%, l_gameKeyEvent%%
   l_layerManager%% = p_layerManager%%
   l_gameKeyEvent%% = p_gameKeyEvent%%
   = 0
 = 0
-DEF FNCollidableDestroyableDamageableLayer__m_special2_2__pOO(this%%, p_layerManager%%, p_gameKeyEvent%%)
+DEF FNCollidableDestroyableDamageableLayer__m_special2_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this%%, p_layerManager%%, p_gameKeyEvent%%)
   LOCAL l_layerManager%%, l_gameKeyEvent%%
   l_layerManager%% = p_layerManager%%
   l_gameKeyEvent%% = p_gameKeyEvent%%
   = 0
 = 0
-DEF FNCollidableDestroyableDamageableLayer__m_special3_2__pOO(this%%, p_layerManager%%, p_gameKeyEvent%%)
+DEF FNCollidableDestroyableDamageableLayer__m_special3_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this%%, p_layerManager%%, p_gameKeyEvent%%)
   LOCAL l_layerManager%%, l_gameKeyEvent%%
   l_layerManager%% = p_layerManager%%
   l_gameKeyEvent%% = p_gameKeyEvent%%
   = 0
 = 0
-DEF FNCollidableDestroyableDamageableLayer__m_special4_2__pOO(this%%, p_layerManager%%, p_gameKeyEvent%%)
+DEF FNCollidableDestroyableDamageableLayer__m_special4_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this%%, p_layerManager%%, p_gameKeyEvent%%)
   LOCAL l_layerManager%%, l_gameKeyEvent%%
   l_layerManager%% = p_layerManager%%
   l_gameKeyEvent%% = p_gameKeyEvent%%
   = 0
 = 0
-DEF FNCollidableDestroyableDamageableLayer__m_special5_2__pOO(this%%, p_layerManager%%, p_gameKeyEvent%%)
+DEF FNCollidableDestroyableDamageableLayer__m_special5_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this%%, p_layerManager%%, p_gameKeyEvent%%)
   LOCAL l_layerManager%%, l_gameKeyEvent%%
   l_layerManager%% = p_layerManager%%
   l_gameKeyEvent%% = p_gameKeyEvent%%
@@ -256,21 +256,21 @@ DEF FNCollidableDestroyableDamageableLayer__m_leftAnalog_1__pI(this%%, p_xAnalog
   l_xAnalogValue%% = p_xAnalogValue%%
   = 0
 = 0
-DEF FNCollidableDestroyableDamageableLayer__m_rightTrigger_3__pOOI(this%%, p_layerManager%%, p_gameKeyEvent%%, p_xAnalogValue%%)
+DEF FNCollidableDestroyableDamageableLayer__m_rightTrigger_3__pOOI__xAllBinaryLayerManager_GameKeyEvent_int(this%%, p_layerManager%%, p_gameKeyEvent%%, p_xAnalogValue%%)
   LOCAL l_layerManager%%, l_gameKeyEvent%%, l_xAnalogValue%%
   l_layerManager%% = p_layerManager%%
   l_gameKeyEvent%% = p_gameKeyEvent%%
   l_xAnalogValue%% = p_xAnalogValue%%
   = 0
 = 0
-DEF FNCollidableDestroyableDamageableLayer__m_leftTrigger_3__pOOI(this%%, p_layerManager%%, p_gameKeyEvent%%, p_xAnalogValue%%)
+DEF FNCollidableDestroyableDamageableLayer__m_leftTrigger_3__pOOI__xAllBinaryLayerManager_GameKeyEvent_int(this%%, p_layerManager%%, p_gameKeyEvent%%, p_xAnalogValue%%)
   LOCAL l_layerManager%%, l_gameKeyEvent%%, l_xAnalogValue%%
   l_layerManager%% = p_layerManager%%
   l_gameKeyEvent%% = p_gameKeyEvent%%
   l_xAnalogValue%% = p_xAnalogValue%%
   = 0
 = 0
-DEF FNCollidableDestroyableDamageableLayer__m_onDestroyed_1__pO(this%%, p_destroyedEvent%%)
+DEF FNCollidableDestroyableDamageableLayer__m_onDestroyed_1__pO__xDestroyedEvent(this%%, p_destroyedEvent%%)
   LOCAL l_destroyedEvent%%
   l_destroyedEvent%% = p_destroyedEvent%%
   = 0
@@ -279,18 +279,18 @@ DEF FNCollidableDestroyableDamageableLayer__m_getPickupBehavior_0(this%%)
   = FNCollidableDestroyableDamageableLayer__uget_pickupBehavior(this%%)
   = 0
 = 0
-DEF FNCollidableDestroyableDamageableLayer__m_setPickupBehavior_1__pO(this%%, p_pickupBehavior%%)
+DEF FNCollidableDestroyableDamageableLayer__m_setPickupBehavior_1__pO__xPickupBehavior(this%%, p_pickupBehavior%%)
   LOCAL l_pickupBehavior%%
   l_pickupBehavior%% = p_pickupBehavior%%
   jv%% = FNCollidableDestroyableDamageableLayer__uset_pickupBehavior(this%%, l_pickupBehavior%%)
   = 0
 = 0
-DEF FNCollidableDestroyableDamageableLayer__m_addPart_1__pO(this%%, p_pickedUpLayerInterfaceFactoryInterface%%)
+DEF FNCollidableDestroyableDamageableLayer__m_addPart_1__pO__xPickedUpLayerInterfaceFactoryInterface(this%%, p_pickedUpLayerInterfaceFactoryInterface%%)
   LOCAL l_pickedUpLayerInterfaceFactoryInterface%%
   l_pickedUpLayerInterfaceFactoryInterface%% = p_pickedUpLayerInterfaceFactoryInterface%%
   = 0
 = 0
-DEF FNCollidableDestroyableDamageableLayer__m_setPartInterfaceArray_1__pA(this%%, p_partInterfaceArray%%)
+DEF FNCollidableDestroyableDamageableLayer__m_setPartInterfaceArray_1__pA__xPartInterfaceA(this%%, p_partInterfaceArray%%)
   LOCAL l_partInterfaceArray%%
   l_partInterfaceArray%% = p_partInterfaceArray%%
   jv%% = FNCollidableDestroyableDamageableLayer__uset_partInterfaceArrayP(this%%, l_partInterfaceArray%%)
@@ -300,8 +300,8 @@ DEF FNCollidableDestroyableDamageableLayer__m_getPartInterfaceArray_0(this%%)
   = FNCollidableDestroyableDamageableLayer__uget_partInterfaceArrayP(this%%)
   = 0
 = 0
-DEF FNCollidableDestroyableDamageableLayer__m_toStringAppend_1__pO(this%%, p_stringBuffer%%)
-  LOCAL l_stringBuffer%%, l_commonSeps%%, l_positionStrings%%, l_groupInterfaceArray%%, l_size%%, l_index%%, jfirst_N82082%%, l_pickupBehavior%%
+DEF FNCollidableDestroyableDamageableLayer__m_toStringAppend_1__pO__xStringMaker(this%%, p_stringBuffer%%)
+  LOCAL l_stringBuffer%%, l_commonSeps%%, l_positionStrings%%, l_groupInterfaceArray%%, l_size%%, l_index%%, jfirst_N90759%%, l_pickupBehavior%%
   l_stringBuffer%% = p_stringBuffer%%
   l_commonSeps%% = FNCommonSeps__s_getInstance_0
   IF (jexc%% <> 0) THEN = 0
@@ -315,12 +315,12 @@ DEF FNCollidableDestroyableDamageableLayer__m_toStringAppend_1__pO(this%%, p_str
   IF (jexc%% <> 0) THEN = 0
   l_size%% = FNjr_alen(l_groupInterfaceArray%%)
   l_index%% = 0
-  jfirst_N82082%% = TRUE
+  jfirst_N90759%% = TRUE
   REPEAT
-    IF (NOT jfirst_N82082%%) THEN
+    IF (NOT jfirst_N90759%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N82082%% = FALSE
+    jfirst_N90759%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     jv%% = FNjm_append_1__hS(l_stringBuffer%%, FNjm_toString_0(FNjr_aget(l_groupInterfaceArray%%, l_index%%)))
     IF (jexc%% <> 0) THEN EXIT REPEAT

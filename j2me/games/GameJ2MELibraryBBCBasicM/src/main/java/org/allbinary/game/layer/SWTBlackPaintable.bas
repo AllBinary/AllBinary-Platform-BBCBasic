@@ -28,7 +28,7 @@ DEF FNSWTBlackPaintable__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNSWTBlackPaintable__m_paint_1__pO(this%%, p_graphics%%)
+DEF FNSWTBlackPaintable__m_paint_1__pO__xGraphics(this%%, p_graphics%%)
   LOCAL l_graphics%%
   l_graphics%% = p_graphics%%
   jv%% = FNjm_setBasicColorP_2__hOO(FNSWTBlackPaintable__uget_basicSetColorUtil(this%%), l_graphics%%, FNSWTBlackPaintable__uget_BLACK(this%%))

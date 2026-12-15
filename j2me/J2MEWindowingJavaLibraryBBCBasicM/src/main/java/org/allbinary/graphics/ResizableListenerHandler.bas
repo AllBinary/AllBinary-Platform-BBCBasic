@@ -39,7 +39,7 @@ DEF FNResizableListenerHandler__s_getInstance_0
   = FNResizableListenerHandler__sget_instance
   = 0
 = 0
-DEF FNResizableListenerHandler__m_setListener_1__pO(this%%, p_resizableListenerInterface%%)
+DEF FNResizableListenerHandler__m_setListener_1__pO__xResizableListenerInterface(this%%, p_resizableListenerInterface%%)
   LOCAL l_resizableListenerInterface%%
   l_resizableListenerInterface%% = p_resizableListenerInterface%%
   = 0

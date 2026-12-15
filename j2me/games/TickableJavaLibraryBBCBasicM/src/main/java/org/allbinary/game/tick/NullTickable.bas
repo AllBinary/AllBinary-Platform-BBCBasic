@@ -42,7 +42,7 @@ DEF FNNullTickable__s_getInstance_0
   = FNNullTickable__sget_SINGLETON
   = 0
 = 0
-DEF FNNullTickable__m_processTick_1__pO(this%%, p_allBinaryLayerManager%%)
+DEF FNNullTickable__m_processTick_1__pO__xAllBinaryLayerManager(this%%, p_allBinaryLayerManager%%)
   LOCAL l_allBinaryLayerManager%%
   l_allBinaryLayerManager%% = p_allBinaryLayerManager%%
   = 0

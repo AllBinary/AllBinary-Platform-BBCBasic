@@ -40,7 +40,7 @@ DEF FNChoiceGroupImageUtil__s_getInstance_0
   = 0
 = 0
 DEF FNChoiceGroupImageUtil__m_init_0(this%%)
-  LOCAL l_features%%, l_choiceGroupFactory%%, l_imageArray%%, l_preResourceImageUtil%%, l_size%%, l_index%%, jfirst_N71903%%
+  LOCAL l_features%%, l_choiceGroupFactory%%, l_imageArray%%, l_preResourceImageUtil%%, l_size%%, l_index%%, jfirst_N70244%%
   l_features%% = FNFeatures__s_getInstance_0
   IF (jexc%% <> 0) THEN = 0
   l_choiceGroupFactory%% = FNChoiceGroupImageFactory__s_getInstance_0
@@ -52,24 +52,24 @@ DEF FNChoiceGroupImageUtil__m_init_0(this%%)
     IF (jexc%% <> 0) THEN = 0
     l_size%% = FNjr_alen(l_imageArray%%)
     l_index%% = 0
-    jfirst_N71903%% = TRUE
+    jfirst_N70244%% = TRUE
     REPEAT
-      IF (NOT jfirst_N71903%%) THEN
+      IF (NOT jfirst_N70244%%) THEN
         l_index%% = FNji((l_index%% + 1))
       ENDIF
-      jfirst_N71903%% = FALSE
+      jfirst_N70244%% = FALSE
       IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
       jv%% = FNjr_aset(l_imageArray%%, l_index%%, FNjm_encapsulate_1__hO(l_preResourceImageUtil%%, FNjr_aget(l_imageArray%%, l_index%%)))
       IF (jexc%% <> 0) THEN EXIT REPEAT
     UNTIL FALSE
     IF (jexc%% <> 0) THEN = 0
-    jv%% = FNjm_init_1__hA(l_choiceGroupFactory%%, l_imageArray%%)
+    jv%% = FNjm_init_1__hA__xImageA(l_choiceGroupFactory%%, l_imageArray%%)
     IF (jexc%% <> 0) THEN = 0
   ENDIF
   = 0
 = 0
 DEF FNChoiceGroupImageUtil__m_update_1__pO__xGL(this%%, p_gl%%)
-  LOCAL l_gl%%, l_features%%, l_choiceGroupFactory%%, l_imageArray%%, l_preResourceImageUtil%%, l_size%%, l_index%%, jfirst_N72406%%
+  LOCAL l_gl%%, l_features%%, l_choiceGroupFactory%%, l_imageArray%%, l_preResourceImageUtil%%, l_size%%, l_index%%, jfirst_N70747%%
   l_gl%% = p_gl%%
   l_features%% = FNFeatures__s_getInstance_0
   IF (jexc%% <> 0) THEN = 0
@@ -82,24 +82,24 @@ DEF FNChoiceGroupImageUtil__m_update_1__pO__xGL(this%%, p_gl%%)
     IF (jexc%% <> 0) THEN = 0
     l_size%% = FNjr_alen(l_imageArray%%)
     l_index%% = 0
-    jfirst_N72406%% = TRUE
+    jfirst_N70747%% = TRUE
     REPEAT
-      IF (NOT jfirst_N72406%%) THEN
+      IF (NOT jfirst_N70747%%) THEN
         l_index%% = FNji((l_index%% + 1))
       ENDIF
-      jfirst_N72406%% = FALSE
+      jfirst_N70747%% = FALSE
       IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
       jv%% = FNjm_updateGL_2__hOO(l_preResourceImageUtil%%, l_gl%%, FNjr_aget(l_imageArray%%, l_index%%))
       IF (jexc%% <> 0) THEN EXIT REPEAT
     UNTIL FALSE
     IF (jexc%% <> 0) THEN = 0
   ENDIF
-  jv%% = FNjm_init_1__hA(l_choiceGroupFactory%%, l_imageArray%%)
+  jv%% = FNjm_init_1__hA__xImageA(l_choiceGroupFactory%%, l_imageArray%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
 DEF FNChoiceGroupImageUtil__m_update_1__pO__xGraphics(this%%, p_graphics%%)
-  LOCAL l_graphics%%, l_features%%, l_choiceGroupFactory%%, l_imageArray%%, l_preResourceImageUtil%%, l_size%%, l_index%%, jfirst_N72912%%
+  LOCAL l_graphics%%, l_features%%, l_choiceGroupFactory%%, l_imageArray%%, l_preResourceImageUtil%%, l_size%%, l_index%%, jfirst_N71253%%
   l_graphics%% = p_graphics%%
   l_features%% = FNFeatures__s_getInstance_0
   IF (jexc%% <> 0) THEN = 0
@@ -112,19 +112,19 @@ DEF FNChoiceGroupImageUtil__m_update_1__pO__xGraphics(this%%, p_graphics%%)
     IF (jexc%% <> 0) THEN = 0
     l_size%% = FNjr_alen(l_imageArray%%)
     l_index%% = 0
-    jfirst_N72912%% = TRUE
+    jfirst_N71253%% = TRUE
     REPEAT
-      IF (NOT jfirst_N72912%%) THEN
+      IF (NOT jfirst_N71253%%) THEN
         l_index%% = FNji((l_index%% + 1))
       ENDIF
-      jfirst_N72912%% = FALSE
+      jfirst_N71253%% = FALSE
       IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
       jv%% = FNjm_update_2__hOO(l_preResourceImageUtil%%, l_graphics%%, FNjr_aget(l_imageArray%%, l_index%%))
       IF (jexc%% <> 0) THEN EXIT REPEAT
     UNTIL FALSE
     IF (jexc%% <> 0) THEN = 0
   ENDIF
-  jv%% = FNjm_init_1__hA(l_choiceGroupFactory%%, l_imageArray%%)
+  jv%% = FNjm_init_1__hA__xImageA(l_choiceGroupFactory%%, l_imageArray%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

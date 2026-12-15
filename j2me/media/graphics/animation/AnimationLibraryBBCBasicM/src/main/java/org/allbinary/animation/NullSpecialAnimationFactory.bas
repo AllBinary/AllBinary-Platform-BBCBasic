@@ -46,13 +46,13 @@ DEF FNNullSpecialAnimationFactory__m_getInstance_1__pI(this%%, p_instanceId%%)
   = FNSpecialAnimation__s_getInstance_0
   = 0
 = 0
-DEF FNNullSpecialAnimationFactory__m_getInstanceAnimation_1__pO(this%%, p_animationInterface%%)
+DEF FNNullSpecialAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation(this%%, p_animationInterface%%)
   LOCAL l_animationInterface%%
   l_animationInterface%% = p_animationInterface%%
   = FNSpecialAnimation__s_getInstance_0
   = 0
 = 0
-DEF FNNullSpecialAnimationFactory__m_setInitialScale_1__pO(this%%, p_scaleProperties%%)
+DEF FNNullSpecialAnimationFactory__m_setInitialScale_1__pO__xScaleProperties(this%%, p_scaleProperties%%)
   LOCAL l_scaleProperties%%
   l_scaleProperties%% = p_scaleProperties%%
   = 0

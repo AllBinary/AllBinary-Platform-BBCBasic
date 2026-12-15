@@ -39,7 +39,7 @@ DEF FNFullScreenUtil__s_getInstance_0
   = FNFullScreenUtil__sget_instance
   = 0
 = 0
-DEF FNFullScreenUtil__m_initOnRun_2__pOO(this%%, p_fullScreenInterface%%, p_commandListener%%)
+DEF FNFullScreenUtil__m_initOnRun_2__pOO__xCanvas_CommandListener(this%%, p_fullScreenInterface%%, p_commandListener%%)
   LOCAL l_fullScreenInterface%%, l_commandListener%%
   l_fullScreenInterface%% = p_fullScreenInterface%%
   l_commandListener%% = p_commandListener%%
@@ -51,7 +51,7 @@ DEF FNFullScreenUtil__m_initOnRun_2__pOO(this%%, p_fullScreenInterface%%, p_comm
   ENDIF
   = 0
 = 0
-DEF FNFullScreenUtil__m_init_1__pO(this%%, p_fullScreenInterface%%)
+DEF FNFullScreenUtil__m_init_1__pO__xCanvas(this%%, p_fullScreenInterface%%)
   LOCAL l_fullScreenInterface%%, l_mainFeatureFactory%%, l_features%%
   l_fullScreenInterface%% = p_fullScreenInterface%%
   l_mainFeatureFactory%% = FNMainFeatureFactory__s_getInstance_0
@@ -78,10 +78,10 @@ DEF FNFullScreenUtil__m_isScreenChange_1__pZ(this%%, p_isFullScreen%%)
   = 0
   = 0
 = 0
-DEF FNFullScreenUtil__m_isScreenChangeCanvas_1__pO(this%%, p_fullScreenInterface%%)
+DEF FNFullScreenUtil__m_isScreenChangeCanvas_1__pO__xCanvas(this%%, p_fullScreenInterface%%)
   LOCAL l_fullScreenInterface%%
   l_fullScreenInterface%% = p_fullScreenInterface%%
-  = FNjm_isScreenChange_1__hZ(this%%, FNjm_isFullScreenMode_0(l_fullScreenInterface%%))
+  = FNjm_isScreenChange_1__hU(this%%, FNjm_isFullScreenMode_0(l_fullScreenInterface%%))
   = 0
 = 0
 

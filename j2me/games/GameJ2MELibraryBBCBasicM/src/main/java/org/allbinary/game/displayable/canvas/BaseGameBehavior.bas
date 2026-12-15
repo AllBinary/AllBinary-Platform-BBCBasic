@@ -47,7 +47,7 @@ DEF FNBaseGameBehavior__m_init_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNBaseGameBehavior__m_pause_1__pO(this%%, p_allBinaryGameCanvas%%)
+DEF FNBaseGameBehavior__m_pause_1__pO__xAllBinaryGameCanvas(this%%, p_allBinaryGameCanvas%%)
   LOCAL l_allBinaryGameCanvas%%, l_features%%, l_currentDisplayableFactory%%
   l_allBinaryGameCanvas%% = p_allBinaryGameCanvas%%
   l_features%% = FNFeatures__s_getInstance_0
@@ -60,7 +60,7 @@ DEF FNBaseGameBehavior__m_pause_1__pO(this%%, p_allBinaryGameCanvas%%)
   ENDIF
   = 0
 = 0
-DEF FNBaseGameBehavior__m_unPause_1__pO(this%%, p_allBinaryGameCanvas%%)
+DEF FNBaseGameBehavior__m_unPause_1__pO__xAllBinaryGameCanvas(this%%, p_allBinaryGameCanvas%%)
   LOCAL l_allBinaryGameCanvas%%, l_currentDisplayableFactory%%
   l_allBinaryGameCanvas%% = p_allBinaryGameCanvas%%
   IF (FNjm_isDefault_1__hU(FNFeatures__s_getInstance_0, FNjgetf_OPENGL_AS_GAME_THREAD(FNOpenGLFeatureFactory__s_getInstance_0)) <> 0) THEN
@@ -73,56 +73,56 @@ DEF FNBaseGameBehavior__m_unPause_1__pO(this%%, p_allBinaryGameCanvas%%)
   ENDIF
   = 0
 = 0
-DEF FNBaseGameBehavior__m_updateTouch_1__pO(this%%, p_allBinaryGameCanvas%%)
+DEF FNBaseGameBehavior__m_updateTouch_1__pO__xAllBinaryGameCanvas(this%%, p_allBinaryGameCanvas%%)
   LOCAL l_allBinaryGameCanvas%%
   l_allBinaryGameCanvas%% = p_allBinaryGameCanvas%%
   jv%% = FNjm_updateTouch2_0(l_allBinaryGameCanvas%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNBaseGameBehavior__m_updateScreenButtonPaintable_1__pO(this%%, p_allBinaryGameCanvas%%)
+DEF FNBaseGameBehavior__m_updateScreenButtonPaintable_1__pO__xAllBinaryGameCanvas(this%%, p_allBinaryGameCanvas%%)
   LOCAL l_allBinaryGameCanvas%%
   l_allBinaryGameCanvas%% = p_allBinaryGameCanvas%%
   jv%% = FNjm_updateScreenButtonPaintable2_0(l_allBinaryGameCanvas%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNBaseGameBehavior__m_setGameState_1__pO(this%%, p_allBinaryGameCanvas%%)
+DEF FNBaseGameBehavior__m_setGameState_1__pO__xAllBinaryGameCanvas(this%%, p_allBinaryGameCanvas%%)
   LOCAL l_allBinaryGameCanvas%%
   l_allBinaryGameCanvas%% = p_allBinaryGameCanvas%%
   jv%% = FNjm_updateGameState_0(l_allBinaryGameCanvas%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNBaseGameBehavior__m_removeAllGameKeyInputListeners_1__pO(this%%, p_allBinaryGameCanvas%%)
+DEF FNBaseGameBehavior__m_removeAllGameKeyInputListeners_1__pO__xAllBinaryGameCanvas(this%%, p_allBinaryGameCanvas%%)
   LOCAL l_allBinaryGameCanvas%%
   l_allBinaryGameCanvas%% = p_allBinaryGameCanvas%%
   jv%% = FNjm_removeAllGameKeyInputListeners2_0(l_allBinaryGameCanvas%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNBaseGameBehavior__m_updateEndGameProcessor_1__pO(this%%, p_allBinaryGameCanvas%%)
+DEF FNBaseGameBehavior__m_updateEndGameProcessor_1__pO__xAllBinaryGameCanvas(this%%, p_allBinaryGameCanvas%%)
   LOCAL l_allBinaryGameCanvas%%
   l_allBinaryGameCanvas%% = p_allBinaryGameCanvas%%
   jv%% = FNjm_updateEndGameProcessor2_0(l_allBinaryGameCanvas%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNBaseGameBehavior__m_buildGame_1__pO(this%%, p_allBinaryGameCanvas%%)
+DEF FNBaseGameBehavior__m_buildGame_1__pO__xAllBinaryGameCanvas(this%%, p_allBinaryGameCanvas%%)
   LOCAL l_allBinaryGameCanvas%%
   l_allBinaryGameCanvas%% = p_allBinaryGameCanvas%%
   jv%% = FNjm_buildGame2_0(l_allBinaryGameCanvas%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNBaseGameBehavior__m_run_1__pO(this%%, p_allBinaryGameCanvas%%)
+DEF FNBaseGameBehavior__m_run_1__pO__xAllBinaryGameCanvas(this%%, p_allBinaryGameCanvas%%)
   LOCAL l_allBinaryGameCanvas%%
   l_allBinaryGameCanvas%% = p_allBinaryGameCanvas%%
   jv%% = FNjm_run2_0(l_allBinaryGameCanvas%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNBaseGameBehavior__m_setHighScore_6__pOOSLZZ(this%%, p_abeClientInformation%%, p_allBinaryGameCanvas%%, p_name%%, p_score%%, p_autoSubmit%%, p_isLast%%)
+DEF FNBaseGameBehavior__m_setHighScore_6__pOOSLZZ__xAbeClientInformationInterface_AllBinaryGameCanvas_String_long_boolean_boolean(this%%, p_abeClientInformation%%, p_allBinaryGameCanvas%%, p_name%%, p_score%%, p_autoSubmit%%, p_isLast%%)
   LOCAL l_abeClientInformation%%, l_allBinaryGameCanvas%%, l_name%%, l_score%%, l_autoSubmit%%, l_isLast%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%
   l_abeClientInformation%% = p_abeClientInformation%%
   l_allBinaryGameCanvas%% = p_allBinaryGameCanvas%%

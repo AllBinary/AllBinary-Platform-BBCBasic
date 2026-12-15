@@ -52,7 +52,7 @@ DEF FNDisplayPointScalar__m_processY_1__pI(this%%, p_value%%)
   = l_value%%
   = 0
 = 0
-DEF FNDisplayPointScalar__m_process_1__pO(this%%, p_point%%)
+DEF FNDisplayPointScalar__m_process_1__pO__xGPoint(this%%, p_point%%)
   LOCAL l_point%%
   l_point%% = p_point%%
   = l_point%%

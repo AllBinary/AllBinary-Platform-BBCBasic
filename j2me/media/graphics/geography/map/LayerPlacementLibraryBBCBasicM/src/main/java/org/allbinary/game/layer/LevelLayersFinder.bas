@@ -42,7 +42,7 @@ DEF FNLevelLayersFinder__s_getInstance_0
   = FNLevelLayersFinder__sget_instance
   = 0
 = 0
-DEF FNLevelLayersFinder__m_get_1__pO(this%%, p_hashtable%%)
+DEF FNLevelLayersFinder__m_get_1__pO__xABHashtable(this%%, p_hashtable%%)
   LOCAL l_hashtable%%, l_smallIntegerSingletonFactory%%, l_list%%, l_enumeration%%, l_layerHashtableCanBeNull%%, l_integerCanBeNull%%, l_cachedIntegerCanBeNull%%
   l_hashtable%% = p_hashtable%%
   l_smallIntegerSingletonFactory%% = FNSmallIntegerSingletonFactory__s_getInstance_0
@@ -59,7 +59,7 @@ DEF FNLevelLayersFinder__m_get_1__pO(this%%, p_hashtable%%)
     IF (jexc%% <> 0) THEN EXIT WHILE
     l_integerCanBeNull%% = FNjm_get_1__hO__xAny(l_layerHashtableCanBeNull%%, FNLayer__sget_ID)
     IF (jexc%% <> 0) THEN EXIT WHILE
-    l_cachedIntegerCanBeNull%% = FNjm_getAt_1__hI(l_smallIntegerSingletonFactory%%, FNjm_intValue_0(l_integerCanBeNull%%))
+    l_cachedIntegerCanBeNull%% = FNjm_getAt_1__hU(l_smallIntegerSingletonFactory%%, FNjm_intValue_0(l_integerCanBeNull%%))
     IF (jexc%% <> 0) THEN EXIT WHILE
     IF ((((FNjm_contains_1__hO__xInteger(l_list%%, l_cachedIntegerCanBeNull%%) <> 0) = 0) AND 1) <> 0) THEN
       jv%% = FNjm_add_1__hO__xInteger(l_list%%, l_cachedIntegerCanBeNull%%)

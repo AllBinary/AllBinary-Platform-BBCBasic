@@ -40,7 +40,7 @@ DEF FNAdjustedRightToLeftImageAnimation__m_init_2__pII(this%%, p_dx%%, p_dy%%)
   jv%% = FNAdjustedRightToLeftImageAnimation__uset_dy(this%%, l_dy%%)
   = 0
 = 0
-DEF FNAdjustedRightToLeftImageAnimation__m_paintXY_3__pOII(this%%, p_graphics%%, p_x%%, p_y%%)
+DEF FNAdjustedRightToLeftImageAnimation__m_paintXY_3__pOII__xGraphics_int_int(this%%, p_graphics%%, p_x%%, p_y%%)
   LOCAL l_graphics%%, l_x%%, l_y%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%
   l_graphics%% = p_graphics%%
   l_x%% = p_x%%

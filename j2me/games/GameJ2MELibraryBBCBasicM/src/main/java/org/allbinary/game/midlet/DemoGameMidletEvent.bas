@@ -29,14 +29,14 @@ DEF FNDemoGameMidletEvent__new_2(p_anyType%%, p_demoGameMidletState%%)
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNDemoGameMidletEvent__m_init_1__pO(this%%, p_anyType%%)
+DEF FNDemoGameMidletEvent__m_init_1__pO__xAny(this%%, p_anyType%%)
   LOCAL l_anyType%%
   l_anyType%% = p_anyType%%
   jv%% = FNjm_setSource_1__hO__xAny(this%%, l_anyType%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNDemoGameMidletEvent__m_setDemoGameMidletState_1__pO(this%%, p_demoGameMidletState%%)
+DEF FNDemoGameMidletEvent__m_setDemoGameMidletState_1__pO__xDemoGameMidletState(this%%, p_demoGameMidletState%%)
   LOCAL l_demoGameMidletState%%
   l_demoGameMidletState%% = p_demoGameMidletState%%
   jv%% = FNDemoGameMidletEvent__uset_demoGameMidletState(this%%, l_demoGameMidletState%%)

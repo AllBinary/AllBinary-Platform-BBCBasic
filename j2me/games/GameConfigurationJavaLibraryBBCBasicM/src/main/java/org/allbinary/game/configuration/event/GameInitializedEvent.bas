@@ -41,7 +41,7 @@ DEF FNGameInitializedEvent__m_getLevel_0(this%%)
   = FNGameInitializedEvent__uget_level(this%%)
   = 0
 = 0
-DEF FNGameInitializedEvent__m_setResourceLoadingLevel_1__pO(this%%, p_resourceLoadingLevel%%)
+DEF FNGameInitializedEvent__m_setResourceLoadingLevel_1__pO__xResourceLoadingLevel(this%%, p_resourceLoadingLevel%%)
   LOCAL l_resourceLoadingLevel%%
   l_resourceLoadingLevel%% = p_resourceLoadingLevel%%
   jv%% = FNGameInitializedEvent__uset_resourceLoadingLevel(this%%, l_resourceLoadingLevel%%)

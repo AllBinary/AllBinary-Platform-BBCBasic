@@ -41,12 +41,14 @@ DEF FNAbPath__initFields(this%%)
   = 0
 = 0
 DEF FNAbPath__s_createAbPath_0
-  LOCAL l_EMPTY_STRING%%, jt_0%%, l_ex%%
+  LOCAL l_EMPTY_STRING%%, jreturn_N66720%%, jt_0%%, l_ex%%
   jv%% = FNAbPath__clinit
   REPEAT
     l_EMPTY_STRING%% = FNjgetf_EMPTY_STRING(FNStringUtil__s_getInstance_0)
     IF (jexc%% <> 0) THEN EXIT REPEAT
-    = FNAbPath__new_2(l_EMPTY_STRING%%, l_EMPTY_STRING%%)
+    jreturn_N66720%% = FNAbPath__new_2(l_EMPTY_STRING%%, l_EMPTY_STRING%%)
+    IF (jexc%% <> 0) THEN EXIT REPEAT
+    = jreturn_N66720%%
     EXIT REPEAT
   UNTIL FALSE
   jt_0%% = (jexc%% <> 0)
@@ -177,7 +179,7 @@ DEF FNAbPath__m_toString_0(this%%)
     jv%% = FNjm_append_1__hS(l_stringBuffer%%, FNAbPath__sget_NETWORK_SEP)
     IF (jexc%% <> 0) THEN = 0
   ENDIF
-  jv%% = FNjm_append_1(l_stringBuffer%%, FNjr_strOf(FNjm_getPath_0(this%%)))
+  jv%% = FNjm_append_1__hO(l_stringBuffer%%, FNjm_getPath_0(this%%))
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_append_1__hS(l_stringBuffer%%, FNAbPath__uget_nameP(this%%))
   IF (jexc%% <> 0) THEN = 0

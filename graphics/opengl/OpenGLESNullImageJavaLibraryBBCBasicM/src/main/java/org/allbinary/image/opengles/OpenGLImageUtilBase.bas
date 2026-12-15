@@ -23,7 +23,7 @@ DEF FNOpenGLImageUtilBase__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNOpenGLImageUtilBase__m_paint_3__pOOI(this%%, p_alphaBitmap%%, p_originalBitmap%%, p_index%%)
+DEF FNOpenGLImageUtilBase__m_paint_3__pOOI__xOpenGLBitmap_OpenGLBitmap_int(this%%, p_alphaBitmap%%, p_originalBitmap%%, p_index%%)
   LOCAL l_alphaBitmap%%, l_originalBitmap%%, l_index%%
   l_alphaBitmap%% = p_alphaBitmap%%
   l_originalBitmap%% = p_originalBitmap%%
@@ -32,7 +32,7 @@ DEF FNOpenGLImageUtilBase__m_paint_3__pOOI(this%%, p_alphaBitmap%%, p_originalBi
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNOpenGLImageUtilBase__m_paint_4__pOOIO(this%%, p_colorBitmap%%, p_originalBitmap%%, p_alpha%%, p_basicColor%%)
+DEF FNOpenGLImageUtilBase__m_paint_4__pOOIO__xOpenGLBitmap_OpenGLBitmap_int_BasicColor(this%%, p_colorBitmap%%, p_originalBitmap%%, p_alpha%%, p_basicColor%%)
   LOCAL l_colorBitmap%%, l_originalBitmap%%, l_alpha%%, l_basicColor%%
   l_colorBitmap%% = p_colorBitmap%%
   l_originalBitmap%% = p_originalBitmap%%
@@ -49,7 +49,7 @@ DEF FNOpenGLImageUtilBase__m_createImage_1__pS(this%%, p_name%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNOpenGLImageUtilBase__m_createImageFromInputStream_1__pO(this%%, p_inputStream%%)
+DEF FNOpenGLImageUtilBase__m_createImageFromInputStream_1__pO__xInputStream(this%%, p_inputStream%%)
   LOCAL l_inputStream%%
   l_inputStream%% = p_inputStream%%
   jv%% = FNjthrow(FNRuntimeException__new_0)

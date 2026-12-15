@@ -39,20 +39,20 @@ DEF FNLivesHudWidget__new_4(p_animationInterface%%, p_lifeInterface%%, p_locatio
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNLivesHudWidget__m_updateMeasurement_1__pO(this%%, p_graphics%%)
-  LOCAL l_graphics%%, l_maxLives%%, l_index%%, jfirst_N69809%%
+DEF FNLivesHudWidget__m_updateMeasurement_1__pO__xGraphics(this%%, p_graphics%%)
+  LOCAL l_graphics%%, l_maxLives%%, l_index%%, jfirst_N69194%%
   l_graphics%% = p_graphics%%
   jv%% = FNBasicHud__m_updateMeasurement_1__hO__xGraphics(this%%, l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   l_maxLives%% = FNjm_getMaxlives_0(FNjm_getLifeInterface_0(this%%))
   IF (jexc%% <> 0) THEN = 0
   l_index%% = 0
-  jfirst_N69809%% = TRUE
+  jfirst_N69194%% = TRUE
   REPEAT
-    IF (NOT jfirst_N69809%%) THEN
+    IF (NOT jfirst_N69194%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N69809%% = FALSE
+    jfirst_N69194%% = FALSE
     IF (NOT (l_index%% < l_maxLives%%)) THEN EXIT REPEAT
     jv%% = FNjr_aset(FNLivesHudWidget__uget_xArray(this%%), l_index%%, FNji((FNjm_getX_0(this%%) + FNji((l_index%% * 16)))))
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -60,7 +60,7 @@ DEF FNLivesHudWidget__m_updateMeasurement_1__pO(this%%, p_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNLivesHudWidget__m_onDisplayChangeEvent_1__pO(this%%, p_displayChangeEvent%%)
+DEF FNLivesHudWidget__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent(this%%, p_displayChangeEvent%%)
   LOCAL l_displayChangeEvent%%
   l_displayChangeEvent%% = p_displayChangeEvent%%
   jv%% = FNBasicHud__m_onDisplayChangeEvent_1__hO__xDisplayChangeEvent(this%%, l_displayChangeEvent%%)
@@ -76,15 +76,15 @@ DEF FNLivesHudWidget__m_setX_1__pI(this%%, p_x%%)
   jv%% = FNLivesHudWidget__uset_myFontProcessor(this%%, FNLivesHudWidget__uget_updateMyFontProcessor(this%%))
   = 0
 = 0
-DEF FNLivesHudWidget__m_paint_1__pO(this%%, p_graphics%%)
-  LOCAL l_graphics%%, l_index%%, jfirst_N70275%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%
+DEF FNLivesHudWidget__m_paint_1__pO__xGraphics(this%%, p_graphics%%)
+  LOCAL l_graphics%%, l_index%%, jfirst_N69660%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%
   l_graphics%% = p_graphics%%
   jv%% = FNjm_process_1__hO__xGraphics(FNLivesHudWidget__uget_myFontProcessor(this%%), l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   l_index%% = FNjm_get_0(FNjm_getLifeInterface_0(this%%))
-  jfirst_N70275%% = TRUE
+  jfirst_N69660%% = TRUE
   REPEAT
-    jfirst_N70275%% = FALSE
+    jfirst_N69660%% = FALSE
     l_index%% = FNji(l_index%% - 1)
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
     jt_0%% = FNLivesHudWidget__uget_animationInterface(this%%)
@@ -97,7 +97,7 @@ DEF FNLivesHudWidget__m_paint_1__pO(this%%, p_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNLivesHudWidget__m_paintThreed_1__pO(this%%, p_graphics%%)
+DEF FNLivesHudWidget__m_paintThreed_1__pO__xGraphics(this%%, p_graphics%%)
   LOCAL l_graphics%%
   l_graphics%% = p_graphics%%
   = 0

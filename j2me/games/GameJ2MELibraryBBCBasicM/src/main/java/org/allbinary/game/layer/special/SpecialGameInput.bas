@@ -41,48 +41,48 @@ DEF FNSpecialGameInput__m_strafeLeft_0(this%%)
 DEF FNSpecialGameInput__m_strafeRight_0(this%%)
   = 0
 = 0
-DEF FNSpecialGameInput__m_fire_2__pOO(this%%, p_layerManager%%, p_gameKeyEvent%%)
+DEF FNSpecialGameInput__m_fire_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this%%, p_layerManager%%, p_gameKeyEvent%%)
   LOCAL l_layerManager%%, l_gameKeyEvent%%
   l_layerManager%% = p_layerManager%%
   l_gameKeyEvent%% = p_gameKeyEvent%%
   = 0
 = 0
-DEF FNSpecialGameInput__m_special1_2__pOO(this%%, p_layerManager%%, p_gameKeyEvent%%)
+DEF FNSpecialGameInput__m_special1_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this%%, p_layerManager%%, p_gameKeyEvent%%)
   LOCAL l_layerManager%%, l_gameKeyEvent%%
   l_layerManager%% = p_layerManager%%
   l_gameKeyEvent%% = p_gameKeyEvent%%
   = 0
 = 0
-DEF FNSpecialGameInput__m_special2_2__pOO(this%%, p_layerManager%%, p_gameKeyEvent%%)
+DEF FNSpecialGameInput__m_special2_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this%%, p_layerManager%%, p_gameKeyEvent%%)
   LOCAL l_layerManager%%, l_gameKeyEvent%%
   l_layerManager%% = p_layerManager%%
   l_gameKeyEvent%% = p_gameKeyEvent%%
   = 0
 = 0
-DEF FNSpecialGameInput__m_special3_2__pOO(this%%, p_layerManager%%, p_gameKeyEvent%%)
+DEF FNSpecialGameInput__m_special3_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this%%, p_layerManager%%, p_gameKeyEvent%%)
   LOCAL l_layerManager%%, l_gameKeyEvent%%
   l_layerManager%% = p_layerManager%%
   l_gameKeyEvent%% = p_gameKeyEvent%%
   = 0
 = 0
-DEF FNSpecialGameInput__m_special4_2__pOO(this%%, p_layerManager%%, p_gameKeyEvent%%)
+DEF FNSpecialGameInput__m_special4_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this%%, p_layerManager%%, p_gameKeyEvent%%)
   LOCAL l_layerManager%%, l_gameKeyEvent%%
   l_layerManager%% = p_layerManager%%
   l_gameKeyEvent%% = p_gameKeyEvent%%
   = 0
 = 0
-DEF FNSpecialGameInput__m_special5_2__pOO(this%%, p_layerManager%%, p_gameKeyEvent%%)
+DEF FNSpecialGameInput__m_special5_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this%%, p_layerManager%%, p_gameKeyEvent%%)
   LOCAL l_layerManager%%, l_gameKeyEvent%%
   l_layerManager%% = p_layerManager%%
   l_gameKeyEvent%% = p_gameKeyEvent%%
   = 0
 = 0
-DEF FNSpecialGameInput__m_paint_1__pO(this%%, p_graphics%%)
+DEF FNSpecialGameInput__m_paint_1__pO__xGraphics(this%%, p_graphics%%)
   LOCAL l_graphics%%
   l_graphics%% = p_graphics%%
   = 0
 = 0
-DEF FNSpecialGameInput__m_paintThreed_1__pO(this%%, p_graphics%%)
+DEF FNSpecialGameInput__m_paintThreed_1__pO__xGraphics(this%%, p_graphics%%)
   LOCAL l_graphics%%
   l_graphics%% = p_graphics%%
   = 0

@@ -52,9 +52,7 @@ DEF FNRegistrationConfiguration__m_write_0(this%%)
   = 0
 = 0
 DEF FNRegistrationConfiguration__m_toString_0(this%%)
-  LOCAL jt_0%%
-  jt_0%% = FNjm_append_1(FNjm_append_1__hS(FNStringMaker__new_0, FNjr_str(jls_5dcec1eb46ab1f2e%%)), FNjr_strOf(FNjm_getRegistrationCode_0(this%%)))
-  = FNjm_toString_0(jt_0%%)
+  = FNjm_toString_0(FNjm_append_1__hO(FNjm_append_1__hS(FNStringMaker__new_0, FNjr_str(jls_5dcec1eb46ab1f2e%%)), FNjm_getRegistrationCode_0(this%%)))
   = 0
 = 0
 DEF FNRegistrationConfiguration__m_setRegistrationCode_1__pS(this%%, p_registrationCode%%)

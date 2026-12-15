@@ -28,7 +28,7 @@ DEF FNThirdPartyStore__new_1(p_name%%)
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNThirdPartyStore__m_authorize_1__pO(this%%, p_clientInformationInterface%%)
+DEF FNThirdPartyStore__m_authorize_1__pO__xAbeClientInformationInterface(this%%, p_clientInformationInterface%%)
   LOCAL l_clientInformationInterface%%
   l_clientInformationInterface%% = p_clientInformationInterface%%
   = 0

@@ -44,7 +44,7 @@ DEF FNOwnershipPaintable__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNOwnershipPaintable__m_updateMeasurement_1__pO(this%%, p_graphics%%)
+DEF FNOwnershipPaintable__m_updateMeasurement_1__pO__xGraphics(this%%, p_graphics%%)
   LOCAL l_graphics%%, l_font%%
   l_graphics%% = p_graphics%%
   l_font%% = FNjm_getFont_0(l_graphics%%)
@@ -57,7 +57,7 @@ DEF FNOwnershipPaintable__m_updateMeasurement_1__pO(this%%, p_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNOwnershipPaintable__m_setBasicColorP_1__pO(this%%, p_basicColor%%)
+DEF FNOwnershipPaintable__m_setBasicColorP_1__pO__xBasicColor(this%%, p_basicColor%%)
   LOCAL l_basicColor%%
   l_basicColor%% = p_basicColor%%
   jv%% = FNOwnershipPaintable__uset_basicColor(this%%, l_basicColor%%)
@@ -69,7 +69,7 @@ DEF FNOwnershipPaintable__m_getBasicColorP_0(this%%)
   = FNOwnershipPaintable__uget_basicColor(this%%)
   = 0
 = 0
-DEF FNOwnershipPaintable__m_paint_1__pO(this%%, p_graphics%%)
+DEF FNOwnershipPaintable__m_paint_1__pO__xGraphics(this%%, p_graphics%%)
   LOCAL l_graphics%%, l_halfWidth%%, l_height%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%
   l_graphics%% = p_graphics%%
   jv%% = FNjm_process_1__hO__xGraphics(FNOwnershipPaintable__uget_myFontProcessor(this%%), l_graphics%%)

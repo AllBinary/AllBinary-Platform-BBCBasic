@@ -23,7 +23,7 @@ DEF FNTouchButtonVisitor__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNTouchButtonVisitor__m_process_2__pOS(this%%, p_touchButtonInput%%, p_string%%)
+DEF FNTouchButtonVisitor__m_process_2__pOS__xTouchButtonInput_String(this%%, p_touchButtonInput%%, p_string%%)
   LOCAL l_touchButtonInput%%, l_string%%
   l_touchButtonInput%% = p_touchButtonInput%%
   l_string%% = p_string%%

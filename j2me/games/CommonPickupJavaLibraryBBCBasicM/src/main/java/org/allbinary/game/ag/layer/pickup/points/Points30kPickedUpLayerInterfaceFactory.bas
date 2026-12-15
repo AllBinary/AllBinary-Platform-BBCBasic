@@ -65,7 +65,7 @@ DEF FNPoints30kPickedUpLayerInterfaceFactory__s_getInstance_0
   = FNPoints30kPickedUpLayerInterfaceFactory__sget_pickedUpLayerInterfaceFactoryInterface
   = 0
 = 0
-DEF FNPoints30kPickedUpLayerInterfaceFactory__m_process_1__pO(this%%, p_sourceLayerInterface%%)
+DEF FNPoints30kPickedUpLayerInterfaceFactory__m_process_1__pO__xAllBinaryLayer(this%%, p_sourceLayerInterface%%)
   LOCAL l_sourceLayerInterface%%
   l_sourceLayerInterface%% = p_sourceLayerInterface%%
   jv%% = FNjm_visit_1__hO__xAllBinaryLayer(FNPoints30kPickedUpLayerInterfaceFactory__uget_pool(this%%), l_sourceLayerInterface%%)

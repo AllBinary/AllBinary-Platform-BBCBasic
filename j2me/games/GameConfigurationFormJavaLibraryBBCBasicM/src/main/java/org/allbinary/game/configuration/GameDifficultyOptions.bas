@@ -70,7 +70,7 @@ DEF FNGameDifficultyOptions__m_save_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNGameDifficultyOptions__m_initCommands_1__pO(this%%, p_cmdListener%%)
+DEF FNGameDifficultyOptions__m_initCommands_1__pO__xCommandListener(this%%, p_cmdListener%%)
   LOCAL l_cmdListener%%, l_gameCommandsFactory%%
   l_cmdListener%% = p_cmdListener%%
   l_gameCommandsFactory%% = FNGameCommandsFactory__s_getInstance_0
@@ -92,7 +92,7 @@ DEF FNGameDifficultyOptions__m_update_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNGameDifficultyOptions__m_add_3__pOSI(this%%, p_list%%, p_name%%, p_option%%)
+DEF FNGameDifficultyOptions__m_add_3__pOSI__xBasicArrayList_String_int(this%%, p_list%%, p_name%%, p_option%%)
   LOCAL l_list%%, l_name%%, l_option%%, l_choiceGroup%%
   l_list%% = p_list%%
   l_name%% = p_name%%
@@ -107,8 +107,8 @@ DEF FNGameDifficultyOptions__m_add_3__pOSI(this%%, p_list%%, p_name%%, p_option%
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNGameDifficultyOptions__m_getChoiceGroup_3__pOSI(this%%, p_list%%, p_name%%, p_option%%)
-  LOCAL l_list%%, l_name%%, l_option%%, l_METHOD_NAME%%, l_NAME%%, l_choiceGroup%%, l_size%%, l_anyType%%, l_index%%, jfirst_N80178%%, jt_0%%, jt_1%%, jt_2%%
+DEF FNGameDifficultyOptions__m_getChoiceGroup_3__pOSI__xBasicArrayList_String_int(this%%, p_list%%, p_name%%, p_option%%)
+  LOCAL l_list%%, l_name%%, l_option%%, l_METHOD_NAME%%, l_NAME%%, l_choiceGroup%%, l_size%%, l_anyType%%, l_index%%, jfirst_N80101%%, jt_0%%, jt_1%%, jt_2%%
   l_list%% = p_list%%
   l_name%% = p_name%%
   l_option%% = p_option%%
@@ -120,12 +120,12 @@ DEF FNGameDifficultyOptions__m_getChoiceGroup_3__pOSI(this%%, p_list%%, p_name%%
   IF (jexc%% <> 0) THEN = 0
   l_anyType%% = 0
   l_index%% = 0
-  jfirst_N80178%% = TRUE
+  jfirst_N80101%% = TRUE
   REPEAT
-    IF (NOT jfirst_N80178%%) THEN
+    IF (NOT jfirst_N80101%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N80178%% = FALSE
+    jfirst_N80101%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     l_anyType%% = FNjr_aget(FNjgetf_objectArray(l_list%%), l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT

@@ -79,7 +79,7 @@ DEF FNSaveGameForm__new_4(p_commandListener%%, p_title%%, p_backgrounBasicColor%
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNSaveGameForm__m_initCommands_1__pO(this%%, p_cmdListener%%)
+DEF FNSaveGameForm__m_initCommands_1__pO__xCommandListener(this%%, p_cmdListener%%)
   LOCAL l_cmdListener%%, l_gameCommandsFactory%%
   l_cmdListener%% = p_cmdListener%%
   l_gameCommandsFactory%% = FNGameCommandsFactory__s_getInstance_0

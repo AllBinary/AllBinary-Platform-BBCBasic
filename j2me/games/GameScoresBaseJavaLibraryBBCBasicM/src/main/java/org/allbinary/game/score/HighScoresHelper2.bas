@@ -28,7 +28,7 @@ DEF FNHighScoresHelper2__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNHighScoresHelper2__m_setSelectedHighScores_1__pO(this%%, p_selectedHighScores%%)
+DEF FNHighScoresHelper2__m_setSelectedHighScores_1__pO__xHighScores(this%%, p_selectedHighScores%%)
   LOCAL l_selectedHighScores%%
   l_selectedHighScores%% = p_selectedHighScores%%
   jv%% = FNHighScoresHelper2__uset_selectedHighScores(this%%, l_selectedHighScores%%)
@@ -38,10 +38,10 @@ DEF FNHighScoresHelper2__m_getSelectedHighScores_0(this%%)
   = FNHighScoresHelper2__uget_selectedHighScores(this%%)
   = 0
 = 0
-DEF FNHighScoresHelper2__m_setHighScoresArray_1__pA(this%%, p_highScoresArrayP%%)
+DEF FNHighScoresHelper2__m_setHighScoresArray_1__pA__xHighScoresA(this%%, p_highScoresArrayP%%)
   LOCAL l_highScoresArrayP%%
   l_highScoresArrayP%% = p_highScoresArrayP%%
-  jv%% = FNHighScoresHelperBase__m_setHighScoresArray_1__hA(this%%, l_highScoresArrayP%%)
+  jv%% = FNHighScoresHelperBase__m_setHighScoresArray_1__hA__xHighScoresA(this%%, l_highScoresArrayP%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_setSize_1__hI(FNHighScoresHelper2__uget_circularIndexUtil(this%%), FNjr_alen(FNHighScoresHelper2__uget_highScoresArrayP(this%%)))
   IF (jexc%% <> 0) THEN = 0
@@ -52,7 +52,7 @@ DEF FNHighScoresHelper2__m_setHighScoresArray_1__pA(this%%, p_highScoresArrayP%%
 DEF FNHighScoresHelper2__m_selectHighScores_0(this%%)
   LOCAL l_highScores%%, l_index%%, jt_0%%
   IF (FNjr_alen(FNHighScoresHelper2__uget_highScoresArrayP(this%%)) = 0) THEN
-    jv%% = FNjm_setSelectedHighScores_1__hU(this%%, FNNullHighScoresSingletonFactory__s_getInstance_0)
+    jv%% = FNjm_setSelectedHighScores_1__hU__xHighScores(this%%, FNNullHighScoresSingletonFactory__s_getInstance_0)
     IF (jexc%% <> 0) THEN = 0
     = 0
   ENDIF

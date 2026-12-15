@@ -34,19 +34,19 @@ DEF FNBasicMenuInputProcessor__new_3(p_gameKeyEventList%%, p_playerInputId%%, p_
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNBasicMenuInputProcessor__m_onMotionGestureEvent_1__pO(this%%, p_motionGestureEvent%%)
+DEF FNBasicMenuInputProcessor__m_onMotionGestureEvent_1__pO__xMotionGestureEvent(this%%, p_motionGestureEvent%%)
   LOCAL l_motionGestureEvent%%
   l_motionGestureEvent%% = p_motionGestureEvent%%
   jv%% = FNjm_add_1__hO__xMotionGestureEvent(FNBasicMenuInputProcessor__uget_motionGestureEventList(this%%), l_motionGestureEvent%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNBasicMenuInputProcessor__m_onScrolledMotionGestureEvent_1__pO(this%%, p_motionGestureEvent%%)
+DEF FNBasicMenuInputProcessor__m_onScrolledMotionGestureEvent_1__pO__xMotionGestureEvent(this%%, p_motionGestureEvent%%)
   LOCAL l_motionGestureEvent%%
   l_motionGestureEvent%% = p_motionGestureEvent%%
   = 0
 = 0
-DEF FNBasicMenuInputProcessor__m_setCanvas_1__pO(this%%, p_canvas%%)
+DEF FNBasicMenuInputProcessor__m_setCanvas_1__pO__xMyCanvas(this%%, p_canvas%%)
   LOCAL l_canvas%%
   l_canvas%% = p_canvas%%
   jv%% = FNBasicMenuInputProcessor__uset_canvas(this%%, l_canvas%%)

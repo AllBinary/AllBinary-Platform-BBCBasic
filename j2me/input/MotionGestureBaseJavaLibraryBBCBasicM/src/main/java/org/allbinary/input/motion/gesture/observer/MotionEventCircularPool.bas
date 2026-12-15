@@ -46,7 +46,7 @@ DEF FNMotionEventCircularPool__new_1(p_id%%)
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNMotionEventCircularPool__m_getInstance_1__pO(this%%, p_motionGestureInput%%)
+DEF FNMotionEventCircularPool__m_getInstance_1__pO__xMotionGestureInput(this%%, p_motionGestureInput%%)
   LOCAL l_motionGestureInput%%, jt_0%%, jt_1%%, jt_2%%
   l_motionGestureInput%% = p_motionGestureInput%%
   jt_0%% = FNMotionEventCircularPool__uget_eventPool(this%%)

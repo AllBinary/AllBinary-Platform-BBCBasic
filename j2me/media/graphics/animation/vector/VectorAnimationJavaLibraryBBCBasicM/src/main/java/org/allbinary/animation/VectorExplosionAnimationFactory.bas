@@ -35,7 +35,7 @@ DEF FNVectorExplosionAnimationFactory__new_2(p_basicColor%%, p_animationBehavior
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNVectorExplosionAnimationFactory__m_getInstanceAnimation_1__pO(this%%, p_animationInterface%%)
+DEF FNVectorExplosionAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation(this%%, p_animationInterface%%)
   LOCAL l_animationInterface%%, l_vectorRotationAnimationInterface%%, l_frame%%, l_framePoints%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, l_points%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%
   l_animationInterface%% = p_animationInterface%%
   l_vectorRotationAnimationInterface%% = l_animationInterface%%
@@ -56,7 +56,7 @@ DEF FNVectorExplosionAnimationFactory__m_getInstanceAnimation_1__pO(this%%, p_an
   = FNVectorRotationAnimation__new_3(jt_6%%, jt_7%%, jt_5%%)
   = 0
 = 0
-DEF FNVectorExplosionAnimationFactory__m_setBasicColorP_1__pO(this%%, p_basicColor%%)
+DEF FNVectorExplosionAnimationFactory__m_setBasicColorP_1__pO__xBasicColor(this%%, p_basicColor%%)
   LOCAL l_basicColor%%
   l_basicColor%% = p_basicColor%%
   jv%% = FNVectorExplosionAnimationFactory__uset_basicColor(this%%, l_basicColor%%)

@@ -46,7 +46,7 @@ DEF FNVectorAnimationInterfaceFactory__m_getInstance_1__pI(this%%, p_instanceId%
   = FNVectorAnimation__new_3(jt_3%%, jt_4%%, jt_2%%)
   = 0
 = 0
-DEF FNVectorAnimationInterfaceFactory__m_setBasicColorP_1__pO(this%%, p_basicColor%%)
+DEF FNVectorAnimationInterfaceFactory__m_setBasicColorP_1__pO__xBasicColor(this%%, p_basicColor%%)
   LOCAL l_basicColor%%
   l_basicColor%% = p_basicColor%%
   jv%% = FNVectorAnimationInterfaceFactory__uset_basicColor(this%%, l_basicColor%%)
@@ -56,7 +56,7 @@ DEF FNVectorAnimationInterfaceFactory__m_getBasicColorP_0(this%%)
   = FNVectorAnimationInterfaceFactory__uget_basicColor(this%%)
   = 0
 = 0
-DEF FNVectorAnimationInterfaceFactory__m_setInitialScale_1__pO(this%%, p_scaleProperties%%)
+DEF FNVectorAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties(this%%, p_scaleProperties%%)
   LOCAL l_scaleProperties%%
   l_scaleProperties%% = p_scaleProperties%%
   = 0

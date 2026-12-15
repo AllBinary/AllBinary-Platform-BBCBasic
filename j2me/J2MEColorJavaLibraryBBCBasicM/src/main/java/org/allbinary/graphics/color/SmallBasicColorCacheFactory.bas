@@ -49,7 +49,7 @@ DEF FNSmallBasicColorCacheFactory__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNSmallBasicColorCacheFactory__m_add_1__pO(this%%, p_basicDefaultColor%%)
+DEF FNSmallBasicColorCacheFactory__m_add_1__pO__xBasicColor(this%%, p_basicDefaultColor%%)
   LOCAL l_basicDefaultColor%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%
   l_basicDefaultColor%% = p_basicDefaultColor%%
   jt_0%% = FNSmallBasicColorCacheFactory__uget_BASIC_COLOR_ARRAY(this%%)
@@ -68,16 +68,16 @@ DEF FNSmallBasicColorCacheFactory__m_add_1__pO(this%%, p_basicDefaultColor%%)
   = 0
 = 0
 DEF FNSmallBasicColorCacheFactory__m_getAndOrCreate_1__pI(this%%, p_colorAsInt%%)
-  LOCAL l_colorAsInt%%, l_basicColor%%, l_index%%, jfirst_N66862%%, l_ALPHA_MASK%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%
+  LOCAL l_colorAsInt%%, l_basicColor%%, l_index%%, jfirst_N66581%%, l_ALPHA_MASK%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%
   l_colorAsInt%% = p_colorAsInt%%
   l_basicColor%% = 0
   l_index%% = 0
-  jfirst_N66862%% = TRUE
+  jfirst_N66581%% = TRUE
   REPEAT
-    IF (NOT jfirst_N66862%%) THEN
+    IF (NOT jfirst_N66581%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N66862%% = FALSE
+    jfirst_N66581%% = FALSE
     IF (NOT (l_index%% < FNSmallBasicColorCacheFactory__uget_SIZE(this%%))) THEN EXIT REPEAT
     IF (FNjr_aget(FNSmallBasicColorCacheFactory__uget_INDEX_TO_COLOR(this%%), l_index%%) = l_colorAsInt%%) THEN = FNjr_aget(FNSmallBasicColorCacheFactory__uget_BASIC_COLOR_ARRAY(this%%), l_index%%)
   UNTIL FALSE

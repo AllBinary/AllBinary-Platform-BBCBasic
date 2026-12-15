@@ -29,7 +29,7 @@ DEF FNColorChangeEvent__new_1(p_anyType%%)
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNColorChangeEvent__m_setBasicColorP_1__pO(this%%, p_basicColor%%)
+DEF FNColorChangeEvent__m_setBasicColorP_1__pO__xBasicColor(this%%, p_basicColor%%)
   LOCAL l_basicColor%%
   l_basicColor%% = p_basicColor%%
   jv%% = FNColorChangeEvent__uset_basicColor(this%%, l_basicColor%%)

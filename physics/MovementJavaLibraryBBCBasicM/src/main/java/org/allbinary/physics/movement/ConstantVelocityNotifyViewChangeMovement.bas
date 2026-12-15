@@ -30,7 +30,7 @@ DEF FNConstantVelocityNotifyViewChangeMovement__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNConstantVelocityNotifyViewChangeMovement__m_init_3__pOII(this%%, p_speedBasicDecimal%%, p_angle%%, p_otherAngle%%)
+DEF FNConstantVelocityNotifyViewChangeMovement__m_init_3__pOII__xBasicDecimal_int_int(this%%, p_speedBasicDecimal%%, p_angle%%, p_otherAngle%%)
   LOCAL l_speedBasicDecimal%%, l_angle%%, l_otherAngle%%, l_angleFactory%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%
   l_speedBasicDecimal%% = p_speedBasicDecimal%%
   l_angle%% = p_angle%%
@@ -44,11 +44,11 @@ DEF FNConstantVelocityNotifyViewChangeMovement__m_init_3__pOII(this%%, p_speedBa
   jt_1%% = FNjm_getAt_1__hI(l_angleFactory%%, l_angle%%)
   jt_5%% = jt_1%%
   jt_2%% = FNjm_getAt_1__hI(l_angleFactory%%, l_otherAngle%%)
-  jv%% = FNjm_setVelocityWithBigDecimal_3__hOUU(jt_3%%, jt_4%%, jt_5%%, jt_2%%)
+  jv%% = FNjm_setVelocityWithBigDecimal_3__hOUU__xBasicDecimal_Angle_Angle(jt_3%%, jt_4%%, jt_5%%, jt_2%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNConstantVelocityNotifyViewChangeMovement__m_moveOutsideRadius_4__pOLII(this%%, p_layer%%, p_radius%%, p_angle%%, p_otherAngle%%)
+DEF FNConstantVelocityNotifyViewChangeMovement__m_moveOutsideRadius_4__pOLII__xAllBinaryLayer_long_int_int(this%%, p_layer%%, p_radius%%, p_angle%%, p_otherAngle%%)
   LOCAL l_layer%%, l_radius%%, l_angle%%, l_otherAngle%%, l_scaleFactorValue%%, jt_0%%, l_xVector%%, jt_1%%, l_yVector%%, jt_2%%, l_zVector%%
   l_layer%% = p_layer%%
   l_radius%% = p_radius%%
@@ -69,7 +69,7 @@ DEF FNConstantVelocityNotifyViewChangeMovement__m_moveOutsideRadius_4__pOLII(thi
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNConstantVelocityNotifyViewChangeMovement__m_process_1__pO(this%%, p_layer%%)
+DEF FNConstantVelocityNotifyViewChangeMovement__m_process_1__pO__xAllBinaryGameLayer(this%%, p_layer%%)
   LOCAL l_layer%%, l_x%%, l_y%%, l_z%%
   l_layer%% = p_layer%%
   l_x%% = FNjm_getScaled_0(FNjm_getVelocityXBasicDecimalP_0(FNConstantVelocityNotifyViewChangeMovement__uget_basicVelocityProperties(this%%)))

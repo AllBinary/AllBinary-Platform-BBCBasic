@@ -24,7 +24,7 @@ DEF FNNullAI__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNNullAI__m_processAI_1__pO(this%%, p_allBinaryLayerManager%%)
+DEF FNNullAI__m_processAI_1__pO__xAllBinaryLayerManager(this%%, p_allBinaryLayerManager%%)
   LOCAL l_allBinaryLayerManager%%
   l_allBinaryLayerManager%% = p_allBinaryLayerManager%%
   = 0

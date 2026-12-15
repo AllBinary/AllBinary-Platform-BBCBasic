@@ -75,7 +75,8 @@ DEF FNScrollSelectionForm__initFields(this%%)
   = 0
 = 0
 DEF FNScrollSelectionForm__s_createForm_6__pSAOIOO(p_title%%, p_items%%, p_formPaintableFactory%%, p_border%%, p_backgroundBasicColor%%, p_foregroundBasicColor%%)
-  LOCAL l_title%%, l_items%%, l_formPaintableFactory%%, l_border%%, l_backgroundBasicColor%%, l_foregroundBasicColor%%, l_commonStrings%%, l_logUtil%%, jt_0%%, l_e%%
+  LOCAL l_title%%, l_items%%, l_formPaintableFactory%%, l_border%%, l_backgroundBasicColor%%, l_foregroundBasicColor%%, jreturn_N84621%%, l_commonStrings%%, l_logUtil%%, jreturn_N84590%%
+  LOCAL jt_0%%, l_e%%
   jv%% = FNScrollSelectionForm__clinit
   l_title%% = p_title%%
   l_items%% = p_items%%
@@ -85,7 +86,9 @@ DEF FNScrollSelectionForm__s_createForm_6__pSAOIOO(p_title%%, p_items%%, p_formP
   l_foregroundBasicColor%% = p_foregroundBasicColor%%
   REPEAT
     IF (l_formPaintableFactory%% = FNItemPaintableFactory__s_getInstance_0) THEN
-      = FNScrollSelectionForm__new_7(l_title%%, l_items%%, l_formPaintableFactory%%, l_border%%, (-3), l_backgroundBasicColor%%, l_foregroundBasicColor%%)
+      jreturn_N84621%% = FNScrollSelectionForm__new_7(l_title%%, l_items%%, l_formPaintableFactory%%, l_border%%, (-3), l_backgroundBasicColor%%, l_foregroundBasicColor%%)
+      IF (jexc%% <> 0) THEN EXIT REPEAT
+      = jreturn_N84621%%
     ELSE
       l_commonStrings%% = FNCommonStrings__s_getInstance_0
       IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -93,7 +96,9 @@ DEF FNScrollSelectionForm__s_createForm_6__pSAOIOO(p_title%%, p_items%%, p_formP
       IF (jexc%% <> 0) THEN EXIT REPEAT
       jv%% = FNjm_putF_3__hSOS__xString_LogUtil_String(l_logUtil%%, FNjgetf_EXCEPTION(l_commonStrings%%), l_logUtil%%, FNjgetf_EXCEPTION(l_commonStrings%%))
       IF (jexc%% <> 0) THEN EXIT REPEAT
-      = FNPaintableForm__s_getNullPaintableForm_0
+      jreturn_N84590%% = FNPaintableForm__s_getNullPaintableForm_0
+      IF (jexc%% <> 0) THEN EXIT REPEAT
+      = jreturn_N84590%%
     ENDIF
     EXIT REPEAT
   UNTIL FALSE
@@ -191,7 +196,7 @@ DEF FNScrollSelectionForm__new_7(p_title%%, p_items%%, p_formPaintableFactory%%,
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNScrollSelectionForm__m_init_2__pOO(this%%, p_rectangle%%, p_formType%%)
+DEF FNScrollSelectionForm__m_init_2__pOO__xRectangle_FormType(this%%, p_rectangle%%, p_formType%%)
   LOCAL l_rectangle%%, l_formType%%, l_formTypeFactory%%
   l_rectangle%% = p_rectangle%%
   l_formType%% = p_formType%%
@@ -227,7 +232,7 @@ DEF FNScrollSelectionForm__m_init_2__pOO(this%%, p_rectangle%%, p_formType%%)
   ENDIF
   = 0
 = 0
-DEF FNScrollSelectionForm__m_paintItemHorizontal_5__pOIOII(this%%, p_graphics%%, p_index%%, p_item%%, p_x%%, p_y%%)
+DEF FNScrollSelectionForm__m_paintItemHorizontal_5__pOIOII__xGraphics_int_ABCustomItem_int_int(this%%, p_graphics%%, p_index%%, p_item%%, p_x%%, p_y%%)
   LOCAL l_graphics%%, l_index%%, l_item%%, l_x%%, l_y%%, l_width%%
   l_graphics%% = p_graphics%%
   l_index%% = p_index%%
@@ -239,7 +244,7 @@ DEF FNScrollSelectionForm__m_paintItemHorizontal_5__pOIOII(this%%, p_graphics%%,
   = FNji((FNji((l_x%% + l_width%%)) + FNScrollSelectionForm__uget_border(this%%)))
   = 0
 = 0
-DEF FNScrollSelectionForm__m_paintItemVertical_5__pOIOII(this%%, p_graphics%%, p_index%%, p_item%%, p_x%%, p_y%%)
+DEF FNScrollSelectionForm__m_paintItemVertical_5__pOIOII__xGraphics_int_ABCustomItem_int_int(this%%, p_graphics%%, p_index%%, p_item%%, p_x%%, p_y%%)
   LOCAL l_graphics%%, l_index%%, l_item%%, l_x%%, l_y%%, l_height%%
   l_graphics%% = p_graphics%%
   l_index%% = p_index%%
@@ -251,7 +256,7 @@ DEF FNScrollSelectionForm__m_paintItemVertical_5__pOIOII(this%%, p_graphics%%, p
   = FNji((FNji((l_y%% + l_height%%)) + FNScrollSelectionForm__uget_border(this%%)))
   = 0
 = 0
-DEF FNScrollSelectionForm__m_paintItemTempHorizontal_5__pOIOII(this%%, p_graphics%%, p_index%%, p_item%%, p_x%%, p_y%%)
+DEF FNScrollSelectionForm__m_paintItemTempHorizontal_5__pOIOII__xGraphics_int_ABCustomItem_int_int(this%%, p_graphics%%, p_index%%, p_item%%, p_x%%, p_y%%)
   LOCAL l_graphics%%, l_index%%, l_item%%, l_x%%, l_y%%
   l_graphics%% = p_graphics%%
   l_index%% = p_index%%
@@ -261,7 +266,7 @@ DEF FNScrollSelectionForm__m_paintItemTempHorizontal_5__pOIOII(this%%, p_graphic
   = 0
   = 0
 = 0
-DEF FNScrollSelectionForm__m_getSelectedIndexForPointHorizontalDx_4__pIOII(this%%, p_index%%, p_item%%, p_dx%%, p_dy%%)
+DEF FNScrollSelectionForm__m_getSelectedIndexForPointHorizontalDx_4__pIOII__xint_ABCustomItem_int_int(this%%, p_index%%, p_item%%, p_dx%%, p_dy%%)
   LOCAL l_index%%, l_item%%, l_dx%%, l_dy%%
   l_index%% = p_index%%
   l_item%% = p_item%%
@@ -270,7 +275,7 @@ DEF FNScrollSelectionForm__m_getSelectedIndexForPointHorizontalDx_4__pIOII(this%
   = FNji((l_dx%% - FNScrollSelectionForm__uget_halfBorder(this%%)))
   = 0
 = 0
-DEF FNScrollSelectionForm__m_getSelectedIndexForPointVerticalDx_4__pIOII(this%%, p_index%%, p_item%%, p_dx%%, p_dy%%)
+DEF FNScrollSelectionForm__m_getSelectedIndexForPointVerticalDx_4__pIOII__xint_ABCustomItem_int_int(this%%, p_index%%, p_item%%, p_dx%%, p_dy%%)
   LOCAL l_index%%, l_item%%, l_dx%%, l_dy%%
   l_index%% = p_index%%
   l_item%% = p_item%%
@@ -279,7 +284,7 @@ DEF FNScrollSelectionForm__m_getSelectedIndexForPointVerticalDx_4__pIOII(this%%,
   = FNji((l_dx%% + FNjm_getDiffX_1__hO__xABCustomItem(this%%, l_item%%)))
   = 0
 = 0
-DEF FNScrollSelectionForm__m_getSelectedIndexForPointTempHorizontalDx_4__pIOII(this%%, p_index%%, p_item%%, p_dx%%, p_dy%%)
+DEF FNScrollSelectionForm__m_getSelectedIndexForPointTempHorizontalDx_4__pIOII__xint_ABCustomItem_int_int(this%%, p_index%%, p_item%%, p_dx%%, p_dy%%)
   LOCAL l_index%%, l_item%%, l_dx%%, l_dy%%
   l_index%% = p_index%%
   l_item%% = p_item%%
@@ -288,13 +293,13 @@ DEF FNScrollSelectionForm__m_getSelectedIndexForPointTempHorizontalDx_4__pIOII(t
   = FNji((l_dx%% + FNjm_getDiffX_1__hO__xABCustomItem(this%%, l_item%%)))
   = 0
 = 0
-DEF FNScrollSelectionForm__m_append_1__pO(this%%, p_item%%)
+DEF FNScrollSelectionForm__m_append_1__pO__xABCustomItem(this%%, p_item%%)
   LOCAL l_item%%
   l_item%% = p_item%%
   = FNPaintableForm__m_append_1__hO__xABCustomItem(this%%, l_item%%)
   = 0
 = 0
-DEF FNScrollSelectionForm__m_getSelectedItem_1__pO(this%%, p_point%%)
+DEF FNScrollSelectionForm__m_getSelectedItem_1__pO__xGPoint(this%%, p_point%%)
   LOCAL l_point%%, l_index%%
   l_point%% = p_point%%
   l_index%% = FNjm_getSelectedIndexForPoint_1__hO__xGPoint(this%%, l_point%%)
@@ -306,19 +311,19 @@ DEF FNScrollSelectionForm__m_getSelectedItem_1__pO(this%%, p_point%%)
   ENDIF
   = 0
 = 0
-DEF FNScrollSelectionForm__m_getItemIndex_1__pO(this%%, p_item%%)
-  LOCAL l_item%%, l_nextItem%%, l_size%%, l_index%%, jfirst_N84507%%
+DEF FNScrollSelectionForm__m_getItemIndex_1__pO__xABCustomItem(this%%, p_item%%)
+  LOCAL l_item%%, l_nextItem%%, l_size%%, l_index%%, jfirst_N88583%%
   l_item%% = p_item%%
   l_nextItem%% = 0
   l_size%% = FNjm_size_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   l_index%% = 0
-  jfirst_N84507%% = TRUE
+  jfirst_N88583%% = TRUE
   REPEAT
-    IF (NOT jfirst_N84507%%) THEN
+    IF (NOT jfirst_N88583%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N84507%% = FALSE
+    jfirst_N88583%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     l_nextItem%% = FNjm_get_1__hI(this%%, l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -332,9 +337,9 @@ DEF FNScrollSelectionForm__m_getStartIndex_0(this%%)
   = 0
   = 0
 = 0
-DEF FNScrollSelectionForm__m_getSelectedIndexForPoint_1__pO(this%%, p_point%%)
+DEF FNScrollSelectionForm__m_getSelectedIndexForPoint_1__pO__xGPoint(this%%, p_point%%)
   LOCAL l_point%%, l_start%%, l_size%%, l_dx%%, l_dy%%, l_formTypeFactory%%, l_commonLabels%%, l_stringBuffer%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, l_item%%
-  LOCAL l_width%%, l_height%%, l_diffX%%, l_index%%, jfirst_N85469%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%, jt_12%%, jt_13%%, jt_14%%, jt_15%%, jt_16%%, jt_17%%
+  LOCAL l_width%%, l_height%%, l_diffX%%, l_index%%, jfirst_N89545%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%, jt_12%%, jt_13%%, jt_14%%, jt_15%%, jt_16%%, jt_17%%
   LOCAL jt_18%%, jt_19%%
   l_point%% = p_point%%
   l_start%% = FNjm_getStartIndex_0(this%%)
@@ -374,12 +379,12 @@ DEF FNScrollSelectionForm__m_getSelectedIndexForPoint_1__pO(this%%, p_point%%)
   l_height%% = 0
   l_diffX%% = 0
   l_index%% = l_start%%
-  jfirst_N85469%% = TRUE
+  jfirst_N89545%% = TRUE
   REPEAT
-    IF (NOT jfirst_N85469%%) THEN
+    IF (NOT jfirst_N89545%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N85469%% = FALSE
+    jfirst_N89545%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     l_item%% = FNjm_get_1__hI(this%%, l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -494,7 +499,7 @@ DEF FNScrollSelectionForm__m_processInputKey_1__pI(this%%, p_gameKeyCode%%)
   = (-1)
   = 0
 = 0
-DEF FNScrollSelectionForm__m_isInForm_1__pO(this%%, p_point%%)
+DEF FNScrollSelectionForm__m_isInForm_1__pO__xGPoint(this%%, p_point%%)
   LOCAL l_point%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%, jt_12%%, jt_13%%, jt_14%%, jt_15%%, jt_16%%, jt_17%%
   l_point%% = p_point%%
   jt_0%% = FNScrollSelectionForm__uget_rectangleCollisionUtil(this%%)
@@ -523,7 +528,7 @@ DEF FNScrollSelectionForm__m_isInForm_1__pO(this%%, p_point%%)
   = 0
   = 0
 = 0
-DEF FNScrollSelectionForm__m_paintItem_5__pOIOII(this%%, p_graphics%%, p_index%%, p_item%%, p_x%%, p_y%%)
+DEF FNScrollSelectionForm__m_paintItem_5__pOIOII__xGraphics_int_ABCustomItem_int_int(this%%, p_graphics%%, p_index%%, p_item%%, p_x%%, p_y%%)
   LOCAL l_graphics%%, l_index%%, l_item%%, l_x%%, l_y%%, l_width%%, l_height%%, l_adjustedBorder%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%
   l_graphics%% = p_graphics%%
   l_index%% = p_index%%
@@ -553,7 +558,7 @@ DEF FNScrollSelectionForm__m_paintItem_5__pOIOII(this%%, p_graphics%%, p_index%%
   = FNjm_paint_5__hOIOII__xGraphics_int_ABCustomItem_int_int(jt_8%%, l_graphics%%, l_index%%, l_item%%, l_x%%, l_y%%)
   = 0
 = 0
-DEF FNScrollSelectionForm__m_paintUnselectedItem_5__pOIOII(this%%, p_graphics%%, p_index%%, p_item%%, p_x%%, p_y%%)
+DEF FNScrollSelectionForm__m_paintUnselectedItem_5__pOIOII__xGraphics_int_ABCustomItem_int_int(this%%, p_graphics%%, p_index%%, p_item%%, p_x%%, p_y%%)
   LOCAL l_graphics%%, l_index%%, l_item%%, l_x%%, l_y%%, jt_0%%
   l_graphics%% = p_graphics%%
   l_index%% = p_index%%
@@ -568,7 +573,7 @@ DEF FNScrollSelectionForm__m_paintUnselectedItem_5__pOIOII(this%%, p_graphics%%,
   = FNjm_paint_5__hOIOII__xGraphics_int_ABCustomItem_int_int(jt_0%%, l_graphics%%, l_index%%, l_item%%, l_x%%, l_y%%)
   = 0
 = 0
-DEF FNScrollSelectionForm__m_getDiffX_1__pO(this%%, p_item%%)
+DEF FNScrollSelectionForm__m_getDiffX_1__pO__xABCustomItem(this%%, p_item%%)
   LOCAL l_item%%
   l_item%% = p_item%%
   = 0
@@ -582,7 +587,7 @@ DEF FNScrollSelectionForm__m_getDy_0(this%%)
   = FNScrollSelectionForm__uget_y(this%%)
   = 0
 = 0
-DEF FNScrollSelectionForm__m_setButtonBasicColor_1__pO(this%%, p_buttonBasicColor%%)
+DEF FNScrollSelectionForm__m_setButtonBasicColor_1__pO__xBasicColor(this%%, p_buttonBasicColor%%)
   LOCAL l_buttonBasicColor%%
   l_buttonBasicColor%% = p_buttonBasicColor%%
   jv%% = FNScrollSelectionForm__uset_buttonBasicColor(this%%, l_buttonBasicColor%%)

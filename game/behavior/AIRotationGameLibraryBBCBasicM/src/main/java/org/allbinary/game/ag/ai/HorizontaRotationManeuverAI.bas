@@ -64,7 +64,7 @@ DEF FNHorizontaRotationManeuverAI__m_transition_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNHorizontaRotationManeuverAI__m_processAI_1__pO(this%%, p_allBinaryLayerManager%%)
+DEF FNHorizontaRotationManeuverAI__m_processAI_1__pO__xAllBinaryLayerManager(this%%, p_allBinaryLayerManager%%)
   LOCAL l_allBinaryLayerManager%%, l_rotationAnimationInterface%%, l_angleIncrementInfo%%, l_frame%%, l_ownerLayerInterface%%, jt_0%%, l_displayInfo%%, jt_1%%, l_index%%
   LOCAL jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%
   l_allBinaryLayerManager%% = p_allBinaryLayerManager%%

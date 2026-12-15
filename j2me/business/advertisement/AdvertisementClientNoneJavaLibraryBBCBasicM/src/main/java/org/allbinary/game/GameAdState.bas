@@ -28,12 +28,12 @@ DEF FNGameAdState__new_1(p_adConfiguration%%)
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNGameAdState__m_onVirtualKeyboardEvent_1__pO(this%%, p_virtualKeyboardEvent%%)
+DEF FNGameAdState__m_onVirtualKeyboardEvent_1__pO__xVirtualKeyboardEvent(this%%, p_virtualKeyboardEvent%%)
   LOCAL l_virtualKeyboardEvent%%
   l_virtualKeyboardEvent%% = p_virtualKeyboardEvent%%
   = 0
 = 0
-DEF FNGameAdState__m_onEvent_1__pO(this%%, p_eventObject%%)
+DEF FNGameAdState__m_onEvent_1__pO__xAllBinaryEventObject(this%%, p_eventObject%%)
   LOCAL l_eventObject%%
   l_eventObject%% = p_eventObject%%
   jv%% = FNGameAdStateBase__m_onEvent_1__hO__xAllBinaryEventObject(this%%, l_eventObject%%)

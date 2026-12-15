@@ -23,7 +23,7 @@ DEF FNAnalogLocationInputProcessor__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNAnalogLocationInputProcessor__m_process_2__pOO(this%%, p_allbinaryLayerManager%%, p_analogLocationInput%%)
+DEF FNAnalogLocationInputProcessor__m_process_2__pOO__xAllBinaryLayerManager_AnalogLocationInput(this%%, p_allbinaryLayerManager%%, p_analogLocationInput%%)
   LOCAL l_allbinaryLayerManager%%, l_analogLocationInput%%
   l_allbinaryLayerManager%% = p_allbinaryLayerManager%%
   l_analogLocationInput%% = p_analogLocationInput%%

@@ -43,7 +43,7 @@ DEF FNCompleteMotionGestureInputEventHandler__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNCompleteMotionGestureInputEventHandler__m_addListener_1__pO(this%%, p_completeMotionGestureInputEventListener%%)
+DEF FNCompleteMotionGestureInputEventHandler__m_addListener_1__pO__xCompleteMotionGestureInputEventListener(this%%, p_completeMotionGestureInputEventListener%%)
   LOCAL l_completeMotionGestureInputEventListener%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%
   l_completeMotionGestureInputEventListener%% = p_completeMotionGestureInputEventListener%%
   jt_0%% = FNCompleteMotionGestureInputEventHandler__uget_list(this%%)
@@ -65,7 +65,7 @@ DEF FNCompleteMotionGestureInputEventHandler__m_removeAllListeners_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNCompleteMotionGestureInputEventHandler__m_removeListener_1__pO(this%%, p_eventListenerInterface%%)
+DEF FNCompleteMotionGestureInputEventHandler__m_removeListener_1__pO__xEventListenerInterface(this%%, p_eventListenerInterface%%)
   LOCAL l_eventListenerInterface%%
   l_eventListenerInterface%% = p_eventListenerInterface%%
   jv%% = FNjm_remove_1__hO__xEventListenerInterface(FNCompleteMotionGestureInputEventHandler__uget_list(this%%), l_eventListenerInterface%%)
@@ -74,13 +74,13 @@ DEF FNCompleteMotionGestureInputEventHandler__m_removeListener_1__pO(this%%, p_e
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNCompleteMotionGestureInputEventHandler__m_fireEvent_1__pO(this%%, p_eventObject%%)
-  LOCAL l_eventObject%%, l_index%%, jfirst_N67801%%, l_completeMotionGestureInputEventListener%%, jt_0%%, l_e%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%
+DEF FNCompleteMotionGestureInputEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject(this%%, p_eventObject%%)
+  LOCAL l_eventObject%%, l_index%%, jfirst_N67399%%, l_completeMotionGestureInputEventListener%%, jt_0%%, l_e%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%
   l_eventObject%% = p_eventObject%%
   l_index%% = FNjm_size_0(FNCompleteMotionGestureInputEventHandler__uget_list(this%%))
-  jfirst_N67801%% = TRUE
+  jfirst_N67399%% = TRUE
   REPEAT
-    jfirst_N67801%% = FALSE
+    jfirst_N67399%% = FALSE
     l_index%% = FNji(l_index%% - 1)
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
     REPEAT
@@ -113,7 +113,7 @@ DEF FNCompleteMotionGestureInputEventHandler__m_fireEvent_1__pO(this%%, p_eventO
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNCompleteMotionGestureInputEventHandler__m_process_2__pOO(this%%, p_eventObject%%, p_eventListenerInterface%%)
+DEF FNCompleteMotionGestureInputEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface(this%%, p_eventObject%%, p_eventListenerInterface%%)
   LOCAL l_eventObject%%, l_eventListenerInterface%%, l_completeMotionGestureInputEventListenerInterface%%, jt_0%%
   l_eventObject%% = p_eventObject%%
   l_eventListenerInterface%% = p_eventListenerInterface%%

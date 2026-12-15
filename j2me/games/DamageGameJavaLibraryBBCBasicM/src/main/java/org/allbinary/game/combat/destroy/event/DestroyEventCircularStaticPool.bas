@@ -43,7 +43,7 @@ DEF FNDestroyEventCircularStaticPool__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNDestroyEventCircularStaticPool__m_init_1__pO(this%%, p_combatGameCanvas%%)
+DEF FNDestroyEventCircularStaticPool__m_init_1__pO__xAllBinaryGameCanvas(this%%, p_combatGameCanvas%%)
   LOCAL l_combatGameCanvas%%, jt_0%%, jt_1%%, jt_2%%
   l_combatGameCanvas%% = p_combatGameCanvas%%
   jt_0%% = FNDestroyEventCircularStaticPool__uget_EVENT_POOL(this%%)
@@ -53,7 +53,7 @@ DEF FNDestroyEventCircularStaticPool__m_init_1__pO(this%%, p_combatGameCanvas%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNDestroyEventCircularStaticPool__m_getInstanceForLayer_1__pO(this%%, p_layerInterface%%)
+DEF FNDestroyEventCircularStaticPool__m_getInstanceForLayer_1__pO__xAllBinaryLayer(this%%, p_layerInterface%%)
   LOCAL l_layerInterface%%, l_destroyedEvent%%
   l_layerInterface%% = p_layerInterface%%
   l_destroyedEvent%% = FNjm_getNextInstance_0(FNDestroyEventCircularStaticPool__uget_EVENT_POOL(this%%))

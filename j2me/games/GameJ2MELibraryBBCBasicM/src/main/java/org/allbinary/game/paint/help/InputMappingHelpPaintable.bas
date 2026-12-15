@@ -96,9 +96,9 @@ DEF FNInputMappingHelpPaintable__new_3(p_gameInputMappingArray%%, p_backgroundBa
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNInputMappingHelpPaintable__m_updateMeasurement_1__pO(this%%, p_graphics%%)
+DEF FNInputMappingHelpPaintable__m_updateMeasurement_1__pO__xGraphics(this%%, p_graphics%%)
   LOCAL l_graphics%%, l_font%%, l_updateMyFontProperties%%, l_stringMaker%%, l_inputInfo%%, l_size%%, l_list%%, l_keyMappings%%, l_actionString%%, l_input%%, l_size2%%, l_index%%
-  LOCAL jfirst_N73813%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%, l_index2%%, jfirst_N74608%%, jt_12%%, jt_13%%, jt_14%%
+  LOCAL jfirst_N72412%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%, l_index2%%, jfirst_N73207%%, jt_12%%, jt_13%%, jt_14%%
   LOCAL jt_15%%, jt_16%%, jt_17%%, jt_18%%, jt_19%%, jt_20%%, jt_21%%, jt_22%%, jt_23%%, jt_24%%, jt_25%%, jt_26%%
   l_graphics%% = p_graphics%%
   l_font%% = FNjm_getFont_0(l_graphics%%)
@@ -129,12 +129,12 @@ DEF FNInputMappingHelpPaintable__m_updateMeasurement_1__pO(this%%, p_graphics%%)
   l_input%% = 0
   l_size2%% = 0
   l_index%% = 0
-  jfirst_N73813%% = TRUE
+  jfirst_N72412%% = TRUE
   REPEAT
-    IF (NOT jfirst_N73813%%) THEN
+    IF (NOT jfirst_N72412%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N73813%% = FALSE
+    jfirst_N72412%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     l_list%% = FNjr_aget(FNInputMappingHelpPaintable__uget_keyMappingArray(this%%), l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -173,12 +173,12 @@ DEF FNInputMappingHelpPaintable__m_updateMeasurement_1__pO(this%%, p_graphics%%)
     jv%% = FNjr_aset(FNjgetf_sepWidthArray(l_updateMyFontProperties%%), l_index%%, FNjr_newArray(l_size2%%))
     IF (jexc%% <> 0) THEN EXIT REPEAT
     l_index2%% = 0
-    jfirst_N74608%% = TRUE
+    jfirst_N73207%% = TRUE
     REPEAT
-      IF (NOT jfirst_N74608%%) THEN
+      IF (NOT jfirst_N73207%%) THEN
         l_index2%% = FNji((l_index2%% + 1))
       ENDIF
-      jfirst_N74608%% = FALSE
+      jfirst_N73207%% = FALSE
       IF (NOT (l_index2%% < l_size2%%)) THEN EXIT REPEAT
       l_input%% = FNjr_aget(FNjgetf_objectArray(l_list%%), l_index2%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -228,10 +228,10 @@ DEF FNInputMappingHelpPaintable__m_updateMeasurement_1__pO(this%%, p_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNInputMappingHelpPaintable__m_update_2__pOO(this%%, p_selectedGameKey%%, p_selectedInput%%)
+DEF FNInputMappingHelpPaintable__m_update_2__pOO__xGameKey_Input(this%%, p_selectedGameKey%%, p_selectedInput%%)
   LOCAL l_selectedGameKey%%, l_selectedInput%%, l_stringMaker%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%, l_gameKeyMapping%%
-  LOCAL l_size%%, l_keyInfo%%, l_keyMappingArray%%, l_actionBasicColor%%, l_inputBasicColorArray%%, l_gameInputMapping%%, l_gameKey%%, l_list%%, l_index%%, jfirst_N76295%%
-  LOCAL l_size2%%, l_index2%%, jfirst_N76523%%, jt_12%%, jt_13%%, jt_14%%, jt_15%%, jt_16%%, jt_17%%, jt_18%%, jt_19%%, jt_20%%, l_indexOfSelectedInput%%, jt_21%%, jt_22%%
+  LOCAL l_size%%, l_keyInfo%%, l_keyMappingArray%%, l_actionBasicColor%%, l_inputBasicColorArray%%, l_gameInputMapping%%, l_gameKey%%, l_list%%, l_index%%, jfirst_N74894%%
+  LOCAL l_size2%%, l_index2%%, jfirst_N75122%%, jt_12%%, jt_13%%, jt_14%%, jt_15%%, jt_16%%, jt_17%%, jt_18%%, jt_19%%, jt_20%%, l_indexOfSelectedInput%%, jt_21%%, jt_22%%
   LOCAL jt_23%%, jt_24%%, jt_25%%, jt_26%%, jt_27%%, jt_28%%, jt_29%%
   l_selectedGameKey%% = p_selectedGameKey%%
   l_selectedInput%% = p_selectedInput%%
@@ -266,12 +266,12 @@ DEF FNInputMappingHelpPaintable__m_update_2__pOO(this%%, p_selectedGameKey%%, p_
   l_gameKey%% = 0
   l_list%% = 0
   l_index%% = 0
-  jfirst_N76295%% = TRUE
+  jfirst_N74894%% = TRUE
   REPEAT
-    IF (NOT jfirst_N76295%%) THEN
+    IF (NOT jfirst_N74894%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N76295%% = FALSE
+    jfirst_N74894%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     l_gameInputMapping%% = FNjr_aget(FNInputMappingHelpPaintable__uget_gameInputMappingArray(this%%), l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -284,12 +284,12 @@ DEF FNInputMappingHelpPaintable__m_update_2__pOO(this%%, p_selectedGameKey%%, p_
     jv%% = FNjr_aset(l_inputBasicColorArray%%, l_index%%, FNjr_newArray(l_size2%%))
     IF (jexc%% <> 0) THEN EXIT REPEAT
     l_index2%% = 0
-    jfirst_N76523%% = TRUE
+    jfirst_N75122%% = TRUE
     REPEAT
-      IF (NOT jfirst_N76523%%) THEN
+      IF (NOT jfirst_N75122%%) THEN
         l_index2%% = FNji((l_index2%% + 1))
       ENDIF
-      jfirst_N76523%% = FALSE
+      jfirst_N75122%% = FALSE
       IF (NOT (l_index2%% < l_size2%%)) THEN EXIT REPEAT
       jv%% = FNjr_aset(FNjr_aget(l_inputBasicColorArray%%, l_index%%), l_index2%%, FNInputMappingHelpPaintable__uget_basicColor(this%%))
       IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -343,13 +343,13 @@ DEF FNInputMappingHelpPaintable__m_update_2__pOO(this%%, p_selectedGameKey%%, p_
   jv%% = FNInputMappingHelpPaintable__uset_keyMappingArray(this%%, l_keyMappingArray%%)
   jv%% = FNInputMappingHelpPaintable__uset_actionBasicColor(this%%, l_actionBasicColor%%)
   jv%% = FNInputMappingHelpPaintable__uset_inputBasicColorArray(this%%, l_inputBasicColorArray%%)
-  jv%% = FNHelpPaintable__m_setInputInfoP_1__hA(this%%, l_keyInfo%%)
+  jv%% = FNHelpPaintable__m_setInputInfoP_1__hA__xStringA(this%%, l_keyInfo%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNInputMappingHelpPaintable__uset_myFontProcessor(this%%, FNInputMappingHelpPaintable__uget_updateMyFontProcessor(this%%))
   = 0
 = 0
-DEF FNInputMappingHelpPaintable__m_get_1__pO(this%%, p_keyList%%)
-  LOCAL l_keyList%%, l_stringBuffer%%, l_key%%, l_size%%, l_index%%, jfirst_N77712%%
+DEF FNInputMappingHelpPaintable__m_get_1__pO__xBasicArrayList(this%%, p_keyList%%)
+  LOCAL l_keyList%%, l_stringBuffer%%, l_key%%, l_size%%, l_index%%, jfirst_N76311%%
   l_keyList%% = p_keyList%%
   l_stringBuffer%% = FNStringMaker__new_0
   IF (jexc%% <> 0) THEN = 0
@@ -357,12 +357,12 @@ DEF FNInputMappingHelpPaintable__m_get_1__pO(this%%, p_keyList%%)
   l_size%% = FNjm_size_0(l_keyList%%)
   IF (jexc%% <> 0) THEN = 0
   l_index%% = 0
-  jfirst_N77712%% = TRUE
+  jfirst_N76311%% = TRUE
   REPEAT
-    IF (NOT jfirst_N77712%%) THEN
+    IF (NOT jfirst_N76311%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N77712%% = FALSE
+    jfirst_N76311%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     l_key%% = FNjr_aget(FNjgetf_objectArray(l_keyList%%), l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -387,9 +387,9 @@ DEF FNInputMappingHelpPaintable__m_get_1__pO(this%%, p_keyList%%)
   = FNjm_toString_0(l_stringBuffer%%)
   = 0
 = 0
-DEF FNInputMappingHelpPaintable__m_paint_1__pO(this%%, p_graphics%%)
+DEF FNInputMappingHelpPaintable__m_paint_1__pO__xGraphics(this%%, p_graphics%%)
   LOCAL l_graphics%%, l_halfWidth%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, l_inputInfo%%, l_size%%, l_y%%, l_deltaX%%, l_size2%%, l_actionString%%
-  LOCAL l_input%%, l_list%%, l_sep%%, l_beginWidth%%, l_index%%, jfirst_N78746%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%, jt_12%%, jt_13%%, l_index2%%, jfirst_N79208%%, jt_14%%
+  LOCAL l_input%%, l_list%%, l_sep%%, l_beginWidth%%, l_index%%, jfirst_N77345%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%, jt_12%%, jt_13%%, l_index2%%, jfirst_N77807%%, jt_14%%
   LOCAL jt_15%%, jt_16%%, jt_17%%, jt_18%%, jt_19%%, jt_20%%, jt_21%%, jt_22%%, jt_23%%, jt_24%%, jt_25%%, jt_26%%, jt_27%%, jt_28%%, jt_29%%, jt_30%%, jt_31%%, jt_32%%
   l_graphics%% = p_graphics%%
   jv%% = FNjm_process_1__hO__xGraphics(FNInputMappingHelpPaintable__uget_myFontProcessor(this%%), l_graphics%%)
@@ -419,12 +419,12 @@ DEF FNInputMappingHelpPaintable__m_paint_1__pO(this%%, p_graphics%%)
   l_sep%% = 0
   l_beginWidth%% = 0
   l_index%% = 0
-  jfirst_N78746%% = TRUE
+  jfirst_N77345%% = TRUE
   REPEAT
-    IF (NOT jfirst_N78746%%) THEN
+    IF (NOT jfirst_N77345%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N78746%% = FALSE
+    jfirst_N77345%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     l_y%% = FNji((FNji((l_index%% + 3)) * FNjgetf_charHeight(FNInputMappingHelpPaintable__uget_updateMyFontProperties(this%%))))
     l_deltaX%% = 0
@@ -449,12 +449,12 @@ DEF FNInputMappingHelpPaintable__m_paint_1__pO(this%%, p_graphics%%)
     l_deltaX%% = FNji((l_deltaX%% + FNjr_aget(FNjgetf_actionStringDeltaXArray(FNInputMappingHelpPaintable__uget_updateMyFontProperties(this%%)), l_index%%)))
     IF (jexc%% <> 0) THEN EXIT REPEAT
     l_index2%% = 0
-    jfirst_N79208%% = TRUE
+    jfirst_N77807%% = TRUE
     REPEAT
-      IF (NOT jfirst_N79208%%) THEN
+      IF (NOT jfirst_N77807%%) THEN
         l_index2%% = FNji((l_index2%% + 1))
       ENDIF
-      jfirst_N79208%% = FALSE
+      jfirst_N77807%% = FALSE
       IF (NOT (l_index2%% < l_size2%%)) THEN EXIT REPEAT
       l_input%% = FNjr_aget(FNjgetf_objectArray(l_list%%), l_index2%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT

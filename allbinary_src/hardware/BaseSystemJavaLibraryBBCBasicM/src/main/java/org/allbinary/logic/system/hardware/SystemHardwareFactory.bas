@@ -47,7 +47,7 @@ DEF FNSystemHardwareFactory__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNSystemHardwareFactory__m_getInstance_1__pO(this%%, p_operatingSystemInterface%%)
+DEF FNSystemHardwareFactory__m_getInstance_1__pO__xGenericOperatingSystem(this%%, p_operatingSystemInterface%%)
   LOCAL l_operatingSystemInterface%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%, l_e%%, jt_9%%, jt_10%%, jt_11%%, jt_12%%, jt_13%%, jt_14%%
   l_operatingSystemInterface%% = p_operatingSystemInterface%%
   REPEAT

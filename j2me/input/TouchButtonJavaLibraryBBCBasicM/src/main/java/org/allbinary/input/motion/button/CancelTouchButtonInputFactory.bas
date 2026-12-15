@@ -34,7 +34,7 @@ DEF FNCancelTouchButtonInputFactory__s_getInstance_0
   = 0
 = 0
 DEF FNCancelTouchButtonInputFactory__init_0(this%%)
-  LOCAL l_basicTouchInputFactory%%, l_index%%, jfirst_N67580%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%, jt_12%%
+  LOCAL l_basicTouchInputFactory%%, l_index%%, jfirst_N67159%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%, jt_12%%
   LOCAL jt_13%%, jt_14%%, jt_15%%, jt_16%%, jt_17%%, jt_18%%, jt_19%%
   jv%% = FNObject__init_0(this%%)
   IF (jexc%% <> 0) THEN = 0
@@ -42,12 +42,12 @@ DEF FNCancelTouchButtonInputFactory__init_0(this%%)
   l_basicTouchInputFactory%% = FNBasicTouchInputFactory__s_getInstance_0
   IF (jexc%% <> 0) THEN = 0
   l_index%% = FNji((FNjr_alen(FNCancelTouchButtonInputFactory__uget_cancelInputArray(this%%)) - 1))
-  jfirst_N67580%% = TRUE
+  jfirst_N67159%% = TRUE
   REPEAT
-    IF (NOT jfirst_N67580%%) THEN
+    IF (NOT jfirst_N67159%%) THEN
       l_index%% = FNji((l_index%% - 1))
     ENDIF
-    jfirst_N67580%% = FALSE
+    jfirst_N67159%% = FALSE
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
     jv%% = FNjr_aset(FNCancelTouchButtonInputFactory__uget_cancelInputArray(this%%), l_index%%, FNjgetf_NONE(l_basicTouchInputFactory%%))
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -91,7 +91,7 @@ DEF FNCancelTouchButtonInputFactory__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNCancelTouchButtonInputFactory__m_getCancel_1__pO(this%%, p_touchButtonInput%%)
+DEF FNCancelTouchButtonInputFactory__m_getCancel_1__pO__xTouchButtonInput(this%%, p_touchButtonInput%%)
   LOCAL l_touchButtonInput%%
   l_touchButtonInput%% = p_touchButtonInput%%
   = FNjr_aget(FNCancelTouchButtonInputFactory__uget_cancelInputArray(this%%), FNjm_getSourceId_0(l_touchButtonInput%%))

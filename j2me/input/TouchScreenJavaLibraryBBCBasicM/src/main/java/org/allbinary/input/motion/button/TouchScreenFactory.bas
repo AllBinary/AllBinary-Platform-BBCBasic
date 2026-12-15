@@ -103,7 +103,7 @@ DEF FNTouchScreenFactory__m_isMultiTouchDistinct_0(this%%)
   = FNTouchScreenFactory__uget_multiTouchDistinct(this%%)
   = 0
 = 0
-DEF FNTouchScreenFactory__m_setTouchScreenType_1__pO(this%%, p_touchScreenType%%)
+DEF FNTouchScreenFactory__m_setTouchScreenType_1__pO__xTouchScreenType(this%%, p_touchScreenType%%)
   LOCAL l_touchScreenType%%
   l_touchScreenType%% = p_touchScreenType%%
   jv%% = FNTouchScreenFactory__uset_touchScreenType(this%%, l_touchScreenType%%)

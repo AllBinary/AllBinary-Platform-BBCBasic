@@ -32,7 +32,7 @@ DEF FNShakeAnimationListener__m_onMediumShakeEvent_0(this%%)
 DEF FNShakeAnimationListener__m_onLargeShakeEvent_0(this%%)
   = 0
 = 0
-DEF FNShakeAnimationListener__m_onShakeEvent_1__pO(this%%, p_shakeEvent%%)
+DEF FNShakeAnimationListener__m_onShakeEvent_1__pO__xShakeEvent(this%%, p_shakeEvent%%)
   LOCAL l_shakeEvent%%
   l_shakeEvent%% = p_shakeEvent%%
   = 0

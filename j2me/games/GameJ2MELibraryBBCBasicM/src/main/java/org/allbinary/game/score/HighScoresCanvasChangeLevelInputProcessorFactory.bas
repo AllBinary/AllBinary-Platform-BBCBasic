@@ -23,7 +23,7 @@ DEF FNHighScoresCanvasChangeLevelInputProcessorFactory__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNHighScoresCanvasChangeLevelInputProcessorFactory__m_getInstance_1__pO(this%%, p_highScoresCanvas%%)
+DEF FNHighScoresCanvasChangeLevelInputProcessorFactory__m_getInstance_1__pO__xHighScoresCanvas(this%%, p_highScoresCanvas%%)
   LOCAL l_highScoresCanvas%%
   l_highScoresCanvas%% = p_highScoresCanvas%%
   = FNHighScoresCanvasLevelChangeInputProcessor__new_1(l_highScoresCanvas%%)

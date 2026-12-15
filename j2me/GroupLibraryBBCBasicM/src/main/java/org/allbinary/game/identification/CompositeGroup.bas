@@ -37,7 +37,7 @@ DEF FNCompositeGroup__m_clear_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNCompositeGroup__m_add_1__pO(this%%, p_groupInterface%%)
+DEF FNCompositeGroup__m_add_1__pO__xGroup(this%%, p_groupInterface%%)
   LOCAL l_groupInterface%%, l_commonStrings%%, l_groupCommonFactory%%, l_stringBuffer%%
   l_groupInterface%% = p_groupInterface%%
   l_commonStrings%% = FNCommonStrings__s_getInstance_0
@@ -60,7 +60,7 @@ DEF FNCompositeGroup__m_add_1__pO(this%%, p_groupInterface%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNCompositeGroup__m_isInGroup_1__pO(this%%, p_groupInterface%%)
+DEF FNCompositeGroup__m_isInGroup_1__pO__xGroup(this%%, p_groupInterface%%)
   LOCAL l_groupInterface%%
   l_groupInterface%% = p_groupInterface%%
   IF (FNjm_contains_1__hO__xGroup(FNCompositeGroup__uget_list(this%%), l_groupInterface%%) <> 0) THEN

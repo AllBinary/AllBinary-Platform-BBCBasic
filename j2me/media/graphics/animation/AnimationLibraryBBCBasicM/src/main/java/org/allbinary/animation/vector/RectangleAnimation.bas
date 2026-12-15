@@ -36,7 +36,7 @@ DEF FNRectangleAnimation__new_3(p_width%%, p_height%%, p_basicColor%%)
 DEF FNRectangleAnimation__m_nextFrame_0(this%%)
   = 0
 = 0
-DEF FNRectangleAnimation__m_paintXY_3__pOII(this%%, p_graphics%%, p_x%%, p_y%%)
+DEF FNRectangleAnimation__m_paintXY_3__pOII__xGraphics_int_int(this%%, p_graphics%%, p_x%%, p_y%%)
   LOCAL l_graphics%%, l_x%%, l_y%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%
   l_graphics%% = p_graphics%%
   l_x%% = p_x%%
@@ -67,7 +67,7 @@ DEF FNRectangleAnimation__m_getBasicColorP_0(this%%)
   = FNAnimation__m_getBasicColorP_0(this%%)
   = 0
 = 0
-DEF FNRectangleAnimation__m_setBasicColorP_1__pO(this%%, p_basicColor%%)
+DEF FNRectangleAnimation__m_setBasicColorP_1__pO__xBasicColor(this%%, p_basicColor%%)
   LOCAL l_basicColor%%
   l_basicColor%% = p_basicColor%%
   jv%% = FNAnimation__m_setBasicColorP_1__hO__xBasicColor(this%%, l_basicColor%%)

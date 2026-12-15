@@ -40,12 +40,12 @@ DEF FNNoPlayerGameInput__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNNoPlayerGameInput__m_onDownGameKeyEvent_1__pO(this%%, p_gameKeyEvent%%)
+DEF FNNoPlayerGameInput__m_onDownGameKeyEvent_1__pO__xGameKeyEvent(this%%, p_gameKeyEvent%%)
   LOCAL l_gameKeyEvent%%
   l_gameKeyEvent%% = p_gameKeyEvent%%
   = 0
 = 0
-DEF FNNoPlayerGameInput__m_onUpGameKeyEvent_1__pO(this%%, p_gameKeyEvent%%)
+DEF FNNoPlayerGameInput__m_onUpGameKeyEvent_1__pO__xGameKeyEvent(this%%, p_gameKeyEvent%%)
   LOCAL l_gameKeyEvent%%
   l_gameKeyEvent%% = p_gameKeyEvent%%
   = 0

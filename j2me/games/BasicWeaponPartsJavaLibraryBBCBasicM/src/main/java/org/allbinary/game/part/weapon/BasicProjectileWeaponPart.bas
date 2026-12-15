@@ -74,7 +74,7 @@ DEF FNBasicProjectileWeaponPart__new_6(p_animationInterface%%, p_sourceLayerInte
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNBasicProjectileWeaponPart__m_processScore_5__pOIIOO(this%%, p_allbinaryLayerManager%%, p_angle%%, p_otherAngle%%, p_weaponProperties%%, p_scoreableInterface%%)
+DEF FNBasicProjectileWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerManager_short_short_WeaponProperties_ScoreableInterface(this%%, p_allbinaryLayerManager%%, p_angle%%, p_otherAngle%%, p_weaponProperties%%, p_scoreableInterface%%)
   LOCAL l_allbinaryLayerManager%%, l_angle%%, l_otherAngle%%, l_weaponProperties%%, l_scoreableInterface%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%
   LOCAL jt_8%%, jt_9%%, jt_10%%, jt_11%%, jt_12%%, jt_13%%, jt_14%%, jt_15%%, l_weaponLayer%%
   l_allbinaryLayerManager%% = p_allbinaryLayerManager%%
@@ -100,7 +100,7 @@ DEF FNBasicProjectileWeaponPart__m_processScore_5__pOIIOO(this%%, p_allbinaryLay
   jt_7%% = l_scoreableInterface%%
   l_weaponLayer%% = FNjm_getInstanceWeaponLayer_8__hUIIIIIOO(jt_8%%, jt_9%%, jt_10%%, jt_11%%, jt_12%%, jt_13%%, jt_14%%, jt_15%%, jt_7%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_append_1(l_allbinaryLayerManager%%, FNjr_strOf(l_weaponLayer%%))
+  jv%% = FNjm_append_1__hO__xWeaponLayer(l_allbinaryLayerManager%%, l_weaponLayer%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

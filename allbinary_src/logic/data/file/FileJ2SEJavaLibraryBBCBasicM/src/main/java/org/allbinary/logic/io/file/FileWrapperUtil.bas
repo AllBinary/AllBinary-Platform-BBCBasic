@@ -24,25 +24,27 @@ DEF FNFileWrapperUtil__new_0
   = this%%
 = 0
 DEF FNFileWrapperUtil__s_wrapFiles_1__pA(p_files%%)
-  LOCAL l_files%%, l_abFileArray%%, l_index%%, jfirst_N67319%%, jt_0%%, l_e%%
+  LOCAL l_files%%, l_abFileArray%%, l_index%%, jfirst_N66317%%, jreturn_N66484%%, jt_0%%, l_e%%
   jv%% = FNFileWrapperUtil__clinit
   l_files%% = p_files%%
   REPEAT
     l_abFileArray%% = FNjr_newArray(FNjr_alen(l_files%%))
     IF (jexc%% <> 0) THEN EXIT REPEAT
     l_index%% = FNji((FNjr_alen(l_files%%) - 1))
-    jfirst_N67319%% = TRUE
+    jfirst_N66317%% = TRUE
     REPEAT
-      IF (NOT jfirst_N67319%%) THEN
+      IF (NOT jfirst_N66317%%) THEN
         l_index%% = FNji((l_index%% - 1))
       ENDIF
-      jfirst_N67319%% = FALSE
+      jfirst_N66317%% = FALSE
       IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
       jv%% = FNjr_aset(l_abFileArray%%, l_index%%, FNAbFile__new_1(FNjr_aget(l_files%%, l_index%%)))
       IF (jexc%% <> 0) THEN EXIT REPEAT
     UNTIL FALSE
     IF (jexc%% <> 0) THEN EXIT REPEAT
-    = l_abFileArray%%
+    jreturn_N66484%% = l_abFileArray%%
+    IF (jexc%% <> 0) THEN EXIT REPEAT
+    = jreturn_N66484%%
     EXIT REPEAT
   UNTIL FALSE
   jt_0%% = (jexc%% <> 0)
@@ -60,11 +62,13 @@ DEF FNFileWrapperUtil__s_wrapFiles_1__pA(p_files%%)
   = 0
 = 0
 DEF FNFileWrapperUtil__s_wrapFile_1__pO(p_file%%)
-  LOCAL l_file%%, jt_0%%, l_e%%
+  LOCAL l_file%%, jreturn_N66676%%, jt_0%%, l_e%%
   jv%% = FNFileWrapperUtil__clinit
   l_file%% = p_file%%
   REPEAT
-    = FNAbFile__new_1(l_file%%)
+    jreturn_N66676%% = FNAbFile__new_1(l_file%%)
+    IF (jexc%% <> 0) THEN EXIT REPEAT
+    = jreturn_N66676%%
     EXIT REPEAT
   UNTIL FALSE
   jt_0%% = (jexc%% <> 0)

@@ -31,7 +31,7 @@ DEF FNLifeLayerCircularStaticPool__new_2(p_allbinaryLayerFactoryInterface%%, p_t
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNLifeLayerCircularStaticPool__m_visit_1__pO(this%%, p_sourceLayerInterface%%)
+DEF FNLifeLayerCircularStaticPool__m_visit_1__pO__xAllBinaryLayer(this%%, p_sourceLayerInterface%%)
   LOCAL l_sourceLayerInterface%%, l_lifeLayer%%, l_lifeInterfaceCompositeInterface%%, l_lifeInterface%%
   l_sourceLayerInterface%% = p_sourceLayerInterface%%
   l_lifeLayer%% = FNjm_getNextInstance_0(this%%)

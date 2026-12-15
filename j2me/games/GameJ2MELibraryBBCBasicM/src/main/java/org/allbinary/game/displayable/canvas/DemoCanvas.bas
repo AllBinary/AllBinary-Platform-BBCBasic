@@ -174,14 +174,14 @@ DEF FNDemoCanvas__new_7(p_abeClientInformation%%, p_commandListener%%, p_highSco
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNDemoCanvas__m_onEvent_1__pO(this%%, p_eventObject%%)
+DEF FNDemoCanvas__m_onEvent_1__pO__xAllBinaryEventObject(this%%, p_eventObject%%)
   LOCAL l_eventObject%%
   l_eventObject%% = p_eventObject%%
   jv%% = FNForcedLogUtil__s_log_2__hSO(FNjgetf_PERFORMANCE_MESSAGE(FNEventStrings__s_getInstance_0), this%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNDemoCanvas__m_onDisplayChangeEvent_1__pO(this%%, p_displayChangeEvent%%)
+DEF FNDemoCanvas__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent(this%%, p_displayChangeEvent%%)
   LOCAL l_displayChangeEvent%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%, l_scrollSelectionForm%%, l_formType%%, l_rectangle%%, jt_9%%, l_e%%
   LOCAL jt_10%%, jt_11%%, jt_12%%, jt_13%%, jt_14%%, jt_15%%
   l_displayChangeEvent%% = p_displayChangeEvent%%
@@ -299,8 +299,8 @@ DEF FNDemoCanvas__m_getCustomCommands_0(this%%)
   ENDIF
   = 0
 = 0
-DEF FNDemoCanvas__m_initCommands_1__pO(this%%, p_cmdListener%%)
-  LOCAL l_cmdListener%%, l_commandArray%%, l_size%%, l_index%%, jfirst_N106765%%
+DEF FNDemoCanvas__m_initCommands_1__pO__xCommandListener(this%%, p_cmdListener%%)
+  LOCAL l_cmdListener%%, l_commandArray%%, l_size%%, l_index%%, jfirst_N106842%%
   l_cmdListener%% = p_cmdListener%%
   jv%% = FNjm_removeAllCommands_0(this%%)
   IF (jexc%% <> 0) THEN = 0
@@ -308,12 +308,12 @@ DEF FNDemoCanvas__m_initCommands_1__pO(this%%, p_cmdListener%%)
   IF (jexc%% <> 0) THEN = 0
   l_size%% = FNjr_alen(l_commandArray%%)
   l_index%% = 0
-  jfirst_N106765%% = TRUE
+  jfirst_N106842%% = TRUE
   REPEAT
-    IF (NOT jfirst_N106765%%) THEN
+    IF (NOT jfirst_N106842%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N106765%% = FALSE
+    jfirst_N106842%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     jv%% = FNjm_addCommand_1__hO__xCommand(this%%, FNjr_aget(l_commandArray%%, l_index%%))
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -329,11 +329,11 @@ DEF FNDemoCanvas__m_initPostPaint_0(this%%)
   = 0
 = 0
 DEF FNDemoCanvas__m_mediaInit_0(this%%)
-  jv%% = FNAllBinaryMediaManager__s_init_1__hU(FNEarlySoundsFactory__s_getInstance_0)
+  jv%% = FNAllBinaryMediaManager__s_init_1__hU__xEarlySoundsFactory(FNEarlySoundsFactory__s_getInstance_0)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNDemoCanvas__m_itemStateChanged_1__pO(this%%, p_item%%)
+DEF FNDemoCanvas__m_itemStateChanged_1__pO__xLcduiItem(this%%, p_item%%)
   LOCAL l_item%%
   l_item%% = p_item%%
   jv%% = FNForcedLogUtil__s_log_2__hSO(FNjgetf_NOT_IMPLEMENTED(FNDemoCanvas__uget_commonStrings(this%%)), this%%)
@@ -589,7 +589,7 @@ DEF FNDemoCanvas__m_isGameOver_0(this%%)
   = 0
   = 0
 = 0
-DEF FNDemoCanvas__m_setLoadStateHashtable_1__pO(this%%, p_hashtable%%)
+DEF FNDemoCanvas__m_setLoadStateHashtable_1__pO__xABHashtable(this%%, p_hashtable%%)
   LOCAL l_hashtable%%
   l_hashtable%% = p_hashtable%%
   jv%% = FNjm_putF_3__hSOS(FNDemoCanvas__uget_logUtil(this%%), FNjr_str(jls_fc55ec9ed20fca8a%%), this%%, FNjr_str(jls_06a31f00305967e0%%))
@@ -613,7 +613,7 @@ DEF FNDemoCanvas__m_setHighScoreSubmitted_1__pZ(this%%, p_isNotUsed%%)
   l_isNotUsed%% = p_isNotUsed%%
   = 0
 = 0
-DEF FNDemoCanvas__m_paint_1__pO(this%%, p_graphics%%)
+DEF FNDemoCanvas__m_paint_1__pO__xGraphics(this%%, p_graphics%%)
   LOCAL l_graphics%%
   l_graphics%% = p_graphics%%
   jv%% = FNjm_paint_1__hO__xGraphics(FNDemoCanvas__uget_paintableInterface(this%%), l_graphics%%)
@@ -632,7 +632,7 @@ DEF FNDemoCanvas__m_paint_1__pO(this%%, p_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNDemoCanvas__m_paintThreed_1__pO(this%%, p_graphics%%)
+DEF FNDemoCanvas__m_paintThreed_1__pO__xGraphics(this%%, p_graphics%%)
   LOCAL l_graphics%%
   l_graphics%% = p_graphics%%
   jv%% = FNjm_paintThreed_1__hO__xGraphics(FNDemoCanvas__uget_paintableInterface(this%%), l_graphics%%)
@@ -1152,7 +1152,7 @@ DEF FNDemoCanvas__m_end_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNDemoCanvas__m_setGameState_1__pO(this%%, p_gameState%%)
+DEF FNDemoCanvas__m_setGameState_1__pO__xGameState(this%%, p_gameState%%)
   LOCAL l_gameState%%
   l_gameState%% = p_gameState%%
   = 0
@@ -1196,7 +1196,7 @@ DEF FNDemoCanvas__m_getRealHighScoresPaintable_0(this%%)
   = FNDemoCanvas__uget_realHighScoresPaintable(this%%)
   = 0
 = 0
-DEF FNDemoCanvas__m_setSpecialAnimationInterface_1__pO(this%%, p_specialAnimationInterface%%)
+DEF FNDemoCanvas__m_setSpecialAnimationInterface_1__pO__xSpecialAnimation(this%%, p_specialAnimationInterface%%)
   LOCAL l_specialAnimationInterface%%
   l_specialAnimationInterface%% = p_specialAnimationInterface%%
   jv%% = FNjm_setFrame_1__hI(l_specialAnimationInterface%%, 0)
@@ -1208,7 +1208,7 @@ DEF FNDemoCanvas__m_getSpecialAnimationInterface_0(this%%)
   = FNDemoCanvas__uget_specialAnimationInterface(this%%)
   = 0
 = 0
-DEF FNDemoCanvas__m_setPaintableInterface_1__pO(this%%, p_paintableInterface%%)
+DEF FNDemoCanvas__m_setPaintableInterface_1__pO__xPaintableInterface(this%%, p_paintableInterface%%)
   LOCAL l_paintableInterface%%
   l_paintableInterface%% = p_paintableInterface%%
   jv%% = FNDemoCanvas__uset_paintableInterface(this%%, l_paintableInterface%%)
@@ -1218,7 +1218,7 @@ DEF FNDemoCanvas__m_getPaintableInterface_0(this%%)
   = FNDemoCanvas__uget_paintableInterface(this%%)
   = 0
 = 0
-DEF FNDemoCanvas__m_setDefaultPaintableInterface_1__pO(this%%, p_defaultPaintableInterface%%)
+DEF FNDemoCanvas__m_setDefaultPaintableInterface_1__pO__xPaintable(this%%, p_defaultPaintableInterface%%)
   LOCAL l_defaultPaintableInterface%%
   l_defaultPaintableInterface%% = p_defaultPaintableInterface%%
   jv%% = FNDemoCanvas__uset_defaultPaintableInterface(this%%, l_defaultPaintableInterface%%)
@@ -1232,7 +1232,7 @@ DEF FNDemoCanvas__m_getHighScoresFactoryInterface_0(this%%)
   = FNDemoCanvas__uget_highScoresFactoryInterface(this%%)
   = 0
 = 0
-DEF FNDemoCanvas__m_setMenuInputProcessor_1__pO(this%%, p_menuInputProcessor%%)
+DEF FNDemoCanvas__m_setMenuInputProcessor_1__pO__xBasicMenuInputProcessor(this%%, p_menuInputProcessor%%)
   LOCAL l_menuInputProcessor%%
   l_menuInputProcessor%% = p_menuInputProcessor%%
   jv%% = FNDemoCanvas__uset_menuInputProcessor(this%%, l_menuInputProcessor%%)
@@ -1246,7 +1246,7 @@ DEF FNDemoCanvas__m_getMenuForm_0(this%%)
   = FNDemoCanvas__uget_menuForm(this%%)
   = 0
 = 0
-DEF FNDemoCanvas__m_setMenuForm_1__pO(this%%, p_menuForm%%)
+DEF FNDemoCanvas__m_setMenuForm_1__pO__xScrollSelectionForm(this%%, p_menuForm%%)
   LOCAL l_menuForm%%
   l_menuForm%% = p_menuForm%%
   jv%% = FNDemoCanvas__uset_menuForm(this%%, l_menuForm%%)
@@ -1260,7 +1260,7 @@ DEF FNDemoCanvas__m_getOverlayPaintable_0(this%%)
   = FNDemoCanvas__uget_overlayPaintable(this%%)
   = 0
 = 0
-DEF FNDemoCanvas__m_setBasicGameDemoPaintable_1__pO(this%%, p_basicGameDemoPaintable%%)
+DEF FNDemoCanvas__m_setBasicGameDemoPaintable_1__pO__xStatePaintable(this%%, p_basicGameDemoPaintable%%)
   LOCAL l_basicGameDemoPaintable%%
   l_basicGameDemoPaintable%% = p_basicGameDemoPaintable%%
   jv%% = FNDemoCanvas__uset_basicGameDemoPaintable(this%%, l_basicGameDemoPaintable%%)

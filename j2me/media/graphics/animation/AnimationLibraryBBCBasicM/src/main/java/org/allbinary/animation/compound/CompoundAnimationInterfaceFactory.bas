@@ -31,18 +31,18 @@ DEF FNCompoundAnimationInterfaceFactory__new_2(p_basicAnimationInterfaceFactoryI
   = this%%
 = 0
 DEF FNCompoundAnimationInterfaceFactory__m_getInstance_1__pI(this%%, p_instanceId%%)
-  LOCAL l_instanceId%%, l_size%%, l_animationInterfaceArray%%, l_index%%, jfirst_N67160%%, jt_0%%, jt_1%%, jt_2%%
+  LOCAL l_instanceId%%, l_size%%, l_animationInterfaceArray%%, l_index%%, jfirst_N66682%%, jt_0%%, jt_1%%, jt_2%%
   l_instanceId%% = p_instanceId%%
   l_size%% = FNjr_alen(FNCompoundAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArrayP(this%%))
   l_animationInterfaceArray%% = FNjm_createArray_1__hI(this%%, l_size%%)
   IF (jexc%% <> 0) THEN = 0
   l_index%% = 0
-  jfirst_N67160%% = TRUE
+  jfirst_N66682%% = TRUE
   REPEAT
-    IF (NOT jfirst_N67160%%) THEN
+    IF (NOT jfirst_N66682%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N67160%% = FALSE
+    jfirst_N66682%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     jt_1%% = l_animationInterfaceArray%%
     jt_2%% = l_index%%
@@ -51,7 +51,7 @@ DEF FNCompoundAnimationInterfaceFactory__m_getInstance_1__pI(this%%, p_instanceI
     IF (jexc%% <> 0) THEN EXIT REPEAT
   UNTIL FALSE
   IF (jexc%% <> 0) THEN = 0
-  = FNjm_createAnimation_1__hA(this%%, l_animationInterfaceArray%%)
+  = FNjm_createAnimation_1__hA__xAnimationA(this%%, l_animationInterfaceArray%%)
   = 0
 = 0
 DEF FNCompoundAnimationInterfaceFactory__m_createArray_1__pI(this%%, p_size%%)
@@ -60,7 +60,7 @@ DEF FNCompoundAnimationInterfaceFactory__m_createArray_1__pI(this%%, p_size%%)
   = FNjgetf_EMPTY_ARRAY(FNNullAnimationFactory__s_getFactoryInstance_0)
   = 0
 = 0
-DEF FNCompoundAnimationInterfaceFactory__m_createAnimation_1__pA(this%%, p_animationInterfaceArray%%)
+DEF FNCompoundAnimationInterfaceFactory__m_createAnimation_1__pA__xAnimationA(this%%, p_animationInterfaceArray%%)
   LOCAL l_animationInterfaceArray%%
   l_animationInterfaceArray%% = p_animationInterfaceArray%%
   = FNjm_getInstance_1__hI(FNNullAnimationFactory__s_getFactoryInstance_0, 0)
@@ -70,17 +70,17 @@ DEF FNCompoundAnimationInterfaceFactory__m_getBasicAnimationInterfaceFactoryInte
   = FNCompoundAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArrayP(this%%)
   = 0
 = 0
-DEF FNCompoundAnimationInterfaceFactory__m_setInitialScale_1__pO(this%%, p_scaleProperties%%)
-  LOCAL l_scaleProperties%%, l_size%%, l_index%%, jfirst_N67688%%, jt_0%%
+DEF FNCompoundAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties(this%%, p_scaleProperties%%)
+  LOCAL l_scaleProperties%%, l_size%%, l_index%%, jfirst_N67210%%, jt_0%%
   l_scaleProperties%% = p_scaleProperties%%
   l_size%% = FNjr_alen(FNCompoundAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArrayP(this%%))
   l_index%% = 0
-  jfirst_N67688%% = TRUE
+  jfirst_N67210%% = TRUE
   REPEAT
-    IF (NOT jfirst_N67688%%) THEN
+    IF (NOT jfirst_N67210%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N67688%% = FALSE
+    jfirst_N67210%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     jt_0%% = FNjr_aget(FNCompoundAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArrayP(this%%), l_index%%)
     jv%% = FNjm_setInitialScale_1__hO__xScaleProperties(jt_0%%, l_scaleProperties%%)

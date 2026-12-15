@@ -57,7 +57,7 @@ DEF FNTimeHudWidget__new_5(p_location%%, p_direction%%, p_bufferZone%%, p_basicC
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNTimeHudWidget__m_updateMeasurement_1__pO(this%%, p_graphics%%)
+DEF FNTimeHudWidget__m_updateMeasurement_1__pO__xGraphics(this%%, p_graphics%%)
   LOCAL l_graphics%%, l_font%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%
   l_graphics%% = p_graphics%%
   l_font%% = FNjm_getFont_0(l_graphics%%)
@@ -92,7 +92,7 @@ DEF FNTimeHudWidget__m_getTimer_0(this%%)
   = FNTimeHudWidget__uget_timer(this%%)
   = 0
 = 0
-DEF FNTimeHudWidget__m_paint_1__pO(this%%, p_graphics%%)
+DEF FNTimeHudWidget__m_paint_1__pO__xGraphics(this%%, p_graphics%%)
   LOCAL l_graphics%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%
   l_graphics%% = p_graphics%%
   jt_5%% = this%%

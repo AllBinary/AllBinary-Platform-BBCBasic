@@ -38,11 +38,14 @@ DEF FNMirrorMotionGestureEventUtil__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNMirrorMotionGestureEventUtil__m_mirrorVerticle_2__pOI(this%%, p_motionGestureEvent%%, p_halfWidth%%)
-  LOCAL l_motionGestureEvent%%, l_halfWidth%%, l_event%%, l_previousNewX%%, l_currentNewX%%, l_pointFactory%%, l_mirroredPreviousPoint%%, l_mirroredCurrentPoint%%
+DEF FNMirrorMotionGestureEventUtil__m_mirrorVerticle_2__pOI__xMotionGestureEvent_int(this%%, p_motionGestureEvent%%, p_halfWidth%%)
+  LOCAL l_motionGestureEvent%%, l_halfWidth%%, jt_0%%, jt_1%%, jt_2%%, l_event%%, l_previousNewX%%, l_currentNewX%%, l_pointFactory%%, l_mirroredPreviousPoint%%, l_mirroredCurrentPoint%%
   l_motionGestureEvent%% = p_motionGestureEvent%%
   l_halfWidth%% = p_halfWidth%%
-  l_event%% = FNjm_getInstance_1__hU(FNMirrorMotionGestureEventUtil__uget_motionEventCircularPool(this%%), FNjm_getMotionGesture_0(l_motionGestureEvent%%))
+  jt_0%% = FNMirrorMotionGestureEventUtil__uget_motionEventCircularPool(this%%)
+  jt_2%% = jt_0%%
+  jt_1%% = FNjm_getMotionGesture_0(l_motionGestureEvent%%)
+  l_event%% = FNjm_getInstance_1__hU__xMotionGestureInput(jt_2%%, jt_1%%)
   IF (jexc%% <> 0) THEN = 0
   l_previousNewX%% = FNjm_getNewX_2__hII(this%%, FNjm_getX_0(FNjm_getPreviousPoint_0(l_motionGestureEvent%%)), l_halfWidth%%)
   IF (jexc%% <> 0) THEN = 0

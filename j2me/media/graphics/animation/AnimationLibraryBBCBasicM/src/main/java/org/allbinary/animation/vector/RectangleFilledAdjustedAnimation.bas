@@ -38,7 +38,7 @@ DEF FNRectangleFilledAdjustedAnimation__new_5(p_width%%, p_height%%, p_offsetX%%
 DEF FNRectangleFilledAdjustedAnimation__m_nextFrame_0(this%%)
   = 0
 = 0
-DEF FNRectangleFilledAdjustedAnimation__m_paintXY_3__pOII(this%%, p_graphics%%, p_x%%, p_y%%)
+DEF FNRectangleFilledAdjustedAnimation__m_paintXY_3__pOII__xGraphics_int_int(this%%, p_graphics%%, p_x%%, p_y%%)
   LOCAL l_graphics%%, l_x%%, l_y%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%
   l_graphics%% = p_graphics%%
   l_x%% = p_x%%
@@ -74,7 +74,7 @@ DEF FNRectangleFilledAdjustedAnimation__m_getBasicColorP_0(this%%)
   = FNRectangleFilledAnimation__m_getBasicColorP_0(this%%)
   = 0
 = 0
-DEF FNRectangleFilledAdjustedAnimation__m_setBasicColorP_1__pO(this%%, p_basicColor%%)
+DEF FNRectangleFilledAdjustedAnimation__m_setBasicColorP_1__pO__xBasicColor(this%%, p_basicColor%%)
   LOCAL l_basicColor%%
   l_basicColor%% = p_basicColor%%
   jv%% = FNRectangleFilledAnimation__m_setBasicColorP_1__hO__xBasicColor(this%%, l_basicColor%%)

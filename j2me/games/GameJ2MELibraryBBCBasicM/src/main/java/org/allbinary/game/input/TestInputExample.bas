@@ -44,12 +44,12 @@ DEF FNTestInputExample__m_strafeLeft_0(this%%)
 DEF FNTestInputExample__m_strafeRight_0(this%%)
   = 0
 = 0
-DEF FNTestInputExample__m_paint_1__pO(this%%, p_graphics%%)
+DEF FNTestInputExample__m_paint_1__pO__xGraphics(this%%, p_graphics%%)
   LOCAL l_graphics%%
   l_graphics%% = p_graphics%%
   = 0
 = 0
-DEF FNTestInputExample__m_paintThreed_1__pO(this%%, p_graphics%%)
+DEF FNTestInputExample__m_paintThreed_1__pO__xGraphics(this%%, p_graphics%%)
   LOCAL l_graphics%%
   l_graphics%% = p_graphics%%
   = 0

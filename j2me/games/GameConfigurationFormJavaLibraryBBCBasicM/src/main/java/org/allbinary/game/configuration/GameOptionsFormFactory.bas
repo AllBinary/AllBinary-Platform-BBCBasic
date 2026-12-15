@@ -43,14 +43,17 @@ DEF FNGameOptionsFormFactory__s_getInstance_0
   = FNGameOptionsFormFactory__sget_instance
   = 0
 = 0
-DEF FNGameOptionsFormFactory__m_init_4__pOSOO(this%%, p_commandListener%%, p_title%%, p_backgrounBasicColor%%, p_foregroundBasicColor%%)
-  LOCAL l_commandListener%%, l_title%%, l_backgrounBasicColor%%, l_foregroundBasicColor%%, jt_0%%, l_e%%, l_commonStrings%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%
+DEF FNGameOptionsFormFactory__m_init_4__pOSOO__xCommandListener_String_BasicColor_BasicColor(this%%, p_commandListener%%, p_title%%, p_backgrounBasicColor%%, p_foregroundBasicColor%%)
+  LOCAL l_commandListener%%, l_title%%, l_backgrounBasicColor%%, l_foregroundBasicColor%%, jreturn_N71873%%, jt_0%%, l_e%%, l_commonStrings%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%
+  LOCAL jt_5%%, jt_6%%
   l_commandListener%% = p_commandListener%%
   l_title%% = p_title%%
   l_backgrounBasicColor%% = p_backgrounBasicColor%%
   l_foregroundBasicColor%% = p_foregroundBasicColor%%
   REPEAT
-    = FNGameOptionsForm__new_4(l_commandListener%%, l_title%%, l_backgrounBasicColor%%, l_foregroundBasicColor%%)
+    jreturn_N71873%% = FNGameOptionsForm__new_4(l_commandListener%%, l_title%%, l_backgrounBasicColor%%, l_foregroundBasicColor%%)
+    IF (jexc%% <> 0) THEN EXIT REPEAT
+    = jreturn_N71873%%
     EXIT REPEAT
   UNTIL FALSE
   jt_0%% = (jexc%% <> 0)

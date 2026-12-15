@@ -103,7 +103,7 @@ DEF FNGameGraphicsResourceUtil__m_getString_0(this%%)
   = FNjm_getStringForFeature_1__hO__xGraphicsFeature(this%%, l_graphicsFeature%%)
   = 0
 = 0
-DEF FNGameGraphicsResourceUtil__m_getStringForFeature_1__pO(this%%, p_graphicsFeature%%)
+DEF FNGameGraphicsResourceUtil__m_getStringForFeature_1__pO__xGraphicsFeature(this%%, p_graphicsFeature%%)
   LOCAL l_graphicsFeature%%, l_stringBuffer%%, l_graphicsFeatureFactory%%, l_features%%, jt_0%%
   l_graphicsFeature%% = p_graphicsFeature%%
   l_stringBuffer%% = FNStringMaker__new_0

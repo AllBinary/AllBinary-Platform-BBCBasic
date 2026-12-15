@@ -34,7 +34,7 @@ DEF FNEndGameInfo__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNEndGameInfo__m_update_2__pOO(this%%, p_gameInfo%%, p_myCanvas%%)
+DEF FNEndGameInfo__m_update_2__pOO__xGameInfo_MyCanvas(this%%, p_gameInfo%%, p_myCanvas%%)
   LOCAL l_gameInfo%%, l_myCanvas%%
   l_gameInfo%% = p_gameInfo%%
   l_myCanvas%% = p_myCanvas%%

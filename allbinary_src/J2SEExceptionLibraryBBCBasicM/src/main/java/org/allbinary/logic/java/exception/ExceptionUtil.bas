@@ -54,7 +54,7 @@ DEF FNExceptionUtil__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNExceptionUtil__m_getStackTrace_1__pO(this%%, p_e%%)
+DEF FNExceptionUtil__m_getStackTrace_1__pO__xThrowable(this%%, p_e%%)
   LOCAL l_e%%, l_byteArrayOutputStream%%, l_printStream%%, l_output%%
   l_e%% = p_e%%
   IF (l_e%% <> 0) THEN

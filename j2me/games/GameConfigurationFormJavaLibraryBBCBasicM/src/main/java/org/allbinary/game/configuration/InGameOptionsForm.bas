@@ -85,7 +85,7 @@ DEF FNInGameOptionsForm__new_4(p_commandListener%%, p_title%%, p_backgrounBasicC
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNInGameOptionsForm__m_initCommands_1__pO(this%%, p_cmdListener%%)
+DEF FNInGameOptionsForm__m_initCommands_1__pO__xCommandListener(this%%, p_cmdListener%%)
   LOCAL l_cmdListener%%
   l_cmdListener%% = p_cmdListener%%
   jv%% = FNjm_removeAllCommands_0(this%%)

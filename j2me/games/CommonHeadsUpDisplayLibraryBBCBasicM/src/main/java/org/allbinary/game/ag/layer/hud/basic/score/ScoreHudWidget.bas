@@ -40,7 +40,7 @@ DEF FNScoreHudWidget__new_5(p_maxscore%%, p_location%%, p_direction%%, p_bufferZ
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNScoreHudWidget__m_updateMeasurement_1__pO(this%%, p_graphics%%)
+DEF FNScoreHudWidget__m_updateMeasurement_1__pO__xGraphics(this%%, p_graphics%%)
   LOCAL l_graphics%%, l_font%%
   l_graphics%% = p_graphics%%
   l_font%% = FNjm_getFont_0(l_graphics%%)

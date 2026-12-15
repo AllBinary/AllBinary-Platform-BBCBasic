@@ -40,32 +40,32 @@ DEF FNGameInputProcessor__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNGameInputProcessor__m_processEvent_2__pOO(this%%, p_allbinaryLayerManager%%, p_gameKeyEvent%%)
+DEF FNGameInputProcessor__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this%%, p_allbinaryLayerManager%%, p_gameKeyEvent%%)
   LOCAL l_allbinaryLayerManager%%, l_gameKeyEvent%%
   l_allbinaryLayerManager%% = p_allbinaryLayerManager%%
   l_gameKeyEvent%% = p_gameKeyEvent%%
   = 0
 = 0
-DEF FNGameInputProcessor__m_processReleasedEvent_2__pOO(this%%, p_allbinaryLayerManager%%, p_gameKeyEvent%%)
+DEF FNGameInputProcessor__m_processReleasedEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this%%, p_allbinaryLayerManager%%, p_gameKeyEvent%%)
   LOCAL l_allbinaryLayerManager%%, l_gameKeyEvent%%
   l_allbinaryLayerManager%% = p_allbinaryLayerManager%%
   l_gameKeyEvent%% = p_gameKeyEvent%%
   = 0
 = 0
-DEF FNGameInputProcessor__m_processAnalog_3__pOOI(this%%, p_allbinaryLayerManager%%, p_gameKeyEvent%%, p_analogValue%%)
+DEF FNGameInputProcessor__m_processAnalog_3__pOOI__xAllBinaryLayerManager_GameKeyEvent_int(this%%, p_allbinaryLayerManager%%, p_gameKeyEvent%%, p_analogValue%%)
   LOCAL l_allbinaryLayerManager%%, l_gameKeyEvent%%, l_analogValue%%
   l_allbinaryLayerManager%% = p_allbinaryLayerManager%%
   l_gameKeyEvent%% = p_gameKeyEvent%%
   l_analogValue%% = p_analogValue%%
   = 0
 = 0
-DEF FNGameInputProcessor__m_process_2__pOO(this%%, p_allbinaryLayerManager%%, p_keyAsInteger%%)
+DEF FNGameInputProcessor__m_process_2__pOO__xAllBinaryLayerManager_Integer(this%%, p_allbinaryLayerManager%%, p_keyAsInteger%%)
   LOCAL l_allbinaryLayerManager%%, l_keyAsInteger%%
   l_allbinaryLayerManager%% = p_allbinaryLayerManager%%
   l_keyAsInteger%% = p_keyAsInteger%%
   = 0
 = 0
-DEF FNGameInputProcessor__m_processReleased_2__pOO(this%%, p_allbinaryLayerManager%%, p_keyAsInteger%%)
+DEF FNGameInputProcessor__m_processReleased_2__pOO__xAllBinaryLayerManager_Integer(this%%, p_allbinaryLayerManager%%, p_keyAsInteger%%)
   LOCAL l_allbinaryLayerManager%%, l_keyAsInteger%%
   l_allbinaryLayerManager%% = p_allbinaryLayerManager%%
   l_keyAsInteger%% = p_keyAsInteger%%

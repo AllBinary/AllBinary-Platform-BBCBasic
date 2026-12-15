@@ -34,7 +34,7 @@ DEF FNNullRecordComparator__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNNullRecordComparator__m_compare_2__pAA(this%%, p_rec1%%, p_rec2%%)
+DEF FNNullRecordComparator__m_compare_2__pAA__xbyteA_byteA(this%%, p_rec1%%, p_rec2%%)
   LOCAL l_rec1%%, l_rec2%%
   l_rec1%% = p_rec1%%
   l_rec2%% = p_rec2%%

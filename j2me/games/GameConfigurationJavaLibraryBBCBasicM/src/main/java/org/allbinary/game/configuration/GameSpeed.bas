@@ -38,14 +38,14 @@ DEF FNGameSpeed__m_getSpeed_0(this%%)
   LOCAL l_speedGameConfiguration%%
   l_speedGameConfiguration%% = FNjgetf_SPEED(FNGameConfigurationCentral__s_getInstance_0)
   IF (jexc%% <> 0) THEN = 0
-  = FNji((FNji((FNjm_intValue_0(FNjm_getMaxValue_0(l_speedGameConfiguration%%)) - FNjm_intValue_0(FNjm_getValue_0(l_speedGameConfiguration%%)))) + 1))
+  = FNji((FNjlsub(FNjm_intValue_0(FNjm_getMaxValue_0(l_speedGameConfiguration%%)), FNjm_intValue_0(FNjm_getValue_0(l_speedGameConfiguration%%))) + 1))
   = 0
 = 0
 DEF FNGameSpeed__m_getDelay_0(this%%)
   LOCAL l_speedGameConfiguration%%
   l_speedGameConfiguration%% = FNjgetf_SPEED(FNGameConfigurationCentral__s_getInstance_0)
   IF (jexc%% <> 0) THEN = 0
-  = FNji((19 * FNji((FNjm_intValue_0(FNjm_getMaxValue_0(l_speedGameConfiguration%%)) - FNjm_intValue_0(FNjm_getValue_0(l_speedGameConfiguration%%))))))
+  = FNji((19 * FNjlsub(FNjm_intValue_0(FNjm_getMaxValue_0(l_speedGameConfiguration%%)), FNjm_intValue_0(FNjm_getValue_0(l_speedGameConfiguration%%)))))
   = 0
 = 0
 DEF FNGameSpeed__s_getInstance_0

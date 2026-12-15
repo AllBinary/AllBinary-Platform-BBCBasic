@@ -30,7 +30,7 @@ DEF FNEmulatorCustomRenderer__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNEmulatorCustomRenderer__m_onSurfaceCreated_2__pOO(this%%, p_gl%%, p_eglConfig%%)
+DEF FNEmulatorCustomRenderer__m_onSurfaceCreated_2__pOO__xGL10_EGLConfig(this%%, p_gl%%, p_eglConfig%%)
   LOCAL l_gl%%, l_eglConfig%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, l_initEmulatorFactory%%, l_WAIT_FOR_EMULATOR%%, jt_6%%, l_e%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%
   LOCAL jt_11%%, jt_12%%
   l_gl%% = p_gl%%

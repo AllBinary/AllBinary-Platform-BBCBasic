@@ -23,7 +23,7 @@ DEF FNArtificialIntelligenceFactory__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNArtificialIntelligenceFactory__m_getInstance_1__pO(this%%, p_anyType%%)
+DEF FNArtificialIntelligenceFactory__m_getInstance_1__pO__xAny(this%%, p_anyType%%)
   LOCAL l_anyType%%
   l_anyType%% = p_anyType%%
   jv%% = FNjthrow(FNRuntimeException__new_0)

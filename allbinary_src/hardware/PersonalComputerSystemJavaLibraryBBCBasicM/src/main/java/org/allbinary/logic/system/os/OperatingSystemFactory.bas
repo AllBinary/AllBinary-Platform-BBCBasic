@@ -52,7 +52,7 @@ DEF FNOperatingSystemFactory__new_0
 DEF FNOperatingSystemFactory__m_getOperatingSystemInstance_0(this%%)
   LOCAL l_operatingSystems%%, l_systemProperties%%, l_osName%%, l_osArch%%, l_osVersion%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%
   LOCAL jt_10%%, jt_11%%, jt_12%%, jt_13%%, jt_14%%, jt_15%%, jt_16%%, jt_17%%, jt_18%%, jt_19%%, jt_20%%, jt_21%%, jt_22%%, jt_23%%, jt_24%%, jt_25%%, jt_26%%, jt_27%%, jt_28%%
-  LOCAL jt_29%%, jt_30%%, jt_31%%, l_log%%, jt_32%%, l_e%%, jt_33%%, jt_34%%, jt_35%%, jt_36%%, jt_37%%, jt_38%%
+  LOCAL jt_29%%, jt_30%%, jt_31%%, l_log%%, jreturn_N69158%%, jt_32%%, l_e%%, jt_33%%, jt_34%%, jt_35%%, jt_36%%, jt_37%%, jt_38%%
   REPEAT
     l_operatingSystems%% = FNOperatingSystems__s_getInstance_0
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -136,7 +136,9 @@ DEF FNOperatingSystemFactory__m_getOperatingSystemInstance_0(this%%)
       jv%% = FNjm_putL_1__hO__xLog(FNOperatingSystemFactory__uget_logUtil(this%%), l_log%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
     ENDIF
-    = FNOperatingSystemFactory__uget_genericOperatingSystem(this%%)
+    jreturn_N69158%% = FNOperatingSystemFactory__uget_genericOperatingSystem(this%%)
+    IF (jexc%% <> 0) THEN EXIT REPEAT
+    = jreturn_N69158%%
     EXIT REPEAT
   UNTIL FALSE
   jt_32%% = (jexc%% <> 0)

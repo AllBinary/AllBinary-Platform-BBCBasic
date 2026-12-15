@@ -34,7 +34,7 @@ DEF FNMotionGestureToMotionGestureActionAssociation__m_getMotionGesture_0(this%%
   = FNMotionGestureToMotionGestureActionAssociation__uget_list(this%%)
   = 0
 = 0
-DEF FNMotionGestureToMotionGestureActionAssociation__m_setMotionGestures_1__pO(this%%, p_list%%)
+DEF FNMotionGestureToMotionGestureActionAssociation__m_setMotionGestures_1__pO__xBasicArrayList(this%%, p_list%%)
   LOCAL l_list%%
   l_list%% = p_list%%
   jv%% = FNMotionGestureToMotionGestureActionAssociation__uset_list(this%%, l_list%%)
@@ -44,25 +44,25 @@ DEF FNMotionGestureToMotionGestureActionAssociation__m_getCommandAction_0(this%%
   = FNMotionGestureToMotionGestureActionAssociation__uget_motionGestureAction(this%%)
   = 0
 = 0
-DEF FNMotionGestureToMotionGestureActionAssociation__m_setMotionGestureAction_1__pO(this%%, p_commandAction%%)
+DEF FNMotionGestureToMotionGestureActionAssociation__m_setMotionGestureAction_1__pO__xCompleteMotionGestureInputEvent(this%%, p_commandAction%%)
   LOCAL l_commandAction%%
   l_commandAction%% = p_commandAction%%
   jv%% = FNMotionGestureToMotionGestureActionAssociation__uset_motionGestureAction(this%%, l_commandAction%%)
   = 0
 = 0
-DEF FNMotionGestureToMotionGestureActionAssociation__m_isMotionGestureArrayEquals_1__pO(this%%, p_aList%%)
-  LOCAL l_aList%%, l_size%%, l_i%%, jfirst_N67100%%, jt_0%%, jt_1%%, jt_2%%
+DEF FNMotionGestureToMotionGestureActionAssociation__m_isMotionGestureArrayEquals_1__pO__xBasicArrayList(this%%, p_aList%%)
+  LOCAL l_aList%%, l_size%%, l_i%%, jfirst_N66750%%, jt_0%%, jt_1%%, jt_2%%
   l_aList%% = p_aList%%
   l_size%% = FNjm_size_0(l_aList%%)
   IF (jexc%% <> 0) THEN = 0
   IF (FNjm_size_0(FNMotionGestureToMotionGestureActionAssociation__uget_list(this%%)) <> l_size%%) THEN = 0
   l_i%% = FNji((l_size%% - 1))
-  jfirst_N67100%% = TRUE
+  jfirst_N66750%% = TRUE
   REPEAT
-    IF (NOT jfirst_N67100%%) THEN
+    IF (NOT jfirst_N66750%%) THEN
       l_i%% = FNji((l_i%% - 1))
     ENDIF
-    jfirst_N67100%% = FALSE
+    jfirst_N66750%% = FALSE
     IF (NOT (l_i%% >= 0)) THEN EXIT REPEAT
     jt_0%% = FNjr_aget(FNjgetf_objectArray(l_aList%%), l_i%%)
     jt_2%% = jt_0%%

@@ -55,7 +55,7 @@ DEF FNAllBinaryLayer__init_3(this%%, p_name%%, p_rectangle%%, p_viewPosition%%)
   jt_0%% = FNjm_append_1__hS(FNjm_append_1__hS(FNStringMaker__new_0, l_name%%), FNjgetf_COLON(FNCommonSeps__s_getInstance_0))
   jt_2%% = jt_0%%
   jt_1%% = FNInteger__s_toHexString_1__hI(FNjm_hashCode_1__hO(FNTsUtil__s_getInstance_0, this%%))
-  l_localName%% = FNjm_toString_0(FNjm_append_1__hS(jt_2%%, jt_1%%))
+  l_localName%% = FNjm_toString_0(FNjm_append_1__hU(jt_2%%, jt_1%%))
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNAllBinaryLayer__uset_name(this%%, l_localName%%)
   l_point%% = FNjm_getPoint_0(l_rectangle%%)
@@ -128,19 +128,19 @@ DEF FNAllBinaryLayer__m_isVisible_0(this%%)
   = FNLayer__m_isVisible_0(this%%)
   = 0
 = 0
-DEF FNAllBinaryLayer__m_paint_1__pO(this%%, p_graphics%%)
+DEF FNAllBinaryLayer__m_paint_1__pO__xGraphics(this%%, p_graphics%%)
   LOCAL l_graphics%%
   l_graphics%% = p_graphics%%
   jv%% = FNLayer__m_paint_1__hO__xGraphics(this%%, l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNAllBinaryLayer__m_onChangeEvent_1__pO(this%%, p_layerManagerEvent%%)
+DEF FNAllBinaryLayer__m_onChangeEvent_1__pO__xViewPositionEvent(this%%, p_layerManagerEvent%%)
   LOCAL l_layerManagerEvent%%
   l_layerManagerEvent%% = p_layerManagerEvent%%
   = 0
 = 0
-DEF FNAllBinaryLayer__m_paintThreed_1__pO(this%%, p_graphics%%)
+DEF FNAllBinaryLayer__m_paintThreed_1__pO__xGraphics(this%%, p_graphics%%)
   LOCAL l_graphics%%
   l_graphics%% = p_graphics%%
   = 0
@@ -189,7 +189,7 @@ DEF FNAllBinaryLayer__m_getViewPosition_0(this%%)
   = FNAllBinaryLayer__uget_viewPosition(this%%)
   = 0
 = 0
-DEF FNAllBinaryLayer__m_setViewPosition_1__pO(this%%, p_viewPosition%%)
+DEF FNAllBinaryLayer__m_setViewPosition_1__pO__xViewPositionBase(this%%, p_viewPosition%%)
   LOCAL l_viewPosition%%
   l_viewPosition%% = p_viewPosition%%
   jv%% = FNAllBinaryLayer__uset_viewPosition(this%%, l_viewPosition%%)
@@ -227,7 +227,7 @@ DEF FNAllBinaryLayer__m_getMultiPlayerType_0(this%%)
   = (-1)
   = 0
 = 0
-DEF FNAllBinaryLayer__m_toStringAppend_1__pO(this%%, p_stringBuffer%%)
+DEF FNAllBinaryLayer__m_toStringAppend_1__pO__xStringMaker(this%%, p_stringBuffer%%)
   LOCAL l_stringBuffer%%, l_commonSeps%%, l_positionStrings%%, l_commonLabels%%
   l_stringBuffer%% = p_stringBuffer%%
   l_commonSeps%% = FNCommonSeps__s_getInstance_0
@@ -240,7 +240,7 @@ DEF FNAllBinaryLayer__m_toStringAppend_1__pO(this%%, p_stringBuffer%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_append_1__hS(l_stringBuffer%%, FNjgetf_COLON(l_commonSeps%%))
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_append_1(l_stringBuffer%%, FNjr_strOf(FNAllBinaryLayer__sget_TYPE))
+  jv%% = FNjm_append_1__hO(l_stringBuffer%%, FNAllBinaryLayer__sget_TYPE)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_appendint_1__hI(l_stringBuffer%%, FNjm_getType_0(this%%))
   IF (jexc%% <> 0) THEN = 0

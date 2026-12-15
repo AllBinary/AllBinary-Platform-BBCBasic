@@ -41,7 +41,7 @@ DEF FNBasicHighScoresFactory__new_2(p_abeClientInformation%%, p_softwareInformat
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNBasicHighScoresFactory__m_fetchHighScores_2__pOO(this%%, p_gameInfo%%, p_highScoresResultsListener%%)
+DEF FNBasicHighScoresFactory__m_fetchHighScores_2__pOO__xGameInfo_HighScoresResultsListener(this%%, p_gameInfo%%, p_highScoresResultsListener%%)
   LOCAL l_gameInfo%%, l_highScoresResultsListener%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%
   l_gameInfo%% = p_gameInfo%%
   l_highScoresResultsListener%% = p_highScoresResultsListener%%
@@ -57,7 +57,7 @@ DEF FNBasicHighScoresFactory__m_fetchHighScores_2__pOO(this%%, p_gameInfo%%, p_h
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNBasicHighScoresFactory__m_fetchHighScoresPreload_3__pOOZ(this%%, p_gameInfo%%, p_highScoresResultsListener%%, p_preload%%)
+DEF FNBasicHighScoresFactory__m_fetchHighScoresPreload_3__pOOZ__xGameInfo_HighScoresResultsListener_boolean(this%%, p_gameInfo%%, p_highScoresResultsListener%%, p_preload%%)
   LOCAL l_gameInfo%%, l_highScoresResultsListener%%, l_preload%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%, jt_12%%
   LOCAL jt_13%%, l_e%%, jt_14%%, jt_15%%, jt_16%%, jt_17%%, jt_18%%, jt_19%%
   l_gameInfo%% = p_gameInfo%%

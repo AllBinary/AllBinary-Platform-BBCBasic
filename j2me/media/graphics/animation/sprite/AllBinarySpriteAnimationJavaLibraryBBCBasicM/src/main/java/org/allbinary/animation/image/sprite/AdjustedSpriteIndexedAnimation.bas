@@ -34,7 +34,7 @@ DEF FNAdjustedSpriteIndexedAnimation__new_6(p_sprite%%, p_image%%, p_basicColorA
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNAdjustedSpriteIndexedAnimation__m_paintFrame_4__pOIII(this%%, p_graphics%%, p_frame%%, p_x%%, p_y%%)
+DEF FNAdjustedSpriteIndexedAnimation__m_paintFrame_4__pOIII__xGraphics_int_int_int(this%%, p_graphics%%, p_frame%%, p_x%%, p_y%%)
   LOCAL l_graphics%%, l_frame%%, l_x%%, l_y%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%
   l_graphics%% = p_graphics%%
   l_frame%% = p_frame%%
@@ -53,7 +53,7 @@ DEF FNAdjustedSpriteIndexedAnimation__m_paintFrame_4__pOIII(this%%, p_graphics%%
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNAdjustedSpriteIndexedAnimation__m_paintXY_3__pOII(this%%, p_g%%, p_x%%, p_y%%)
+DEF FNAdjustedSpriteIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int(this%%, p_g%%, p_x%%, p_y%%)
   LOCAL l_g%%, l_x%%, l_y%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%
   l_g%% = p_g%%
   l_x%% = p_x%%
@@ -69,7 +69,7 @@ DEF FNAdjustedSpriteIndexedAnimation__m_paintXY_3__pOII(this%%, p_g%%, p_x%%, p_
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNAdjustedSpriteIndexedAnimation__m_paint_1__pO(this%%, p_g%%)
+DEF FNAdjustedSpriteIndexedAnimation__m_paint_1__pO__xGraphics(this%%, p_g%%)
   LOCAL l_g%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%
   l_g%% = p_g%%
   jt_0%% = FNAdjustedSpriteIndexedAnimation__uget_sprite(this%%)

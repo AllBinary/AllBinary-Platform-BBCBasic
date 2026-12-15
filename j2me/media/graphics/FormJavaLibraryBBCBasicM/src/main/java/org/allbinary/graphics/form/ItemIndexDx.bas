@@ -39,7 +39,7 @@ DEF FNItemIndexDx__s_getInstance_0
   = FNItemIndexDx__sget_instance
   = 0
 = 0
-DEF FNItemIndexDx__m_getDx_4__pIOII(this%%, p_index%%, p_item%%, p_dx%%, p_dy%%)
+DEF FNItemIndexDx__m_getDx_4__pIOII__xint_ABCustomItem_int_int(this%%, p_index%%, p_item%%, p_dx%%, p_dy%%)
   LOCAL l_index%%, l_item%%, l_dx%%, l_dy%%
   l_index%% = p_index%%
   l_item%% = p_item%%

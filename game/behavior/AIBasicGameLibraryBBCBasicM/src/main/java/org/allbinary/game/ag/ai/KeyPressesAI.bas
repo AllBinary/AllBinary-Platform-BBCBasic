@@ -14,7 +14,7 @@ DEF FNKeyPressesAI__initFields(this%%)
   = 0
 = 0
 DEF FNKeyPressesAI__init_3(this%%, p_hashtable%%, p_ownerLayerInterface%%, p_gameInput%%)
-  LOCAL l_hashtable%%, l_ownerLayerInterface%%, l_gameInput%%, l_objectArray%%, l_size%%, l_index%%, jfirst_N71192%%
+  LOCAL l_hashtable%%, l_ownerLayerInterface%%, l_gameInput%%, l_objectArray%%, l_size%%, l_index%%, jfirst_N72327%%
   l_hashtable%% = p_hashtable%%
   l_ownerLayerInterface%% = p_ownerLayerInterface%%
   l_gameInput%% = p_gameInput%%
@@ -27,12 +27,12 @@ DEF FNKeyPressesAI__init_3(this%%, p_hashtable%%, p_ownerLayerInterface%%, p_gam
   IF (jexc%% <> 0) THEN = 0
   l_size%% = FNjr_alen(l_objectArray%%)
   l_index%% = 0
-  jfirst_N71192%% = TRUE
+  jfirst_N72327%% = TRUE
   REPEAT
-    IF (NOT jfirst_N71192%%) THEN
+    IF (NOT jfirst_N72327%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N71192%% = FALSE
+    jfirst_N72327%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     jv%% = FNjr_aset(FNKeyPressesAI__uget_keys(this%%), l_index%%, FNjm_get_1__hO__xAny(l_hashtable%%, FNjr_aget(l_objectArray%%, l_index%%)))
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -48,19 +48,19 @@ DEF FNKeyPressesAI__new_3(p_hashtable%%, p_ownerLayerInterface%%, p_gameInput%%)
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNKeyPressesAI__m_processAI_1__pO(this%%, p_allBinaryLayerManager%%)
-  LOCAL l_allBinaryLayerManager%%, l_index%%, jfirst_N71475%%
+DEF FNKeyPressesAI__m_processAI_1__pO__xAllBinaryLayerManager(this%%, p_allBinaryLayerManager%%)
+  LOCAL l_allBinaryLayerManager%%, l_index%%, jfirst_N72610%%
   l_allBinaryLayerManager%% = p_allBinaryLayerManager%%
   IF (FNKeyPressesAI__uget_on(this%%) <> 0) THEN
     l_index%% = 0
-    jfirst_N71475%% = TRUE
+    jfirst_N72610%% = TRUE
     REPEAT
-      IF (NOT jfirst_N71475%%) THEN
+      IF (NOT jfirst_N72610%%) THEN
         l_index%% = FNji((l_index%% + 1))
       ENDIF
-      jfirst_N71475%% = FALSE
+      jfirst_N72610%% = FALSE
       IF (NOT (l_index%% < FNjr_alen(FNKeyPressesAI__uget_keys(this%%)))) THEN EXIT REPEAT
-      jv%% = FNBasicAI__m_processKeyAI_1__hI(this%%, FNjm_intValue_0(FNjr_aget(FNKeyPressesAI__uget_keys(this%%), l_index%%)))
+      jv%% = FNBasicAI__m_processKeyAI_1__hU(this%%, FNjm_intValue_0(FNjr_aget(FNKeyPressesAI__uget_keys(this%%), l_index%%)))
       IF (jexc%% <> 0) THEN EXIT REPEAT
     UNTIL FALSE
     IF (jexc%% <> 0) THEN = 0

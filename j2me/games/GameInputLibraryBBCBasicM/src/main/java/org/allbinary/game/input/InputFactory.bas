@@ -46,18 +46,18 @@ DEF FNInputFactory__s_getInstance_0
   = 0
 = 0
 DEF FNInputFactory__init_0(this%%)
-  LOCAL l_size%%, l_index%%, jfirst_N68488%%
+  LOCAL l_size%%, l_index%%, jfirst_N67265%%
   jv%% = FNObject__init_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNInputFactory__initFields(this%%)
   l_size%% = FNjr_alen(FNInputFactory__uget_inputIntegerArray(this%%))
   l_index%% = 0
-  jfirst_N68488%% = TRUE
+  jfirst_N67265%% = TRUE
   REPEAT
-    IF (NOT jfirst_N68488%%) THEN
+    IF (NOT jfirst_N67265%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N68488%% = FALSE
+    jfirst_N67265%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     jv%% = FNjr_aset(FNInputFactory__uget_inputIntegerArray(this%%), l_index%%, FNInputFactory__uget_NO_INPUT(this%%))
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -73,7 +73,7 @@ DEF FNInputFactory__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNInputFactory__m_add_2__pIO(this%%, p_id%%, p_input%%)
+DEF FNInputFactory__m_add_2__pIO__xint_Input(this%%, p_id%%, p_input%%)
   LOCAL l_id%%, l_input%%
   l_id%% = p_id%%
   l_input%% = p_input%%

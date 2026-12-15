@@ -58,7 +58,7 @@ DEF FNDemoGameMidlet__m_createDemoGameCanvasRunnableInterface_0(this%%)
   = FNNullGameCanvasRunnable__sget_NULL_GAME_CANVAS_RUNNABLE
   = 0
 = 0
-DEF FNDemoGameMidlet__m_createGameCanvasRunnable_1__pO(this%%, p_allBinaryGameLayerManager%%)
+DEF FNDemoGameMidlet__m_createGameCanvasRunnable_1__pO__xAllBinaryGameLayerManager(this%%, p_allBinaryGameLayerManager%%)
   LOCAL l_allBinaryGameLayerManager%%
   l_allBinaryGameLayerManager%% = p_allBinaryGameLayerManager%%
   jv%% = FNjthrow(FNException__new_1(FNjgetf_NOT_IMPLEMENTED(FNDemoGameMidlet__uget_commonStrings(this%%))))

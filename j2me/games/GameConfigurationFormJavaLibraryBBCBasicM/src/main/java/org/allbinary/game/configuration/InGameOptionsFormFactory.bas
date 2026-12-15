@@ -48,7 +48,7 @@ DEF FNInGameOptionsFormFactory__s_getInstance_0
   = FNInGameOptionsFormFactory__sget_instance
   = 0
 = 0
-DEF FNInGameOptionsFormFactory__m_init_5__pOOSOO(this%%, p_commandListener%%, p_initInterface%%, p_title%%, p_backgrounBasicColor%%, p_foregroundBasicColor%%)
+DEF FNInGameOptionsFormFactory__m_init_5__pOOSOO__xCommandListener_Init_String_BasicColor_BasicColor(this%%, p_commandListener%%, p_initInterface%%, p_title%%, p_backgrounBasicColor%%, p_foregroundBasicColor%%)
   LOCAL l_commandListener%%, l_initInterface%%, l_title%%, l_backgrounBasicColor%%, l_foregroundBasicColor%%, jt_0%%, jt_1%%, jt_2%%, l_e%%, l_commonStrings%%, jt_3%%, jt_4%%
   LOCAL jt_5%%, jt_6%%, jt_7%%, jt_8%%
   l_commandListener%% = p_commandListener%%

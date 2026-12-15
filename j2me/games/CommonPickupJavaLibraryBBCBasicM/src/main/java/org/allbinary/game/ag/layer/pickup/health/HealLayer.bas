@@ -31,12 +31,12 @@ DEF FNHealLayer__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNHealLayer__m_paint_1__pO(this%%, p_graphics%%)
+DEF FNHealLayer__m_paint_1__pO__xGraphics(this%%, p_graphics%%)
   LOCAL l_graphics%%
   l_graphics%% = p_graphics%%
   = 0
 = 0
-DEF FNHealLayer__m_visit_1__pO(this%%, p_healthInterface%%)
+DEF FNHealLayer__m_visit_1__pO__xHealthInterface(this%%, p_healthInterface%%)
   LOCAL l_healthInterface%%
   l_healthInterface%% = p_healthInterface%%
   IF (FNjm_isAlive_0(l_healthInterface%%) <> 0) THEN

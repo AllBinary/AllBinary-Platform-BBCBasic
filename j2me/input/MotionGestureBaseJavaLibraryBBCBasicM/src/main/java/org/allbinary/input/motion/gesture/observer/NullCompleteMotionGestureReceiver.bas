@@ -38,7 +38,7 @@ DEF FNNullCompleteMotionGestureReceiver__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNNullCompleteMotionGestureReceiver__m_onMotionGestureCompleted_1__pO(this%%, p_list%%)
+DEF FNNullCompleteMotionGestureReceiver__m_onMotionGestureCompleted_1__pO__xBasicArrayList(this%%, p_list%%)
   LOCAL l_list%%
   l_list%% = p_list%%
   = 0

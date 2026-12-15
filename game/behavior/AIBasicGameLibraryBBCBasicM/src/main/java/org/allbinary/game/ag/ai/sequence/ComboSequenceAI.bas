@@ -28,19 +28,19 @@ DEF FNComboSequenceAI__new_3(p_artificialIntelligenceInterface%%, p_ownerLayerIn
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNComboSequenceAI__m_processAI_1__pO(this%%, p_allBinaryLayerManager%%)
-  LOCAL l_allBinaryLayerManager%%, l_artificialIntelligenceInterfaceArray%%, l_size%%, l_index%%, jfirst_N70259%%
+DEF FNComboSequenceAI__m_processAI_1__pO__xAllBinaryLayerManager(this%%, p_allBinaryLayerManager%%)
+  LOCAL l_allBinaryLayerManager%%, l_artificialIntelligenceInterfaceArray%%, l_size%%, l_index%%, jfirst_N72156%%
   l_allBinaryLayerManager%% = p_allBinaryLayerManager%%
   l_artificialIntelligenceInterfaceArray%% = FNjm_getArtificialIntelligenceInterface_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   l_size%% = FNjr_alen(l_artificialIntelligenceInterfaceArray%%)
   l_index%% = 0
-  jfirst_N70259%% = TRUE
+  jfirst_N72156%% = TRUE
   REPEAT
-    IF (NOT jfirst_N70259%%) THEN
+    IF (NOT jfirst_N72156%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N70259%% = FALSE
+    jfirst_N72156%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     jv%% = FNjm_setIndex_1__hI(this%%, l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT

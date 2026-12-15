@@ -54,8 +54,8 @@ DEF FNPreLogUtil__s_putOE_4__pSOSO(p_specialMessage%%, p_anyType%%, p_functionNa
   l_exception%% = p_exception%%
   l_className%% = FNjgetf_EMPTY(FNCommonStrings__s_getInstance_0)
   IF (jexc%% <> 0) THEN = 0
-  IF (FNjr_classNameOf(l_anyType%%) <> 0) THEN
-    l_className%% = FNjr_newString1(FNjr_classNameOf(l_anyType%%))
+  IF (FNjm_getName_0(FNjr_classOfObject(l_anyType%%)) <> 0) THEN
+    l_className%% = FNjr_newString1(FNjm_getName_0(FNjr_classOfObject(l_anyType%%)))
     IF (jexc%% <> 0) THEN = 0
   ENDIF
   l_message%% = FNjm_get_4__hSSSO__xString_String_String_Any(FNLogFormatUtil__s_getInstance_0, l_className%%, l_functionName%%, l_specialMessage%%, l_exception%%)

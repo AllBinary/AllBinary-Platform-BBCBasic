@@ -72,7 +72,7 @@ DEF FNIndexedAnimation__m_isLastFrame_0(this%%)
   ENDIF
   = 0
 = 0
-DEF FNIndexedAnimation__m_setSequence_1__pA(this%%, p_sequence%%)
+DEF FNIndexedAnimation__m_setSequence_1__pA__xintA(this%%, p_sequence%%)
   LOCAL l_sequence%%
   l_sequence%% = p_sequence%%
   = 0
@@ -81,7 +81,7 @@ DEF FNIndexedAnimation__m_getSequence_0(this%%)
   = FNPrimitiveIntUtil__s_getArrayInstance_0
   = 0
 = 0
-DEF FNIndexedAnimation__m_setState_1__pO(this%%, p_indexedAnimation%%)
+DEF FNIndexedAnimation__m_setState_1__pO__xIndexedAnimation(this%%, p_indexedAnimation%%)
   LOCAL l_indexedAnimation%%
   l_indexedAnimation%% = p_indexedAnimation%%
   jv%% = FNjm_setFrame_1__hI(this%%, FNjm_getFrame_0(l_indexedAnimation%%))

@@ -43,7 +43,7 @@ DEF FNNullDisplayable__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNNullDisplayable__m_paint_1__pO(this%%, p_graphics%%)
+DEF FNNullDisplayable__m_paint_1__pO__xGraphics(this%%, p_graphics%%)
   LOCAL l_graphics%%
   l_graphics%% = p_graphics%%
   jv%% = FNjm_nextRefresh_0(FNNullDisplayable__uget_baseGameStatistics(this%%))

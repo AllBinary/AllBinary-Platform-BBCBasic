@@ -49,7 +49,7 @@ DEF FNTextNotificationUtil__s_getInstance_0
 DEF FNTextNotificationUtil__m_fireError_1__pS(this%%, p_message%%)
   LOCAL l_message%%
   l_message%% = p_message%%
-  jv%% = FNjm_add_1__hU(FNPrimaryPlayerQueueFactory__s_getInstance_0, FNErrorSound__s_getInstance_0)
+  jv%% = FNjm_add_1__hU__xSound(FNPrimaryPlayerQueueFactory__s_getInstance_0, FNErrorSound__s_getInstance_0)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_fire_1__hS(this%%, l_message%%)
   IF (jexc%% <> 0) THEN = 0
@@ -58,7 +58,7 @@ DEF FNTextNotificationUtil__m_fireError_1__pS(this%%, p_message%%)
 DEF FNTextNotificationUtil__m_fireNew_1__pS(this%%, p_message%%)
   LOCAL l_message%%
   l_message%% = p_message%%
-  jv%% = FNjm_add_1__hU(FNPrimaryPlayerQueueFactory__s_getInstance_0, FNSelectSound__s_getInstance_0)
+  jv%% = FNjm_add_1__hU__xSound(FNPrimaryPlayerQueueFactory__s_getInstance_0, FNSelectSound__s_getInstance_0)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_fire_1__hS(this%%, l_message%%)
   IF (jexc%% <> 0) THEN = 0
@@ -67,7 +67,7 @@ DEF FNTextNotificationUtil__m_fireNew_1__pS(this%%, p_message%%)
 DEF FNTextNotificationUtil__m_fireSuccess_1__pS(this%%, p_message%%)
   LOCAL l_message%%
   l_message%% = p_message%%
-  jv%% = FNjm_add_1__hU(FNPrimaryPlayerQueueFactory__s_getInstance_0, FNSelectSound__s_getInstance_0)
+  jv%% = FNjm_add_1__hU__xSound(FNPrimaryPlayerQueueFactory__s_getInstance_0, FNSelectSound__s_getInstance_0)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_fire_1__hS(this%%, l_message%%)
   IF (jexc%% <> 0) THEN = 0

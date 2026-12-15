@@ -61,7 +61,7 @@ DEF FNBasicPlayer__m_getControls_0(this%%)
 DEF FNBasicPlayer__m_close_0(this%%)
   = 0
 = 0
-DEF FNBasicPlayer__m_addPlayerListener_1__pO(this%%, p_playerListener%%)
+DEF FNBasicPlayer__m_addPlayerListener_1__pO__xPlayerListener(this%%, p_playerListener%%)
   LOCAL l_playerListener%%
   l_playerListener%% = p_playerListener%%
   IF ((((FNjm_contains_1__hO__xPlayerListener(FNBasicPlayer__uget_listenersList(this%%), l_playerListener%%) <> 0) = 0) AND 1) <> 0) THEN
@@ -70,7 +70,7 @@ DEF FNBasicPlayer__m_addPlayerListener_1__pO(this%%, p_playerListener%%)
   ENDIF
   = 0
 = 0
-DEF FNBasicPlayer__m_removePlayerListener_1__pO(this%%, p_playerListener%%)
+DEF FNBasicPlayer__m_removePlayerListener_1__pO__xPlayerListener(this%%, p_playerListener%%)
   LOCAL l_playerListener%%
   l_playerListener%% = p_playerListener%%
   jv%% = FNjm_remove_1__hO__xPlayerListener(FNBasicPlayer__uget_listenersList(this%%), l_playerListener%%)

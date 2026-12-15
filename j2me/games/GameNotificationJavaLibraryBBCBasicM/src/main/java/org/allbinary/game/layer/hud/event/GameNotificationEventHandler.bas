@@ -59,7 +59,7 @@ DEF FNGameNotificationEventHandler__s_getInstance_0
   = FNGameNotificationEventHandler__sget_instance
   = 0
 = 0
-DEF FNGameNotificationEventHandler__m_process_2__pOO(this%%, p_eventObject%%, p_eventListenerInterface%%)
+DEF FNGameNotificationEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface(this%%, p_eventObject%%, p_eventListenerInterface%%)
   LOCAL l_eventObject%%, l_eventListenerInterface%%, l_gameNotificationListenerInterface%%
   l_eventObject%% = p_eventObject%%
   l_eventListenerInterface%% = p_eventListenerInterface%%

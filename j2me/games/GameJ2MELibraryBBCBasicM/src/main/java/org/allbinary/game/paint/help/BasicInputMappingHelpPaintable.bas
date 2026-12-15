@@ -33,9 +33,9 @@ DEF FNBasicInputMappingHelpPaintable__new_2(p_gameInputMappingArray%%, p_basicCo
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNBasicInputMappingHelpPaintable__m_update_2__pOO(this%%, p_selectedGameKey%%, p_selectedInput%%)
+DEF FNBasicInputMappingHelpPaintable__m_update_2__pOO__xGameKey_Input(this%%, p_selectedGameKey%%, p_selectedInput%%)
   LOCAL l_selectedGameKey%%, l_selectedInput%%, l_gameKeyMapping%%, l_EQUAL%%, l_stringMaker%%, l_size%%, l_keyInfo%%, l_gameInputMapping%%, l_gameKey%%, l_list%%, l_index%%
-  LOCAL jfirst_N69665%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%
+  LOCAL jfirst_N69264%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%
   l_selectedGameKey%% = p_selectedGameKey%%
   l_selectedInput%% = p_selectedInput%%
   l_gameKeyMapping%% = FNjm_getPersistentInputMappingInstance_0(FNPlatformInputMappingFactory__s_getInstance_0)
@@ -50,12 +50,12 @@ DEF FNBasicInputMappingHelpPaintable__m_update_2__pOO(this%%, p_selectedGameKey%
   l_gameKey%% = 0
   l_list%% = 0
   l_index%% = 0
-  jfirst_N69665%% = TRUE
+  jfirst_N69264%% = TRUE
   REPEAT
-    IF (NOT jfirst_N69665%%) THEN
+    IF (NOT jfirst_N69264%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N69665%% = FALSE
+    jfirst_N69264%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     l_gameInputMapping%% = FNjr_aget(FNBasicInputMappingHelpPaintable__uget_gameInputMappingArray(this%%), l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -69,17 +69,17 @@ DEF FNBasicInputMappingHelpPaintable__m_update_2__pOO(this%%, p_selectedGameKey%
     jt_4%% = l_index%%
     jt_0%% = FNjm_append_1__hS(FNjm_append_1__hS(l_stringMaker%%, FNjm_getName_0(l_gameInputMapping%%)), l_EQUAL%%)
     jt_2%% = jt_0%%
-    jt_1%% = FNjr_strOf(FNjm_get_1__hO__xBasicArrayList(this%%, l_list%%))
-    jv%% = FNjr_aset(jt_3%%, jt_4%%, FNjm_toString_0(FNjm_append_1(jt_2%%, jt_1%%)))
+    jt_1%% = FNjm_get_1__hO__xBasicArrayList(this%%, l_list%%)
+    jv%% = FNjr_aset(jt_3%%, jt_4%%, FNjm_toString_0(FNjm_append_1__hO(jt_2%%, jt_1%%)))
     IF (jexc%% <> 0) THEN EXIT REPEAT
   UNTIL FALSE
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNHelpPaintable__m_setInputInfoP_1__hA(this%%, l_keyInfo%%)
+  jv%% = FNHelpPaintable__m_setInputInfoP_1__hA__xStringA(this%%, l_keyInfo%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNBasicInputMappingHelpPaintable__m_get_1__pO(this%%, p_keyList%%)
-  LOCAL l_keyList%%, l_commonSeps%%, l_stringBuffer%%, l_AND%%, l_key%%, l_size%%, l_index%%, jfirst_N70340%%
+DEF FNBasicInputMappingHelpPaintable__m_get_1__pO__xBasicArrayList(this%%, p_keyList%%)
+  LOCAL l_keyList%%, l_commonSeps%%, l_stringBuffer%%, l_AND%%, l_key%%, l_size%%, l_index%%, jfirst_N69939%%
   l_keyList%% = p_keyList%%
   l_commonSeps%% = FNCommonSeps__s_getInstance_0
   IF (jexc%% <> 0) THEN = 0
@@ -90,12 +90,12 @@ DEF FNBasicInputMappingHelpPaintable__m_get_1__pO(this%%, p_keyList%%)
   l_size%% = FNjm_size_0(l_keyList%%)
   IF (jexc%% <> 0) THEN = 0
   l_index%% = 0
-  jfirst_N70340%% = TRUE
+  jfirst_N69939%% = TRUE
   REPEAT
-    IF (NOT jfirst_N70340%%) THEN
+    IF (NOT jfirst_N69939%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N70340%% = FALSE
+    jfirst_N69939%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     l_key%% = FNjr_aget(FNjgetf_objectArray(l_keyList%%), l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT

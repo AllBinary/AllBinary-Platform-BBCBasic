@@ -23,7 +23,7 @@ DEF FNOpenGLVUtilBase__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNOpenGLVUtilBase__m_glTexEnvix_4__pOIII(this%%, p_gl%%, p_target%%, p_pname%%, p_param%%)
+DEF FNOpenGLVUtilBase__m_glTexEnvix_4__pOIII__xGL10_int_int_int(this%%, p_gl%%, p_target%%, p_pname%%, p_param%%)
   LOCAL l_gl%%, l_target%%, l_pname%%, l_param%%
   l_gl%% = p_gl%%
   l_target%% = p_target%%
@@ -31,7 +31,7 @@ DEF FNOpenGLVUtilBase__m_glTexEnvix_4__pOIII(this%%, p_gl%%, p_target%%, p_pname
   l_param%% = p_param%%
   = 0
 = 0
-DEF FNOpenGLVUtilBase__m_glTexParameterix_4__pOIII(this%%, p_gl%%, p_target%%, p_pname%%, p_param%%)
+DEF FNOpenGLVUtilBase__m_glTexParameterix_4__pOIII__xGL10_int_int_int(this%%, p_gl%%, p_target%%, p_pname%%, p_param%%)
   LOCAL l_gl%%, l_target%%, l_pname%%, l_param%%
   l_gl%% = p_gl%%
   l_target%% = p_target%%
@@ -39,7 +39,7 @@ DEF FNOpenGLVUtilBase__m_glTexParameterix_4__pOIII(this%%, p_gl%%, p_target%%, p
   l_param%% = p_param%%
   = 0
 = 0
-DEF FNOpenGLVUtilBase__m_glGenerateMipmap_4__pOIIZ(this%%, p_gl%%, p_textureId%%, p_target%%, p_generateMipMap%%)
+DEF FNOpenGLVUtilBase__m_glGenerateMipmap_4__pOIIZ__xGL10_int_int_boolean(this%%, p_gl%%, p_textureId%%, p_target%%, p_generateMipMap%%)
   LOCAL l_gl%%, l_textureId%%, l_target%%, l_generateMipMap%%
   l_gl%% = p_gl%%
   l_textureId%% = p_textureId%%

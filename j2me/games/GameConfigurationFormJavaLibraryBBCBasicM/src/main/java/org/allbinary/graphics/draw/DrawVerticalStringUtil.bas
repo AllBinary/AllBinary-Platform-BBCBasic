@@ -46,8 +46,8 @@ DEF FNDrawVerticalStringUtil__s_getInstance_0
   = FNDrawVerticalStringUtil__sget_instance
   = 0
 = 0
-DEF FNDrawVerticalStringUtil__m_updateMeasurement_2__pOS(this%%, p_graphics%%, p_string%%)
-  LOCAL l_graphics%%, l_string%%, l_openGLFeatureUtil%%, l_font%%, l_size%%, l_aChar%%, l_offsetXArray%%, l_index%%, jfirst_N69181%%
+DEF FNDrawVerticalStringUtil__m_updateMeasurement_2__pOS__xGraphics_String(this%%, p_graphics%%, p_string%%)
+  LOCAL l_graphics%%, l_string%%, l_openGLFeatureUtil%%, l_font%%, l_size%%, l_aChar%%, l_offsetXArray%%, l_index%%, jfirst_N68277%%
   l_graphics%% = p_graphics%%
   l_string%% = p_string%%
   l_openGLFeatureUtil%% = FNOpenGLFeatureUtil__s_getInstance_0
@@ -74,12 +74,12 @@ DEF FNDrawVerticalStringUtil__m_updateMeasurement_2__pOS(this%%, p_graphics%%, p
   l_offsetXArray%% = FNjr_newArray(l_size%%)
   IF (jexc%% <> 0) THEN = 0
   l_index%% = FNji((l_size%% - 1))
-  jfirst_N69181%% = TRUE
+  jfirst_N68277%% = TRUE
   REPEAT
-    IF (NOT jfirst_N69181%%) THEN
+    IF (NOT jfirst_N68277%%) THEN
       l_index%% = FNji((l_index%% - 1))
     ENDIF
-    jfirst_N69181%% = FALSE
+    jfirst_N68277%% = FALSE
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
     l_aChar%% = FNjm_charAt_1__hI(l_string%%, l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -92,8 +92,8 @@ DEF FNDrawVerticalStringUtil__m_updateMeasurement_2__pOS(this%%, p_graphics%%, p
   jv%% = FNDrawVerticalStringUtil__uset_offsetXArray(this%%, l_offsetXArray%%)
   = 0
 = 0
-DEF FNDrawVerticalStringUtil__m_paintVerticle_5__pOSIII(this%%, p_graphics%%, p_string%%, p_x%%, p_y%%, p_anchor%%)
-  LOCAL l_graphics%%, l_string%%, l_x%%, l_y%%, l_anchor%%, l_size%%, l_aChar%%, l_index%%, jfirst_N69573%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%
+DEF FNDrawVerticalStringUtil__m_paintVerticle_5__pOSIII__xGraphics_String_int_int_int(this%%, p_graphics%%, p_string%%, p_x%%, p_y%%, p_anchor%%)
+  LOCAL l_graphics%%, l_string%%, l_x%%, l_y%%, l_anchor%%, l_size%%, l_aChar%%, l_index%%, jfirst_N68669%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%
   l_graphics%% = p_graphics%%
   l_string%% = p_string%%
   l_x%% = p_x%%
@@ -103,12 +103,12 @@ DEF FNDrawVerticalStringUtil__m_paintVerticle_5__pOSIII(this%%, p_graphics%%, p_
   IF (jexc%% <> 0) THEN = 0
   l_aChar%% = 0
   l_index%% = FNji((l_size%% - 1))
-  jfirst_N69573%% = TRUE
+  jfirst_N68669%% = TRUE
   REPEAT
-    IF (NOT jfirst_N69573%%) THEN
+    IF (NOT jfirst_N68669%%) THEN
       l_index%% = FNji((l_index%% - 1))
     ENDIF
-    jfirst_N69573%% = FALSE
+    jfirst_N68669%% = FALSE
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
     l_aChar%% = FNjm_charAt_1__hI(l_string%%, l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -123,7 +123,7 @@ DEF FNDrawVerticalStringUtil__m_paintVerticle_5__pOSIII(this%%, p_graphics%%, p_
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNDrawVerticalStringUtil__m_drawCenterString_6__pOSIIII(this%%, p_graphics%%, p_string%%, p_offset%%, p_length%%, p_x%%, p_y%%)
+DEF FNDrawVerticalStringUtil__m_drawCenterString_6__pOSIIII__xGraphics_String_int_int_int_int(this%%, p_graphics%%, p_string%%, p_offset%%, p_length%%, p_x%%, p_y%%)
   LOCAL l_graphics%%, l_string%%, l_offset%%, l_length%%, l_x%%, l_y%%, l_width%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%, l_e%%, jt_9%%, jt_10%%
   LOCAL jt_11%%, jt_12%%
   l_graphics%% = p_graphics%%
@@ -164,8 +164,8 @@ DEF FNDrawVerticalStringUtil__m_drawCenterString_6__pOSIIII(this%%, p_graphics%%
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNDrawVerticalStringUtil__m_drawCenterStrings_5__pOAIII(this%%, p_graphics%%, p_stringArray%%, p_maxWidth%%, p_x%%, p_y%%)
-  LOCAL l_graphics%%, l_stringArray%%, l_maxWidth%%, l_x%%, l_y%%, l_extraLines%%, l_index%%, jfirst_N70517%%, l_string%%, l_width%%, l_minTotalLines%%, l_linePortion%%, l_offset%%
+DEF FNDrawVerticalStringUtil__m_drawCenterStrings_5__pOAIII__xGraphics_StringA_int_int_int(this%%, p_graphics%%, p_stringArray%%, p_maxWidth%%, p_x%%, p_y%%)
+  LOCAL l_graphics%%, l_stringArray%%, l_maxWidth%%, l_x%%, l_y%%, l_extraLines%%, l_index%%, jfirst_N69613%%, l_string%%, l_width%%, l_minTotalLines%%, l_linePortion%%, l_offset%%
   LOCAL l_currentLength%%, l_size%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%
   l_graphics%% = p_graphics%%
   l_stringArray%% = p_stringArray%%
@@ -174,12 +174,12 @@ DEF FNDrawVerticalStringUtil__m_drawCenterStrings_5__pOAIII(this%%, p_graphics%%
   l_y%% = p_y%%
   l_extraLines%% = 0
   l_index%% = 0
-  jfirst_N70517%% = TRUE
+  jfirst_N69613%% = TRUE
   REPEAT
-    IF (NOT jfirst_N70517%%) THEN
+    IF (NOT jfirst_N69613%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N70517%% = FALSE
+    jfirst_N69613%% = FALSE
     IF (NOT (l_index%% < FNjr_alen(l_stringArray%%))) THEN EXIT REPEAT
     l_string%% = FNjr_aget(l_stringArray%%, l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT

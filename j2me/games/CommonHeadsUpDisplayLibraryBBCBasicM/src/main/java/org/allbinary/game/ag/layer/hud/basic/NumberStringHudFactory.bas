@@ -47,14 +47,16 @@ DEF FNNumberStringHudFactory__s_getInstance_0
   = 0
 = 0
 DEF FNNumberStringHudFactory__m_createHud_0(this%%)
-  LOCAL jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, l_e%%, l_logUtil%%, l_commonStrings%%
+  LOCAL jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jreturn_N68218%%, jt_5%%, l_e%%, l_logUtil%%, l_commonStrings%%
   REPEAT
     jt_0%% = FNjgetf_EMPTY_STRING(FNStringUtil__s_getInstance_0)
     jt_3%% = jt_0%%
     jt_1%% = FNjgetf_ABSOLUTE(FNBasicHudFactory__s_getInstance_0)
     jt_4%% = jt_1%%
     jt_2%% = FNjgetf_NULL_COLOR(FNBasicColorFactory__s_getInstance_0)
-    = FNNumberStringHud__new_6(jt_3%%, 9, jt_4%%, 1, 0, jt_2%%)
+    jreturn_N68218%% = FNNumberStringHud__new_6(jt_3%%, 9, jt_4%%, 1, 0, jt_2%%)
+    IF (jexc%% <> 0) THEN EXIT REPEAT
+    = jreturn_N68218%%
     EXIT REPEAT
   UNTIL FALSE
   jt_5%% = (jexc%% <> 0)

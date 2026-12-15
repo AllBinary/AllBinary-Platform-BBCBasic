@@ -109,7 +109,7 @@ DEF FNPCClipWavPlayer__m_start2_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNPCClipWavPlayer__m_create_1__pO(this%%, p_audioInputStream%%)
+DEF FNPCClipWavPlayer__m_create_1__pO__xAudioInputStream(this%%, p_audioInputStream%%)
   LOCAL l_audioInputStream%%, l_clip%%
   l_audioInputStream%% = p_audioInputStream%%
   l_clip%% = FNAudioSystem__s_getClip_0
@@ -176,19 +176,19 @@ DEF FNPCClipWavPlayer__m_getDuration_0(this%%)
   = FNjldiv(FNjm_getMicrosecondLength_0(FNPCClipWavPlayer__uget_clip(this%%)), 1000)
   = 0
 = 0
-DEF FNPCClipWavPlayer__m_update_1__pO(this%%, p_event%%)
-  LOCAL l_event%%, l_size%%, l_index%%, jfirst_N85747%%, l_listener%%
+DEF FNPCClipWavPlayer__m_update_1__pO__xLineEvent(this%%, p_event%%)
+  LOCAL l_event%%, l_size%%, l_index%%, jfirst_N82677%%, l_listener%%
   l_event%% = p_event%%
   IF (FNjm_equals_1__hU(FNjm_getType_0(l_event%%), FNjgetf_STOP(FNLineEvent__sget_Type)) <> 0) THEN
     l_size%% = FNjm_size_0(FNPCClipWavPlayer__uget_listenersList(this%%))
     IF (jexc%% <> 0) THEN = 0
     l_index%% = 0
-    jfirst_N85747%% = TRUE
+    jfirst_N82677%% = TRUE
     REPEAT
-      IF (NOT jfirst_N85747%%) THEN
+      IF (NOT jfirst_N82677%%) THEN
         l_index%% = FNji((l_index%% + 1))
       ENDIF
-      jfirst_N85747%% = FALSE
+      jfirst_N82677%% = FALSE
       IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
       l_listener%% = FNjm_get_1__hI(FNPCClipWavPlayer__uget_listenersList(this%%), l_size%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT

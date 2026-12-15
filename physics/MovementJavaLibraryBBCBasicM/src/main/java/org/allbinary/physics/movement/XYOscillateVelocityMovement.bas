@@ -34,7 +34,7 @@ DEF FNXYOscillateVelocityMovement__new_3(p_speedBasicDecimal%%, p_oscillateMin%%
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNXYOscillateVelocityMovement__m_process_1__pO(this%%, p_layer%%)
+DEF FNXYOscillateVelocityMovement__m_process_1__pO__xAllBinaryGameLayer(this%%, p_layer%%)
   LOCAL l_layer%%
   l_layer%% = p_layer%%
   jv%% = FNBasicConstantVelocityMovement__m_process_1__hO__xAllBinaryGameLayer(this%%, l_layer%%)

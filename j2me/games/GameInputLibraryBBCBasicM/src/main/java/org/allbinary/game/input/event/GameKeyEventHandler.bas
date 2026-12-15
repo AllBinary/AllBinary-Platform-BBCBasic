@@ -59,7 +59,7 @@ DEF FNGameKeyEventHandler__m_removeAllListeners_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNGameKeyEventHandler__m_addListenerForPlayer_2__pOI(this%%, p_eventListenerInterface%%, p_playerInputId%%)
+DEF FNGameKeyEventHandler__m_addListenerForPlayer_2__pOI__xEventListenerInterface_int(this%%, p_eventListenerInterface%%, p_playerInputId%%)
   LOCAL l_eventListenerInterface%%, l_playerInputId%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%, jt_12%%, jt_13%%
   LOCAL jt_14%%
   l_eventListenerInterface%% = p_eventListenerInterface%%
@@ -89,7 +89,7 @@ DEF FNGameKeyEventHandler__m_addListenerForPlayer_2__pOI(this%%, p_eventListener
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNGameKeyEventHandler__m_addListener_1__pO(this%%, p_eventListenerInterface%%)
+DEF FNGameKeyEventHandler__m_addListener_1__pO__xEventListenerInterface(this%%, p_eventListenerInterface%%)
   LOCAL l_eventListenerInterface%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%
   l_eventListenerInterface%% = p_eventListenerInterface%%
   jt_0%% = FNGameKeyEventHandler__uget_logUtil(this%%)
@@ -114,7 +114,7 @@ DEF FNGameKeyEventHandler__m_addListener_1__pO(this%%, p_eventListenerInterface%
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNGameKeyEventHandler__m_removeListener_1__pO(this%%, p_eventListenerInterface%%)
+DEF FNGameKeyEventHandler__m_removeListener_1__pO__xEventListenerInterface(this%%, p_eventListenerInterface%%)
   LOCAL l_eventListenerInterface%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%, jt_12%%, jt_13%%, jt_14%%
   l_eventListenerInterface%% = p_eventListenerInterface%%
   jt_0%% = FNGameKeyEventHandler__uget_logUtil(this%%)

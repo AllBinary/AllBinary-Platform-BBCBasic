@@ -44,7 +44,7 @@ DEF FNSolarisOperatingSystemFactory__new_0
   = this%%
 = 0
 DEF FNSolarisOperatingSystemFactory__m_getOperatingSystemInstance_0(this%%)
-  LOCAL l_operatingSystems%%, l_osName%%, l_operatingSystemInterface%%, jt_0%%, l_e%%, l_commonStrings%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%
+  LOCAL l_operatingSystems%%, l_osName%%, l_operatingSystemInterface%%, jreturn_N67511%%, jt_0%%, l_e%%, l_commonStrings%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%
   REPEAT
     l_operatingSystems%% = FNOperatingSystems__s_getInstance_0
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -63,7 +63,9 @@ DEF FNSolarisOperatingSystemFactory__m_getOperatingSystemInstance_0(this%%)
         IF (jexc%% <> 0) THEN EXIT REPEAT
       ENDIF
     ENDIF
-    = l_operatingSystemInterface%%
+    jreturn_N67511%% = l_operatingSystemInterface%%
+    IF (jexc%% <> 0) THEN EXIT REPEAT
+    = jreturn_N67511%%
     EXIT REPEAT
   UNTIL FALSE
   jt_0%% = (jexc%% <> 0)

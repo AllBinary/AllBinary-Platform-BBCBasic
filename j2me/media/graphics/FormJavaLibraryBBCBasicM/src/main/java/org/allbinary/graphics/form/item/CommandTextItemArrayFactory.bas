@@ -30,9 +30,9 @@ DEF FNCommandTextItemArrayFactory__new_1(p_visitorInterface%%)
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNCommandTextItemArrayFactory__m_getInstance_3__pOOO(this%%, p_vector%%, p_backgroundBasicColor%%, p_foregroundBasicColor%%)
+DEF FNCommandTextItemArrayFactory__m_getInstance_3__pOOO__xAny_BasicColor_BasicColor(this%%, p_vector%%, p_backgroundBasicColor%%, p_foregroundBasicColor%%)
   LOCAL l_vector%%, l_backgroundBasicColor%%, l_foregroundBasicColor%%, l_vectorUtil%%, l_size%%, l_textItem%%, l_priorityLimit%%, l_displayInfo%%, jt_0%%, jt_1%%, jt_2%%
-  LOCAL l_isLargeEnoughDisplayForBigMenu%%, l_command%%, l_index%%, jfirst_N73899%%, l_aBoolean%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, l_textItemArray%%, l_size2%%, jfirst_N74434%%
+  LOCAL l_isLargeEnoughDisplayForBigMenu%%, l_command%%, l_index%%, jfirst_N75966%%, l_aBoolean%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, l_textItemArray%%, l_size2%%, jfirst_N76501%%
   l_vector%% = p_vector%%
   l_backgroundBasicColor%% = p_backgroundBasicColor%%
   l_foregroundBasicColor%% = p_foregroundBasicColor%%
@@ -65,12 +65,12 @@ DEF FNCommandTextItemArrayFactory__m_getInstance_3__pOOO(this%%, p_vector%%, p_b
   ENDIF
   l_command%% = 0
   l_index%% = 0
-  jfirst_N73899%% = TRUE
+  jfirst_N75966%% = TRUE
   REPEAT
-    IF (NOT jfirst_N73899%%) THEN
+    IF (NOT jfirst_N75966%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N73899%% = FALSE
+    jfirst_N75966%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     l_command%% = FNjm_elementAt_2__hOI__xAny_int(l_vectorUtil%%, l_vector%%, l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -94,12 +94,12 @@ DEF FNCommandTextItemArrayFactory__m_getInstance_3__pOOO(this%%, p_vector%%, p_b
   IF (jexc%% <> 0) THEN = 0
   l_size2%% = FNjr_alen(l_textItemArray%%)
   l_index%% = 0
-  jfirst_N74434%% = TRUE
+  jfirst_N76501%% = TRUE
   REPEAT
-    IF (NOT jfirst_N74434%%) THEN
+    IF (NOT jfirst_N76501%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N74434%% = FALSE
+    jfirst_N76501%% = FALSE
     IF (NOT (l_index%% < l_size2%%)) THEN EXIT REPEAT
     jv%% = FNjr_aset(l_textItemArray%%, l_index%%, FNjr_aget(FNjgetf_objectArray(FNCommandTextItemArrayFactory__uget_list(this%%)), l_index%%))
     IF (jexc%% <> 0) THEN EXIT REPEAT

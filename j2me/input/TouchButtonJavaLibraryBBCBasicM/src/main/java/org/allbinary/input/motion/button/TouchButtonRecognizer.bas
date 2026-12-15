@@ -44,7 +44,7 @@ DEF FNTouchButtonRecognizer__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNTouchButtonRecognizer__m_processRelease_2__pOI(this%%, p_touchButtonInput%%, p_deviceId%%)
+DEF FNTouchButtonRecognizer__m_processRelease_2__pOI__xTouchButtonInput_int(this%%, p_touchButtonInput%%, p_deviceId%%)
   LOCAL l_touchButtonInput%%, l_deviceId%%, l_gameKeyEvent%%, jt_0%%
   l_touchButtonInput%% = p_touchButtonInput%%
   l_deviceId%% = p_deviceId%%
@@ -62,7 +62,7 @@ DEF FNTouchButtonRecognizer__m_processRelease_2__pOI(this%%, p_touchButtonInput%
   = 0
 = 0
 DEF FNTouchButtonRecognizer__m_releaseTouchButtonInput_3__pIII(this%%, p_x%%, p_y%%, p_deviceId%%)
-  LOCAL l_x%%, l_y%%, l_deviceId%%, l_touchButtonInput%%, l_list%%, l_rectangle%%, l_point%%, l_touchButton%%, l_index%%, jfirst_N70825%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%
+  LOCAL l_x%%, l_y%%, l_deviceId%%, l_touchButtonInput%%, l_list%%, l_rectangle%%, l_point%%, l_touchButton%%, l_index%%, jfirst_N69660%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%
   LOCAL jt_4%%, jt_5%%, jt_6%%
   l_x%% = p_x%%
   l_y%% = p_y%%
@@ -81,12 +81,12 @@ DEF FNTouchButtonRecognizer__m_releaseTouchButtonInput_3__pIII(this%%, p_x%%, p_
     l_point%% = 0
     l_touchButton%% = 0
     l_index%% = FNji((FNjm_size_0(l_list%%) - 1))
-    jfirst_N70825%% = TRUE
+    jfirst_N69660%% = TRUE
     REPEAT
-      IF (NOT jfirst_N70825%%) THEN
+      IF (NOT jfirst_N69660%%) THEN
         l_index%% = FNji((l_index%% - 1))
       ENDIF
-      jfirst_N70825%% = FALSE
+      jfirst_N69660%% = FALSE
       IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
       l_touchButton%% = FNjr_aget(FNjgetf_objectArray(l_list%%), l_index%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -115,7 +115,7 @@ DEF FNTouchButtonRecognizer__m_releaseTouchButtonInput_3__pIII(this%%, p_x%%, p_
   = 0
 = 0
 DEF FNTouchButtonRecognizer__m_pressTouchButtonInput_3__pIII(this%%, p_x%%, p_y%%, p_deviceId%%)
-  LOCAL l_x%%, l_y%%, l_deviceId%%, l_list%%, l_rectangle%%, l_point%%, l_touchButton%%, l_touchButtonInput%%, l_gameKeyEvent%%, l_index%%, jfirst_N71623%%, jt_0%%, jt_1%%
+  LOCAL l_x%%, l_y%%, l_deviceId%%, l_list%%, l_rectangle%%, l_point%%, l_touchButton%%, l_touchButtonInput%%, l_gameKeyEvent%%, l_index%%, jfirst_N70458%%, jt_0%%, jt_1%%
   LOCAL jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%
   l_x%% = p_x%%
   l_y%% = p_y%%
@@ -128,12 +128,12 @@ DEF FNTouchButtonRecognizer__m_pressTouchButtonInput_3__pIII(this%%, p_x%%, p_y%
   l_touchButtonInput%% = 0
   l_gameKeyEvent%% = 0
   l_index%% = FNji((FNjm_size_0(l_list%%) - 1))
-  jfirst_N71623%% = TRUE
+  jfirst_N70458%% = TRUE
   REPEAT
-    IF (NOT jfirst_N71623%%) THEN
+    IF (NOT jfirst_N70458%%) THEN
       l_index%% = FNji((l_index%% - 1))
     ENDIF
-    jfirst_N71623%% = FALSE
+    jfirst_N70458%% = FALSE
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
     l_touchButton%% = FNjr_aget(FNjgetf_objectArray(l_list%%), l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT

@@ -45,7 +45,7 @@ DEF FNImageRotationUtil__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNImageRotationUtil__m_rotateImage_3__pOOI(this%%, p_originalImage%%, p_image%%, p_totalAngle%%)
+DEF FNImageRotationUtil__m_rotateImage_3__pOOI__xImage_Image_int(this%%, p_originalImage%%, p_image%%, p_totalAngle%%)
   LOCAL l_originalImage%%, l_image%%, l_totalAngle%%, l_originalImage2%%, l_openGLESImage%%, jt_0%%, jt_1%%, jt_2%%, l_originalSwtImage%%, l_gc%%, l_copySwtImage%%, l_swtImage%%
   LOCAL jt_3%%
   l_originalImage%% = p_originalImage%%
@@ -85,7 +85,7 @@ DEF FNImageRotationUtil__m_rotateImage_3__pOOI(this%%, p_originalImage%%, p_imag
   ENDIF
   = 0
 = 0
-DEF FNImageRotationUtil__m_createRotatedImage_2__pOI(this%%, p_originalImage%%, p_rotationInDegrees%%)
+DEF FNImageRotationUtil__m_createRotatedImage_2__pOI__xImage_int(this%%, p_originalImage%%, p_rotationInDegrees%%)
   LOCAL l_originalImage%%, l_rotationInDegrees%%
   l_originalImage%% = p_originalImage%%
   l_rotationInDegrees%% = p_rotationInDegrees%%

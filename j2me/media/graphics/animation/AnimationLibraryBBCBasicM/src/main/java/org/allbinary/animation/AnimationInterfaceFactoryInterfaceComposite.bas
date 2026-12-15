@@ -40,7 +40,7 @@ DEF FNAnimationInterfaceFactoryInterfaceComposite__m_getAnimationInterfaceFactor
   = FNAnimationInterfaceFactoryInterfaceComposite__uget_animationInterfaceFactoryInterfaceArray(this%%)
   = 0
 = 0
-DEF FNAnimationInterfaceFactoryInterfaceComposite__m_setInitialScale_1__pO(this%%, p_scaleProperties%%)
+DEF FNAnimationInterfaceFactoryInterfaceComposite__m_setInitialScale_1__pO__xScaleProperties(this%%, p_scaleProperties%%)
   LOCAL l_scaleProperties%%
   l_scaleProperties%% = p_scaleProperties%%
   = 0

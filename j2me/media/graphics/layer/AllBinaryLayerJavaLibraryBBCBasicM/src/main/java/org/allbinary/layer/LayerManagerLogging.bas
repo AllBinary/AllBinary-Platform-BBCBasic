@@ -71,7 +71,7 @@ DEF FNLayerManagerLogging__s_getInstance_0
   = FNLayerManagerLogging__sget_instance
   = 0
 = 0
-DEF FNLayerManagerLogging__m_append_1__pO(this%%, p_layerInterface%%)
+DEF FNLayerManagerLogging__m_append_1__pO__xAllBinaryLayer(this%%, p_layerInterface%%)
   LOCAL l_layerInterface%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%
   l_layerInterface%% = p_layerInterface%%
   jv%% = FNjm_delete_2__hII(FNLayerManagerLogging__uget_stringBuilder(this%%), 0, FNjm_length_0(FNLayerManagerLogging__uget_stringBuilder(this%%)))
@@ -89,7 +89,7 @@ DEF FNLayerManagerLogging__m_append_1__pO(this%%, p_layerInterface%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNLayerManagerLogging__m_appendAt_2__pOI(this%%, p_layerInterface%%, p_index%%)
+DEF FNLayerManagerLogging__m_appendAt_2__pOI__xAllBinaryLayer_int(this%%, p_layerInterface%%, p_index%%)
   LOCAL l_layerInterface%%, l_index%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%
   l_layerInterface%% = p_layerInterface%%
   l_index%% = p_index%%
@@ -111,7 +111,7 @@ DEF FNLayerManagerLogging__m_appendAt_2__pOI(this%%, p_layerInterface%%, p_index
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNLayerManagerLogging__m_remove_1__pO(this%%, p_layerInterface%%)
+DEF FNLayerManagerLogging__m_remove_1__pO__xAllBinaryLayer(this%%, p_layerInterface%%)
   LOCAL l_layerInterface%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%, jt_12%%, jt_13%%
   l_layerInterface%% = p_layerInterface%%
   IF (l_layerInterface%% = 0) THEN
@@ -141,7 +141,7 @@ DEF FNLayerManagerLogging__m_remove_1__pO(this%%, p_layerInterface%%)
   ENDIF
   = 0
 = 0
-DEF FNLayerManagerLogging__m_removeResult_3__pOOZ(this%%, p_layerManager%%, p_layerInterface%%, p_result%%)
+DEF FNLayerManagerLogging__m_removeResult_3__pOOZ__xLayerManager_AllBinaryLayer_boolean(this%%, p_layerManager%%, p_layerInterface%%, p_result%%)
   LOCAL l_layerManager%%, l_layerInterface%%, l_result%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%, jt_12%%, jt_13%%
   LOCAL jt_14%%, jt_15%%, jt_16%%, jt_17%%, jt_18%%, jt_19%%, jt_20%%, jt_21%%, jt_22%%
   l_layerManager%% = p_layerManager%%
@@ -193,8 +193,8 @@ DEF FNLayerManagerLogging__m_removeResult_3__pOOZ(this%%, p_layerManager%%, p_la
   ENDIF
   = 0
 = 0
-DEF FNLayerManagerLogging__m_log_1__pO(this%%, p_layerManager%%)
-  LOCAL l_layerManager%%, l_size%%, l_commonSeps%%, jt_0%%, jt_1%%, jt_2%%, l_allBinaryLayer%%, l_index%%, jfirst_N72946%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%
+DEF FNLayerManagerLogging__m_log_1__pO__xLayerManager(this%%, p_layerManager%%)
+  LOCAL l_layerManager%%, l_size%%, l_commonSeps%%, jt_0%%, jt_1%%, jt_2%%, l_allBinaryLayer%%, l_index%%, jfirst_N74402%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%
   LOCAL jt_9%%, jt_10%%, jt_11%%
   l_layerManager%% = p_layerManager%%
   jv%% = FNjm_delete_2__hII(FNLayerManagerLogging__uget_stringBuilder(this%%), 0, FNjm_length_0(FNLayerManagerLogging__uget_stringBuilder(this%%)))
@@ -206,18 +206,18 @@ DEF FNLayerManagerLogging__m_log_1__pO(this%%, p_layerManager%%)
   jt_0%% = FNLayerManagerLogging__uget_stringBuilder(this%%)
   jt_2%% = jt_0%%
   jt_1%% = FNInteger__s_toHexString_1__hI(FNjm_hashCode_1__hO__xLayerManager(FNTsUtil__s_getInstance_0, l_layerManager%%))
-  jv%% = FNjm_append_1__hS(FNjm_append_1__hS(jt_2%%, jt_1%%), FNjgetf_COLON_SEP(l_commonSeps%%))
+  jv%% = FNjm_append_1__hS(FNjm_append_1__hU(jt_2%%, jt_1%%), FNjgetf_COLON_SEP(l_commonSeps%%))
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_append_1__hS(FNjm_appendint_1__hI(FNLayerManagerLogging__uget_stringBuilder(this%%), l_size%%), FNjgetf_COLON_SEP(l_commonSeps%%))
   IF (jexc%% <> 0) THEN = 0
   l_allBinaryLayer%% = 0
   l_index%% = 0
-  jfirst_N72946%% = TRUE
+  jfirst_N74402%% = TRUE
   REPEAT
-    IF (NOT jfirst_N72946%%) THEN
+    IF (NOT jfirst_N74402%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N72946%% = FALSE
+    jfirst_N74402%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     l_allBinaryLayer%% = FNjm_getLayerAt_1__hI(l_layerManager%%, l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT

@@ -96,7 +96,7 @@ DEF FNCustomTextAnimationFactory__m_getInstance_1__pI(this%%, p_instanceId%%)
   = l_customTextAnimation%%
   = 0
 = 0
-DEF FNCustomTextAnimationFactory__m_setInitialScale_1__pO(this%%, p_scaleProperties%%)
+DEF FNCustomTextAnimationFactory__m_setInitialScale_1__pO__xScaleProperties(this%%, p_scaleProperties%%)
   LOCAL l_scaleProperties%%
   l_scaleProperties%% = p_scaleProperties%%
   = 0

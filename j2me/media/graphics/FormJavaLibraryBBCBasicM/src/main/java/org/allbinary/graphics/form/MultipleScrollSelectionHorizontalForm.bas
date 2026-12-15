@@ -97,7 +97,7 @@ DEF FNMultipleScrollSelectionHorizontalForm__new_6(p_title%%, p_items%%, p_formP
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNMultipleScrollSelectionHorizontalForm__m_fillRect_1__pO(this%%, p_graphics%%)
+DEF FNMultipleScrollSelectionHorizontalForm__m_fillRect_1__pO__xGraphics(this%%, p_graphics%%)
   LOCAL l_graphics%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%
   l_graphics%% = p_graphics%%
   jv%% = FNjm_setColor_1__hI(l_graphics%%, FNMultipleScrollSelectionHorizontalForm__uget_backgroundColor(this%%))
@@ -114,7 +114,7 @@ DEF FNMultipleScrollSelectionHorizontalForm__m_fillRect_1__pO(this%%, p_graphics
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNMultipleScrollSelectionHorizontalForm__m_init_2__pOO(this%%, p_rectangle%%, p_formType%%)
+DEF FNMultipleScrollSelectionHorizontalForm__m_init_2__pOO__xRectangle_FormType(this%%, p_rectangle%%, p_formType%%)
   LOCAL l_rectangle%%, l_formType%%, l_formTypeFactory%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%
   l_rectangle%% = p_rectangle%%
   l_formType%% = p_formType%%
@@ -143,7 +143,7 @@ DEF FNMultipleScrollSelectionHorizontalForm__m_init_2__pOO(this%%, p_rectangle%%
   ENDIF
   = 0
 = 0
-DEF FNMultipleScrollSelectionHorizontalForm__m_updateMeasurement_1__pO(this%%, p_graphics%%)
+DEF FNMultipleScrollSelectionHorizontalForm__m_updateMeasurement_1__pO__xGraphics(this%%, p_graphics%%)
   LOCAL l_graphics%%, l_font%%
   l_graphics%% = p_graphics%%
   l_font%% = FNjm_getFont_0(l_graphics%%)
@@ -154,7 +154,7 @@ DEF FNMultipleScrollSelectionHorizontalForm__m_updateMeasurement_1__pO(this%%, p
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNMultipleScrollSelectionHorizontalForm__m_paintHorizontal_5__pOIOII(this%%, p_graphics%%, p_index%%, p_item%%, p_dx%%, p_dy%%)
+DEF FNMultipleScrollSelectionHorizontalForm__m_paintHorizontal_5__pOIOII__xGraphics_int_ABCustomItem_int_int(this%%, p_graphics%%, p_index%%, p_item%%, p_dx%%, p_dy%%)
   LOCAL l_graphics%%, l_index%%, l_item%%, l_dx%%, l_dy%%, jt_0%%, jt_1%%, jt_2%%, l_dx2%%
   l_graphics%% = p_graphics%%
   l_index%% = p_index%%
@@ -172,7 +172,7 @@ DEF FNMultipleScrollSelectionHorizontalForm__m_paintHorizontal_5__pOIOII(this%%,
   = l_dx%%
   = 0
 = 0
-DEF FNMultipleScrollSelectionHorizontalForm__m_paintVertical_5__pOIOII(this%%, p_graphics%%, p_index%%, p_item%%, p_dx%%, p_dy%%)
+DEF FNMultipleScrollSelectionHorizontalForm__m_paintVertical_5__pOIOII__xGraphics_int_ABCustomItem_int_int(this%%, p_graphics%%, p_index%%, p_item%%, p_dx%%, p_dy%%)
   LOCAL l_graphics%%, l_index%%, l_item%%, l_dx%%, l_dy%%
   l_graphics%% = p_graphics%%
   l_index%% = p_index%%
@@ -190,8 +190,8 @@ DEF FNMultipleScrollSelectionHorizontalForm__m_getStartIndex_0(this%%)
   = FNjm_getSelectedIndex_0(this%%)
   = 0
 = 0
-DEF FNMultipleScrollSelectionHorizontalForm__m_paint_1__pO(this%%, p_graphics%%)
-  LOCAL l_graphics%%, l_start%%, l_size%%, l_dx%%, l_dy%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, l_item%%, l_index%%, jfirst_N77557%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%
+DEF FNMultipleScrollSelectionHorizontalForm__m_paint_1__pO__xGraphics(this%%, p_graphics%%)
+  LOCAL l_graphics%%, l_start%%, l_size%%, l_dx%%, l_dy%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, l_item%%, l_index%%, jfirst_N79549%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%
   LOCAL jt_10%%, jt_11%%, jt_12%%, jt_13%%, l_e%%, jt_14%%, jt_15%%, jt_16%%, jt_17%%
   l_graphics%% = p_graphics%%
   REPEAT
@@ -214,12 +214,12 @@ DEF FNMultipleScrollSelectionHorizontalForm__m_paint_1__pO(this%%, p_graphics%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     l_item%% = 0
     l_index%% = l_start%%
-    jfirst_N77557%% = TRUE
+    jfirst_N79549%% = TRUE
     REPEAT
-      IF (NOT jfirst_N77557%%) THEN
+      IF (NOT jfirst_N79549%%) THEN
         l_index%% = FNji((l_index%% + 1))
       ENDIF
-      jfirst_N77557%% = FALSE
+      jfirst_N79549%% = FALSE
       IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
       l_item%% = FNjm_get_1__hI(this%%, l_index%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT

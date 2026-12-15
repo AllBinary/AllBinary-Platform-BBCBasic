@@ -108,7 +108,7 @@ DEF FNTitleAnimation__m_isComplete_0(this%%)
   ENDIF
   = 0
 = 0
-DEF FNTitleAnimation__m_setSequence_1__pA(this%%, p_sequence%%)
+DEF FNTitleAnimation__m_setSequence_1__pA__xintA(this%%, p_sequence%%)
   LOCAL l_sequence%%
   l_sequence%% = p_sequence%%
   = 0
@@ -126,15 +126,15 @@ DEF FNTitleAnimation__m_getFrame_0(this%%)
   = 0
 = 0
 DEF FNTitleAnimation__m_setFrame_1__pI(this%%, p_frame%%)
-  LOCAL l_frame%%, l_index%%, jfirst_N71363%%
+  LOCAL l_frame%%, l_index%%, jfirst_N70842%%
   l_frame%% = p_frame%%
   l_index%% = 0
-  jfirst_N71363%% = TRUE
+  jfirst_N70842%% = TRUE
   REPEAT
-    IF (NOT jfirst_N71363%%) THEN
+    IF (NOT jfirst_N70842%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N71363%% = FALSE
+    jfirst_N70842%% = FALSE
     IF (NOT (l_index%% < FNTitleAnimation__uget_sizeP(this%%))) THEN EXIT REPEAT
     jv%% = FNjm_setFrame_1__hI(FNjr_aget(FNTitleAnimation__uget_animationInterfaceArray(this%%), l_index%%), l_frame%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -158,14 +158,14 @@ DEF FNTitleAnimation__m_reset_0(this%%)
   = 0
 = 0
 DEF FNTitleAnimation__m_previousFrame_0(this%%)
-  LOCAL l_index%%, jfirst_N71755%%
+  LOCAL l_index%%, jfirst_N71234%%
   l_index%% = 0
-  jfirst_N71755%% = TRUE
+  jfirst_N71234%% = TRUE
   REPEAT
-    IF (NOT jfirst_N71755%%) THEN
+    IF (NOT jfirst_N71234%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N71755%% = FALSE
+    jfirst_N71234%% = FALSE
     IF (NOT (l_index%% < FNTitleAnimation__uget_sizeP(this%%))) THEN EXIT REPEAT
     jv%% = FNjm_previousFrame_0(FNjr_aget(FNTitleAnimation__uget_animationInterfaceArray(this%%), l_index%%))
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -173,7 +173,7 @@ DEF FNTitleAnimation__m_previousFrame_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNTitleAnimation__m_paintFrameXY_4__pOIII(this%%, p_graphics%%, p_frame%%, p_x%%, p_y%%)
+DEF FNTitleAnimation__m_paintFrameXY_4__pOIII__xGraphics_int_int_int(this%%, p_graphics%%, p_frame%%, p_x%%, p_y%%)
   LOCAL l_graphics%%, l_frame%%, l_x%%, l_y%%
   l_graphics%% = p_graphics%%
   l_frame%% = p_frame%%
@@ -185,8 +185,8 @@ DEF FNTitleAnimation__m_paintFrameXY_4__pOIII(this%%, p_graphics%%, p_frame%%, p
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNTitleAnimation__m_paintXY_3__pOII(this%%, p_graphics%%, p_ax%%, p_ay%%)
-  LOCAL l_graphics%%, l_ax%%, l_ay%%, l_x%%, l_deltaX%%, l_deltaY%%, l_index%%, jfirst_N72338%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%
+DEF FNTitleAnimation__m_paintXY_3__pOII__xGraphics_int_int(this%%, p_graphics%%, p_ax%%, p_ay%%)
+  LOCAL l_graphics%%, l_ax%%, l_ay%%, l_x%%, l_deltaX%%, l_deltaY%%, l_index%%, jfirst_N71817%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%
   l_graphics%% = p_graphics%%
   l_ax%% = p_ax%%
   l_ay%% = p_ay%%
@@ -198,12 +198,12 @@ DEF FNTitleAnimation__m_paintXY_3__pOII(this%%, p_graphics%%, p_ax%%, p_ay%%)
   l_deltaX%% = 0
   l_deltaY%% = 0
   l_index%% = 0
-  jfirst_N72338%% = TRUE
+  jfirst_N71817%% = TRUE
   REPEAT
-    IF (NOT jfirst_N72338%%) THEN
+    IF (NOT jfirst_N71817%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N72338%% = FALSE
+    jfirst_N71817%% = FALSE
     IF (NOT (l_index%% < FNTitleAnimation__uget_sizeP(this%%))) THEN EXIT REPEAT
     l_deltaX%% = FNji((FNjr_aget(FNTitleAnimation__uget_dxArray(this%%), l_index%%) + l_x%%))
     IF (jexc%% <> 0) THEN EXIT REPEAT

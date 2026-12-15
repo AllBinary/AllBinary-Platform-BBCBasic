@@ -34,13 +34,13 @@ DEF FNBaseSecretComposite__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNBaseSecretComposite__m_encrypt_1__pA(this%%, p_array%%)
+DEF FNBaseSecretComposite__m_encrypt_1__pA__xbyteA(this%%, p_array%%)
   LOCAL l_array%%
   l_array%% = p_array%%
   = FNjgetf_NULL_BYTE_ARRAY(FNNullUtil__s_getInstance_0)
   = 0
 = 0
-DEF FNBaseSecretComposite__m_decrypt_1__pA(this%%, p_array%%)
+DEF FNBaseSecretComposite__m_decrypt_1__pA__xbyteA(this%%, p_array%%)
   LOCAL l_array%%
   l_array%% = p_array%%
   = FNjgetf_NULL_BYTE_ARRAY(FNNullUtil__s_getInstance_0)

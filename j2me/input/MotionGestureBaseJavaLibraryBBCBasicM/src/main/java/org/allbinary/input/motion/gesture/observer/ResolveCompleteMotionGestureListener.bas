@@ -43,8 +43,8 @@ DEF FNResolveCompleteMotionGestureListener__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNResolveCompleteMotionGestureListener__m_onMotionGestureCompleted_1__pO(this%%, p_list%%)
-  LOCAL l_list%%, l_configuration%%, l_commandActionsList%%, l_size%%, l_index%%, jfirst_N69522%%, l_association%%, l_completeMotionGestureInputEvent%%, jt_0%%, jt_1%%, jt_2%%
+DEF FNResolveCompleteMotionGestureListener__m_onMotionGestureCompleted_1__pO__xBasicArrayList(this%%, p_list%%)
+  LOCAL l_list%%, l_configuration%%, l_commandActionsList%%, l_size%%, l_index%%, jfirst_N68375%%, l_association%%, l_completeMotionGestureInputEvent%%, jt_0%%, jt_1%%, jt_2%%
   l_list%% = p_list%%
   l_configuration%% = FNMotionGestureConfigurationFactory__s_getInstance_0
   IF (jexc%% <> 0) THEN = 0
@@ -53,12 +53,12 @@ DEF FNResolveCompleteMotionGestureListener__m_onMotionGestureCompleted_1__pO(thi
   l_size%% = FNjm_size_0(l_commandActionsList%%)
   IF (jexc%% <> 0) THEN = 0
   l_index%% = FNji((l_size%% - 1))
-  jfirst_N69522%% = TRUE
+  jfirst_N68375%% = TRUE
   REPEAT
-    IF (NOT jfirst_N69522%%) THEN
+    IF (NOT jfirst_N68375%%) THEN
       l_index%% = FNji((l_index%% - 1))
     ENDIF
-    jfirst_N69522%% = FALSE
+    jfirst_N68375%% = FALSE
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
     l_association%% = FNjr_aget(FNjgetf_objectArray(l_commandActionsList%%), l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT

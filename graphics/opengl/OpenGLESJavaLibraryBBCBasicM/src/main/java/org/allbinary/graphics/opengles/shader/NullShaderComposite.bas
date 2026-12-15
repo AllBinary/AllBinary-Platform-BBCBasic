@@ -122,7 +122,7 @@ DEF FNNullShaderComposite_1__new_9(p_jouter%%, a1%%, a2%%, a3%%, a4%%, a5%%, a6%
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNNullShaderComposite_1__m_init_1__pO(this%%, p_gl%%)
+DEF FNNullShaderComposite_1__m_init_1__pO__xGL10(this%%, p_gl%%)
   LOCAL l_gl%%
   l_gl%% = p_gl%%
   = 0

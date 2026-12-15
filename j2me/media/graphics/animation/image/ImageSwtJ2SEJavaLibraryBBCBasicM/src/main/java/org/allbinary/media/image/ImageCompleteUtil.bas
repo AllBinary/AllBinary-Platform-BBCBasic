@@ -39,7 +39,7 @@ DEF FNImageCompleteUtil__s_getInstance_0
   = FNImageCompleteUtil__sget_instance
   = 0
 = 0
-DEF FNImageCompleteUtil__m_waitForImage_2__pOS(this%%, p_image%%, p_name%%)
+DEF FNImageCompleteUtil__m_waitForImage_2__pOS__xImage_String(this%%, p_image%%, p_name%%)
   LOCAL l_image%%, l_name%%
   l_image%% = p_image%%
   l_name%% = p_name%%

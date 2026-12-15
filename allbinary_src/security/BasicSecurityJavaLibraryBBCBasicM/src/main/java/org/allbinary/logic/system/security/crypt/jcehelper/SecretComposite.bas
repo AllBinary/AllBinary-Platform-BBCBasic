@@ -34,39 +34,39 @@ DEF FNSecretComposite__new_3(p_secretKey%%, p_cipher%%, p_key%%)
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNSecretComposite__m_encrypt_1__pA(this%%, p_array%%)
+DEF FNSecretComposite__m_encrypt_1__pA__xbyteA(this%%, p_array%%)
   LOCAL l_array%%
   l_array%% = p_array%%
-  l_array%% = FNjm_mutilate_1__hA(this%%, l_array%%)
+  l_array%% = FNjm_mutilate_1__hA__xbyteA(this%%, l_array%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_init_2__hUO(FNSecretComposite__uget_cipher(this%%), FNCipher__sget_ENCRYPT_MODE, FNSecretComposite__uget_secretKey(this%%))
   IF (jexc%% <> 0) THEN = 0
-  = FNjm_doFinal_1__hA(FNSecretComposite__uget_cipher(this%%), l_array%%)
+  = FNjm_doFinal_1__hA__xbyteA(FNSecretComposite__uget_cipher(this%%), l_array%%)
   = 0
 = 0
-DEF FNSecretComposite__m_decrypt_1__pA(this%%, p_array%%)
+DEF FNSecretComposite__m_decrypt_1__pA__xbyteA(this%%, p_array%%)
   LOCAL l_array%%
   l_array%% = p_array%%
   jv%% = FNjm_init_2__hUO(FNSecretComposite__uget_cipher(this%%), FNCipher__sget_DECRYPT_MODE, FNSecretComposite__uget_secretKey(this%%))
   IF (jexc%% <> 0) THEN = 0
-  = FNjm_mutilate_1__hU(this%%, FNjm_doFinal_1__hA(FNSecretComposite__uget_cipher(this%%), l_array%%))
+  = FNjm_mutilate_1__hU(this%%, FNjm_doFinal_1__hA__xbyteA(FNSecretComposite__uget_cipher(this%%), l_array%%))
   = 0
 = 0
-DEF FNSecretComposite__m_mutilate_1__pA(this%%, p_array%%)
-  LOCAL l_array%%, l_index%%, jfirst_N66844%%, l_value%%
+DEF FNSecretComposite__m_mutilate_1__pA__xbyteA(this%%, p_array%%)
+  LOCAL l_array%%, l_index%%, jfirst_N66529%%, l_value%%
   l_array%% = p_array%%
   l_index%% = 0
-  jfirst_N66844%% = TRUE
+  jfirst_N66529%% = TRUE
   REPEAT
-    IF (NOT jfirst_N66844%%) THEN
+    IF (NOT jfirst_N66529%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N66844%% = FALSE
+    jfirst_N66529%% = FALSE
     IF (NOT (l_index%% < FNjr_alen(FNSecretComposite__uget_key(this%%)))) THEN EXIT REPEAT
     l_value%% = FNjr_aget(FNSecretComposite__uget_key(this%%), l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     IF ((l_value%% < 8) AND (l_value%% > 0)) THEN
-      l_array%% = FNjm_xorByte_2__hAI(FNSecretComposite__uget_byteUtil(this%%), l_array%%, l_value%%)
+      l_array%% = FNjm_xorByte_2__hAI__xbyteA_int(FNSecretComposite__uget_byteUtil(this%%), l_array%%, l_value%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
     ENDIF
   UNTIL FALSE

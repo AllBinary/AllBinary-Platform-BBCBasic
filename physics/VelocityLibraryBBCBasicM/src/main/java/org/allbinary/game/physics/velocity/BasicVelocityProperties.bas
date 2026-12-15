@@ -58,7 +58,7 @@ DEF FNBasicVelocityProperties__m_getVelocityZBasicDecimalP_0(this%%)
   = FNBasicVelocityProperties__uget_velocityZBasicDecimal(this%%)
   = 0
 = 0
-DEF FNBasicVelocityProperties__m_setVelocityWithBigDecimalAndDirection_3__pOOO(this%%, p_magnitudeBasicDecimal%%, p_direction%%, p_otherDirection%%)
+DEF FNBasicVelocityProperties__m_setVelocityWithBigDecimalAndDirection_3__pOOO__xBasicDecimal_Direction_Direction(this%%, p_magnitudeBasicDecimal%%, p_direction%%, p_otherDirection%%)
   LOCAL l_magnitudeBasicDecimal%%, l_direction%%, l_otherDirection%%, l_angle%%, l_otherAngle%%
   l_magnitudeBasicDecimal%% = p_magnitudeBasicDecimal%%
   l_direction%% = p_direction%%
@@ -71,7 +71,7 @@ DEF FNBasicVelocityProperties__m_setVelocityWithBigDecimalAndDirection_3__pOOO(t
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNBasicVelocityProperties__m_setVelocityWithDirection_3__pLOO(this%%, p_magnitude%%, p_direction%%, p_otherDirection%%)
+DEF FNBasicVelocityProperties__m_setVelocityWithDirection_3__pLOO__xlong_Direction_Direction(this%%, p_magnitude%%, p_direction%%, p_otherDirection%%)
   LOCAL l_magnitude%%, l_direction%%, l_otherDirection%%, l_angle%%, l_otherAngle%%
   l_magnitude%% = p_magnitude%%
   l_direction%% = p_direction%%
@@ -84,7 +84,7 @@ DEF FNBasicVelocityProperties__m_setVelocityWithDirection_3__pLOO(this%%, p_magn
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNBasicVelocityProperties__m_addVelocityWithBigDecimalAndDirection_3__pOOO(this%%, p_magnitudeBasicDecimal%%, p_direction%%, p_otherDirection%%)
+DEF FNBasicVelocityProperties__m_addVelocityWithBigDecimalAndDirection_3__pOOO__xBasicDecimal_Direction_Direction(this%%, p_magnitudeBasicDecimal%%, p_direction%%, p_otherDirection%%)
   LOCAL l_magnitudeBasicDecimal%%, l_direction%%, l_otherDirection%%, l_angle%%, l_otherAngle%%
   l_magnitudeBasicDecimal%% = p_magnitudeBasicDecimal%%
   l_direction%% = p_direction%%
@@ -97,7 +97,7 @@ DEF FNBasicVelocityProperties__m_addVelocityWithBigDecimalAndDirection_3__pOOO(t
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNBasicVelocityProperties__m_addVelocityWithDirection_3__pLOO(this%%, p_magnitude%%, p_direction%%, p_otherDirection%%)
+DEF FNBasicVelocityProperties__m_addVelocityWithDirection_3__pLOO__xlong_Direction_Direction(this%%, p_magnitude%%, p_direction%%, p_otherDirection%%)
   LOCAL l_magnitude%%, l_direction%%, l_otherDirection%%, l_angle%%, l_otherAngle%%
   l_magnitude%% = p_magnitude%%
   l_direction%% = p_direction%%
@@ -110,7 +110,7 @@ DEF FNBasicVelocityProperties__m_addVelocityWithDirection_3__pLOO(this%%, p_magn
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNBasicVelocityProperties__m_setVelocityWithBigDecimal_3__pOOO(this%%, p_magnitudeBasicDecimal%%, p_angle%%, p_otherAngle%%)
+DEF FNBasicVelocityProperties__m_setVelocityWithBigDecimal_3__pOOO__xBasicDecimal_Angle_Angle(this%%, p_magnitudeBasicDecimal%%, p_angle%%, p_otherAngle%%)
   LOCAL l_magnitudeBasicDecimal%%, l_angle%%, l_otherAngle%%, l_magnitude%%
   l_magnitudeBasicDecimal%% = p_magnitudeBasicDecimal%%
   l_angle%% = p_angle%%
@@ -121,7 +121,7 @@ DEF FNBasicVelocityProperties__m_setVelocityWithBigDecimal_3__pOOO(this%%, p_mag
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNBasicVelocityProperties__m_addVelocityWithBigDecimal_3__pOOO(this%%, p_magnitudeBasicDecimal%%, p_angle%%, p_otherAngle%%)
+DEF FNBasicVelocityProperties__m_addVelocityWithBigDecimal_3__pOOO__xBasicDecimal_Angle_Angle(this%%, p_magnitudeBasicDecimal%%, p_angle%%, p_otherAngle%%)
   LOCAL l_magnitudeBasicDecimal%%, l_angle%%, l_otherAngle%%, l_magnitude%%
   l_magnitudeBasicDecimal%% = p_magnitudeBasicDecimal%%
   l_angle%% = p_angle%%
@@ -132,7 +132,7 @@ DEF FNBasicVelocityProperties__m_addVelocityWithBigDecimal_3__pOOO(this%%, p_mag
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNBasicVelocityProperties__m_setVelocity_3__pLOO(this%%, p_magnitude%%, p_angle%%, p_otherAngle%%)
+DEF FNBasicVelocityProperties__m_setVelocity_3__pLOO__xlong_Angle_Angle(this%%, p_magnitude%%, p_angle%%, p_otherAngle%%)
   LOCAL l_magnitude%%, l_angle%%, l_otherAngle%%
   l_magnitude%% = p_magnitude%%
   l_angle%% = p_angle%%
@@ -141,7 +141,7 @@ DEF FNBasicVelocityProperties__m_setVelocity_3__pLOO(this%%, p_magnitude%%, p_an
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNBasicVelocityProperties__m_addVelocity_3__pLOO(this%%, p_magnitude%%, p_angle%%, p_otherAngle%%)
+DEF FNBasicVelocityProperties__m_addVelocity_3__pLOO__xlong_Angle_Angle(this%%, p_magnitude%%, p_angle%%, p_otherAngle%%)
   LOCAL l_magnitude%%, l_angle%%, l_otherAngle%%
   l_magnitude%% = p_magnitude%%
   l_angle%% = p_angle%%

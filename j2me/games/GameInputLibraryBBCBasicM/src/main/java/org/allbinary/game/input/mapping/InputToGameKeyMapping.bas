@@ -72,14 +72,14 @@ DEF FNInputToGameKeyMapping__new_0
   = this%%
 = 0
 DEF FNInputToGameKeyMapping__m_clear_0(this%%)
-  LOCAL l_index%%, jfirst_N75587%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%
+  LOCAL l_index%%, jfirst_N81598%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%
   l_index%% = FNji((FNjr_alen(FNInputToGameKeyMapping__uget_platformToGameKeyMapping(this%%)) - 1))
-  jfirst_N75587%% = TRUE
+  jfirst_N81598%% = TRUE
   REPEAT
-    IF (NOT jfirst_N75587%%) THEN
+    IF (NOT jfirst_N81598%%) THEN
       l_index%% = FNji((l_index%% - 1))
     ENDIF
-    jfirst_N75587%% = FALSE
+    jfirst_N81598%% = FALSE
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
     jt_0%% = FNInputToGameKeyMapping__uget_platformToGameKeyMapping(this%%)
     jt_2%% = jt_0%%
@@ -98,16 +98,16 @@ DEF FNInputToGameKeyMapping__m_removeAll_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNInputToGameKeyMapping__m_addMapping_1__pO(this%%, p_inputToGameKeyMapping%%)
-  LOCAL l_inputToGameKeyMapping%%, l_index%%, jfirst_N75823%%, l_input%%
+DEF FNInputToGameKeyMapping__m_addMapping_1__pO__xInputToGameKeyMapping(this%%, p_inputToGameKeyMapping%%)
+  LOCAL l_inputToGameKeyMapping%%, l_index%%, jfirst_N81834%%, l_input%%
   l_inputToGameKeyMapping%% = p_inputToGameKeyMapping%%
   l_index%% = FNji((FNjm_getMaxMappable_0(l_inputToGameKeyMapping%%) - 1))
-  jfirst_N75823%% = TRUE
+  jfirst_N81834%% = TRUE
   REPEAT
-    IF (NOT jfirst_N75823%%) THEN
+    IF (NOT jfirst_N81834%%) THEN
       l_index%% = FNji((l_index%% - 1))
     ENDIF
-    jfirst_N75823%% = FALSE
+    jfirst_N81834%% = FALSE
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
     l_input%% = FNjm_getInstance_1__hI(l_inputToGameKeyMapping%%, l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -119,17 +119,17 @@ DEF FNInputToGameKeyMapping__m_addMapping_1__pO(this%%, p_inputToGameKeyMapping%
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNInputToGameKeyMapping__m_addAll_2__pOO(this%%, p_input%%, p_list%%)
-  LOCAL l_input%%, l_list%%, l_index%%, jfirst_N76142%%, l_mappedToInput%%
+DEF FNInputToGameKeyMapping__m_addAll_2__pOO__xInput_BasicArrayList(this%%, p_input%%, p_list%%)
+  LOCAL l_input%%, l_list%%, l_index%%, jfirst_N82153%%, l_mappedToInput%%
   l_input%% = p_input%%
   l_list%% = p_list%%
   l_index%% = FNji((FNjm_size_0(l_list%%) - 1))
-  jfirst_N76142%% = TRUE
+  jfirst_N82153%% = TRUE
   REPEAT
-    IF (NOT jfirst_N76142%%) THEN
+    IF (NOT jfirst_N82153%%) THEN
       l_index%% = FNji((l_index%% - 1))
     ENDIF
-    jfirst_N76142%% = FALSE
+    jfirst_N82153%% = FALSE
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
     l_mappedToInput%% = FNjr_aget(FNjgetf_objectArray(l_list%%), l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -139,7 +139,7 @@ DEF FNInputToGameKeyMapping__m_addAll_2__pOO(this%%, p_input%%, p_list%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNInputToGameKeyMapping__m_add_2__pOO(this%%, p_input%%, p_mappedToInput%%)
+DEF FNInputToGameKeyMapping__m_add_2__pOO__xInput_Input(this%%, p_input%%, p_mappedToInput%%)
   LOCAL l_input%%, l_mappedToInput%%
   l_input%% = p_input%%
   l_mappedToInput%% = p_mappedToInput%%
@@ -149,7 +149,7 @@ DEF FNInputToGameKeyMapping__m_add_2__pOO(this%%, p_input%%, p_mappedToInput%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNInputToGameKeyMapping__m_remove_2__pOO(this%%, p_input%%, p_mappedToInput%%)
+DEF FNInputToGameKeyMapping__m_remove_2__pOO__xInput_Input(this%%, p_input%%, p_mappedToInput%%)
   LOCAL l_input%%, l_mappedToInput%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%
   l_input%% = p_input%%
   l_mappedToInput%% = p_mappedToInput%%
@@ -173,7 +173,7 @@ DEF FNInputToGameKeyMapping__m_remove_2__pOO(this%%, p_input%%, p_mappedToInput%
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNInputToGameKeyMapping__m_set_2__pOO(this%%, p_input%%, p_mappedToInput%%)
+DEF FNInputToGameKeyMapping__m_set_2__pOO__xInput_Input(this%%, p_input%%, p_mappedToInput%%)
   LOCAL l_input%%, l_mappedToInput%%, l_id%%, jt_0%%
   l_input%% = p_input%%
   l_mappedToInput%% = p_mappedToInput%%
@@ -194,19 +194,19 @@ DEF FNInputToGameKeyMapping__m_getMaxMappable_0(this%%)
   = 0
 = 0
 DEF FNInputToGameKeyMapping__m_getReverseInstance_1__pI(this%%, p_id%%)
-  LOCAL l_id%%, l_list%%, l_inputFactory%%, l_index%%, jfirst_N77256%%, l_input%%
+  LOCAL l_id%%, l_list%%, l_inputFactory%%, l_index%%, jfirst_N83267%%, l_input%%
   l_id%% = p_id%%
   l_list%% = FNBasicArrayListD__new_0
   IF (jexc%% <> 0) THEN = 0
   l_inputFactory%% = FNInputFactory__s_getInstance_0
   IF (jexc%% <> 0) THEN = 0
   l_index%% = 0
-  jfirst_N77256%% = TRUE
+  jfirst_N83267%% = TRUE
   REPEAT
-    IF (NOT jfirst_N77256%%) THEN
+    IF (NOT jfirst_N83267%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N77256%% = FALSE
+    jfirst_N83267%% = FALSE
     IF (NOT (l_index%% < FNjr_alen(FNInputToGameKeyMapping__uget_platformToGameKeyMapping(this%%)))) THEN EXIT REPEAT
     IF (FNjm_getId_0(FNjr_aget(FNInputToGameKeyMapping__uget_platformToGameKeyMapping(this%%), l_index%%)) = l_id%%) THEN
       l_input%% = FNjm_getInstanceById_1__hI(l_inputFactory%%, l_index%%)
@@ -221,7 +221,7 @@ DEF FNInputToGameKeyMapping__m_getReverseInstance_1__pI(this%%, p_id%%)
   = l_list%%
   = 0
 = 0
-DEF FNInputToGameKeyMapping__m_initGameKey_2__pOO(this%%, p_canvas%%, p_gameKey%%)
+DEF FNInputToGameKeyMapping__m_initGameKey_2__pOO__xCanvas_GameKey(this%%, p_canvas%%, p_gameKey%%)
   LOCAL l_canvas%%, l_gameKey%%, l_key%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%
   l_canvas%% = p_canvas%%
   l_gameKey%% = p_gameKey%%
@@ -255,15 +255,15 @@ DEF FNInputToGameKeyMapping__m_initGameKey_2__pOO(this%%, p_canvas%%, p_gameKey%
   ENDIF
   = 0
 = 0
-DEF FNInputToGameKeyMapping__m_getSmallestCanvasGameKeyCode_1__pO(this%%, p_canvas%%)
-  LOCAL l_canvas%%, l_nextKey%%, l_smallestKey%%, l_index%%, jfirst_N78165%%
+DEF FNInputToGameKeyMapping__m_getSmallestCanvasGameKeyCode_1__pO__xCanvas(this%%, p_canvas%%)
+  LOCAL l_canvas%%, l_nextKey%%, l_smallestKey%%, l_index%%, jfirst_N84176%%
   l_canvas%% = p_canvas%%
   l_nextKey%% = 0
   l_smallestKey%% = 0
   l_index%% = FNjr_alen(FNInputToGameKeyMapping__uget_mappedGameKeys(this%%))
-  jfirst_N78165%% = TRUE
+  jfirst_N84176%% = TRUE
   REPEAT
-    jfirst_N78165%% = FALSE
+    jfirst_N84176%% = FALSE
     l_index%% = FNji(l_index%% - 1)
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
     l_nextKey%% = FNjm_getKeyCode_1__hI(l_canvas%%, FNjm_getId_0(FNjr_aget(FNInputToGameKeyMapping__uget_mappedGameKeys(this%%), l_index%%)))
@@ -276,8 +276,8 @@ DEF FNInputToGameKeyMapping__m_getSmallestCanvasGameKeyCode_1__pO(this%%, p_canv
   = l_smallestKey%%
   = 0
 = 0
-DEF FNInputToGameKeyMapping__m_init_1__pO(this%%, p_canvas%%)
-  LOCAL l_canvas%%, l_negativePlatformToGameKeyMapping%%, l_smallestKey%%, l_index%%, jfirst_N78690%%, jfirst_N78840%%, jt_0%%, l_t%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%
+DEF FNInputToGameKeyMapping__m_init_1__pO__xCanvas(this%%, p_canvas%%)
+  LOCAL l_canvas%%, l_negativePlatformToGameKeyMapping%%, l_smallestKey%%, l_index%%, jfirst_N84701%%, jfirst_N84851%%, jt_0%%, l_t%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%
   LOCAL jt_6%%
   l_canvas%% = p_canvas%%
   REPEAT
@@ -293,9 +293,9 @@ DEF FNInputToGameKeyMapping__m_init_1__pO(this%%, p_canvas%%)
       l_negativePlatformToGameKeyMapping%% = FNjr_newArray(FNji((0 - l_smallestKey%%)))
       IF (jexc%% <> 0) THEN EXIT REPEAT
       l_index%% = FNjr_alen(l_negativePlatformToGameKeyMapping%%)
-      jfirst_N78690%% = TRUE
+      jfirst_N84701%% = TRUE
       REPEAT
-        jfirst_N78690%% = FALSE
+        jfirst_N84701%% = FALSE
         l_index%% = FNji(l_index%% - 1)
         IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
         jv%% = FNjr_aset(l_negativePlatformToGameKeyMapping%%, l_index%%, FNjgetf_NONE(FNInputToGameKeyMapping__uget_gameKeyFactory(this%%)))
@@ -305,9 +305,9 @@ DEF FNInputToGameKeyMapping__m_init_1__pO(this%%, p_canvas%%)
       jv%% = FNInputToGameKeyMapping__uset_negativePlatformToGameKeyMapping(this%%, l_negativePlatformToGameKeyMapping%%)
     ENDIF
     l_index%% = FNjr_alen(FNInputToGameKeyMapping__uget_mappedGameKeys(this%%))
-    jfirst_N78840%% = TRUE
+    jfirst_N84851%% = TRUE
     REPEAT
-      jfirst_N78840%% = FALSE
+      jfirst_N84851%% = FALSE
       l_index%% = FNji(l_index%% - 1)
       IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
       jv%% = FNjm_initGameKey_2__hOO(this%%, l_canvas%%, FNjr_aget(FNInputToGameKeyMapping__uget_mappedGameKeys(this%%), l_index%%))
@@ -335,7 +335,7 @@ DEF FNInputToGameKeyMapping__m_init_1__pO(this%%, p_canvas%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNInputToGameKeyMapping__m_getInstanceForCanvas_2__pOI(this%%, p_canvas%%, p_id%%)
+DEF FNInputToGameKeyMapping__m_getInstanceForCanvas_2__pOI__xCanvas_int(this%%, p_canvas%%, p_id%%)
   LOCAL l_canvas%%, l_id%%, jt_0%%, jt_1%%
   l_canvas%% = p_canvas%%
   l_id%% = p_id%%

@@ -24,27 +24,27 @@ DEF FNShaderOpenGLProcessor__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNShaderOpenGLProcessor__m_process0_1__pO(this%%, p_gl%%)
+DEF FNShaderOpenGLProcessor__m_process0_1__pO__xGL10(this%%, p_gl%%)
   LOCAL l_gl%%
   l_gl%% = p_gl%%
   = 0
 = 0
-DEF FNShaderOpenGLProcessor__m_process1_1__pO(this%%, p_gl%%)
+DEF FNShaderOpenGLProcessor__m_process1_1__pO__xGL10(this%%, p_gl%%)
   LOCAL l_gl%%
   l_gl%% = p_gl%%
   = 0
 = 0
-DEF FNShaderOpenGLProcessor__m_process_1__pO(this%%, p_gl%%)
+DEF FNShaderOpenGLProcessor__m_process_1__pO__xGL10(this%%, p_gl%%)
   LOCAL l_gl%%
   l_gl%% = p_gl%%
   = 0
 = 0
-DEF FNShaderOpenGLProcessor__m_process2_1__pO(this%%, p_gl%%)
+DEF FNShaderOpenGLProcessor__m_process2_1__pO__xGL10(this%%, p_gl%%)
   LOCAL l_gl%%
   l_gl%% = p_gl%%
   = 0
 = 0
-DEF FNShaderOpenGLProcessor__m_process3_1__pO(this%%, p_gl%%)
+DEF FNShaderOpenGLProcessor__m_process3_1__pO__xGL10(this%%, p_gl%%)
   LOCAL l_gl%%
   l_gl%% = p_gl%%
   = 0

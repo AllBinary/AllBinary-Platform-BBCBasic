@@ -46,7 +46,7 @@ DEF FNMyFormUtil__s_getInstance_0
   = FNMyFormUtil__sget_instance
   = 0
 = 0
-DEF FNMyFormUtil__m_updateMeasurement_1__pO(this%%, p_graphics%%)
+DEF FNMyFormUtil__m_updateMeasurement_1__pO__xGraphics(this%%, p_graphics%%)
   LOCAL l_graphics%%, l_font%%, l_displayInfo%%, l_features%%, l_isOpenGL%%, jt_0%%, l_TOTAL_CHAR_WIDTH%%, l_width%%, l_pointFactory%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%
   LOCAL jt_6%%, jt_7%%
   l_graphics%% = p_graphics%%

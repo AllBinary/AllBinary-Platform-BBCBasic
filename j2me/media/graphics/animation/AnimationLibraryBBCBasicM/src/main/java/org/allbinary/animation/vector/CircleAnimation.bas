@@ -38,7 +38,7 @@ DEF FNCircleAnimation__new_3(p_width%%, p_height%%, p_basicColor%%)
 DEF FNCircleAnimation__m_nextFrame_0(this%%)
   = 0
 = 0
-DEF FNCircleAnimation__m_paintXY_3__pOII(this%%, p_graphics%%, p_x%%, p_y%%)
+DEF FNCircleAnimation__m_paintXY_3__pOII__xGraphics_int_int(this%%, p_graphics%%, p_x%%, p_y%%)
   LOCAL l_graphics%%, l_x%%, l_y%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%
   l_graphics%% = p_graphics%%
   l_x%% = p_x%%
@@ -65,7 +65,7 @@ DEF FNCircleAnimation__m_getBasicColorP_0(this%%)
   = FNAnimation__m_getBasicColorP_0(this%%)
   = 0
 = 0
-DEF FNCircleAnimation__m_setBasicColorP_1__pO(this%%, p_basicColor%%)
+DEF FNCircleAnimation__m_setBasicColorP_1__pO__xBasicColor(this%%, p_basicColor%%)
   LOCAL l_basicColor%%
   l_basicColor%% = p_basicColor%%
   jv%% = FNAnimation__m_setBasicColorP_1__hO__xBasicColor(this%%, l_basicColor%%)

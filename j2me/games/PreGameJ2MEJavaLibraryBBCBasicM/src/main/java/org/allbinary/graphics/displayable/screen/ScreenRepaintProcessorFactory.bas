@@ -40,7 +40,7 @@ DEF FNScreenRepaintProcessorFactory__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNScreenRepaintProcessorFactory__m_create_1__pO(this%%, p_displayable%%)
+DEF FNScreenRepaintProcessorFactory__m_create_1__pO__xDisplayable(this%%, p_displayable%%)
   LOCAL l_displayable%%
   l_displayable%% = p_displayable%%
   IF ((((FNJ2MEUtil__s_isJ2ME_0 <> 0) = 0) AND 1) <> 0) THEN

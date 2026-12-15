@@ -23,7 +23,7 @@ DEF FNDemoSetup__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNDemoSetup__m_init_1__pO(this%%, p_gameMidlet%%)
+DEF FNDemoSetup__m_init_1__pO__xGameMidlet(this%%, p_gameMidlet%%)
   LOCAL l_gameMidlet%%
   l_gameMidlet%% = p_gameMidlet%%
   = 0

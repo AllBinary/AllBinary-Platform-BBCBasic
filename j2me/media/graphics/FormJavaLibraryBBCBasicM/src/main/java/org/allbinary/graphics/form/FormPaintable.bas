@@ -28,7 +28,7 @@ DEF FNFormPaintable__new_1(p_form%%)
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNFormPaintable__m_paint_1__pO(this%%, p_graphics%%)
+DEF FNFormPaintable__m_paint_1__pO__xGraphics(this%%, p_graphics%%)
   LOCAL l_graphics%%
   l_graphics%% = p_graphics%%
   jv%% = FNjm_paint_1__hO__xGraphics(FNFormPaintable__uget_form(this%%), l_graphics%%)

@@ -23,7 +23,7 @@ DEF FNLoadTextures__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNLoadTextures__m_load_1__pO(this%%, p_gl%%)
+DEF FNLoadTextures__m_load_1__pO__xGL10(this%%, p_gl%%)
   LOCAL l_gl%%
   l_gl%% = p_gl%%
   = 0

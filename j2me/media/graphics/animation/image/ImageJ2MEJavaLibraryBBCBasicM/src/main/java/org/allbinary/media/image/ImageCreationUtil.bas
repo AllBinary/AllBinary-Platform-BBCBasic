@@ -44,24 +44,25 @@ DEF FNImageCreationUtil__m_createImageWH_2__pII(this%%, p_width%%, p_height%%)
   LOCAL l_width%%, l_height%%, l_image%%
   l_width%% = p_width%%
   l_height%% = p_height%%
-  l_image%% = FNjm_get_3__hSII(FNGameFeatureImageCacheFactory__s_getInstance_0, FNjr_classNameOf(this%%), l_width%%, l_height%%)
+  l_image%% = FNjm_get_3__hSII(FNGameFeatureImageCacheFactory__s_getInstance_0, FNjm_getName_0(FNjr_classOfObject(this%%)), l_width%%, l_height%%)
   IF (jexc%% <> 0) THEN = 0
   = l_image%%
   = 0
 = 0
 DEF FNImageCreationUtil__m_createImage_4__pIIDD(this%%, p_width%%, p_height%%, p_maxScaleX%%, p_maxScaleY%%)
-  LOCAL l_width%%, l_height%%, l_maxScaleX%%, l_maxScaleY%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, l_image%%
+  LOCAL l_width%%, l_height%%, l_maxScaleX%%, l_maxScaleY%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, l_image%%
   l_width%% = p_width%%
   l_height%% = p_height%%
   l_maxScaleX%% = p_maxScaleX%%
   l_maxScaleY%% = p_maxScaleY%%
   jt_0%% = FNGameFeatureImageCacheFactory__s_getInstance_0
-  jt_3%% = jt_0%%
-  jt_4%% = FNjr_classNameOf(this%%)
-  jt_1%% = FNji((FNjr_d2i(FNjd2f(FNjd((FNjf(FNjd2f(FNjl2d(l_width%%))) * FNjf(l_maxScaleX%%))))) + 1))
+  jt_4%% = jt_0%%
+  jt_1%% = FNjm_getName_0(FNjr_classOfObject(this%%))
   jt_5%% = jt_1%%
-  jt_2%% = FNji((FNjr_d2i(FNjd2f(FNjd((FNjf(FNjd2f(FNjl2d(l_height%%))) * FNjf(l_maxScaleY%%))))) + 1))
-  l_image%% = FNjm_get_3__hSII(jt_3%%, jt_4%%, jt_5%%, jt_2%%)
+  jt_2%% = FNji((FNjr_d2i(FNjd2f(FNjd((FNjf(FNjd2f(FNjl2d(l_width%%))) * FNjf(l_maxScaleX%%))))) + 1))
+  jt_6%% = jt_2%%
+  jt_3%% = FNji((FNjr_d2i(FNjd2f(FNjd((FNjf(FNjd2f(FNjl2d(l_height%%))) * FNjf(l_maxScaleY%%))))) + 1))
+  l_image%% = FNjm_get_3__hSII(jt_4%%, jt_5%%, jt_6%%, jt_3%%)
   IF (jexc%% <> 0) THEN = 0
   = l_image%%
   = 0

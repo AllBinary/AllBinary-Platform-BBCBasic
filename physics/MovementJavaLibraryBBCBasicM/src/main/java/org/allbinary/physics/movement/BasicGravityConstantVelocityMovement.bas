@@ -32,7 +32,7 @@ DEF FNBasicGravityConstantVelocityMovement__new_1(p_speedBasicDecimal%%)
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNBasicGravityConstantVelocityMovement__m_process_1__pO(this%%, p_layer%%)
+DEF FNBasicGravityConstantVelocityMovement__m_process_1__pO__xAllBinaryGameLayer(this%%, p_layer%%)
   LOCAL l_layer%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%
   l_layer%% = p_layer%%
   jv%% = FNBasicConstantVelocityMovement__m_process_1__hO__xAllBinaryGameLayer(this%%, l_layer%%)

@@ -27,7 +27,7 @@ DEF FNUniformTextureOpenGLProcessor__new_2(p_shaderComposite%%, p_handleIndex%%)
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNUniformTextureOpenGLProcessor__m_process_3__pOOI(this%%, p_gl%%, p_unused%%, p_index%%)
+DEF FNUniformTextureOpenGLProcessor__m_process_3__pOOI__xGL10_Any_int(this%%, p_gl%%, p_unused%%, p_index%%)
   LOCAL l_gl%%, l_unused%%, l_index%%
   l_gl%% = p_gl%%
   l_unused%% = p_unused%%

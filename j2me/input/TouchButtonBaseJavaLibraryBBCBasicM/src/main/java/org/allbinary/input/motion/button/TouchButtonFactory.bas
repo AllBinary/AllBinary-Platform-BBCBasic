@@ -55,7 +55,7 @@ DEF FNTouchButtonFactory__m_defaultList_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNTouchButtonFactory__m_toggle_2__pZO(this%%, p_save%%, p_list%%)
+DEF FNTouchButtonFactory__m_toggle_2__pZO__xboolean_BasicArrayList(this%%, p_save%%, p_list%%)
   LOCAL l_save%%, l_list%%
   l_save%% = p_save%%
   l_list%% = p_list%%
@@ -79,7 +79,7 @@ DEF FNTouchButtonFactory__m_toggle_2__pZO(this%%, p_save%%, p_list%%)
   ENDIF
   = 0
 = 0
-DEF FNTouchButtonFactory__m_setList_1__pO(this%%, p_list%%)
+DEF FNTouchButtonFactory__m_setList_1__pO__xBasicArrayList(this%%, p_list%%)
   LOCAL l_list%%
   l_list%% = p_list%%
   IF (l_list%% = 0) THEN

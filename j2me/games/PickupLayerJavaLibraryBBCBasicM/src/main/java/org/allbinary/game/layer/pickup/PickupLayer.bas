@@ -16,7 +16,8 @@ DEF FNPickupLayer__initFields(this%%)
   = 0
 = 0
 DEF FNPickupLayer__init_7(this%%, p_name%%, p_remoteInfo%%, p_total%%, p_pickedUpLayerInterfaceFactoryInterface%%, p_animationInterface%%, p_rectangle%%, p_viewPosition%%)
-  LOCAL l_name%%, l_remoteInfo%%, l_total%%, l_pickedUpLayerInterfaceFactoryInterface%%, l_animationInterface%%, l_rectangle%%, l_viewPosition%%, jt_0%%, jt_1%%, jt_2%%
+  LOCAL l_name%%, l_remoteInfo%%, l_total%%, l_pickedUpLayerInterfaceFactoryInterface%%, l_animationInterface%%, l_rectangle%%, l_viewPosition%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%
+  LOCAL jt_4%%
   l_name%% = p_name%%
   l_remoteInfo%% = p_remoteInfo%%
   l_total%% = p_total%%
@@ -30,7 +31,9 @@ DEF FNPickupLayer__init_7(this%%, p_name%%, p_remoteInfo%%, p_total%%, p_pickedU
   jv%% = FNMultiPlayerGameLayer__init_5(jt_1%%, jt_2%%, jt_0%%, l_name%%, l_rectangle%%, l_viewPosition%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNPickupLayer__initFields(this%%)
-  jv%% = FNjm_setCollidableInferface_1__hU(this%%, FNjm_createBehavior_0(FNCollidableAlwaysPickupNeverCollideBehaviorFactory__s_getInstance_0))
+  jt_4%% = this%%
+  jt_3%% = FNjm_createBehavior_0(FNCollidableAlwaysPickupNeverCollideBehaviorFactory__s_getInstance_0)
+  jv%% = FNjm_setCollidableInferface_1__hU__xCollidableBaseBehavior(jt_4%%, jt_3%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_setLayerWidth_1__hI(this%%, 10)
   IF (jexc%% <> 0) THEN = 0
@@ -53,7 +56,7 @@ DEF FNPickupLayer__new_7(p_name%%, p_remoteInfo%%, p_total%%, p_pickedUpLayerInt
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNPickupLayer__m_init_2__pOO(this%%, p_pickedUpLayerInterfaceFactoryInterface%%, p_animationInterface%%)
+DEF FNPickupLayer__m_init_2__pOO__xPickedUpLayerInterfaceFactoryInterface_Animation(this%%, p_pickedUpLayerInterfaceFactoryInterface%%, p_animationInterface%%)
   LOCAL l_pickedUpLayerInterfaceFactoryInterface%%, l_animationInterface%%
   l_pickedUpLayerInterfaceFactoryInterface%% = p_pickedUpLayerInterfaceFactoryInterface%%
   l_animationInterface%% = p_animationInterface%%
@@ -72,7 +75,7 @@ DEF FNPickupLayer__m_initXYZ_3__pIII(this%%, p_x%%, p_y%%, p_z%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNPickupLayer__m_paint_1__pO(this%%, p_graphics%%)
+DEF FNPickupLayer__m_paint_1__pO__xGraphics(this%%, p_graphics%%)
   LOCAL l_graphics%%, l_viewPosition%%, l_viewX%%, l_viewY%%
   l_graphics%% = p_graphics%%
   l_viewPosition%% = FNjm_getViewPosition_0(this%%)
@@ -85,7 +88,7 @@ DEF FNPickupLayer__m_paint_1__pO(this%%, p_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNPickupLayer__m_paintThreed_1__pO(this%%, p_graphics%%)
+DEF FNPickupLayer__m_paintThreed_1__pO__xGraphics(this%%, p_graphics%%)
   LOCAL l_graphics%%, l_viewPosition%%, l_viewX%%, l_viewY%%
   l_graphics%% = p_graphics%%
   l_viewPosition%% = FNjm_getViewPosition_0(this%%)
@@ -133,7 +136,7 @@ DEF FNPickupLayer__m_getDamage_1__pI(this%%, p_damageType%%)
   = 0
   = 0
 = 0
-DEF FNPickupLayer__m_set_1__pO(this%%, p_gl%%)
+DEF FNPickupLayer__m_set_1__pO__xGL(this%%, p_gl%%)
   LOCAL l_gl%%, l_openGLSurfaceChangedInterface%%
   l_gl%% = p_gl%%
   l_openGLSurfaceChangedInterface%% = FNPickupLayer__uget_animationInterface(this%%)

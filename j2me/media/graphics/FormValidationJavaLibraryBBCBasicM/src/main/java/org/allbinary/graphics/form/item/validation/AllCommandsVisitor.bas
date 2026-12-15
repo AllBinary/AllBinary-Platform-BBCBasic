@@ -24,7 +24,7 @@ DEF FNAllCommandsVisitor__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNAllCommandsVisitor__m_visit_1__pO(this%%, p_anyType%%)
+DEF FNAllCommandsVisitor__m_visit_1__pO__xAny(this%%, p_anyType%%)
   LOCAL l_anyType%%
   l_anyType%% = p_anyType%%
   = FNjgetf_TRUE(FNBooleanFactory__s_getInstance_0)

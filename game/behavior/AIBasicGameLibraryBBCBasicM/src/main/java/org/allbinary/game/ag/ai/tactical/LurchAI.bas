@@ -30,7 +30,7 @@ DEF FNLurchAI__new_2(p_ownerLayerInterface%%, p_gameInput%%)
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNLurchAI__m_processAI_1__pO(this%%, p_allBinaryLayerManager%%)
+DEF FNLurchAI__m_processAI_1__pO__xAllBinaryLayerManager(this%%, p_allBinaryLayerManager%%)
   LOCAL l_allBinaryLayerManager%%, l_ownerLayerInterface%%, l_x%%, jt_0%%, jt_1%%, jt_2%%
   l_allBinaryLayerManager%% = p_allBinaryLayerManager%%
   IF (FNLurchAI__uget_currentSpeed(this%%) = (-1)) THEN

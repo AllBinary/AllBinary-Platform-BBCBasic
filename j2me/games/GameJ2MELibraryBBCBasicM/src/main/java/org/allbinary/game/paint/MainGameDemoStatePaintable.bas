@@ -30,7 +30,7 @@ DEF FNMainGameDemoStatePaintable__new_2(p_ownershipPaintableInterface%%, p_menuP
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNMainGameDemoStatePaintable__m_paint_1__pO(this%%, p_graphics%%)
+DEF FNMainGameDemoStatePaintable__m_paint_1__pO__xGraphics(this%%, p_graphics%%)
   LOCAL l_graphics%%
   l_graphics%% = p_graphics%%
   jv%% = FNjm_paint_1__hO__xGraphics(FNMainGameDemoStatePaintable__uget_menuPaintableInterface(this%%), l_graphics%%)

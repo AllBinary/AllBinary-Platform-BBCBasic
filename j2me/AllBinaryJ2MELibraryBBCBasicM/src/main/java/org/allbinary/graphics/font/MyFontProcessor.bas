@@ -54,7 +54,7 @@ DEF FNMyFontProcessor__s_getInstance_0
   = FNMyFontProcessor__sget_instance
   = 0
 = 0
-DEF FNMyFontProcessor__m_process_1__pO(this%%, p_graphics%%)
+DEF FNMyFontProcessor__m_process_1__pO__xGraphics(this%%, p_graphics%%)
   LOCAL l_graphics%%
   l_graphics%% = p_graphics%%
   = 0

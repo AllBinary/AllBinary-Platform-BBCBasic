@@ -61,9 +61,9 @@ DEF FNArcedMultiBeamWeaponPart__new_7(p_animationInterface%%, p_sourceLayerInter
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO(this%%, p_allbinaryLayerManager%%, p_angle%%, p_otherAngle%%, p_weaponProperties%%, p_scoreableInterface%%)
+DEF FNArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerManager_short_short_WeaponProperties_ScoreableInterface(this%%, p_allbinaryLayerManager%%, p_angle%%, p_otherAngle%%, p_weaponProperties%%, p_scoreableInterface%%)
   LOCAL l_allbinaryLayerManager%%, l_angle%%, l_otherAngle%%, l_weaponProperties%%, l_scoreableInterface%%, l_increment%%, l_minAngle%%, l_next%%, l_weaponLayer%%, l_index%%
-  LOCAL jfirst_N73862%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%
+  LOCAL jfirst_N75261%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%
   l_allbinaryLayerManager%% = p_allbinaryLayerManager%%
   l_angle%% = p_angle%%
   l_otherAngle%% = p_otherAngle%%
@@ -74,12 +74,12 @@ DEF FNArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO(this%%, p_allbinaryLaye
   l_next%% = 0
   l_weaponLayer%% = 0
   l_index%% = 0
-  jfirst_N73862%% = TRUE
+  jfirst_N75261%% = TRUE
   REPEAT
-    IF (NOT jfirst_N73862%%) THEN
+    IF (NOT jfirst_N75261%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N73862%% = FALSE
+    jfirst_N75261%% = FALSE
     IF (NOT (l_index%% < FNArcedMultiBeamWeaponPart__uget_total(this%%))) THEN EXIT REPEAT
     jt_0%% = FNArcedMultiBeamWeaponPart__uget_weaponLayerCircularStaticPool(this%%)
     jt_5%% = jt_0%%
@@ -92,7 +92,7 @@ DEF FNArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO(this%%, p_allbinaryLaye
     jt_4%% = FNji((l_minAngle%% + l_increment%%))
     l_weaponLayer%% = FNjm_getInstanceWeaponLayer_8__hUIIIIIOO(jt_5%%, jt_6%%, jt_7%%, jt_8%%, 0, jt_4%%, l_otherAngle%%, l_weaponProperties%%, l_scoreableInterface%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
-    jv%% = FNjm_append_1(l_allbinaryLayerManager%%, FNjr_strOf(l_weaponLayer%%))
+    jv%% = FNjm_append_1__hO__xWeaponLayer(l_allbinaryLayerManager%%, l_weaponLayer%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     l_next%% = FNji((l_next%% + l_increment%%))
   UNTIL FALSE

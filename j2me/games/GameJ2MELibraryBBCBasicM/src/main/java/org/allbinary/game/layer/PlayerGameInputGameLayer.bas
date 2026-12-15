@@ -48,12 +48,12 @@ DEF FNPlayerGameInputGameLayer__m_getPlayerGameInput_0(this%%)
 DEF FNPlayerGameInputGameLayer__m_initInputProcessors_0(this%%)
   = 0
 = 0
-DEF FNPlayerGameInputGameLayer__m_processInput_1__pO(this%%, p_myManager%%)
+DEF FNPlayerGameInputGameLayer__m_processInput_1__pO__xAllBinaryLayerManager(this%%, p_myManager%%)
   LOCAL l_myManager%%
   l_myManager%% = p_myManager%%
   = 0
 = 0
-DEF FNPlayerGameInputGameLayer__m_paint_1__pO(this%%, p_graphics%%)
+DEF FNPlayerGameInputGameLayer__m_paint_1__pO__xGraphics(this%%, p_graphics%%)
   LOCAL l_graphics%%
   l_graphics%% = p_graphics%%
   = 0

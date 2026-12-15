@@ -42,7 +42,7 @@ DEF FNShaderInitializer__s_getInstance_0
   = FNShaderInitializer__sget_instance
   = 0
 = 0
-DEF FNShaderInitializer__m_init_3__pOAA(this%%, p_gl%%, p_shader%%, p_attributeArray%%)
+DEF FNShaderInitializer__m_init_3__pOAA__xGL10_ShaderA_StringA(this%%, p_gl%%, p_shader%%, p_attributeArray%%)
   LOCAL l_gl%%, l_shader%%, l_attributeArray%%
   l_gl%% = p_gl%%
   l_shader%% = p_shader%%

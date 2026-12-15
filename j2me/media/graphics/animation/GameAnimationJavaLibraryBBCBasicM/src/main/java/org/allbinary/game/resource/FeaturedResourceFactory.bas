@@ -50,19 +50,19 @@ DEF FNFeaturedResourceFactory__new_0
   = this%%
 = 0
 DEF FNFeaturedResourceFactory__m_init_1__pI(this%%, p_level%%)
-  LOCAL l_level%%, l_size%%, l_index%%, jfirst_N68986%%, l_featureInterface%%, l_isLoadingLevel%%, l_isFeature%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%
+  LOCAL l_level%%, l_size%%, l_index%%, jfirst_N68103%%, l_featureInterface%%, l_isLoadingLevel%%, l_isFeature%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%
   LOCAL jt_8%%, jt_9%%, jt_10%%, jt_11%%, jt_12%%, jt_13%%, jt_14%%, l_features%%, l_graphicsFeatureFactory%%, l_stringBuffer%%, jt_15%%, jt_16%%, jt_17%%, jt_18%%, jt_19%%
   LOCAL jt_20%%, jt_21%%, jt_22%%, jt_23%%, jt_24%%, jt_25%%, jt_26%%
   l_level%% = p_level%%
   l_size%% = FNjm_size_0(FNFeaturedResourceFactory__uget_list(this%%))
   IF (jexc%% <> 0) THEN = 0
   l_index%% = 0
-  jfirst_N68986%% = TRUE
+  jfirst_N68103%% = TRUE
   REPEAT
-    IF (NOT jfirst_N68986%%) THEN
+    IF (NOT jfirst_N68103%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N68986%% = FALSE
+    jfirst_N68103%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     l_featureInterface%% = FNjr_aget(FNjgetf_objectArray(FNFeaturedResourceFactory__uget_list(this%%)), l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -150,7 +150,7 @@ DEF FNFeaturedResourceFactory__m_clear_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNFeaturedResourceFactory__m_add_1__pO(this%%, p_featureInterface%%)
+DEF FNFeaturedResourceFactory__m_add_1__pO__xGameFeatureControlledInterface(this%%, p_featureInterface%%)
   LOCAL l_featureInterface%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%
   l_featureInterface%% = p_featureInterface%%
   jt_3%% = FNFeaturedResourceFactory__uget_logUtil(this%%)

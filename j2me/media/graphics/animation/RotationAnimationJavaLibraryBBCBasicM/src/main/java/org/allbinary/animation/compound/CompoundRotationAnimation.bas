@@ -107,7 +107,7 @@ DEF FNCompoundRotationAnimation__m_nextRotation_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNCompoundRotationAnimation__m_setSequence_1__pA(this%%, p_sequence%%)
+DEF FNCompoundRotationAnimation__m_setSequence_1__pA__xintA(this%%, p_sequence%%)
   LOCAL l_sequence%%
   l_sequence%% = p_sequence%%
   = 0
@@ -116,7 +116,7 @@ DEF FNCompoundRotationAnimation__m_getSequence_0(this%%)
   = FNPrimitiveIntUtil__s_getArrayInstance_0
   = 0
 = 0
-DEF FNCompoundRotationAnimation__m_paintXY_3__pOII(this%%, p_graphics%%, p_x%%, p_y%%)
+DEF FNCompoundRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int(this%%, p_graphics%%, p_x%%, p_y%%)
   LOCAL l_graphics%%, l_x%%, l_y%%, jt_0%%, jt_1%%, jt_2%%
   l_graphics%% = p_graphics%%
   l_x%% = p_x%%
@@ -128,7 +128,7 @@ DEF FNCompoundRotationAnimation__m_paintXY_3__pOII(this%%, p_graphics%%, p_x%%, 
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNCompoundRotationAnimation__m_paintThreedXYZ_4__pOIII(this%%, p_graphics%%, p_x%%, p_y%%, p_z%%)
+DEF FNCompoundRotationAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int(this%%, p_graphics%%, p_x%%, p_y%%, p_z%%)
   LOCAL l_graphics%%, l_x%%, l_y%%, l_z%%, jt_0%%, jt_1%%, jt_2%%
   l_graphics%% = p_graphics%%
   l_x%% = p_x%%
@@ -180,7 +180,7 @@ DEF FNCompoundRotationAnimation__m_setAnimation_1__pI(this%%, p_index%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNCompoundRotationAnimation__m_setFrameByDirection_1__pO(this%%, p_direction%%)
+DEF FNCompoundRotationAnimation__m_setFrameByDirection_1__pO__xDirection(this%%, p_direction%%)
   LOCAL l_direction%%, jt_0%%, jt_1%%, jt_2%%
   l_direction%% = p_direction%%
   jt_0%% = FNCompoundRotationAnimation__uget_animationInterfaceArray(this%%)
@@ -190,7 +190,7 @@ DEF FNCompoundRotationAnimation__m_setFrameByDirection_1__pO(this%%, p_direction
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNCompoundRotationAnimation__m_setFrameToAngle_1__pO(this%%, p_angle%%)
+DEF FNCompoundRotationAnimation__m_setFrameToAngle_1__pO__xAngle(this%%, p_angle%%)
   LOCAL l_angle%%, jt_0%%, jt_1%%, jt_2%%
   l_angle%% = p_angle%%
   jt_0%% = FNCompoundRotationAnimation__uget_animationInterfaceArray(this%%)
@@ -200,7 +200,7 @@ DEF FNCompoundRotationAnimation__m_setFrameToAngle_1__pO(this%%, p_angle%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNCompoundRotationAnimation__m_adjustFrameToAngle_1__pO(this%%, p_newAngle%%)
+DEF FNCompoundRotationAnimation__m_adjustFrameToAngle_1__pO__xAngle(this%%, p_newAngle%%)
   LOCAL l_newAngle%%
   l_newAngle%% = p_newAngle%%
   jv%% = FNjm_adjustFrame_1__hI(this%%, FNjm_getValue_0(l_newAngle%%))
@@ -229,19 +229,19 @@ DEF FNCompoundRotationAnimation__m_getAnimationInterfaceArray_0(this%%)
   = FNCompoundRotationAnimation__uget_animationInterfaceArray(this%%)
   = 0
 = 0
-DEF FNCompoundRotationAnimation__m_setAnimationInterfaceArray_1__pA(this%%, p_animationInterfaceArray%%)
+DEF FNCompoundRotationAnimation__m_setAnimationInterfaceArray_1__pA__xRotationAnimationA(this%%, p_animationInterfaceArray%%)
   LOCAL l_animationInterfaceArray%%
   l_animationInterfaceArray%% = p_animationInterfaceArray%%
   jv%% = FNCompoundRotationAnimation__uset_animationInterfaceArray(this%%, l_animationInterfaceArray%%)
   = 0
 = 0
-DEF FNCompoundRotationAnimation__m_set_1__pO(this%%, p_gl%%)
-  LOCAL l_gl%%, l_index%%, jfirst_N71590%%
+DEF FNCompoundRotationAnimation__m_set_1__pO__xGL(this%%, p_gl%%)
+  LOCAL l_gl%%, l_index%%, jfirst_N70983%%
   l_gl%% = p_gl%%
   l_index%% = FNjr_alen(FNCompoundRotationAnimation__uget_animationInterfaceArray(this%%))
-  jfirst_N71590%% = TRUE
+  jfirst_N70983%% = TRUE
   REPEAT
-    jfirst_N71590%% = FALSE
+    jfirst_N70983%% = FALSE
     l_index%% = FNji(l_index%% - 1)
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
     jv%% = FNjm_set_1__hO__xGL(FNjr_aget(FNCompoundRotationAnimation__uget_animationInterfaceArray(this%%), l_index%%), l_gl%%)

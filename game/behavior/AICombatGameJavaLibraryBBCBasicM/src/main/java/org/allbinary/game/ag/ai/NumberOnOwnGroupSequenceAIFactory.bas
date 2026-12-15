@@ -26,9 +26,9 @@ DEF FNNumberOnOwnGroupSequenceAIFactory__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNNumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO(this%%, p_hashtable%%, p_artificialIntelligenceInterface%%, p_ownerLayerInterface%%, p_gameInput%%)
-  LOCAL l_hashtable%%, l_artificialIntelligenceInterface%%, l_ownerLayerInterface%%, l_gameInput%%, l_integerArray%%, l_list%%, l_index%%, jfirst_N71278%%, l_integerCanBeNull%%
-  LOCAL l_stringBuffer%%, l_commonStrings%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, l_numberOnSameTeam%%, jfirst_N72042%%
+DEF FNNumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO__xABHashtable_ArtificialIntelligenceInterfaceA_AllBinaryLayer_GameInput(this%%, p_hashtable%%, p_artificialIntelligenceInterface%%, p_ownerLayerInterface%%, p_gameInput%%)
+  LOCAL l_hashtable%%, l_artificialIntelligenceInterface%%, l_ownerLayerInterface%%, l_gameInput%%, l_integerArray%%, l_list%%, l_index%%, jfirst_N71963%%, l_integerCanBeNull%%
+  LOCAL l_stringBuffer%%, l_commonStrings%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, l_numberOnSameTeam%%, jfirst_N72727%%
   l_hashtable%% = p_hashtable%%
   l_artificialIntelligenceInterface%% = p_artificialIntelligenceInterface%%
   l_ownerLayerInterface%% = p_ownerLayerInterface%%
@@ -38,12 +38,12 @@ DEF FNNumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO(this%%, p_hashta
   l_list%% = FNBasicArrayListD__new_0
   IF (jexc%% <> 0) THEN = 0
   l_index%% = 0
-  jfirst_N71278%% = TRUE
+  jfirst_N71963%% = TRUE
   REPEAT
-    IF (NOT jfirst_N71278%%) THEN
+    IF (NOT jfirst_N71963%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N71278%% = FALSE
+    jfirst_N71963%% = FALSE
     IF (NOT (l_index%% < FNjr_alen(l_integerArray%%))) THEN EXIT REPEAT
     l_integerCanBeNull%% = FNjm_get_1__hO__xAny(l_hashtable%%, FNjr_aget(l_integerArray%%, l_index%%))
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -85,12 +85,12 @@ DEF FNNumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO(this%%, p_hashta
   l_numberOnSameTeam%% = FNjr_newArray(FNjm_size_0(l_list%%))
   IF (jexc%% <> 0) THEN = 0
   l_index%% = 0
-  jfirst_N72042%% = TRUE
+  jfirst_N72727%% = TRUE
   REPEAT
-    IF (NOT jfirst_N72042%%) THEN
+    IF (NOT jfirst_N72727%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N72042%% = FALSE
+    jfirst_N72727%% = FALSE
     IF (NOT (l_index%% < FNjr_alen(l_numberOnSameTeam%%))) THEN EXIT REPEAT
     jv%% = FNjr_aset(l_numberOnSameTeam%%, l_index%%, FNjr_aget(FNjgetf_objectArray(l_list%%), l_index%%))
     IF (jexc%% <> 0) THEN EXIT REPEAT

@@ -26,7 +26,7 @@ DEF FNSourceCollisionHelper__new_1(p_layerInterface%%)
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNSourceCollisionHelper__m_isCollidable_1__pO(this%%, p_layerInterface%%)
+DEF FNSourceCollisionHelper__m_isCollidable_1__pO__xCollidableCompositeLayer(this%%, p_layerInterface%%)
   LOCAL l_layerInterface%%
   l_layerInterface%% = p_layerInterface%%
   IF (FNSourceCollisionHelper__uget_sourceLayerInterface(this%%) <> l_layerInterface%%) THEN = 1

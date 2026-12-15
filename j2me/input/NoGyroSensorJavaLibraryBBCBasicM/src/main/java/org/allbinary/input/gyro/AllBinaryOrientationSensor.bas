@@ -24,7 +24,7 @@ DEF FNAllBinaryOrientationSensor__initFields(this%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNAllBinaryOrientationSensor__m_setListener_1__pO(this%%, p_completeMotionGestureInputEventListenerInterface%%)
+DEF FNAllBinaryOrientationSensor__m_setListener_1__pO__xCompleteMotionGestureInputEventListenerInterface(this%%, p_completeMotionGestureInputEventListenerInterface%%)
   LOCAL l_completeMotionGestureInputEventListenerInterface%%
   l_completeMotionGestureInputEventListenerInterface%% = p_completeMotionGestureInputEventListenerInterface%%
   jv%% = FNAllBinaryOrientationSensor__uset_listener(this%%, l_completeMotionGestureInputEventListenerInterface%%)

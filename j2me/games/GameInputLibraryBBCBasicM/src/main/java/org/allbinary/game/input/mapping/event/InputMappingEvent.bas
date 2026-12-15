@@ -29,7 +29,7 @@ DEF FNInputMappingEvent__new_1(p_anyType%%)
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNInputMappingEvent__m_setInputToGameKeyMapping_1__pO(this%%, p_inputToGameKeyMapping%%)
+DEF FNInputMappingEvent__m_setInputToGameKeyMapping_1__pO__xInputToGameKeyMapping(this%%, p_inputToGameKeyMapping%%)
   LOCAL l_inputToGameKeyMapping%%
   l_inputToGameKeyMapping%% = p_inputToGameKeyMapping%%
   jv%% = FNInputMappingEvent__uset_inputToGameKeyMapping(this%%, l_inputToGameKeyMapping%%)

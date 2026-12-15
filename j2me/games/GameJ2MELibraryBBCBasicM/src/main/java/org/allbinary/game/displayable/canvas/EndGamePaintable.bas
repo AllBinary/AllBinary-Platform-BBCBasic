@@ -28,7 +28,7 @@ DEF FNEndGamePaintable__new_1(p_gameCanvas%%)
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNEndGamePaintable__m_paint_1__pO(this%%, p_graphics%%)
+DEF FNEndGamePaintable__m_paint_1__pO__xGraphics(this%%, p_graphics%%)
   LOCAL l_graphics%%
   l_graphics%% = p_graphics%%
   jv%% = FNjm_paintGameOver_1__hO__xGraphics(FNEndGamePaintable__uget_gameCanvas(this%%), l_graphics%%)

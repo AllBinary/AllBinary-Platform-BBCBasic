@@ -48,7 +48,7 @@ DEF FNDemoCanvasProgressUtil__s_showProgressOptionallyInTheBackground_2__pOZ(p_d
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_setDefaultPaintableInterface_1__hO__xPaintableComposite(l_demoCanvas%%, FNPaintableComposite__new_1(l_paintableArray%%))
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_setPaintableInterface_1__hU(l_demoCanvas%%, FNjm_getDefaultPaintableInterface_0(l_demoCanvas%%))
+  jv%% = FNjm_setPaintableInterface_1__hU__xPaintable(l_demoCanvas%%, FNjm_getDefaultPaintableInterface_0(l_demoCanvas%%))
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

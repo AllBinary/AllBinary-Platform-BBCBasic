@@ -62,7 +62,7 @@ DEF FNCreateGameRunnable__m_run_0(this%%)
     jt_9%% = FNCreateGameRunnable__uget_demoGameMidlet(this%%)
     jt_11%% = jt_9%%
     jt_10%% = FNjm_createGameCanvasRunnableInterface_0(FNCreateGameRunnable__uget_demoGameMidlet(this%%))
-    jv%% = FNjm_setGameCanvasRunnableInterface_1__hU(jt_11%%, jt_10%%)
+    jv%% = FNjm_setGameCanvasRunnableInterface_1__hU__xGameCanvasRunnableInterface(jt_11%%, jt_10%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     jt_12%% = FNjm_getGameCanvasRunnableInterface_0(FNCreateGameRunnable__uget_demoGameMidlet(this%%))
     jt_14%% = jt_12%%

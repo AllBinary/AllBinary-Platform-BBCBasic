@@ -39,7 +39,7 @@ DEF FNNullWriter__m_write_1__pI(this%%, p_c%%)
   l_c%% = p_c%%
   = 0
 = 0
-DEF FNNullWriter__m_write_3__pAII(this%%, p_cbuf%%, p_off%%, p_len%%)
+DEF FNNullWriter__m_write_3__pAII__xcharA_int_int(this%%, p_cbuf%%, p_off%%, p_len%%)
   LOCAL l_cbuf%%, l_off%%, l_len%%
   l_cbuf%% = p_cbuf%%
   l_off%% = p_off%%

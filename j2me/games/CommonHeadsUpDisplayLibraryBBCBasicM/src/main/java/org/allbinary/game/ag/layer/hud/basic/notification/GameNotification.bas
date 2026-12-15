@@ -50,7 +50,7 @@ DEF FNGameNotification__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNGameNotification__m_add_3__pSOO(this%%, p_string%%, p_seconds%%, p_basicColor%%)
+DEF FNGameNotification__m_add_3__pSOO__xString_Integer_BasicColor(this%%, p_string%%, p_seconds%%, p_basicColor%%)
   LOCAL l_string%%, l_seconds%%, l_basicColor%%
   l_string%% = p_string%%
   l_seconds%% = p_seconds%%

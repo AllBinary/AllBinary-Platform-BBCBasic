@@ -67,17 +67,17 @@ DEF FNSimpleFileUtil__s_nullReader_0
   = FNNullReader__sget_NULL_READER
   = 0
 = 0
-DEF FNSimpleFileUtil__m_loadFileAsList_3__pOIA(this%%, p_inputStream%%, p_max%%, p_byteArray1%%)
+DEF FNSimpleFileUtil__m_loadFileAsList_3__pOIA__xInputStream_int_byteA(this%%, p_inputStream%%, p_max%%, p_byteArray1%%)
   LOCAL l_inputStream%%, l_max%%, l_byteArray1%%
   l_inputStream%% = p_inputStream%%
   l_max%% = p_max%%
   l_byteArray1%% = p_byteArray1%%
-  = FNjm_loadFileAsListReturnLine_4__hOIAI(this%%, l_inputStream%%, l_max%%, l_byteArray1%%, 0)
+  = FNjm_loadFileAsListReturnLine_4__hOIAI__xInputStream_int_byteA_int(this%%, l_inputStream%%, l_max%%, l_byteArray1%%, 0)
   = 0
 = 0
-DEF FNSimpleFileUtil__m_loadFileAsListReturnLine_4__pOIAI(this%%, p_inputStream%%, p_max%%, p_byteArray1%%, p_includeReturnLine%%)
-  LOCAL l_inputStream%%, l_max%%, l_byteArray1%%, l_includeReturnLine%%, l_stringList%%, l_byteArray%%, l_outputStream2%%, jt_0%%, l_e%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%
-  LOCAL jt_6%%, l_size%%, l_index%%, l_startIndex%%, l_returnLine%%, jt_7%%, jt_8%%, l_s%%
+DEF FNSimpleFileUtil__m_loadFileAsListReturnLine_4__pOIAI__xInputStream_int_byteA_int(this%%, p_inputStream%%, p_max%%, p_byteArray1%%, p_includeReturnLine%%)
+  LOCAL l_inputStream%%, l_max%%, l_byteArray1%%, l_includeReturnLine%%, l_stringList%%, l_byteArray%%, l_outputStream2%%, jt_0%%, jt_1%%, l_e%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%
+  LOCAL jt_6%%, jt_7%%, l_size%%, l_index%%, l_startIndex%%, l_returnLine%%, jt_8%%, jt_9%%, l_s%%
   l_inputStream%% = p_inputStream%%
   l_max%% = p_max%%
   l_byteArray1%% = p_byteArray1%%
@@ -89,28 +89,29 @@ DEF FNSimpleFileUtil__m_loadFileAsListReturnLine_4__pOIAI(this%%, p_inputStream%
   REPEAT
     l_outputStream2%% = FNByteArrayOutputStream__new_1(l_max%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
-    l_byteArray%% = FNjm_getByteArray_3__hOOA(FNSimpleFileUtil__uget_streamUtil(this%%), l_inputStream%%, l_outputStream2%%, l_byteArray1%%)
+    jt_0%% = FNSimpleFileUtil__uget_streamUtil(this%%)
+    l_byteArray%% = FNjm_getByteArray_3__hOOA__xInputStream_ByteArrayOutputStream_byteA(jt_0%%, l_inputStream%%, l_outputStream2%%, l_byteArray1%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     jv%% = FNjm_close_1__hO__xInputStream(FNSimpleFileUtil__uget_streamUtil(this%%), l_inputStream%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     EXIT REPEAT
   UNTIL FALSE
-  jt_0%% = (jexc%% <> 0)
-  IF jt_0%% THEN
-    jt_0%% = FNjr_catch(jcid_Exception%%)
+  jt_1%% = (jexc%% <> 0)
+  IF jt_1%% THEN
+    jt_1%% = FNjr_catch(jcid_Exception%%)
   ENDIF
-  IF jt_0%% THEN
+  IF jt_1%% THEN
     l_e%% = jexc%%
     jexc%% = 0
     jv%% = FNjm_close_1__hO__xInputStream(FNSimpleFileUtil__uget_streamUtil(this%%), l_inputStream%%)
     IF (jexc%% <> 0) THEN = 0
-    jt_1%% = FNSimpleFileUtil__uget_logUtil(this%%)
-    jt_4%% = jt_1%%
-    jt_2%% = FNjgetf_EXCEPTION(FNSimpleFileUtil__uget_commonStrings(this%%))
+    jt_2%% = FNSimpleFileUtil__uget_logUtil(this%%)
     jt_5%% = jt_2%%
-    jt_6%% = this%%
-    jt_3%% = FNjgetf_ADD(FNSimpleFileUtil__uget_commonStrings(this%%))
-    jv%% = FNjm_put_4__hSOSU(jt_4%%, jt_5%%, jt_6%%, jt_3%%, l_e%%)
+    jt_3%% = FNjgetf_EXCEPTION(FNSimpleFileUtil__uget_commonStrings(this%%))
+    jt_6%% = jt_3%%
+    jt_7%% = this%%
+    jt_4%% = FNjgetf_ADD(FNSimpleFileUtil__uget_commonStrings(this%%))
+    jv%% = FNjm_put_4__hSOSU(jt_5%%, jt_6%%, jt_7%%, jt_4%%, l_e%%)
     IF (jexc%% <> 0) THEN = 0
   ENDIF
   IF (jexc%% <> 0) THEN = 0
@@ -122,20 +123,20 @@ DEF FNSimpleFileUtil__m_loadFileAsListReturnLine_4__pOIAI(this%%, p_inputStream%
   WHILE (l_index%% < l_size%%)
     l_startIndex%% = l_index%%
     REPEAT
-      jt_7%% = (l_index%% < FNji((l_size%% - 1)))
-      IF jt_7%% THEN
-        jt_7%% = (FNjr_aget(l_byteArray%%, l_index%%) <> FNjr_i8(10))
+      jt_8%% = (l_index%% < FNji((l_size%% - 1)))
+      IF jt_8%% THEN
+        jt_8%% = (FNjr_aget(l_byteArray%%, l_index%%) <> FNjr_i8(10))
       ENDIF
-      IF NOT jt_7%% THEN EXIT REPEAT
+      IF NOT jt_8%% THEN EXIT REPEAT
       l_index%% = FNji((l_index%% + 1))
     UNTIL FALSE
     IF (jexc%% <> 0) THEN EXIT WHILE
     IF (l_includeReturnLine%% = 0) THEN
-      jt_8%% = (l_index%% > 0)
-      IF jt_8%% THEN
-        jt_8%% = (FNjr_aget(l_byteArray%%, FNji((l_index%% - 1))) = FNjr_i8(13))
+      jt_9%% = (l_index%% > 0)
+      IF jt_9%% THEN
+        jt_9%% = (FNjr_aget(l_byteArray%%, FNji((l_index%% - 1))) = FNjr_i8(13))
       ENDIF
-      IF jt_8%% THEN
+      IF jt_9%% THEN
         l_returnLine%% = 1
       ELSE
         l_returnLine%% = 0
@@ -151,19 +152,19 @@ DEF FNSimpleFileUtil__m_loadFileAsListReturnLine_4__pOIAI(this%%, p_inputStream%
   = l_stringList%%
   = 0
 = 0
-DEF FNSimpleFileUtil__m_createStringFromArrayOfStrings_1__pA(this%%, p_stringArray%%)
-  LOCAL l_stringArray%%, l_stringMaker%%, l_size%%, l_index%%, jfirst_N73413%%
+DEF FNSimpleFileUtil__m_createStringFromArrayOfStrings_1__pA__xStringA(this%%, p_stringArray%%)
+  LOCAL l_stringArray%%, l_stringMaker%%, l_size%%, l_index%%, jfirst_N70357%%
   l_stringArray%% = p_stringArray%%
   l_stringMaker%% = FNStringMaker__new_0
   IF (jexc%% <> 0) THEN = 0
   l_size%% = FNjr_alen(l_stringArray%%)
   l_index%% = 0
-  jfirst_N73413%% = TRUE
+  jfirst_N70357%% = TRUE
   REPEAT
-    IF (NOT jfirst_N73413%%) THEN
+    IF (NOT jfirst_N70357%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N73413%% = FALSE
+    jfirst_N70357%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     jv%% = FNjm_append_1__hS(l_stringMaker%%, FNjr_aget(l_stringArray%%, l_index%%))
     IF (jexc%% <> 0) THEN EXIT REPEAT

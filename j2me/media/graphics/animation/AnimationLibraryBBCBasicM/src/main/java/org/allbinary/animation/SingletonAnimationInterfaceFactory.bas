@@ -34,13 +34,13 @@ DEF FNSingletonAnimationInterfaceFactory__m_getInstance_1__pI(this%%, p_instance
   = FNSingletonAnimationInterfaceFactory__uget_animationInterface(this%%)
   = 0
 = 0
-DEF FNSingletonAnimationInterfaceFactory__m_getInstanceAnimation_1__pO(this%%, p_animationInterface%%)
+DEF FNSingletonAnimationInterfaceFactory__m_getInstanceAnimation_1__pO__xAnimation(this%%, p_animationInterface%%)
   LOCAL l_animationInterface%%
   l_animationInterface%% = p_animationInterface%%
   = FNSingletonAnimationInterfaceFactory__uget_animationInterface(this%%)
   = 0
 = 0
-DEF FNSingletonAnimationInterfaceFactory__m_setInitialScale_1__pO(this%%, p_scaleProperties%%)
+DEF FNSingletonAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties(this%%, p_scaleProperties%%)
   LOCAL l_scaleProperties%%
   l_scaleProperties%% = p_scaleProperties%%
   = 0

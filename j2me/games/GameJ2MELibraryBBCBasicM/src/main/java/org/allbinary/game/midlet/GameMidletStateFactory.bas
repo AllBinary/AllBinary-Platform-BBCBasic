@@ -49,7 +49,7 @@ DEF FNGameMidletStateFactory__m_getCurrentGameState_0(this%%)
   = FNGameMidletStateFactory__uget_currentGameState(this%%)
   = 0
 = 0
-DEF FNGameMidletStateFactory__m_setCurrentGameState_1__pO(this%%, p_currentGameState%%)
+DEF FNGameMidletStateFactory__m_setCurrentGameState_1__pO__xGameState(this%%, p_currentGameState%%)
   LOCAL l_currentGameState%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%
   l_currentGameState%% = p_currentGameState%%
   jt_3%% = FNGameMidletStateFactory__uget_logUtil(this%%)

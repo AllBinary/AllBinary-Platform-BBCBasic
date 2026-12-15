@@ -71,7 +71,7 @@ DEF FNWeaponLayer__new_8(p_name%%, p_remoteInfo%%, p_multiPlayerType%%, p_moveme
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNWeaponLayer__m_setCollidableInferface_1__pO(this%%, p_collidableInferface%%)
+DEF FNWeaponLayer__m_setCollidableInferface_1__pO__xCollidableBaseBehavior(this%%, p_collidableInferface%%)
   LOCAL l_collidableInferface%%
   l_collidableInferface%% = p_collidableInferface%%
   jv%% = FNMultiPlayerGameLayer__m_setCollidableInferface_1__hO__xCollidableBaseBehavior(this%%, l_collidableInferface%%)
@@ -90,7 +90,7 @@ DEF FNWeaponLayer__m_initXYZ_3__pIII(this%%, p_x%%, p_y%%, p_z%%)
   jv%% = FNWeaponLayer__uset_z(this%%, l_z%%)
   = 0
 = 0
-DEF FNWeaponLayer__m_init_5__pOIIOO(this%%, p_sourceLayerInterface%%, p_angle%%, p_otherAngle%%, p_weaponProperties%%, p_scoreable%%)
+DEF FNWeaponLayer__m_init_5__pOIIOO__xAllBinaryLayer_int_int_WeaponProperties_ScoreableInterface(this%%, p_sourceLayerInterface%%, p_angle%%, p_otherAngle%%, p_weaponProperties%%, p_scoreable%%)
   LOCAL l_sourceLayerInterface%%, l_angle%%, l_otherAngle%%, l_weaponProperties%%, l_scoreable%%
   l_sourceLayerInterface%% = p_sourceLayerInterface%%
   l_angle%% = p_angle%%
@@ -117,7 +117,7 @@ DEF FNWeaponLayer__m_init_5__pOIIOO(this%%, p_sourceLayerInterface%%, p_angle%%,
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_setDestroyed_1__hZ(this%%, 0)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_init_3__hUII(FNWeaponLayer__uget_movement(this%%), FNjm_getSpeed_0(l_weaponProperties%%), l_angle%%, l_otherAngle%%)
+  jv%% = FNjm_init_3__hUII__xBasicDecimal_int_int(FNWeaponLayer__uget_movement(this%%), FNjm_getSpeed_0(l_weaponProperties%%), l_angle%%, l_otherAngle%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
@@ -129,12 +129,12 @@ DEF FNWeaponLayer__m_setGroupInterfaces_0(this%%)
     jv%% = FNjm_setGroupInterface_1__hU(this%%, FNjgetf_ENEMY_ARRAY(l_basicGroupFactory%%))
     IF (jexc%% <> 0) THEN = 0
   ELSE
-    jv%% = FNjm_setGroupInterface_1__hU(this%%, FNjm_getGroupInterface_0(FNWeaponLayer__uget_sourceLayerInterface(this%%)))
+    jv%% = FNjm_setGroupInterface_1__hU__xGroupA(this%%, FNjm_getGroupInterface_0(FNWeaponLayer__uget_sourceLayerInterface(this%%)))
     IF (jexc%% <> 0) THEN = 0
   ENDIF
   = 0
 = 0
-DEF FNWeaponLayer__m_processTick_1__pO(this%%, p_allBinaryLayerManager%%)
+DEF FNWeaponLayer__m_processTick_1__pO__xAllBinaryLayerManager(this%%, p_allBinaryLayerManager%%)
   LOCAL l_allBinaryLayerManager%%, jt_0%%, l_indexedAnimationInterface%%, l_currentFrame%%, l_collidableWeaponBehavior%%, jt_1%%, jt_2%%
   l_allBinaryLayerManager%% = p_allBinaryLayerManager%%
   jt_0%% = (FNjm_isExhausted_0(this%%) <> 0)
@@ -241,7 +241,7 @@ DEF FNWeaponLayer__m_getInitDamage_0(this%%)
   = FNWeaponLayer__uget_initDamage(this%%)
   = 0
 = 0
-DEF FNWeaponLayer__m_setAnimationInterface_1__pO(this%%, p_animationInterface%%)
+DEF FNWeaponLayer__m_setAnimationInterface_1__pO__xAnimation(this%%, p_animationInterface%%)
   LOCAL l_animationInterface%%
   l_animationInterface%% = p_animationInterface%%
   jv%% = FNWeaponLayer__uset_animationInterface(this%%, l_animationInterface%%)
@@ -255,7 +255,7 @@ DEF FNWeaponLayer__m_getInitAnimationInterfaceP_0(this%%)
   = FNWeaponLayer__uget_initAnimationInterface(this%%)
   = 0
 = 0
-DEF FNWeaponLayer__m_setInitAnimationInterfaceP_1__pO(this%%, p_initAnimationInterface%%)
+DEF FNWeaponLayer__m_setInitAnimationInterfaceP_1__pO__xAnimation(this%%, p_initAnimationInterface%%)
   LOCAL l_initAnimationInterface%%
   l_initAnimationInterface%% = p_initAnimationInterface%%
   jv%% = FNWeaponLayer__uset_initAnimationInterface(this%%, l_initAnimationInterface%%)
@@ -269,13 +269,13 @@ DEF FNWeaponLayer__m_getOwnerLayerInterface_0(this%%)
   = FNWeaponLayer__uget_sourceLayerInterface(this%%)
   = 0
 = 0
-DEF FNWeaponLayer__m_setOwnerLayerInterface_1__pO(this%%, p_sourceLayerInterface%%)
+DEF FNWeaponLayer__m_setOwnerLayerInterface_1__pO__xAllBinaryLayer(this%%, p_sourceLayerInterface%%)
   LOCAL l_sourceLayerInterface%%
   l_sourceLayerInterface%% = p_sourceLayerInterface%%
   jv%% = FNWeaponLayer__uset_sourceLayerInterface(this%%, l_sourceLayerInterface%%)
   = 0
 = 0
-DEF FNWeaponLayer__m_paint_1__pO(this%%, p_graphics%%)
+DEF FNWeaponLayer__m_paint_1__pO__xGraphics(this%%, p_graphics%%)
   LOCAL l_graphics%%, l_viewPosition%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%
   l_graphics%% = p_graphics%%
   l_viewPosition%% = FNjm_getViewPosition_0(this%%)
@@ -290,7 +290,7 @@ DEF FNWeaponLayer__m_paint_1__pO(this%%, p_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNWeaponLayer__m_paintThreed_1__pO(this%%, p_graphics%%)
+DEF FNWeaponLayer__m_paintThreed_1__pO__xGraphics(this%%, p_graphics%%)
   LOCAL l_graphics%%, l_viewPosition%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%
   l_graphics%% = p_graphics%%
   l_viewPosition%% = FNjm_getViewPosition_0(this%%)
@@ -311,7 +311,7 @@ DEF FNWeaponLayer__m_getMovement_0(this%%)
   = FNWeaponLayer__uget_movement(this%%)
   = 0
 = 0
-DEF FNWeaponLayer__m_setMovement_1__pO(this%%, p_movement%%)
+DEF FNWeaponLayer__m_setMovement_1__pO__xMovement(this%%, p_movement%%)
   LOCAL l_movement%%
   l_movement%% = p_movement%%
   jv%% = FNWeaponLayer__uset_movement(this%%, l_movement%%)
@@ -330,7 +330,7 @@ DEF FNWeaponLayer__m_getMultiPlayerType_0(this%%)
   = FNWeaponLayer__uget_multiPlayerType(this%%)
   = 0
 = 0
-DEF FNWeaponLayer__m_setWeaponPropertiesP_1__pO(this%%, p_weaponProperties%%)
+DEF FNWeaponLayer__m_setWeaponPropertiesP_1__pO__xWeaponProperties(this%%, p_weaponProperties%%)
   LOCAL l_weaponProperties%%
   l_weaponProperties%% = p_weaponProperties%%
   jv%% = FNWeaponLayer__uset_weaponProperties(this%%, l_weaponProperties%%)
@@ -344,7 +344,7 @@ DEF FNWeaponLayer__m_implmentsTickableInterface_0(this%%)
   = 1
   = 0
 = 0
-DEF FNWeaponLayer__m_set_1__pO(this%%, p_gl%%)
+DEF FNWeaponLayer__m_set_1__pO__xGL(this%%, p_gl%%)
   LOCAL l_gl%%
   l_gl%% = p_gl%%
   jv%% = FNjm_set_1__hO__xGL(FNWeaponLayer__uget_initAnimationInterface(this%%), l_gl%%)

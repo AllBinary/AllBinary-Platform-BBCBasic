@@ -86,7 +86,7 @@ DEF FNCurrentDisplayableFactory__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNCurrentDisplayableFactory__m_setMyCanvas_1__pO(this%%, p_displayable%%)
+DEF FNCurrentDisplayableFactory__m_setMyCanvas_1__pO__xMyCanvas(this%%, p_displayable%%)
   LOCAL l_displayable%%, jt_0%%, jt_1%%, jt_2%%
   l_displayable%% = p_displayable%%
   IF FNjisa(FNjclass(FNCurrentDisplayableFactory__uget_displayable(this%%)), jcid_MyCanvas%%) THEN
@@ -103,7 +103,7 @@ DEF FNCurrentDisplayableFactory__m_setMyCanvas_1__pO(this%%, p_displayable%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNCurrentDisplayableFactory__m_setDisplayable_1__pO(this%%, p_displayable%%)
+DEF FNCurrentDisplayableFactory__m_setDisplayable_1__pO__xDisplayable(this%%, p_displayable%%)
   LOCAL l_displayable%%
   l_displayable%% = p_displayable%%
   jv%% = FNCurrentDisplayableFactory__uset_displayable(this%%, l_displayable%%)
@@ -111,7 +111,7 @@ DEF FNCurrentDisplayableFactory__m_setDisplayable_1__pO(this%%, p_displayable%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNCurrentDisplayableFactory__m_setOpenGlReadydisplayable_1__pO(this%%, p_openGlReadydisplayable%%)
+DEF FNCurrentDisplayableFactory__m_setOpenGlReadydisplayable_1__pO__xDisplayable(this%%, p_openGlReadydisplayable%%)
   LOCAL l_openGlReadydisplayable%%
   l_openGlReadydisplayable%% = p_openGlReadydisplayable%%
   jv%% = FNCurrentDisplayableFactory__uset_openGlReadydisplayable(this%%, l_openGlReadydisplayable%%)
@@ -123,7 +123,7 @@ DEF FNCurrentDisplayableFactory__m_getOpenGlReadydisplayable_0(this%%)
   = FNCurrentDisplayableFactory__uget_openGlReadydisplayable(this%%)
   = 0
 = 0
-DEF FNCurrentDisplayableFactory__m_setRunnable_1__pO(this%%, p_runnable%%)
+DEF FNCurrentDisplayableFactory__m_setRunnable_1__pO__xGameRunnable(this%%, p_runnable%%)
   LOCAL l_runnable%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%
   l_runnable%% = p_runnable%%
   jt_0%% = FNjm_append_1__hS(FNStringMaker__new_0, FNCurrentDisplayableFactory__uget_RUNNABLE(this%%))
@@ -148,10 +148,10 @@ DEF FNCurrentDisplayableFactory__m_clearRunnable_0(this%%)
   LOCAL jt_0%%, jt_1%%, jt_2%%
   jt_0%% = FNjm_append_1__hS(FNStringMaker__new_0, FNCurrentDisplayableFactory__uget_RUNNABLE(this%%))
   jt_2%% = jt_0%%
-  jt_1%% = FNjm_toString_1__hU(FNCurrentDisplayableFactory__uget_stringUtil(this%%), FNNullRunnable__s_getInstance_0)
+  jt_1%% = FNjm_toString_1__hU__xNullRunnable(FNCurrentDisplayableFactory__uget_stringUtil(this%%), FNNullRunnable__s_getInstance_0)
   jv%% = FNPreLogUtil__s_put_3__hSOS(FNjm_toString_0(FNjm_append_1__hS(jt_2%%, jt_1%%)), this%%, FNCurrentDisplayableFactory__uget_CLEAR_RUNNABLE(this%%))
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_setUsedRunnable_1__hU(this%%, FNNullWaitGameRunnable__s_getInstance_0)
+  jv%% = FNjm_setUsedRunnable_1__hU__xGameRunnable(this%%, FNNullWaitGameRunnable__s_getInstance_0)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
@@ -179,14 +179,14 @@ DEF FNCurrentDisplayableFactory__m_update_0(this%%)
     jt_4%% = FNjgetf_SPACE(l_commonSeps%%)
     jt_6%% = FNjm_append_1__hS(FNjm_append_1__hU(jt_5%%, jt_4%%), FNCurrentDisplayableFactory__uget_RUNNABLE(this%%))
     jt_8%% = jt_6%%
-    jt_7%% = FNjm_toString_1__hU(FNCurrentDisplayableFactory__uget_stringUtil(this%%), FNNullRunnable__s_getInstance_0)
+    jt_7%% = FNjm_toString_1__hU__xNullRunnable(FNCurrentDisplayableFactory__uget_stringUtil(this%%), FNNullRunnable__s_getInstance_0)
     jt_9%% = FNjm_toString_0(FNjm_append_1__hS(jt_8%%, jt_7%%))
     jt_11%% = jt_9%%
     jt_12%% = this%%
     jt_10%% = FNjgetf_UPDATE(FNCurrentDisplayableFactory__uget_commonStrings(this%%))
     jv%% = FNPreLogUtil__s_put_3__hSOS(jt_11%%, jt_12%%, jt_10%%)
     IF (jexc%% <> 0) THEN = 0
-    jv%% = FNjm_setUsedRunnable_1__hU(this%%, FNNullWaitGameRunnable__s_getInstance_0)
+    jv%% = FNjm_setUsedRunnable_1__hU__xGameRunnable(this%%, FNNullWaitGameRunnable__s_getInstance_0)
     IF (jexc%% <> 0) THEN = 0
   ELSE
     IF (FNJ2MEUtil__s_isHTML_0 <> 0) THEN
@@ -234,14 +234,14 @@ DEF FNCurrentDisplayableFactory__m_update_0(this%%)
       ELSE
         jt_38%% = FNjm_append_1__hS(l_stringMaker%%, FNCurrentDisplayableFactory__uget_RUNNABLE(this%%))
         jt_40%% = jt_38%%
-        jt_39%% = FNjm_toString_1__hU(FNCurrentDisplayableFactory__uget_stringUtil(this%%), FNNullRunnable__s_getInstance_0)
+        jt_39%% = FNjm_toString_1__hU__xNullRunnable(FNCurrentDisplayableFactory__uget_stringUtil(this%%), FNNullRunnable__s_getInstance_0)
         jt_41%% = FNjm_toString_0(FNjm_append_1__hS(jt_40%%, jt_39%%))
         jt_43%% = jt_41%%
         jt_44%% = this%%
         jt_42%% = FNjgetf_UPDATE(FNCurrentDisplayableFactory__uget_commonStrings(this%%))
         jv%% = FNPreLogUtil__s_put_3__hSOS(jt_43%%, jt_44%%, jt_42%%)
         IF (jexc%% <> 0) THEN = 0
-        jv%% = FNjm_setUsedRunnable_1__hU(this%%, FNNullWaitGameRunnable__s_getInstance_0)
+        jv%% = FNjm_setUsedRunnable_1__hU__xGameRunnable(this%%, FNNullWaitGameRunnable__s_getInstance_0)
         IF (jexc%% <> 0) THEN = 0
       ENDIF
     ENDIF
@@ -256,7 +256,7 @@ DEF FNCurrentDisplayableFactory__m_getUsedRunnable_0(this%%)
   = FNCurrentDisplayableFactory__uget_usedRunnable(this%%)
   = 0
 = 0
-DEF FNCurrentDisplayableFactory__m_setUsedRunnable_1__pO(this%%, p_usedRunnable%%)
+DEF FNCurrentDisplayableFactory__m_setUsedRunnable_1__pO__xGameRunnable(this%%, p_usedRunnable%%)
   LOCAL l_usedRunnable%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%
   l_usedRunnable%% = p_usedRunnable%%
   jt_0%% = FNjm_append_1__hS(FNStringMaker__new_0, FNCurrentDisplayableFactory__uget_RUNNABLE(this%%))

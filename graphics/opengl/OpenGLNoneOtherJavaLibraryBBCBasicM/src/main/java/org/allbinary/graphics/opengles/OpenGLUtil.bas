@@ -39,7 +39,7 @@ DEF FNOpenGLUtil__s_getInstance_0
   = FNOpenGLUtil__sget_instance
   = 0
 = 0
-DEF FNOpenGLUtil__m_addImage_1__pO(this%%, p_image%%)
+DEF FNOpenGLUtil__m_addImage_1__pO__xImage(this%%, p_image%%)
   LOCAL l_image%%
   l_image%% = p_image%%
   = l_image%%
@@ -48,7 +48,7 @@ DEF FNOpenGLUtil__m_addImage_1__pO(this%%, p_image%%)
 DEF FNOpenGLUtil__m_clear_0(this%%)
   = 0
 = 0
-DEF FNOpenGLUtil__m_addRunnable_1__pO(this%%, p_runnable%%)
+DEF FNOpenGLUtil__m_addRunnable_1__pO__xRunnable(this%%, p_runnable%%)
   LOCAL l_runnable%%
   l_runnable%% = p_runnable%%
   = 0

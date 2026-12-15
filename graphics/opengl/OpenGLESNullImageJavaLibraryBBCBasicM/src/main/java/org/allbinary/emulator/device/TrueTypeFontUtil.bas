@@ -57,7 +57,7 @@ DEF FNTrueTypeFontUtil__m_getCellSize_1__pI(this%%, p_cellSize%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNTrueTypeFontUtil__m_getFontBitmap_4__pSIIO(this%%, p_filename%%, p_fontSize%%, p_cellSize%%, p_basicColor%%)
+DEF FNTrueTypeFontUtil__m_getFontBitmap_4__pSIIO__xString_int_int_BasicColor(this%%, p_filename%%, p_fontSize%%, p_cellSize%%, p_basicColor%%)
   LOCAL l_filename%%, l_fontSize%%, l_cellSize%%, l_basicColor%%
   l_filename%% = p_filename%%
   l_fontSize%% = p_fontSize%%
@@ -70,7 +70,7 @@ DEF FNTrueTypeFontUtil__m_getFontBitmap_4__pSIIO(this%%, p_filename%%, p_fontSiz
 DEF FNTrueTypeFontUtil__m_saveFontAtlasAsFile_0(this%%)
   = 0
 = 0
-DEF FNTrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO(this%%, p_gl%%, p_filename%%, p_cellSize%%, p_basicColor%%)
+DEF FNTrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO__xGL10_String_int_BasicColor(this%%, p_gl%%, p_filename%%, p_cellSize%%, p_basicColor%%)
   LOCAL l_gl%%, l_filename%%, l_cellSize%%, l_basicColor%%
   l_gl%% = p_gl%%
   l_filename%% = p_filename%%

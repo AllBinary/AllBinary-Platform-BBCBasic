@@ -34,13 +34,13 @@ DEF FNNumberTextFieldItemValidator__new_4(p_textFieldItem%%, p_maxChars%%, p_min
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNNumberTextFieldItemValidator__m_isNumberValid_1__pO(this%%, p_value%%)
+DEF FNNumberTextFieldItemValidator__m_isNumberValid_1__pO__xInteger(this%%, p_value%%)
   LOCAL l_value%%
   l_value%% = p_value%%
   = FNjgetf_TRUE(FNBooleanFactory__s_getInstance_0)
   = 0
 = 0
-DEF FNNumberTextFieldItemValidator__m_toNumberVector_1__pO(this%%, p_value%%)
+DEF FNNumberTextFieldItemValidator__m_toNumberVector_1__pO__xInteger(this%%, p_value%%)
   LOCAL l_value%%
   l_value%% = p_value%%
   = FNBasicArrayListD__new_0
@@ -114,7 +114,7 @@ DEF FNNumberTextFieldItemValidator__m_toList_0(this%%)
       jt_1%% = l_smallIntegerSingletonFactory%%
       jt_3%% = jt_1%%
       jt_2%% = FNInteger__s_parseInt_1__hS(FNjm_getString_0(FNNumberTextFieldItemValidator__uget_textFieldItem(this%%)))
-      l_number%% = FNjm_createInstance_1__hI(jt_3%%, jt_2%%)
+      l_number%% = FNjm_createInstance_1__hU(jt_3%%, jt_2%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
       IF (FNjm_intValue_0(l_number%%) > FNNumberTextFieldItemValidator__uget_min(this%%)) THEN
         jv%% = FNjm_delete_2__hII(l_stringMaker%%, 0, FNjm_length_0(l_stringMaker%%))

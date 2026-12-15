@@ -41,7 +41,7 @@ DEF FNMotionGestureConfiguration__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNMotionGestureConfiguration__m_addMotionGestureAction_2__pOO(this%%, p_list%%, p_commandAction%%)
+DEF FNMotionGestureConfiguration__m_addMotionGestureAction_2__pOO__xBasicArrayList_CompleteMotionGestureInputEvent(this%%, p_list%%, p_commandAction%%)
   LOCAL l_list%%, l_commandAction%%, jt_0%%, jt_1%%, jt_2%%
   l_list%% = p_list%%
   l_commandAction%% = p_commandAction%%
@@ -115,7 +115,7 @@ DEF FNMotionGestureConfiguration__m_getColor_0(this%%)
   = FNMotionGestureConfiguration__uget_color(this%%)
   = 0
 = 0
-DEF FNMotionGestureConfiguration__m_setColor_1__pO(this%%, p_color%%)
+DEF FNMotionGestureConfiguration__m_setColor_1__pO__xBasicColor(this%%, p_color%%)
   LOCAL l_color%%
   l_color%% = p_color%%
   jv%% = FNMotionGestureConfiguration__uset_color(this%%, l_color%%)

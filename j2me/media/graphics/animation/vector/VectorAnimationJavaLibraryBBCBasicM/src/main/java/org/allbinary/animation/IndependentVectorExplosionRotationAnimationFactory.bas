@@ -46,7 +46,7 @@ DEF FNIndependentVectorExplosionRotationAnimationFactory__m_init_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNIndependentVectorExplosionRotationAnimationFactory__m_getInstanceAnimation_1__pO(this%%, p_animationInterface%%)
+DEF FNIndependentVectorExplosionRotationAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation(this%%, p_animationInterface%%)
   LOCAL l_animationInterface%%, l_frame%%, l_rotationAnimationInterface%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, l_points%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%
   l_animationInterface%% = p_animationInterface%%
   l_frame%% = 0

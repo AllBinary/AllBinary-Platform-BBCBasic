@@ -59,7 +59,7 @@ DEF FNHighScoreUtil__new_7(p_highScoresFactoryInterface%%, p_highScoresHelper%%,
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNHighScoreUtil__m_setHighScoresArray_1__pA(this%%, p_highScoresArray%%)
+DEF FNHighScoreUtil__m_setHighScoresArray_1__pA__xHighScoresA(this%%, p_highScoresArray%%)
   LOCAL l_highScoresArray%%
   l_highScoresArray%% = p_highScoresArray%%
   jv%% = FNHighScoreUtil__uset_highScoresArray(this%%, l_highScoresArray%%)
@@ -83,7 +83,7 @@ DEF FNHighScoreUtil__m_update_1__pS(this%%, p_name%%)
   = 0
 = 0
 DEF FNHighScoreUtil__m_saveHighScore_0(this%%)
-  LOCAL jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%, l_size%%, l_highScores%%, l_highScoresAsString%%, l_index%%, jfirst_N80167%%, jt_9%%, jt_10%%
+  LOCAL jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%, l_size%%, l_highScores%%, l_highScoresAsString%%, l_index%%, jfirst_N84418%%, jt_9%%, jt_10%%
   LOCAL jt_11%%, jt_12%%, jt_13%%, jt_14%%
   jt_3%% = FNHighScoreUtil__uget_logUtil(this%%)
   jt_6%% = jt_3%%
@@ -107,12 +107,12 @@ DEF FNHighScoreUtil__m_saveHighScore_0(this%%)
   l_highScores%% = 0
   l_highScoresAsString%% = 0
   l_index%% = 0
-  jfirst_N80167%% = TRUE
+  jfirst_N84418%% = TRUE
   REPEAT
-    IF (NOT jfirst_N80167%%) THEN
+    IF (NOT jfirst_N84418%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N80167%% = FALSE
+    jfirst_N84418%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     l_highScores%% = FNjr_aget(FNHighScoreUtil__uget_highScoresArray(this%%), l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -134,7 +134,7 @@ DEF FNHighScoreUtil__m_saveHighScore_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNHighScoreUtil__m_submit_1__pO(this%%, p_myCanvas%%)
+DEF FNHighScoreUtil__m_submit_1__pO__xMyCanvas(this%%, p_myCanvas%%)
   LOCAL l_myCanvas%%, l_commandListener%%
   l_myCanvas%% = p_myCanvas%%
   l_commandListener%% = FNjm_getCustomCommandListener_0(l_myCanvas%%)

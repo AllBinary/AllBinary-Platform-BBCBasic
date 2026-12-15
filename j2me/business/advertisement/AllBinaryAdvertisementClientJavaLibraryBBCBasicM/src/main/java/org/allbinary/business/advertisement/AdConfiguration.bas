@@ -37,7 +37,7 @@ DEF FNAdConfiguration__m_getValidAdSpots_0(this%%)
   = FNjr_newArray(0)
   = 0
 = 0
-DEF FNAdConfiguration__m_process_1__pO(this%%, p_gameState%%)
+DEF FNAdConfiguration__m_process_1__pO__xGameState(this%%, p_gameState%%)
   LOCAL l_gameState%%
   l_gameState%% = p_gameState%%
   = 0

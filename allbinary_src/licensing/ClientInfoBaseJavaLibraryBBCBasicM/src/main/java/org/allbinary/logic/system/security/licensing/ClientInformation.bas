@@ -87,7 +87,7 @@ DEF FNClientInformation__m_getNumberOfLicenseServers_0(this%%)
   = 0
 = 0
 DEF FNClientInformation__m_toHashtable_0(this%%)
-  LOCAL l_abeClientInformationData%%, l_genericOperatingSystem%%, l_clientInfoHashtable%%, l_hardwareInterface%%, l_hardwareString%%
+  LOCAL l_abeClientInformationData%%, l_genericOperatingSystem%%, l_clientInfoHashtable%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, l_hardwareInterface%%, l_hardwareString%%
   l_abeClientInformationData%% = FNAbeClientInformationData__s_getInstance_0
   IF (jexc%% <> 0) THEN = 0
   l_genericOperatingSystem%% = FNjm_getOperatingSystemInterface_0(this%%)
@@ -106,7 +106,11 @@ DEF FNClientInformation__m_toHashtable_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_put_2__hSS(l_clientInfoHashtable%%, FNjgetf_OSARCH(l_abeClientInformationData%%), FNjm_getArch_0(l_genericOperatingSystem%%))
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_put_2__hSU(l_clientInfoHashtable%%, FNjgetf_OSVERSION(l_abeClientInformationData%%), FNjm_getVersion_0(l_genericOperatingSystem%%))
+  jt_2%% = l_clientInfoHashtable%%
+  jt_0%% = FNjgetf_OSVERSION(l_abeClientInformationData%%)
+  jt_3%% = jt_0%%
+  jt_1%% = FNjm_getVersion_0(l_genericOperatingSystem%%)
+  jv%% = FNjm_put_2__hSU__xString_String(jt_2%%, jt_3%%, jt_1%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_put_2__hSS(l_clientInfoHashtable%%, FNjgetf_OS(l_abeClientInformationData%%), FNjm_toString_0(l_genericOperatingSystem%%))
   IF (jexc%% <> 0) THEN = 0
@@ -129,8 +133,8 @@ DEF FNClientInformation__m_isSameId_1__pS(this%%, p_alicenseId%%)
   ENDIF
   = 0
 = 0
-DEF FNClientInformation__m_isLargerOrDifferentServerList_1__pO(this%%, p_list%%)
-  LOCAL l_list%%, l_size%%, l_currentSize%%, l_index%%, jfirst_N89949%%, l_newServerName%%, l_index2%%, jfirst_N90031%%, l_nextOldServerName%%
+DEF FNClientInformation__m_isLargerOrDifferentServerList_1__pO__xBasicArrayList(this%%, p_list%%)
+  LOCAL l_list%%, l_size%%, l_currentSize%%, l_index%%, jfirst_N88327%%, l_newServerName%%, l_index2%%, jfirst_N88409%%, l_nextOldServerName%%
   l_list%% = p_list%%
   l_size%% = FNji((FNjm_size_0(l_list%%) - 1))
   IF (jexc%% <> 0) THEN = 0
@@ -138,22 +142,22 @@ DEF FNClientInformation__m_isLargerOrDifferentServerList_1__pO(this%%, p_list%%)
   IF (jexc%% <> 0) THEN = 0
   IF (l_size%% > l_currentSize%%) THEN = 1
   l_index%% = l_size%%
-  jfirst_N89949%% = TRUE
+  jfirst_N88327%% = TRUE
   REPEAT
-    IF (NOT jfirst_N89949%%) THEN
+    IF (NOT jfirst_N88327%%) THEN
       l_index%% = FNji((l_index%% - 1))
     ENDIF
-    jfirst_N89949%% = FALSE
+    jfirst_N88327%% = FALSE
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
     l_newServerName%% = FNjr_aget(FNjgetf_objectArray(l_list%%), l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     l_index2%% = l_currentSize%%
-    jfirst_N90031%% = TRUE
+    jfirst_N88409%% = TRUE
     REPEAT
-      IF (NOT jfirst_N90031%%) THEN
+      IF (NOT jfirst_N88409%%) THEN
         l_index2%% = FNji((l_index2%% - 1))
       ENDIF
-      jfirst_N90031%% = FALSE
+      jfirst_N88409%% = FALSE
       IF (NOT (l_index2%% >= 0)) THEN EXIT REPEAT
       l_nextOldServerName%% = FNjr_aget(FNjgetf_objectArray(FNClientInformation__uget_licenseServers(this%%)), l_index%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -175,7 +179,7 @@ DEF FNClientInformation__m_isHardSale_0(this%%)
   = FNClientInformation__uget_hardSale(this%%)
   = 0
 = 0
-DEF FNClientInformation__m_setOperatingSystemInterface_1__pO(this%%, p_operatingSystemInterface%%)
+DEF FNClientInformation__m_setOperatingSystemInterface_1__pO__xGenericOperatingSystem(this%%, p_operatingSystemInterface%%)
   LOCAL l_operatingSystemInterface%%
   l_operatingSystemInterface%% = p_operatingSystemInterface%%
   jv%% = FNClientInformation__uset_operatingSystemInterface(this%%, l_operatingSystemInterface%%)
@@ -187,7 +191,7 @@ DEF FNClientInformation__m_setLicenseId_1__pS(this%%, p_licenseId%%)
   jv%% = FNClientInformation__uset_licenseId(this%%, l_licenseId%%)
   = 0
 = 0
-DEF FNClientInformation__m_setLicenseServers_1__pO(this%%, p_licenseServers%%)
+DEF FNClientInformation__m_setLicenseServers_1__pO__xBasicArrayList(this%%, p_licenseServers%%)
   LOCAL l_licenseServers%%
   l_licenseServers%% = p_licenseServers%%
   jv%% = FNClientInformation__uset_licenseServers(this%%, l_licenseServers%%)

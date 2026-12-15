@@ -91,7 +91,7 @@ DEF FNRunnableCanvas__new_3(p_commandListener%%, p_childNameList%%, p_hasParam%%
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNRunnableCanvas__m_initCommands_1__pO(this%%, p_cmdListener%%)
+DEF FNRunnableCanvas__m_initCommands_1__pO__xCommandListener(this%%, p_cmdListener%%)
   LOCAL l_cmdListener%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%
   l_cmdListener%% = p_cmdListener%%
   jt_0%% = FNRunnableCanvas__uget_logUtil(this%%)
@@ -112,7 +112,7 @@ DEF FNRunnableCanvas__m_isMainCanvas_0(this%%)
   ENDIF
   = 0
 = 0
-DEF FNRunnableCanvas__m_setThread_1__pO(this%%, p_thread%%)
+DEF FNRunnableCanvas__m_setThread_1__pO__xThread(this%%, p_thread%%)
   LOCAL l_thread%%
   l_thread%% = p_thread%%
   jv%% = FNRunnableCanvas__uset_thread(this%%, l_thread%%)

@@ -64,7 +64,7 @@ DEF FNCustomTextBoxIndexedAnimationFactory__m_getInstance_1__pI(this%%, p_instan
   = FNCustomTextBoxIndexedAnimation__new_1(l_customTextBox%%)
   = 0
 = 0
-DEF FNCustomTextBoxIndexedAnimationFactory__m_setInitialScale_1__pO(this%%, p_scaleProperties%%)
+DEF FNCustomTextBoxIndexedAnimationFactory__m_setInitialScale_1__pO__xScaleProperties(this%%, p_scaleProperties%%)
   LOCAL l_scaleProperties%%, l_fontSize%%
   l_scaleProperties%% = p_scaleProperties%%
   l_fontSize%% = FNjgetf_scaleHeight(FNCustomTextBoxIndexedAnimationFactory__uget_scaleProperties(this%%))

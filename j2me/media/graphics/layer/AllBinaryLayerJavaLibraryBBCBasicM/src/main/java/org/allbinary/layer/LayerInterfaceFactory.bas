@@ -51,7 +51,7 @@ DEF FNLayerInterfaceFactory__m_init_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNLayerInterfaceFactory__m_getNexInstance_4__pOIII(this%%, p_hashtable%%, p_x%%, p_y%%, p_z%%)
+DEF FNLayerInterfaceFactory__m_getNexInstance_4__pOIII__xABHashtable_int_int_int(this%%, p_hashtable%%, p_x%%, p_y%%, p_z%%)
   LOCAL l_hashtable%%, l_x%%, l_y%%, l_z%%, l_commonStrings%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%, l_typeInteger%%, l_layerInterfaceFactoryInterface%%
   l_hashtable%% = p_hashtable%%
   l_x%% = p_x%%
@@ -77,7 +77,7 @@ DEF FNLayerInterfaceFactory__m_getNexInstance_4__pOIII(this%%, p_hashtable%%, p_
   = FNjm_getNextInstance_4__hOIII__xABHashtable_int_int_int(l_layerInterfaceFactoryInterface%%, l_hashtable%%, l_x%%, l_y%%, l_z%%)
   = 0
 = 0
-DEF FNLayerInterfaceFactory__m_add_1__pO(this%%, p_layerInterfaceFactoryInterface%%)
+DEF FNLayerInterfaceFactory__m_add_1__pO__xLayerInterfaceFactoryInterface(this%%, p_layerInterfaceFactoryInterface%%)
   LOCAL l_layerInterfaceFactoryInterface%%
   l_layerInterfaceFactoryInterface%% = p_layerInterfaceFactoryInterface%%
   jv%% = FNjm_add_1__hO__xLayerInterfaceFactoryInterface(FNLayerInterfaceFactory__uget_list(this%%), l_layerInterfaceFactoryInterface%%)

@@ -59,21 +59,21 @@ DEF FNGameKeyEventFactory__new_0
   = this%%
 = 0
 DEF FNGameKeyEventFactory__m_init_0(this%%)
-  LOCAL l_nullUtil%%, l_size%%, l_index%%, jfirst_N68434%%, l_index2%%, jfirst_N68442%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%
+  LOCAL l_nullUtil%%, l_size%%, l_index%%, jfirst_N67244%%, l_index2%%, jfirst_N67252%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%
   l_nullUtil%% = FNNullUtil__s_getInstance_0
   IF (jexc%% <> 0) THEN = 0
   l_size%% = FNjgetf_MAX(FNInputFactory__s_getInstance_0)
   IF (jexc%% <> 0) THEN = 0
   l_index%% = FNGameKeyEventFactory__uget_MAX_SOURCES(this%%)
-  jfirst_N68434%% = TRUE
+  jfirst_N67244%% = TRUE
   REPEAT
-    jfirst_N68434%% = FALSE
+    jfirst_N67244%% = FALSE
     l_index%% = FNji(l_index%% - 1)
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
     l_index2%% = l_size%%
-    jfirst_N68442%% = TRUE
+    jfirst_N67252%% = TRUE
     REPEAT
-      jfirst_N68442%% = FALSE
+      jfirst_N67252%% = FALSE
       l_index2%% = FNji(l_index2%% - 1)
       IF (NOT (l_index2%% >= 0)) THEN EXIT REPEAT
       jt_0%% = FNjr_aget(FNGameKeyEventFactory__uget_ARRAY(this%%), l_index%%)
@@ -88,7 +88,7 @@ DEF FNGameKeyEventFactory__m_init_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNGameKeyEventFactory__m_getInstanceForKey_2__pOI(this%%, p_anyType%%, p_key%%)
+DEF FNGameKeyEventFactory__m_getInstanceForKey_2__pOI__xGameKeyEventSourceInterface_int(this%%, p_anyType%%, p_key%%)
   LOCAL l_anyType%%, l_key%%, l_gameKeyEvent%%
   l_anyType%% = p_anyType%%
   l_key%% = p_key%%
@@ -97,7 +97,7 @@ DEF FNGameKeyEventFactory__m_getInstanceForKey_2__pOI(this%%, p_anyType%%, p_key
   = l_gameKeyEvent%%
   = 0
 = 0
-DEF FNGameKeyEventFactory__m_getInstanceForInput_2__pOO(this%%, p_anyType%%, p_input%%)
+DEF FNGameKeyEventFactory__m_getInstanceForInput_2__pOO__xGameKeyEventSourceInterface_Input(this%%, p_anyType%%, p_input%%)
   LOCAL l_anyType%%, l_input%%, l_gameKeyEvent%%
   l_anyType%% = p_anyType%%
   l_input%% = p_input%%

@@ -90,7 +90,7 @@ DEF FNBasicWeaponPart__new_5(p_animationInterface%%, p_sourceLayerInterface%%, p
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNBasicWeaponPart__m_init_4__pOOOO(this%%, p_sourceLayerInterface%%, p_weaponProperties%%, p_scoreableInterface%%, p_relativeRelationship%%)
+DEF FNBasicWeaponPart__m_init_4__pOOOO__xAllBinaryLayer_WeaponProperties_ScoreableInterface_RelativeRelationship(this%%, p_sourceLayerInterface%%, p_weaponProperties%%, p_scoreableInterface%%, p_relativeRelationship%%)
   LOCAL l_sourceLayerInterface%%, l_weaponProperties%%, l_scoreableInterface%%, l_relativeRelationship%%
   l_sourceLayerInterface%% = p_sourceLayerInterface%%
   l_weaponProperties%% = p_weaponProperties%%
@@ -104,7 +104,7 @@ DEF FNBasicWeaponPart__m_init_4__pOOOO(this%%, p_sourceLayerInterface%%, p_weapo
   jv%% = FNBasicWeaponPart__uset_relativeRelationship(this%%, l_relativeRelationship%%)
   = 0
 = 0
-DEF FNBasicWeaponPart__m_process_3__pOII(this%%, p_allbinaryLayerManager%%, p_angle%%, p_otherAngle%%)
+DEF FNBasicWeaponPart__m_process_3__pOII__xAllBinaryLayerManager_short_short(this%%, p_allbinaryLayerManager%%, p_angle%%, p_otherAngle%%)
   LOCAL l_allbinaryLayerManager%%, l_angle%%, l_otherAngle%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%
   l_allbinaryLayerManager%% = p_allbinaryLayerManager%%
   l_angle%% = p_angle%%
@@ -121,7 +121,7 @@ DEF FNBasicWeaponPart__m_process_3__pOII(this%%, p_allbinaryLayerManager%%, p_an
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNBasicWeaponPart__m_processScore_5__pOIIOO(this%%, p_allbinaryLayerManager%%, p_angle%%, p_otherAngle%%, p_weaponProperties%%, p_scoreableInterface%%)
+DEF FNBasicWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerManager_short_short_WeaponProperties_ScoreableInterface(this%%, p_allbinaryLayerManager%%, p_angle%%, p_otherAngle%%, p_weaponProperties%%, p_scoreableInterface%%)
   LOCAL l_allbinaryLayerManager%%, l_angle%%, l_otherAngle%%, l_weaponProperties%%, l_scoreableInterface%%
   l_allbinaryLayerManager%% = p_allbinaryLayerManager%%
   l_angle%% = p_angle%%
@@ -136,7 +136,7 @@ DEF FNBasicWeaponPart__m_getOwnerLayerInterface_0(this%%)
   = FNBasicWeaponPart__uget_ownerLayerInterface(this%%)
   = 0
 = 0
-DEF FNBasicWeaponPart__m_setOwnerLayerInterface_1__pO(this%%, p_ownerLayerInterface%%)
+DEF FNBasicWeaponPart__m_setOwnerLayerInterface_1__pO__xAllBinaryLayer(this%%, p_ownerLayerInterface%%)
   LOCAL l_ownerLayerInterface%%
   l_ownerLayerInterface%% = p_ownerLayerInterface%%
   jv%% = FNBasicWeaponPart__uset_ownerLayerInterface(this%%, l_ownerLayerInterface%%)
@@ -146,13 +146,13 @@ DEF FNBasicWeaponPart__m_getAnimationInterface_0(this%%)
   = FNBasicWeaponPart__uget_animationInterface(this%%)
   = 0
 = 0
-DEF FNBasicWeaponPart__m_setAnimationInterface_1__pO(this%%, p_animationInterface%%)
+DEF FNBasicWeaponPart__m_setAnimationInterface_1__pO__xAnimation(this%%, p_animationInterface%%)
   LOCAL l_animationInterface%%
   l_animationInterface%% = p_animationInterface%%
   jv%% = FNBasicWeaponPart__uset_animationInterface(this%%, l_animationInterface%%)
   = 0
 = 0
-DEF FNBasicWeaponPart__m_paint_1__pO(this%%, p_graphics%%)
+DEF FNBasicWeaponPart__m_paint_1__pO__xGraphics(this%%, p_graphics%%)
   LOCAL l_graphics%%, l_viewPosition%%, l_viewX%%, l_viewY%%
   l_graphics%% = p_graphics%%
   l_viewPosition%% = FNjm_getViewPosition_0(FNjm_getOwnerLayerInterface_0(this%%))
@@ -165,7 +165,7 @@ DEF FNBasicWeaponPart__m_paint_1__pO(this%%, p_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNBasicWeaponPart__m_paintThreed_1__pO(this%%, p_graphics%%)
+DEF FNBasicWeaponPart__m_paintThreed_1__pO__xGraphics(this%%, p_graphics%%)
   LOCAL l_graphics%%
   l_graphics%% = p_graphics%%
   = 0
@@ -174,7 +174,7 @@ DEF FNBasicWeaponPart__m_getWeaponProperties_0(this%%)
   = FNBasicWeaponPart__uget_weaponProperties(this%%)
   = 0
 = 0
-DEF FNBasicWeaponPart__m_setWeaponProperties_1__pO(this%%, p_weaponProperties%%)
+DEF FNBasicWeaponPart__m_setWeaponProperties_1__pO__xWeaponProperties(this%%, p_weaponProperties%%)
   LOCAL l_weaponProperties%%
   l_weaponProperties%% = p_weaponProperties%%
   jv%% = FNBasicWeaponPart__uset_weaponProperties(this%%, l_weaponProperties%%)

@@ -56,8 +56,8 @@ DEF FNAboutPaintable__new_2(p_info%%, p_developers%%)
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNAboutPaintable__m_updateMeasurement_1__pO(this%%, p_graphics%%)
-  LOCAL l_graphics%%, l_font%%, l_infoSize%%, l_index%%, jfirst_N70383%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, l_size%%, jfirst_N70593%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%
+DEF FNAboutPaintable__m_updateMeasurement_1__pO__xGraphics(this%%, p_graphics%%)
+  LOCAL l_graphics%%, l_font%%, l_infoSize%%, l_index%%, jfirst_N69576%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, l_size%%, jfirst_N69786%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%
   l_graphics%% = p_graphics%%
   l_font%% = FNjm_getFont_0(l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
@@ -67,12 +67,12 @@ DEF FNAboutPaintable__m_updateMeasurement_1__pO(this%%, p_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   l_infoSize%% = FNjr_alen(FNAboutPaintable__uget_info(this%%))
   l_index%% = 0
-  jfirst_N70383%% = TRUE
+  jfirst_N69576%% = TRUE
   REPEAT
-    IF (NOT jfirst_N70383%%) THEN
+    IF (NOT jfirst_N69576%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N70383%% = FALSE
+    jfirst_N69576%% = FALSE
     IF (NOT (l_index%% < l_infoSize%%)) THEN EXIT REPEAT
     jt_0%% = FNAboutPaintable__uget_infoBeginWidth(this%%)
     jt_2%% = jt_0%%
@@ -84,12 +84,12 @@ DEF FNAboutPaintable__m_updateMeasurement_1__pO(this%%, p_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   l_size%% = FNjr_alen(FNAboutPaintable__uget_developers(this%%))
   l_index%% = 0
-  jfirst_N70593%% = TRUE
+  jfirst_N69786%% = TRUE
   REPEAT
-    IF (NOT jfirst_N70593%%) THEN
+    IF (NOT jfirst_N69786%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N70593%% = FALSE
+    jfirst_N69786%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     jt_4%% = FNAboutPaintable__uget_developersBeginWidth(this%%)
     jt_6%% = jt_4%%
@@ -107,9 +107,9 @@ DEF FNAboutPaintable__m_getPaintableArrayInstance_0(this%%)
   = FNAboutPaintable__uget_paintableArray(this%%)
   = 0
 = 0
-DEF FNAboutPaintable__m_paint_1__pO(this%%, p_graphics%%)
-  LOCAL l_graphics%%, l_halfWidth%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, l_infoSize%%, l_index%%, jfirst_N71124%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%
-  LOCAL jt_12%%, jt_13%%, jt_14%%, jt_15%%, l_size%%, jfirst_N71377%%, jt_16%%, jt_17%%, jt_18%%, jt_19%%, jt_20%%, jt_21%%, jt_22%%, jt_23%%
+DEF FNAboutPaintable__m_paint_1__pO__xGraphics(this%%, p_graphics%%)
+  LOCAL l_graphics%%, l_halfWidth%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, l_infoSize%%, l_index%%, jfirst_N70317%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%
+  LOCAL jt_12%%, jt_13%%, jt_14%%, jt_15%%, l_size%%, jfirst_N70570%%, jt_16%%, jt_17%%, jt_18%%, jt_19%%, jt_20%%, jt_21%%, jt_22%%, jt_23%%
   l_graphics%% = p_graphics%%
   jv%% = FNjm_process_1__hO__xGraphics(FNAboutPaintable__uget_myFontProcessor(this%%), l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
@@ -127,12 +127,12 @@ DEF FNAboutPaintable__m_paint_1__pO(this%%, p_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   l_infoSize%% = FNjr_alen(FNAboutPaintable__uget_info(this%%))
   l_index%% = 0
-  jfirst_N71124%% = TRUE
+  jfirst_N70317%% = TRUE
   REPEAT
-    IF (NOT jfirst_N71124%%) THEN
+    IF (NOT jfirst_N70317%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N71124%% = FALSE
+    jfirst_N70317%% = FALSE
     IF (NOT (l_index%% < l_infoSize%%)) THEN EXIT REPEAT
     jt_12%% = l_graphics%%
     jt_8%% = FNjr_aget(FNAboutPaintable__uget_info(this%%), l_index%%)
@@ -148,12 +148,12 @@ DEF FNAboutPaintable__m_paint_1__pO(this%%, p_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   l_size%% = FNjr_alen(FNAboutPaintable__uget_developers(this%%))
   l_index%% = 0
-  jfirst_N71377%% = TRUE
+  jfirst_N70570%% = TRUE
   REPEAT
-    IF (NOT jfirst_N71377%%) THEN
+    IF (NOT jfirst_N70570%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N71377%% = FALSE
+    jfirst_N70570%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     jt_20%% = l_graphics%%
     jt_16%% = FNjr_aget(FNAboutPaintable__uget_developers(this%%), l_index%%)

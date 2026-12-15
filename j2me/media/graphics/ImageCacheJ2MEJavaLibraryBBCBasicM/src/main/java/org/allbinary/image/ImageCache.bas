@@ -40,25 +40,25 @@ DEF FNImageCache__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNImageCache__m_addListener_1__pO(this%%, p_renderer%%)
+DEF FNImageCache__m_addListener_1__pO__xAny(this%%, p_renderer%%)
   LOCAL l_renderer%%
   l_renderer%% = p_renderer%%
   = 0
 = 0
-DEF FNImageCache__m_getIndex_1__pO(this%%, p_key%%)
-  LOCAL l_key%%, l_gdResources%%, l_resourceStringArray%%, l_size%%, l_index%%, jfirst_N75556%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%
+DEF FNImageCache__m_getIndex_1__pO__xAny(this%%, p_key%%)
+  LOCAL l_key%%, l_gdResources%%, l_resourceStringArray%%, l_size%%, l_index%%, jfirst_N71432%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%
   l_key%% = p_key%%
   l_gdResources%% = FNGDResources__s_getInstance_0
   IF (jexc%% <> 0) THEN = 0
   l_resourceStringArray%% = FNjgetf_resourceStringArray(l_gdResources%%)
   l_size%% = FNjr_alen(l_resourceStringArray%%)
   l_index%% = 0
-  jfirst_N75556%% = TRUE
+  jfirst_N71432%% = TRUE
   REPEAT
-    IF (NOT jfirst_N75556%%) THEN
+    IF (NOT jfirst_N71432%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N75556%% = FALSE
+    jfirst_N71432%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     IF (FNjr_aget(l_resourceStringArray%%, l_index%%) = l_key%%) THEN = l_index%%
   UNTIL FALSE
@@ -113,7 +113,7 @@ DEF FNImageCache__m_get_3__pSII(this%%, p_caller%%, p_width%%, p_height%%)
   = l_image%%
   = 0
 = 0
-DEF FNImageCache__m_getWithKey_1__pO(this%%, p_key%%)
+DEF FNImageCache__m_getWithKey_1__pO__xAny(this%%, p_key%%)
   LOCAL l_key%%, l_image%%, l_resourceUtil%%, l_resourceInputStream%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, l_e%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%
   LOCAL jt_12%%, jt_13%%, jt_14%%, jt_15%%, jt_16%%, jt_17%%, jt_18%%
   l_key%% = p_key%%

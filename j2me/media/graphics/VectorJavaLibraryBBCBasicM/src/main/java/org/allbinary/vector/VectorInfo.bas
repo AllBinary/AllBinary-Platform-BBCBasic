@@ -58,7 +58,7 @@ DEF FNVectorInfo__m_getPoints_0(this%%)
   = FNVectorInfo__uget_points(this%%)
   = 0
 = 0
-DEF FNVectorInfo__m_setPoints_1__pA(this%%, p_points%%)
+DEF FNVectorInfo__m_setPoints_1__pA__xintAA(this%%, p_points%%)
   LOCAL l_points%%
   l_points%% = p_points%%
   jv%% = FNVectorInfo__uset_points(this%%, l_points%%)

@@ -27,7 +27,7 @@ DEF FNHighScoresBase__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNHighScoresBase__m_fetchHighScores_2__pOO(this%%, p_gameInfo%%, p_highScoresResultsListener%%)
+DEF FNHighScoresBase__m_fetchHighScores_2__pOO__xGameInfo_HighScoresResultsListener(this%%, p_gameInfo%%, p_highScoresResultsListener%%)
   LOCAL l_gameInfo%%, l_highScoresResultsListener%%
   l_gameInfo%% = p_gameInfo%%
   l_highScoresResultsListener%% = p_highScoresResultsListener%%
@@ -35,7 +35,7 @@ DEF FNHighScoresBase__m_fetchHighScores_2__pOO(this%%, p_gameInfo%%, p_highScore
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNHighScoresBase__m_fetchHighScoresPreload_3__pOOZ(this%%, p_gameInfo%%, p_highScoresResultsListener%%, p_preload%%)
+DEF FNHighScoresBase__m_fetchHighScoresPreload_3__pOOZ__xGameInfo_HighScoresResultsListener_boolean(this%%, p_gameInfo%%, p_highScoresResultsListener%%, p_preload%%)
   LOCAL l_gameInfo%%, l_highScoresResultsListener%%, l_preload%%
   l_gameInfo%% = p_gameInfo%%
   l_highScoresResultsListener%% = p_highScoresResultsListener%%

@@ -110,7 +110,7 @@ DEF FNGameCanvasInputProcessor__m_keyPressedByDevice_2__pII(this%%, p_keyCode%%,
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNGameCanvasInputProcessor__m_keyReleasedByDevice_3__pOII(this%%, p_canvas%%, p_keyCode%%, p_deviceId%%)
+DEF FNGameCanvasInputProcessor__m_keyReleasedByDevice_3__pOII__xCanvas_int_int(this%%, p_canvas%%, p_keyCode%%, p_deviceId%%)
   LOCAL l_canvas%%, l_keyCode%%, l_deviceId%%
   l_canvas%% = p_canvas%%
   l_keyCode%% = p_keyCode%%
@@ -119,7 +119,7 @@ DEF FNGameCanvasInputProcessor__m_keyReleasedByDevice_3__pOII(this%%, p_canvas%%
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNGameCanvasInputProcessor__m_removeGameKeyEvent_4__pOIIZ(this%%, p_canvas%%, p_keyCode%%, p_deviceId%%, p_repeated%%)
+DEF FNGameCanvasInputProcessor__m_removeGameKeyEvent_4__pOIIZ__xCanvas_int_int_boolean(this%%, p_canvas%%, p_keyCode%%, p_deviceId%%, p_repeated%%)
   LOCAL l_canvas%%, l_keyCode%%, l_deviceId%%, l_repeated%%, l_gameKey%%, l_gameKeyEventSourceInterface%%, jt_0%%, jt_1%%, jt_2%%, l_gameKeyEvent%%, jt_3%%, jt_4%%, jt_5%%
   LOCAL jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%, l_e%%, jt_12%%, jt_13%%, jt_14%%, jt_15%%, jt_16%%, jt_17%%
   l_canvas%% = p_canvas%%

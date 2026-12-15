@@ -43,8 +43,8 @@ DEF FNHelpPaintable__new_3(p_title%%, p_backgroundBasicColor%%, p_basicColor%%)
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNHelpPaintable__m_updateMeasurement_1__pO(this%%, p_graphics%%)
-  LOCAL l_graphics%%, l_font%%, l_size%%, l_index%%, jfirst_N70491%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%
+DEF FNHelpPaintable__m_updateMeasurement_1__pO__xGraphics(this%%, p_graphics%%)
+  LOCAL l_graphics%%, l_font%%, l_size%%, l_index%%, jfirst_N69596%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%
   l_graphics%% = p_graphics%%
   l_font%% = FNjm_getFont_0(l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
@@ -54,12 +54,12 @@ DEF FNHelpPaintable__m_updateMeasurement_1__pO(this%%, p_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   l_size%% = FNjr_alen(FNHelpPaintable__uget_inputInfo(this%%))
   l_index%% = 0
-  jfirst_N70491%% = TRUE
+  jfirst_N69596%% = TRUE
   REPEAT
-    IF (NOT jfirst_N70491%%) THEN
+    IF (NOT jfirst_N69596%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N70491%% = FALSE
+    jfirst_N69596%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     jt_0%% = FNHelpPaintable__uget_beginWidthArray(this%%)
     jt_2%% = jt_0%%
@@ -73,7 +73,7 @@ DEF FNHelpPaintable__m_updateMeasurement_1__pO(this%%, p_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNHelpPaintable__m_setInputInfoP_1__pA(this%%, p_inputInfo%%)
+DEF FNHelpPaintable__m_setInputInfoP_1__pA__xStringA(this%%, p_inputInfo%%)
   LOCAL l_inputInfo%%
   l_inputInfo%% = p_inputInfo%%
   jv%% = FNHelpPaintable__uset_inputInfo(this%%, l_inputInfo%%)
@@ -82,8 +82,8 @@ DEF FNHelpPaintable__m_setInputInfoP_1__pA(this%%, p_inputInfo%%)
   jv%% = FNHelpPaintable__uset_myFontProcessor(this%%, FNHelpPaintable__uget_updateMyFontProcessor(this%%))
   = 0
 = 0
-DEF FNHelpPaintable__m_paint_1__pO(this%%, p_graphics%%)
-  LOCAL l_graphics%%, l_halfWidth%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, l_size%%, l_index%%, jfirst_N71179%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%
+DEF FNHelpPaintable__m_paint_1__pO__xGraphics(this%%, p_graphics%%)
+  LOCAL l_graphics%%, l_halfWidth%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, l_size%%, l_index%%, jfirst_N70284%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%
   LOCAL jt_12%%, jt_13%%, jt_14%%, jt_15%%
   l_graphics%% = p_graphics%%
   jv%% = FNjm_process_1__hO__xGraphics(FNHelpPaintable__uget_myFontProcessor(this%%), l_graphics%%)
@@ -104,12 +104,12 @@ DEF FNHelpPaintable__m_paint_1__pO(this%%, p_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   l_size%% = FNjr_alen(FNHelpPaintable__uget_inputInfo(this%%))
   l_index%% = 0
-  jfirst_N71179%% = TRUE
+  jfirst_N70284%% = TRUE
   REPEAT
-    IF (NOT jfirst_N71179%%) THEN
+    IF (NOT jfirst_N70284%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N71179%% = FALSE
+    jfirst_N70284%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     jt_12%% = l_graphics%%
     jt_8%% = FNjr_aget(FNHelpPaintable__uget_inputInfo(this%%), l_index%%)

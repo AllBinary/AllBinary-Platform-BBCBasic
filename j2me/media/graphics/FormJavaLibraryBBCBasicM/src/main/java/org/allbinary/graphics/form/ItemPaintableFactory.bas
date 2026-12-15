@@ -39,7 +39,7 @@ DEF FNItemPaintableFactory__s_getInstance_0
   = FNItemPaintableFactory__sget_instance
   = 0
 = 0
-DEF FNItemPaintableFactory__m_getInstanceItemPaintable_1__pO(this%%, p_paintableForm%%)
+DEF FNItemPaintableFactory__m_getInstanceItemPaintable_1__pO__xPaintableForm(this%%, p_paintableForm%%)
   LOCAL l_paintableForm%%
   l_paintableForm%% = p_paintableForm%%
   = FNItemPaintableFactory__sget_instance

@@ -39,14 +39,14 @@ DEF FNAnimationFrameToImageUtil__s_getInstance_0
   = FNAnimationFrameToImageUtil__sget_instance
   = 0
 = 0
-DEF FNAnimationFrameToImageUtil__m_getInstanceTranslate_3__pIIO(this%%, p_width%%, p_height%%, p_animationInterface%%)
+DEF FNAnimationFrameToImageUtil__m_getInstanceTranslate_3__pIIO__xint_int_Animation(this%%, p_width%%, p_height%%, p_animationInterface%%)
   LOCAL l_width%%, l_height%%, l_animationInterface%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, l_image%%, l_graphics%%, l_tranlateX%%, l_tranlateY%%
   l_width%% = p_width%%
   l_height%% = p_height%%
   l_animationInterface%% = p_animationInterface%%
   jt_0%% = FNGameFeatureImageCacheFactory__s_getInstance_0
   jt_4%% = jt_0%%
-  jt_1%% = FNjr_classNameOf(FNAnimationFrameToImageUtil__sget_instance)
+  jt_1%% = FNjm_getName_0(FNjr_classOfObject(FNAnimationFrameToImageUtil__sget_instance))
   jt_5%% = jt_1%%
   jt_2%% = FNjishr(FNji((l_width%% * 3)), 1)
   jt_6%% = jt_2%%
@@ -66,14 +66,14 @@ DEF FNAnimationFrameToImageUtil__m_getInstanceTranslate_3__pIIO(this%%, p_width%
   = l_image%%
   = 0
 = 0
-DEF FNAnimationFrameToImageUtil__m_getInstanceWH_3__pIIO(this%%, p_width%%, p_height%%, p_animationInterface%%)
+DEF FNAnimationFrameToImageUtil__m_getInstanceWH_3__pIIO__xint_int_Animation(this%%, p_width%%, p_height%%, p_animationInterface%%)
   LOCAL l_width%%, l_height%%, l_animationInterface%%, jt_0%%, jt_1%%, jt_2%%, l_image%%, l_graphics%%
   l_width%% = p_width%%
   l_height%% = p_height%%
   l_animationInterface%% = p_animationInterface%%
   jt_0%% = FNGameFeatureImageCacheFactory__s_getInstance_0
   jt_2%% = jt_0%%
-  jt_1%% = FNjr_classNameOf(FNAnimationFrameToImageUtil__sget_instance)
+  jt_1%% = FNjm_getName_0(FNjr_classOfObject(FNAnimationFrameToImageUtil__sget_instance))
   l_image%% = FNjm_get_3__hSII(jt_2%%, jt_1%%, l_width%%, l_height%%)
   IF (jexc%% <> 0) THEN = 0
   l_graphics%% = FNjm_getGraphics_0(l_image%%)

@@ -37,7 +37,7 @@ DEF FNPopupMenuInputProcessor__new_4(p_gameKeyEventList%%, p_playerInputId%%, p_
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNPopupMenuInputProcessor__m_init_1__pO(this%%, p_rectangle%%)
+DEF FNPopupMenuInputProcessor__m_init_1__pO__xRectangle(this%%, p_rectangle%%)
   LOCAL l_rectangle%%
   l_rectangle%% = p_rectangle%%
   jv%% = FNPopupMenuInputProcessor__uset_rectangle(this%%, l_rectangle%%)
@@ -57,7 +57,8 @@ DEF FNPopupMenuInputProcessor__m_processInput_1__pI(this%%, p_key%%)
   = 0
 = 0
 DEF FNPopupMenuInputProcessor__m_processInputList_0(this%%)
-  LOCAL l_motionInputsIndex%%, l_list%%, l_size%%, l_key%%, l_gameKeyEvent%%, l_index%%, jfirst_N82909%%, jt_0%%, l_e%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%
+  LOCAL l_motionInputsIndex%%, l_list%%, l_size%%, l_key%%, l_gameKeyEvent%%, l_index%%, jfirst_N88769%%, jreturn_N89087%%, jreturn_N89067%%, jt_0%%, l_e%%, jt_1%%, jt_2%%
+  LOCAL jt_3%%, jt_4%%, jt_5%%, jt_6%%
   REPEAT
     l_motionInputsIndex%% = FNjm_processMotionInputs_0(this%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -68,12 +69,12 @@ DEF FNPopupMenuInputProcessor__m_processInputList_0(this%%)
     l_key%% = 0
     l_gameKeyEvent%% = 0
     l_index%% = 0
-    jfirst_N82909%% = TRUE
+    jfirst_N88769%% = TRUE
     REPEAT
-      IF (NOT jfirst_N82909%%) THEN
+      IF (NOT jfirst_N88769%%) THEN
         l_index%% = FNji((l_index%% + 1))
       ENDIF
-      jfirst_N82909%% = FALSE
+      jfirst_N88769%% = FALSE
       IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
       l_gameKeyEvent%% = FNjr_aget(FNjgetf_objectArray(l_list%%), l_index%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -87,9 +88,13 @@ DEF FNPopupMenuInputProcessor__m_processInputList_0(this%%)
     jv%% = FNjm_clear_0(this%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     IF ((l_size%% > 0) OR (l_motionInputsIndex%% >= 0)) THEN
-      = 1
+      jreturn_N89087%% = 1
+      IF (jexc%% <> 0) THEN EXIT REPEAT
+      = jreturn_N89087%%
     ELSE
-      = (-1)
+      jreturn_N89067%% = (-1)
+      IF (jexc%% <> 0) THEN EXIT REPEAT
+      = jreturn_N89067%%
     ENDIF
     EXIT REPEAT
   UNTIL FALSE
@@ -128,7 +133,7 @@ DEF FNPopupMenuInputProcessor__m_processMotionInputs_0(this%%)
   = l_lastIndex%%
   = 0
 = 0
-DEF FNPopupMenuInputProcessor__m_processMotionInput_1__pO(this%%, p_motionGestureEvent%%)
+DEF FNPopupMenuInputProcessor__m_processMotionInput_1__pO__xMotionGestureEvent(this%%, p_motionGestureEvent%%)
   LOCAL l_motionGestureEvent%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, l_touchMotionGestureFactory%%, l_motionGestureInput%%, l_point%%, l_rectPoint%%, jt_6%%, jt_7%%
   LOCAL jt_8%%, jt_9%%, jt_10%%, jt_11%%, jt_12%%, jt_13%%, jt_14%%, l_gameCanvas%%
   l_motionGestureEvent%% = p_motionGestureEvent%%

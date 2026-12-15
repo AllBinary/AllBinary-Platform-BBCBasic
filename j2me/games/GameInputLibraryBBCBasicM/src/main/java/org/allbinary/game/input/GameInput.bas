@@ -38,7 +38,7 @@ DEF FNGameInput__new_2(p_gameKeyEventList%%, p_removalGameKeyEventList%%)
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNGameInput__m_add_1__pO(this%%, p_gameKeyEvent%%)
+DEF FNGameInput__m_add_1__pO__xGameKeyEvent(this%%, p_gameKeyEvent%%)
   LOCAL l_gameKeyEvent%%, jt_0%%
   l_gameKeyEvent%% = p_gameKeyEvent%%
   jt_0%% = (FNGameInput__uget_isRemoveDuplicateKeyPresses(this%%) <> 0)
@@ -55,14 +55,14 @@ DEF FNGameInput__m_add_1__pO(this%%, p_gameKeyEvent%%)
   ENDIF
   = 0
 = 0
-DEF FNGameInput__m_addForRemoval_1__pO(this%%, p_gameKeyEvent%%)
+DEF FNGameInput__m_addForRemoval_1__pO__xGameKeyEvent(this%%, p_gameKeyEvent%%)
   LOCAL l_gameKeyEvent%%
   l_gameKeyEvent%% = p_gameKeyEvent%%
   jv%% = FNjm_add_1__hO__xGameKeyEvent(FNGameInput__uget_removalGameKeyEventList(this%%), l_gameKeyEvent%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNGameInput__m_isForRemoval_1__pO(this%%, p_gameKeyEvent%%)
+DEF FNGameInput__m_isForRemoval_1__pO__xGameKeyEvent(this%%, p_gameKeyEvent%%)
   LOCAL l_gameKeyEvent%%
   l_gameKeyEvent%% = p_gameKeyEvent%%
   = FNjm_contains_1__hO__xGameKeyEvent(FNGameInput__uget_removalGameKeyEventList(this%%), l_gameKeyEvent%%)
@@ -74,13 +74,13 @@ DEF FNGameInput__m_clear_0(this%%)
   = 0
 = 0
 DEF FNGameInput__m_removeNonAIInputGameKeyEvents_0(this%%)
-  LOCAL l_list%%, l_gameKeyEvent%%, l_index%%, jfirst_N69046%%
+  LOCAL l_list%%, l_gameKeyEvent%%, l_index%%, jfirst_N67890%%
   l_list%% = FNGameInput__uget_gameKeyEventList(this%%)
   l_gameKeyEvent%% = 0
   l_index%% = FNjm_size_0(l_list%%)
-  jfirst_N69046%% = TRUE
+  jfirst_N67890%% = TRUE
   REPEAT
-    jfirst_N69046%% = FALSE
+    jfirst_N67890%% = FALSE
     l_index%% = FNji(l_index%% - 1)
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
     l_gameKeyEvent%% = FNjr_aget(FNjgetf_objectArray(l_list%%), l_index%%)
@@ -94,25 +94,25 @@ DEF FNGameInput__m_removeNonAIInputGameKeyEvents_0(this%%)
   = 0
 = 0
 DEF FNGameInput__m_update_0(this%%)
-  LOCAL l_removeList%%, l_list%%, l_size%%, l_index%%, jfirst_N69389%%, l_anyType%%, l_index2%%, jfirst_N69452%%
+  LOCAL l_removeList%%, l_list%%, l_size%%, l_index%%, jfirst_N68233%%, l_anyType%%, l_index2%%, jfirst_N68296%%
   l_removeList%% = FNGameInput__uget_removalGameKeyEventList(this%%)
   l_list%% = FNGameInput__uget_gameKeyEventList(this%%)
   l_size%% = FNjm_size_0(l_removeList%%)
   IF (jexc%% <> 0) THEN = 0
   l_index%% = 0
-  jfirst_N69389%% = TRUE
+  jfirst_N68233%% = TRUE
   REPEAT
-    IF (NOT jfirst_N69389%%) THEN
+    IF (NOT jfirst_N68233%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N69389%% = FALSE
+    jfirst_N68233%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     l_anyType%% = FNjr_aget(FNjgetf_objectArray(l_removeList%%), l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     l_index2%% = FNjm_size_0(l_list%%)
-    jfirst_N69452%% = TRUE
+    jfirst_N68296%% = TRUE
     REPEAT
-      jfirst_N69452%% = FALSE
+      jfirst_N68296%% = FALSE
       l_index2%% = FNji(l_index2%% - 1)
       IF (NOT (l_index2%% >= 0)) THEN EXIT REPEAT
       IF (FNjr_aget(FNjgetf_objectArray(l_list%%), l_index2%%) = l_anyType%%) THEN

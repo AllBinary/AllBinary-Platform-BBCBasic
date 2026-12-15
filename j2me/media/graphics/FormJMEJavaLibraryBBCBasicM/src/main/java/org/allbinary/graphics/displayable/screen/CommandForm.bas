@@ -88,7 +88,7 @@ DEF FNCommandForm__new_4(p_commandListener%%, p_formTitle%%, p_backgrounBasicCol
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNCommandForm__m_initCommands_1__pO(this%%, p_cmdListener%%)
+DEF FNCommandForm__m_initCommands_1__pO__xCommandListener(this%%, p_cmdListener%%)
   LOCAL l_cmdListener%%
   l_cmdListener%% = p_cmdListener%%
   = 0
@@ -126,7 +126,7 @@ DEF FNCommandForm__m_getSourceId_0(this%%)
   = 0
   = 0
 = 0
-DEF FNCommandForm__m_addCommand_1__pO(this%%, p_command%%)
+DEF FNCommandForm__m_addCommand_1__pO__xCommand(this%%, p_command%%)
   LOCAL l_command%%
   l_command%% = p_command%%
   jv%% = FNjm_push_1__hO__xCommand(FNCommandForm__uget_commandStack(this%%), l_command%%)
@@ -136,16 +136,16 @@ DEF FNCommandForm__m_addCommand_1__pO(this%%, p_command%%)
   = 0
 = 0
 DEF FNCommandForm__m_removeAllCommands_0(this%%)
-  LOCAL l_size%%, l_index%%, jfirst_N78666%%
+  LOCAL l_size%%, l_index%%, jfirst_N73825%%
   l_size%% = FNjm_size_0(FNCommandForm__uget_commandStack(this%%))
   IF (jexc%% <> 0) THEN = 0
   l_index%% = 0
-  jfirst_N78666%% = TRUE
+  jfirst_N73825%% = TRUE
   REPEAT
-    IF (NOT jfirst_N78666%%) THEN
+    IF (NOT jfirst_N73825%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N78666%% = FALSE
+    jfirst_N73825%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     jv%% = FNForm__m_removeCommand_1__hO__xCommand(this%%, FNjm_pop_0(FNCommandForm__uget_commandStack(this%%)))
     IF (jexc%% <> 0) THEN EXIT REPEAT

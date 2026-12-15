@@ -71,7 +71,7 @@ DEF FNDiveAndDirectionalTrackingAI__new_4(p_ownerLayerInterface%%, p_artificialI
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNDiveAndDirectionalTrackingAI__m_processAI_1__pO(this%%, p_allBinaryLayerManager%%)
+DEF FNDiveAndDirectionalTrackingAI__m_processAI_1__pO__xAllBinaryLayerManager(this%%, p_allBinaryLayerManager%%)
   LOCAL l_allBinaryLayerManager%%
   l_allBinaryLayerManager%% = p_allBinaryLayerManager%%
   IF (FNjm_isBeyondTarget_0(this%%) <> 0) THEN
@@ -101,7 +101,7 @@ DEF FNDiveAndDirectionalTrackingAI__m_init_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNDiveAndDirectionalTrackingAI__m_target_1__pO(this%%, p_allBinaryLayerManager%%)
+DEF FNDiveAndDirectionalTrackingAI__m_target_1__pO__xAllBinaryLayerManager(this%%, p_allBinaryLayerManager%%)
   LOCAL l_allBinaryLayerManager%%, l_lastTrackingEvent%%, l_layerInterface%%, l_ownerLayerInterface%%, l_groupArray%%, l_ownerGroupArray%%, l_x%%, l_y%%, l_yDistance%%, l_xDistance%%
   LOCAL l_directionFactory%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%
   l_allBinaryLayerManager%% = p_allBinaryLayerManager%%
@@ -370,21 +370,21 @@ DEF FNDiveAndDirectionalTrackingAI__m_isBeyondTarget_0(this%%)
   ENDIF
   = 0
 = 0
-DEF FNDiveAndDirectionalTrackingAI__m_onEvent_1__pO(this%%, p_eventObject%%)
+DEF FNDiveAndDirectionalTrackingAI__m_onEvent_1__pO__xAllBinaryEventObject(this%%, p_eventObject%%)
   LOCAL l_eventObject%%
   l_eventObject%% = p_eventObject%%
   jv%% = FNForcedLogUtil__s_log_2__hSO(FNjgetf_PERFORMANCE_MESSAGE(FNEventStrings__s_getInstance_0), this%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNDiveAndDirectionalTrackingAI__m_onMovement_1__pO(this%%, p_trackingEvent%%)
+DEF FNDiveAndDirectionalTrackingAI__m_onMovement_1__pO__xTrackingEvent(this%%, p_trackingEvent%%)
   LOCAL l_trackingEvent%%
   l_trackingEvent%% = p_trackingEvent%%
   jv%% = FNjm_add_1__hO__xTrackingEvent(FNDiveAndDirectionalTrackingAI__uget_list(this%%), l_trackingEvent%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNDiveAndDirectionalTrackingAI__m_onDestroyed_1__pO(this%%, p_destroyedEvent%%)
+DEF FNDiveAndDirectionalTrackingAI__m_onDestroyed_1__pO__xDestroyedEvent(this%%, p_destroyedEvent%%)
   LOCAL l_destroyedEvent%%
   l_destroyedEvent%% = p_destroyedEvent%%
   IF (FNjm_getOwnerLayerInterface_0(this%%) = FNjm_getLayerInterface_0(l_destroyedEvent%%)) THEN
@@ -395,7 +395,7 @@ DEF FNDiveAndDirectionalTrackingAI__m_onDestroyed_1__pO(this%%, p_destroyedEvent
   ENDIF
   = 0
 = 0
-DEF FNDiveAndDirectionalTrackingAI__m_setLastDirection_1__pO(this%%, p_lastDirection%%)
+DEF FNDiveAndDirectionalTrackingAI__m_setLastDirection_1__pO__xDirection(this%%, p_lastDirection%%)
   LOCAL l_lastDirection%%, l_value%%
   l_lastDirection%% = p_lastDirection%%
   jv%% = FNDiveAndDirectionalTrackingAI__uset_lastDirection(this%%, l_lastDirection%%)

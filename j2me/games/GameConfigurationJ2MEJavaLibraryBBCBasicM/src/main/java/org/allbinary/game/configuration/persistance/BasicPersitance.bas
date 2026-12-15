@@ -40,29 +40,29 @@ DEF FNBasicPersitance__new_1(p_recordId%%)
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNBasicPersitance__m_deleteRecoreStore_1__pO(this%%, p_abeClientInformation%%)
+DEF FNBasicPersitance__m_deleteRecoreStore_1__pO__xAbeClientInformationInterface(this%%, p_abeClientInformation%%)
   LOCAL l_abeClientInformation%%
   l_abeClientInformation%% = p_abeClientInformation%%
   jv%% = FNRecordStore__s_deleteRecordStore_1__hO(FNjm_getRecordId_1__hO__xAbeClientInformationInterface(this%%, l_abeClientInformation%%))
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNBasicPersitance__m_deleteAll_1__pO(this%%, p_abeClientInformation%%)
-  LOCAL l_abeClientInformation%%, l_size%%, l_index%%, jfirst_N69509%%, l_integer%%
+DEF FNBasicPersitance__m_deleteAll_1__pO__xAbeClientInformationInterface(this%%, p_abeClientInformation%%)
+  LOCAL l_abeClientInformation%%, l_size%%, l_index%%, jfirst_N68060%%, l_integer%%
   l_abeClientInformation%% = p_abeClientInformation%%
   l_size%% = FNjm_size_0(FNBasicPersitance__uget_idList(this%%))
   IF (jexc%% <> 0) THEN = 0
   l_index%% = 0
-  jfirst_N69509%% = TRUE
+  jfirst_N68060%% = TRUE
   REPEAT
-    IF (NOT jfirst_N69509%%) THEN
+    IF (NOT jfirst_N68060%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N69509%% = FALSE
+    jfirst_N68060%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     l_integer%% = FNjr_aget(FNjgetf_objectArray(FNBasicPersitance__uget_idList(this%%)), l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
-    jv%% = FNjm_delete_2__hOI__xAbeClientInformationInterface_int(this%%, l_abeClientInformation%%, FNjm_intValue_0(l_integer%%))
+    jv%% = FNjm_delete_2__hOU(this%%, l_abeClientInformation%%, FNjm_intValue_0(l_integer%%))
     IF (jexc%% <> 0) THEN EXIT REPEAT
   UNTIL FALSE
   IF (jexc%% <> 0) THEN = 0
@@ -70,8 +70,8 @@ DEF FNBasicPersitance__m_deleteAll_1__pO(this%%, p_abeClientInformation%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNBasicPersitance__m_delete_2__pOI(this%%, p_abeClientInformation%%, p_deleteId%%)
-  LOCAL l_abeClientInformation%%, l_deleteId%%, l_recordStore%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, l_e%%, jsave_N69820%%, jt_8%%, jt_9%%, jt_10%%
+DEF FNBasicPersitance__m_delete_2__pOI__xAbeClientInformationInterface_int(this%%, p_abeClientInformation%%, p_deleteId%%)
+  LOCAL l_abeClientInformation%%, l_deleteId%%, l_recordStore%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, l_e%%, jsave_N68371%%, jt_8%%, jt_9%%, jt_10%%
   LOCAL jt_11%%
   l_abeClientInformation%% = p_abeClientInformation%%
   l_deleteId%% = p_deleteId%%
@@ -102,7 +102,7 @@ DEF FNBasicPersitance__m_delete_2__pOI(this%%, p_abeClientInformation%%, p_delet
     jv%% = FNjthrow(l_e%%)
     IF (jexc%% <> 0) THEN = 0
   ENDIF
-  jsave_N69820%% = jexc%%
+  jsave_N68371%% = jexc%%
   jexc%% = 0
   IF (l_recordStore%% <> 0) THEN
     jt_8%% = FNjgetf_CLOSING_RECORDSTORE(FNBasicPersitance__uget_persistanceStrings(this%%))
@@ -115,12 +115,12 @@ DEF FNBasicPersitance__m_delete_2__pOI(this%%, p_abeClientInformation%%, p_delet
     IF (jexc%% <> 0) THEN = 0
   ENDIF
   IF (jexc%% = 0) THEN
-    jexc%% = jsave_N69820%%
+    jexc%% = jsave_N68371%%
   ENDIF
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNBasicPersitance__m_getRecordId_1__pO(this%%, p_abeClientInformation%%)
+DEF FNBasicPersitance__m_getRecordId_1__pO__xAbeClientInformationInterface(this%%, p_abeClientInformation%%)
   LOCAL l_abeClientInformation%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%
   l_abeClientInformation%% = p_abeClientInformation%%
   jt_0%% = FNBasicPersitance__uget_platformRecordIdUtil(this%%)

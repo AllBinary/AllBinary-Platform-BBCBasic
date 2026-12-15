@@ -28,7 +28,7 @@ DEF FNScrollSelectionFormTempHorizontalPaintable__new_1(p_scrollSelectionForm%%)
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNScrollSelectionFormTempHorizontalPaintable__m_paint_5__pOIOII(this%%, p_graphics%%, p_index%%, p_item%%, p_dx%%, p_dy%%)
+DEF FNScrollSelectionFormTempHorizontalPaintable__m_paint_5__pOIOII__xGraphics_int_ABCustomItem_int_int(this%%, p_graphics%%, p_index%%, p_item%%, p_dx%%, p_dy%%)
   LOCAL l_graphics%%, l_index%%, l_item%%, l_dx%%, l_dy%%, jt_0%%
   l_graphics%% = p_graphics%%
   l_index%% = p_index%%

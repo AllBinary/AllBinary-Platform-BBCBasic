@@ -91,7 +91,7 @@ DEF FNGLUtil__m_makeFloatBuffer4_4__pDDDD(this%%, p_p_a%%, p_p_b%%, p_p_c%%, p_p
   = l_buffer%%
   = 0
 = 0
-DEF FNGLUtil__m_makeFloatBuffer_1__pO(this%%, p_byteBuffer%%)
+DEF FNGLUtil__m_makeFloatBuffer_1__pO__xByteBuffer(this%%, p_byteBuffer%%)
   LOCAL l_byteBuffer%%, l_b%%, l_buffer%%, l_unsigned%%, l_v%%
   l_byteBuffer%% = p_byteBuffer%%
   l_b%% = FNByteBuffer__s_allocateDirect_1__hU(FNji((FNjm_limit_0(l_byteBuffer%%) * FNGLUtil__uget_BYTES_PER_FLOAT(this%%))))
@@ -115,15 +115,15 @@ DEF FNGLUtil__m_makeFloatBuffer_1__pO(this%%, p_byteBuffer%%)
   = l_buffer%%
   = 0
 = 0
-DEF FNGLUtil__m_position_2__pOI(this%%, p_buffer%%, p_newPosition%%)
+DEF FNGLUtil__m_position_2__pOI__xBuffer_int(this%%, p_buffer%%, p_newPosition%%)
   LOCAL l_buffer%%, l_newPosition%%
   l_buffer%% = p_buffer%%
   l_newPosition%% = p_newPosition%%
   = FNjm_position_1__hI(l_buffer%%, l_newPosition%%)
   = 0
 = 0
-DEF FNGLUtil__m_rotateUVs_4__pADDD(this%%, p_uvs%%, p_angleDegrees%%, p_pivotU%%, p_pivotV%%)
-  LOCAL l_uvs%%, l_angleDegrees%%, l_pivotU%%, l_pivotV%%, l_angleRad%%, l_cosA%%, l_sinA%%, l_i%%, jfirst_N67646%%, l_u%%, l_v%%, l_du%%, l_dv%%, l_ru%%, l_rv%%
+DEF FNGLUtil__m_rotateUVs_4__pADDD__xfloatA_float_float_float(this%%, p_uvs%%, p_angleDegrees%%, p_pivotU%%, p_pivotV%%)
+  LOCAL l_uvs%%, l_angleDegrees%%, l_pivotU%%, l_pivotV%%, l_angleRad%%, l_cosA%%, l_sinA%%, l_i%%, jfirst_N67505%%, l_u%%, l_v%%, l_du%%, l_dv%%, l_ru%%, l_rv%%
   l_uvs%% = p_uvs%%
   l_angleDegrees%% = p_angleDegrees%%
   l_pivotU%% = p_pivotU%%
@@ -135,12 +135,12 @@ DEF FNGLUtil__m_rotateUVs_4__pADDD(this%%, p_uvs%%, p_angleDegrees%%, p_pivotU%%
   l_sinA%% = FNMath__s_sin_1(l_angleRad%%)
   IF (jexc%% <> 0) THEN = 0
   l_i%% = 0
-  jfirst_N67646%% = TRUE
+  jfirst_N67505%% = TRUE
   REPEAT
-    IF (NOT jfirst_N67646%%) THEN
+    IF (NOT jfirst_N67505%%) THEN
       l_i%% = FNji((l_i%% + 2))
     ENDIF
-    jfirst_N67646%% = FALSE
+    jfirst_N67505%% = FALSE
     IF (NOT (l_i%% < FNjr_alen(l_uvs%%))) THEN EXIT REPEAT
     l_u%% = FNjr_aget(l_uvs%%, l_i%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT

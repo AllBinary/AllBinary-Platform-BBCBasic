@@ -24,7 +24,7 @@ DEF FNSimpleWeaponProperties__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNSimpleWeaponProperties__m_set_1__pO(this%%, p_simpleWeaponProperties%%)
+DEF FNSimpleWeaponProperties__m_set_1__pO__xSimpleWeaponProperties(this%%, p_simpleWeaponProperties%%)
   LOCAL l_simpleWeaponProperties%%
   l_simpleWeaponProperties%% = p_simpleWeaponProperties%%
   jv%% = FNjm_setDamage_1__hI(this%%, FNjm_getDamage_0(l_simpleWeaponProperties%%))

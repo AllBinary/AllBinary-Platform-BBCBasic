@@ -60,7 +60,7 @@ DEF FNBasicAI__new_2(p_ownerLayerInterface%%, p_gameInput%%)
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNBasicAI__m_processAI_1__pO(this%%, p_allBinaryLayerManager%%)
+DEF FNBasicAI__m_processAI_1__pO__xAllBinaryLayerManager(this%%, p_allBinaryLayerManager%%)
   LOCAL l_allBinaryLayerManager%%
   l_allBinaryLayerManager%% = p_allBinaryLayerManager%%
   jv%% = FNjthrow(FNException__new_1(FNjgetf_NOT_IMPLEMENTED(FNBasicAI__uget_commonStrings(this%%))))
@@ -68,10 +68,13 @@ DEF FNBasicAI__m_processAI_1__pO(this%%, p_allBinaryLayerManager%%)
   = 0
 = 0
 DEF FNBasicAI__m_processKeyAI_1__pI(this%%, p_key%%)
-  LOCAL l_key%%
+  LOCAL l_key%%, jt_0%%, jt_1%%, jt_2%%
   l_key%% = p_key%%
   IF (l_key%% <> (-1)) THEN
-    jv%% = FNjm_add_1__hU(FNBasicAI__uget_gameInput(this%%), FNjm_getInstanceForKey_2__hOI(FNBasicAI__uget_gameKeyEventFactory(this%%), this%%, l_key%%))
+    jt_0%% = FNBasicAI__uget_gameInput(this%%)
+    jt_2%% = jt_0%%
+    jt_1%% = FNjm_getInstanceForKey_2__hOI(FNBasicAI__uget_gameKeyEventFactory(this%%), this%%, l_key%%)
+    jv%% = FNjm_add_1__hU__xGameKeyEvent(jt_2%%, jt_1%%)
     IF (jexc%% <> 0) THEN = 0
   ENDIF
   = 0
@@ -95,7 +98,7 @@ DEF FNBasicAI__m_getGameInput_0(this%%)
   = 0
 = 0
 DEF FNBasicAI__m_getName_0(this%%)
-  = FNjr_classNameOf(this%%)
+  = FNjm_getName_0(FNjr_classOfObject(this%%))
   = 0
 = 0
 DEF FNBasicAI__m_toString_0(this%%)

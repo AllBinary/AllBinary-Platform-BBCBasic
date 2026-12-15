@@ -68,19 +68,19 @@ DEF FNStringUtil__m_getArrayInstance_0(this%%)
   = 0
 = 0
 DEF FNStringUtil__m_count_2__pSC(this%%, p_string%%, p_aChar%%)
-  LOCAL l_string%%, l_aChar%%, l_count%%, l_size%%, l_index%%, jfirst_N66891%%
+  LOCAL l_string%%, l_aChar%%, l_count%%, l_size%%, l_index%%, jfirst_N66515%%
   l_string%% = p_string%%
   l_aChar%% = p_aChar%%
   l_count%% = 0
   l_size%% = FNjm_length_0(l_string%%)
   IF (jexc%% <> 0) THEN = 0
   l_index%% = 0
-  jfirst_N66891%% = TRUE
+  jfirst_N66515%% = TRUE
   REPEAT
-    IF (NOT jfirst_N66891%%) THEN
+    IF (NOT jfirst_N66515%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N66891%% = FALSE
+    jfirst_N66515%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     IF (FNjm_charAt_1__hI(l_string%%, l_index%%) = l_aChar%%) THEN
       l_count%% = FNji((l_count%% + 1))
@@ -90,7 +90,7 @@ DEF FNStringUtil__m_count_2__pSC(this%%, p_string%%, p_aChar%%)
   = l_count%%
   = 0
 = 0
-DEF FNStringUtil__m_toString_1__pO(this%%, p_anyType%%)
+DEF FNStringUtil__m_toString_1__pO__xAny(this%%, p_anyType%%)
   LOCAL l_anyType%%
   l_anyType%% = p_anyType%%
   IF (l_anyType%% <> 0) THEN

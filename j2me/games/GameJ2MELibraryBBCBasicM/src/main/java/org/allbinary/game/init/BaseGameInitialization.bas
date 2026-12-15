@@ -54,7 +54,7 @@ DEF FNBaseGameInitialization__m_initKey_1__pI(this%%, p_portion%%)
   l_portion%% = p_portion%%
   = 0
 = 0
-DEF FNBaseGameInitialization__m_initKeyMapping_2__pOI(this%%, p_abeClientInformation%%, p_portion%%)
+DEF FNBaseGameInitialization__m_initKeyMapping_2__pOI__xAbeClientInformationInterface_int(this%%, p_abeClientInformation%%, p_portion%%)
   LOCAL l_abeClientInformation%%, l_portion%%, jt_0%%
   l_abeClientInformation%% = p_abeClientInformation%%
   l_portion%% = p_portion%%
@@ -69,7 +69,7 @@ DEF FNBaseGameInitialization__m_initKeyMapping_2__pOI(this%%, p_abeClientInforma
   ENDIF
   = 0
 = 0
-DEF FNBaseGameInitialization__m_init_3__pOOI(this%%, p_abeClientInformation%%, p_commandListener%%, p_level%%)
+DEF FNBaseGameInitialization__m_init_3__pOOI__xAbeClientInformationInterface_CommandListener_int(this%%, p_abeClientInformation%%, p_commandListener%%, p_level%%)
   LOCAL l_abeClientInformation%%, l_commandListener%%, l_level%%, l_resourceLoadingLevelFactory%%, jt_0%%, jt_1%%, l_localPortion%%, l_progressCanvas%%, jt_2%%, jt_3%%, jt_4%%
   l_abeClientInformation%% = p_abeClientInformation%%
   l_commandListener%% = p_commandListener%%

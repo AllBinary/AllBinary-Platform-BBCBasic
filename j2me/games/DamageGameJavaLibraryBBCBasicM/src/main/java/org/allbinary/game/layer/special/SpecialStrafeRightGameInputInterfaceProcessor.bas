@@ -26,7 +26,7 @@ DEF FNSpecialStrafeRightGameInputInterfaceProcessor__new_1(p_collidableDestroyab
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNSpecialStrafeRightGameInputInterfaceProcessor__m_processEvent_2__pOO(this%%, p_allbinaryLayerManager%%, p_gameKeyEvent%%)
+DEF FNSpecialStrafeRightGameInputInterfaceProcessor__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this%%, p_allbinaryLayerManager%%, p_gameKeyEvent%%)
   LOCAL l_allbinaryLayerManager%%, l_gameKeyEvent%%
   l_allbinaryLayerManager%% = p_allbinaryLayerManager%%
   l_gameKeyEvent%% = p_gameKeyEvent%%

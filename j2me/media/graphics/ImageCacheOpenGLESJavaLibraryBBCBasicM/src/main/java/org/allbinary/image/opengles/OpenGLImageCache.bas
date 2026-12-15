@@ -37,23 +37,23 @@ DEF FNOpenGLImageCache__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNOpenGLImageCache__m_addListener_1__pO(this%%, p_renderer%%)
+DEF FNOpenGLImageCache__m_addListener_1__pO__xAny(this%%, p_renderer%%)
   LOCAL l_renderer%%
   l_renderer%% = p_renderer%%
   jv%% = FNOpenGLImageCache__uset_renderer(this%%, l_renderer%%)
   = 0
 = 0
-DEF FNOpenGLImageCache__m_update_1__pO(this%%, p_gl%%)
-  LOCAL l_gl%%, l_index%%, jfirst_N77576%%, l_openGLESImage%%
+DEF FNOpenGLImageCache__m_update_1__pO__xGL10(this%%, p_gl%%)
+  LOCAL l_gl%%, l_index%%, jfirst_N74097%%, l_openGLESImage%%
   l_gl%% = p_gl%%
   jv%% = FNOpenGLImageCache__uset_gl(this%%, l_gl%%)
   l_index%% = FNji((FNjm_size_0(FNOpenGLImageCache__uget_list(this%%)) - 1))
-  jfirst_N77576%% = TRUE
+  jfirst_N74097%% = TRUE
   REPEAT
-    IF (NOT jfirst_N77576%%) THEN
+    IF (NOT jfirst_N74097%%) THEN
       l_index%% = FNji((l_index%% - 1))
     ENDIF
-    jfirst_N77576%% = FALSE
+    jfirst_N74097%% = FALSE
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
     l_openGLESImage%% = FNjr_aget(FNjgetf_objectArray(FNOpenGLImageCache__uget_list(this%%)), l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -90,7 +90,7 @@ DEF FNOpenGLImageCache__m_createImage_3__pSII(this%%, p_caller%%, p_width%%, p_h
   = l_image%%
   = 0
 = 0
-DEF FNOpenGLImageCache__m_createImageFromInputStream_2__pOO(this%%, p_key%%, p_inputStream%%)
+DEF FNOpenGLImageCache__m_createImageFromInputStream_2__pOO__xAny_InputStream(this%%, p_key%%, p_inputStream%%)
   LOCAL l_key%%, l_inputStream%%, l_cachedImage%%, l_image%%
   l_key%% = p_key%%
   l_inputStream%% = p_inputStream%%
@@ -109,7 +109,7 @@ DEF FNOpenGLImageCache__m_getGlP_0(this%%)
   = FNOpenGLImageCache__uget_gl(this%%)
   = 0
 = 0
-DEF FNOpenGLImageCache__m_init_1__pO(this%%, p_image%%)
+DEF FNOpenGLImageCache__m_init_1__pO__xImage(this%%, p_image%%)
   LOCAL l_image%%, jt_0%%, l_e%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%
   l_image%% = p_image%%
   REPEAT

@@ -170,7 +170,7 @@ DEF FNSpriteIndexedAnimationFactory__m_getInstance_1__pI(this%%, p_instanceId%%)
   ENDIF
   = 0
 = 0
-DEF FNSpriteIndexedAnimationFactory__m_getInstanceAnimation_1__pO(this%%, p_animationInterface%%)
+DEF FNSpriteIndexedAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation(this%%, p_animationInterface%%)
   LOCAL l_animationInterface%%
   l_animationInterface%% = p_animationInterface%%
   = FNjm_getInstance_1__hI(this%%, 0)

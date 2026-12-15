@@ -37,7 +37,7 @@ DEF FNGameInitializationUtil__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNGameInitializationUtil__m_initDemo_3__pOOO(this%%, p_abeClientInformation%%, p_canvas%%, p_gameInitializationInterfaceFactoryInterface%%)
+DEF FNGameInitializationUtil__m_initDemo_3__pOOO__xAbeClientInformationInterface_MyCanvas_BasicBuildGameInitializerFactory(this%%, p_abeClientInformation%%, p_canvas%%, p_gameInitializationInterfaceFactoryInterface%%)
   LOCAL l_abeClientInformation%%, l_canvas%%, l_gameInitializationInterfaceFactoryInterface%%, l_mainFeatureFactory%%, l_gameInitializationInterface%%, l_features%%, jt_0%%
   LOCAL jt_1%%, jt_2%%, jt_3%%, jt_4%%, l_resourceLoadingLevelFactory%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%
   l_abeClientInformation%% = p_abeClientInformation%%
@@ -68,7 +68,7 @@ DEF FNGameInitializationUtil__m_initDemo_3__pOOO(this%%, p_abeClientInformation%
         jt_6%% = FNjm_getCustomCommandListener_0(l_canvas%%)
         jt_10%% = jt_6%%
         jt_7%% = FNjm_getLevel_0(FNjgetf_LOAD_EARLY(l_resourceLoadingLevelFactory%%))
-        jv%% = FNjm_init_3__hOUI(jt_8%%, jt_9%%, jt_10%%, jt_7%%)
+        jv%% = FNjm_init_3__hOUI__xAbeClientInformationInterface_CommandListener_int(jt_8%%, jt_9%%, jt_10%%, jt_7%%)
         IF (jexc%% <> 0) THEN = 0
         jv%% = FNjm_setResourceLoadingLevel_1__hU(FNGameInitializationUtil__uget_EVENT(this%%), FNjgetf_LOAD_EARLY(l_resourceLoadingLevelFactory%%))
         IF (jexc%% <> 0) THEN = 0
@@ -82,7 +82,7 @@ DEF FNGameInitializationUtil__m_initDemo_3__pOOO(this%%, p_abeClientInformation%
   ENDIF
   = 0
 = 0
-DEF FNGameInitializationUtil__m_initGame_3__pOOO(this%%, p_abeClientInformation%%, p_canvas%%, p_gameInitializationInterfaceFactoryInterface%%)
+DEF FNGameInitializationUtil__m_initGame_3__pOOO__xAbeClientInformationInterface_MyCanvas_BasicBuildGameInitializerFactory(this%%, p_abeClientInformation%%, p_canvas%%, p_gameInitializationInterfaceFactoryInterface%%)
   LOCAL l_abeClientInformation%%, l_canvas%%, l_gameInitializationInterfaceFactoryInterface%%, l_gameInitializationInterface%%, l_resourceLoadingLevelFactory%%, jt_0%%, jt_1%%
   LOCAL jt_2%%, jt_3%%, jt_4%%, jt_5%%
   l_abeClientInformation%% = p_abeClientInformation%%
@@ -99,7 +99,7 @@ DEF FNGameInitializationUtil__m_initGame_3__pOOO(this%%, p_abeClientInformation%
     jt_1%% = FNjm_getCustomCommandListener_0(l_canvas%%)
     jt_5%% = jt_1%%
     jt_2%% = FNjm_getLevel_0(FNjgetf_LOAD_ALL(l_resourceLoadingLevelFactory%%))
-    jv%% = FNjm_init_3__hOUI(jt_3%%, jt_4%%, jt_5%%, jt_2%%)
+    jv%% = FNjm_init_3__hOUI__xAbeClientInformationInterface_CommandListener_int(jt_3%%, jt_4%%, jt_5%%, jt_2%%)
     IF (jexc%% <> 0) THEN = 0
     jv%% = FNjm_setResourceLoadingLevel_1__hU(FNGameInitializationUtil__uget_EVENT(this%%), FNjgetf_LOAD_ALL(l_resourceLoadingLevelFactory%%))
     IF (jexc%% <> 0) THEN = 0

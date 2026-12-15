@@ -34,7 +34,7 @@ DEF FNSelectableTextItem__m_isFocusable_0(this%%)
   = 1
   = 0
 = 0
-DEF FNSelectableTextItem__m_paintXY_3__pOII(this%%, p_graphics%%, p_x%%, p_y%%)
+DEF FNSelectableTextItem__m_paintXY_3__pOII__xGraphics_int_int(this%%, p_graphics%%, p_x%%, p_y%%)
   LOCAL l_graphics%%, l_x%%, l_y%%, l_stringComponent%%
   l_graphics%% = p_graphics%%
   l_x%% = p_x%%

@@ -70,7 +70,7 @@ DEF FNCompleteMotionGestureInputEvent__m_getName_0(this%%)
   = FNCompleteMotionGestureInputEvent__uget_name(this%%)
   = 0
 = 0
-DEF FNCompleteMotionGestureInputEvent__m_setMotionGestureInput_1__pO(this%%, p_motionGestureInput%%)
+DEF FNCompleteMotionGestureInputEvent__m_setMotionGestureInput_1__pO__xMotionGestureInput(this%%, p_motionGestureInput%%)
   LOCAL l_motionGestureInput%%
   l_motionGestureInput%% = p_motionGestureInput%%
   jv%% = FNCompleteMotionGestureInputEvent__uset_motionGestureInput(this%%, l_motionGestureInput%%)

@@ -34,7 +34,7 @@ DEF FNPlatformBitmapBaseFactory__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNPlatformBitmapBaseFactory__m_createBitmap_1__pO(this%%, p_image%%)
+DEF FNPlatformBitmapBaseFactory__m_createBitmap_1__pO__xImage(this%%, p_image%%)
   LOCAL l_image%%
   l_image%% = p_image%%
   = FNPlatformBitmapBase__sget_NULL_PLATFORM_BITMAP_BASE

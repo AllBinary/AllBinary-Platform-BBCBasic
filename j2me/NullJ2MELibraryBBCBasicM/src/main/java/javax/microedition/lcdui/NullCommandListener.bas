@@ -34,7 +34,7 @@ DEF FNNullCommandListener__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNNullCommandListener__m_commandAction_2__pOO(this%%, p_c%%, p_d%%)
+DEF FNNullCommandListener__m_commandAction_2__pOO__xCommand_Displayable(this%%, p_c%%, p_d%%)
   LOCAL l_c%%, l_d%%
   l_c%% = p_c%%
   l_d%% = p_d%%

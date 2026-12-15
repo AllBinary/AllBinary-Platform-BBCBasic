@@ -72,15 +72,15 @@ DEF FNResourceLoadingLevelFactory__s_getInstance_0
   = 0
 = 0
 DEF FNResourceLoadingLevelFactory__m_getLevelString_1__pI(this%%, p_level%%)
-  LOCAL l_level%%, l_index%%, jfirst_N66737%%
+  LOCAL l_level%%, l_index%%, jfirst_N66345%%
   l_level%% = p_level%%
   l_index%% = 0
-  jfirst_N66737%% = TRUE
+  jfirst_N66345%% = TRUE
   REPEAT
-    IF (NOT jfirst_N66737%%) THEN
+    IF (NOT jfirst_N66345%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N66737%% = FALSE
+    jfirst_N66345%% = FALSE
     IF (NOT (l_index%% < FNjr_alen(FNResourceLoadingLevelFactory__uget_RESOURCE_LOADING_LEVEL_ARRAY(this%%)))) THEN EXIT REPEAT
     IF (l_level%% = FNjm_getLevel_0(FNjr_aget(FNResourceLoadingLevelFactory__uget_RESOURCE_LOADING_LEVEL_ARRAY(this%%), l_index%%))) THEN
       = FNjm_getName_0(FNjr_aget(FNResourceLoadingLevelFactory__uget_RESOURCE_LOADING_LEVEL_ARRAY(this%%), l_index%%))

@@ -42,7 +42,7 @@ DEF FNOpenGLBitmapFactory__s_getInstance_0
   = FNOpenGLBitmapFactory__sget_instance
   = 0
 = 0
-DEF FNOpenGLBitmapFactory__m_createBitmap_3__pIIO(this%%, p_width%%, p_height%%, p_config%%)
+DEF FNOpenGLBitmapFactory__m_createBitmap_3__pIIO__xint_int_OpenGLBitmapConfig(this%%, p_width%%, p_height%%, p_config%%)
   LOCAL l_width%%, l_height%%, l_config%%
   l_width%% = p_width%%
   l_height%% = p_height%%
@@ -50,13 +50,13 @@ DEF FNOpenGLBitmapFactory__m_createBitmap_3__pIIO(this%%, p_width%%, p_height%%,
   = FNOpenGLBitmap__new_1(FNjgetf_NULL_OBJECT(FNNullUtil__s_getInstance_0))
   = 0
 = 0
-DEF FNOpenGLBitmapFactory__m_decodeStream_1__pO(this%%, p_inputStream%%)
+DEF FNOpenGLBitmapFactory__m_decodeStream_1__pO__xInputStream(this%%, p_inputStream%%)
   LOCAL l_inputStream%%
   l_inputStream%% = p_inputStream%%
   = FNOpenGLBitmap__new_1(FNjgetf_NULL_OBJECT(FNNullUtil__s_getInstance_0))
   = 0
 = 0
-DEF FNOpenGLBitmapFactory__m_createBitmap_1__pO(this%%, p_image%%)
+DEF FNOpenGLBitmapFactory__m_createBitmap_1__pO__xImage(this%%, p_image%%)
   LOCAL l_image%%
   l_image%% = p_image%%
   = FNOpenGLBitmap__new_1(FNjgetf_NULL_OBJECT(FNNullUtil__s_getInstance_0))

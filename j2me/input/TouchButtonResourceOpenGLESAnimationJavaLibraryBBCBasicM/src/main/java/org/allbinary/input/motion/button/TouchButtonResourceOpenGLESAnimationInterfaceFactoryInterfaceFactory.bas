@@ -32,7 +32,7 @@ DEF FNTouchButtonResourceOpenGLESAnimationInterfaceFactoryInterfaceFactory__m_in
   l_level%% = p_level%%
   jt_1%% = this%%
   jt_0%% = FNOpenGLImageCacheFactory__s_getInstance_0
-  jv%% = FNTouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__hUI(jt_1%%, jt_0%%, l_level%%)
+  jv%% = FNTouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__hUI__xImageCache_int(jt_1%%, jt_0%%, l_level%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

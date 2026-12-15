@@ -68,7 +68,7 @@ DEF FNBasicPopupMenuPaintable__new_3(p_rectangle%%, p_backgroundBasicColor%%, p_
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNBasicPopupMenuPaintable__m_updateMeasurement_1__pO(this%%, p_graphics%%)
+DEF FNBasicPopupMenuPaintable__m_updateMeasurement_1__pO__xGraphics(this%%, p_graphics%%)
   LOCAL l_graphics%%, l_font%%, l_features%%, l_isOpenGL%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, l_BORDER%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%, jt_12%%
   LOCAL jt_13%%, jt_14%%, jt_15%%, jt_16%%
   l_graphics%% = p_graphics%%
@@ -140,7 +140,7 @@ DEF FNBasicPopupMenuPaintable__m_updateMeasurement_1__pO(this%%, p_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNBasicPopupMenuPaintable__m_init_1__pO(this%%, p_rectangle%%)
+DEF FNBasicPopupMenuPaintable__m_init_1__pO__xRectangle(this%%, p_rectangle%%)
   LOCAL l_rectangle%%, l_width%%, l_height%%, jt_0%%, l_rectangleFilledAnimation%%
   l_rectangle%% = p_rectangle%%
   jv%% = FNBasicPopupMenuPaintable__uset_rectangle(this%%, l_rectangle%%)
@@ -162,7 +162,7 @@ DEF FNBasicPopupMenuPaintable__m_init_1__pO(this%%, p_rectangle%%)
   ENDIF
   = 0
 = 0
-DEF FNBasicPopupMenuPaintable__m_paint_1__pO(this%%, p_graphics%%)
+DEF FNBasicPopupMenuPaintable__m_paint_1__pO__xGraphics(this%%, p_graphics%%)
   LOCAL l_graphics%%, l_point%%, l_x%%, l_y%%, l_width%%, l_height%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%
   l_graphics%% = p_graphics%%
   jv%% = FNjm_process_1__hO__xGraphics(FNBasicPopupMenuPaintable__uget_myFontProcessor(this%%), l_graphics%%)

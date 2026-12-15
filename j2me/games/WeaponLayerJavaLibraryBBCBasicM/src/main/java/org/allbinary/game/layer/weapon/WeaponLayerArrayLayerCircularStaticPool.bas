@@ -60,14 +60,14 @@ DEF FNWeaponLayerArrayLayerCircularStaticPool__s_getInstance_0
   = 0
 = 0
 DEF FNWeaponLayerArrayLayerCircularStaticPool__m_init_0(this%%)
-  LOCAL l_index%%, jfirst_N72132%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%
+  LOCAL l_index%%, jfirst_N73676%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%
   l_index%% = 0
-  jfirst_N72132%% = TRUE
+  jfirst_N73676%% = TRUE
   REPEAT
-    IF (NOT jfirst_N72132%%) THEN
+    IF (NOT jfirst_N73676%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N72132%% = FALSE
+    jfirst_N73676%% = FALSE
     IF (NOT (l_index%% < FNWeaponLayerArrayLayerCircularStaticPool__uget_MAX(this%%))) THEN EXIT REPEAT
     jv%% = FNjr_aset(FNWeaponLayerArrayLayerCircularStaticPool__uget_WEAPONLAYER_ARRAY(this%%), l_index%%, FNjr_newArray(1))
     IF (jexc%% <> 0) THEN EXIT REPEAT

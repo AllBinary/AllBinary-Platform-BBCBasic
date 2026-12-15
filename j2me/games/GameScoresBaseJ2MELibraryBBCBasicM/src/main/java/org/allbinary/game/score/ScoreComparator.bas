@@ -40,7 +40,7 @@ DEF FNScoreComparator__m_getBestScore_0(this%%)
   = jt_0%%
   = 0
 = 0
-DEF FNScoreComparator__m_compare_2__pAA(this%%, p_recordOne%%, p_recordTwo%%)
+DEF FNScoreComparator__m_compare_2__pAA__xbyteA_byteA(this%%, p_recordOne%%, p_recordTwo%%)
   LOCAL l_recordOne%%, l_recordTwo%%, l_byteArrayInputStreamOne%%, l_inputStreamOne%%, l_byteArrayInputStreamTwo%%, l_inputStreamTwo%%, l_scoreOne%%, l_scoreTwo%%, jt_0%%
   LOCAL l_e%%, l_commonStrings%%, jt_1%%, jt_2%%
   l_recordOne%% = p_recordOne%%

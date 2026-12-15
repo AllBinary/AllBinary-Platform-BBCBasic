@@ -71,7 +71,7 @@ DEF FNBasicUserRole__m_getSessionInactivityTimeout_0(this%%)
   = FNBasicUserRole__uget_sessionInactivityTimeout(this%%)
   = 0
 = 0
-DEF FNBasicUserRole__m_equals_1__pO(this%%, p_basicUserRole%%)
+DEF FNBasicUserRole__m_equals_1__pO__xBasicUserRole(this%%, p_basicUserRole%%)
   LOCAL l_basicUserRole%%
   l_basicUserRole%% = p_basicUserRole%%
   IF (FNjm_getRoleId_0(this%%) = FNjm_getRoleId_0(l_basicUserRole%%)) THEN = 1

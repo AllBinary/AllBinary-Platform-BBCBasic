@@ -35,12 +35,15 @@ DEF FNPaintableToImageUtil__new_0
   = this%%
 = 0
 DEF FNPaintableToImageUtil__s_getImage_3__pOII(p_paintableInterface%%, p_width%%, p_height%%)
-  LOCAL l_paintableInterface%%, l_width%%, l_height%%, l_image%%, l_graphics%%
+  LOCAL l_paintableInterface%%, l_width%%, l_height%%, jt_0%%, jt_1%%, jt_2%%, l_image%%, l_graphics%%
   jv%% = FNPaintableToImageUtil__clinit
   l_paintableInterface%% = p_paintableInterface%%
   l_width%% = p_width%%
   l_height%% = p_height%%
-  l_image%% = FNjm_get_3__hSII(FNGameFeatureImageCacheFactory__s_getInstance_0, FNjr_classNameOf(FNPaintableToImageUtil__sget_instance), l_width%%, l_height%%)
+  jt_0%% = FNGameFeatureImageCacheFactory__s_getInstance_0
+  jt_2%% = jt_0%%
+  jt_1%% = FNjm_getName_0(FNjr_classOfObject(FNPaintableToImageUtil__sget_instance))
+  l_image%% = FNjm_get_3__hSII(jt_2%%, jt_1%%, l_width%%, l_height%%)
   IF (jexc%% <> 0) THEN = 0
   l_graphics%% = FNjm_getGraphics_0(l_image%%)
   IF (jexc%% <> 0) THEN = 0

@@ -31,7 +31,7 @@ DEF FNNumberLayersSequenceAI__new_4(p_numberOfEnemiesLeft%%, p_artificialIntelli
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNNumberLayersSequenceAI__m_processAI_1__pO(this%%, p_allBinaryLayerManager%%)
+DEF FNNumberLayersSequenceAI__m_processAI_1__pO__xAllBinaryLayerManager(this%%, p_allBinaryLayerManager%%)
   LOCAL l_allBinaryLayerManager%%
   l_allBinaryLayerManager%% = p_allBinaryLayerManager%%
   IF (FNjm_getIndex_0(this%%) = 0) THEN

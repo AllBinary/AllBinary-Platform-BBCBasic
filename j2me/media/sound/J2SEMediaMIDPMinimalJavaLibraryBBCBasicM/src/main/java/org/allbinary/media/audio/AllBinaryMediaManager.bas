@@ -91,8 +91,8 @@ DEF FNAllBinaryMediaManager__s_shutdown_1__pO(p_soundsFactoryInterface%%)
   = 0
 = 0
 DEF FNAllBinaryMediaManager__s_createPlayer_1__pS(p_resource%%)
-  LOCAL l_resource%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, l_inputStream%%, l_bufferedInputStream%%, jt_8%%, l_e%%, l_logUtil%%, l_commonString%%
-  LOCAL jt_9%%, jt_10%%, jt_11%%, jt_12%%, jt_13%%, jt_14%%
+  LOCAL l_resource%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, l_inputStream%%, l_bufferedInputStream%%, jreturn_N75066%%, jt_8%%, l_e%%, l_logUtil%%
+  LOCAL l_commonString%%, jt_9%%, jt_10%%, jt_11%%, jt_12%%, jt_13%%, jt_14%%
   jv%% = FNAllBinaryMediaManager__clinit
   l_resource%% = p_resource%%
   jt_0%% = (l_resource%% <> 0)
@@ -115,7 +115,9 @@ DEF FNAllBinaryMediaManager__s_createPlayer_1__pS(p_resource%%)
         IF (jexc%% <> 0) THEN EXIT REPEAT
         l_bufferedInputStream%% = FNBufferedInputStream__new_1(l_inputStream%%)
         IF (jexc%% <> 0) THEN EXIT REPEAT
-        = FNPCClipWavPlayer__new_1(l_bufferedInputStream%%)
+        jreturn_N75066%% = FNPCClipWavPlayer__new_1(l_bufferedInputStream%%)
+        IF (jexc%% <> 0) THEN EXIT REPEAT
+        = jreturn_N75066%%
         EXIT REPEAT
       UNTIL FALSE
       jt_8%% = (jexc%% <> 0)

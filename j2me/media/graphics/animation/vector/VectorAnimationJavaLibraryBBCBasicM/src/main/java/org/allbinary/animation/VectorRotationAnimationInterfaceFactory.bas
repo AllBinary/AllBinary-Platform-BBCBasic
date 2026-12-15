@@ -48,7 +48,7 @@ DEF FNVectorRotationAnimationInterfaceFactory__m_getInstance_1__pI(this%%, p_ins
   = FNVectorRotationAnimation__new_3(jt_3%%, jt_4%%, jt_2%%)
   = 0
 = 0
-DEF FNVectorRotationAnimationInterfaceFactory__m_setBasicColorP_1__pO(this%%, p_basicColor%%)
+DEF FNVectorRotationAnimationInterfaceFactory__m_setBasicColorP_1__pO__xBasicColor(this%%, p_basicColor%%)
   LOCAL l_basicColor%%
   l_basicColor%% = p_basicColor%%
   jv%% = FNVectorRotationAnimationInterfaceFactory__uset_basicColor(this%%, l_basicColor%%)
@@ -58,7 +58,7 @@ DEF FNVectorRotationAnimationInterfaceFactory__m_getBasicColorP_0(this%%)
   = FNVectorRotationAnimationInterfaceFactory__uget_basicColor(this%%)
   = 0
 = 0
-DEF FNVectorRotationAnimationInterfaceFactory__m_setInitialScale_1__pO(this%%, p_scaleProperties%%)
+DEF FNVectorRotationAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties(this%%, p_scaleProperties%%)
   LOCAL l_scaleProperties%%
   l_scaleProperties%% = p_scaleProperties%%
   = 0

@@ -29,7 +29,7 @@ DEF FNCollidableDestroyableDamageableBehavior__new_1(p_collidable%%)
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNCollidableDestroyableDamageableBehavior__m_isCollision_2__pOO(this%%, p_ownerLayer%%, p_collisionLayer%%)
+DEF FNCollidableDestroyableDamageableBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer(this%%, p_ownerLayer%%, p_collisionLayer%%)
   LOCAL l_ownerLayer%%, l_collisionLayer%%
   l_ownerLayer%% = p_ownerLayer%%
   l_collisionLayer%% = p_collisionLayer%%
@@ -39,7 +39,7 @@ DEF FNCollidableDestroyableDamageableBehavior__m_isCollision_2__pOO(this%%, p_ow
   = 0
   = 0
 = 0
-DEF FNCollidableDestroyableDamageableBehavior__m_collide_2__pOO(this%%, p_ownerLayer%%, p_collidableInterfaceCompositeInterface%%)
+DEF FNCollidableDestroyableDamageableBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer(this%%, p_ownerLayer%%, p_collidableInterfaceCompositeInterface%%)
   LOCAL l_ownerLayer%%, l_collidableInterfaceCompositeInterface%%, l_ownerCollidableDestroyableDamageableLayer%%, l_collidableDestroyableDamageableLayer%%
   l_ownerLayer%% = p_ownerLayer%%
   l_collidableInterfaceCompositeInterface%% = p_collidableInterfaceCompositeInterface%%
@@ -49,7 +49,7 @@ DEF FNCollidableDestroyableDamageableBehavior__m_collide_2__pOO(this%%, p_ownerL
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNCollidableDestroyableDamageableBehavior__m_isCollisionInterface_2__pOO(this%%, p_ownerLayer%%, p_collidableInterfaceCompositeInterface%%)
+DEF FNCollidableDestroyableDamageableBehavior__m_isCollisionInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface(this%%, p_ownerLayer%%, p_collidableInterfaceCompositeInterface%%)
   LOCAL l_ownerLayer%%, l_collidableInterfaceCompositeInterface%%
   l_ownerLayer%% = p_ownerLayer%%
   l_collidableInterfaceCompositeInterface%% = p_collidableInterfaceCompositeInterface%%
@@ -58,7 +58,7 @@ DEF FNCollidableDestroyableDamageableBehavior__m_isCollisionInterface_2__pOO(thi
   = 0
   = 0
 = 0
-DEF FNCollidableDestroyableDamageableBehavior__m_collideInterface_2__pOO(this%%, p_ownerLayer%%, p_collidableInterfaceCompositeInterface%%)
+DEF FNCollidableDestroyableDamageableBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface(this%%, p_ownerLayer%%, p_collidableInterfaceCompositeInterface%%)
   LOCAL l_ownerLayer%%, l_collidableInterfaceCompositeInterface%%
   l_ownerLayer%% = p_ownerLayer%%
   l_collidableInterfaceCompositeInterface%% = p_collidableInterfaceCompositeInterface%%

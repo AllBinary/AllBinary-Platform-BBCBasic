@@ -40,7 +40,7 @@ DEF FNMultiPlayerGameFeatureFactory__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNMultiPlayerGameFeatureFactory__m_addCommands_1__pO(this%%, p_anyType%%)
+DEF FNMultiPlayerGameFeatureFactory__m_addCommands_1__pO__xAny(this%%, p_anyType%%)
   LOCAL l_anyType%%, l_gameCommandsFactory%%, l_canvas%%
   l_anyType%% = p_anyType%%
   l_gameCommandsFactory%% = FNGameCommandsFactory__s_getInstance_0

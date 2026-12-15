@@ -163,7 +163,7 @@ DEF FNCustomTextBox__m_keyReleasedByDevice_2__pII(this%%, p_keyCode%%, p_deviceI
   l_deviceId%% = p_deviceId%%
   = 0
 = 0
-DEF FNCustomTextBox__m_paint_1__pO(this%%, p_graphics%%)
+DEF FNCustomTextBox__m_paint_1__pO__xGraphics(this%%, p_graphics%%)
   LOCAL l_graphics%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%
   l_graphics%% = p_graphics%%
   jv%% = FNjm_setColor_1__hU(l_graphics%%, FNCustomTextBox__uget_backgroundColor(this%%))
@@ -186,7 +186,7 @@ DEF FNCustomTextBox__m_paint_1__pO(this%%, p_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNCustomTextBox__m_paintXY_3__pOII(this%%, p_graphics%%, p_x%%, p_y%%)
+DEF FNCustomTextBox__m_paintXY_3__pOII__xGraphics_int_int(this%%, p_graphics%%, p_x%%, p_y%%)
   LOCAL l_graphics%%, l_x%%, l_y%%
   l_graphics%% = p_graphics%%
   l_x%% = p_x%%

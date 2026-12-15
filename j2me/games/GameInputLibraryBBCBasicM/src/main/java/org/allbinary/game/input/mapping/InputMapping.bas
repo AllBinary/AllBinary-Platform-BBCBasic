@@ -52,7 +52,7 @@ DEF FNInputMapping__m_removeAll_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNInputMapping__m_remove_2__pOO(this%%, p_input%%, p_mappedToInput%%)
+DEF FNInputMapping__m_remove_2__pOO__xInput_Input(this%%, p_input%%, p_mappedToInput%%)
   LOCAL l_input%%, l_mappedToInput%%, l_stringBuffer%%, l_stringUtil%%, l_list%%
   l_input%% = p_input%%
   l_mappedToInput%% = p_mappedToInput%%
@@ -105,14 +105,14 @@ DEF FNInputMapping__m_remove_2__pOO(this%%, p_input%%, p_mappedToInput%%)
   ENDIF
   = 0
 = 0
-DEF FNInputMapping__m_addMapping_1__pO(this%%, p_inputToGameKeyMapping%%)
+DEF FNInputMapping__m_addMapping_1__pO__xInputToGameKeyMapping(this%%, p_inputToGameKeyMapping%%)
   LOCAL l_inputToGameKeyMapping%%
   l_inputToGameKeyMapping%% = p_inputToGameKeyMapping%%
   jv%% = FNjthrow(FNException__new_1(FNjgetf_NOT_IMPLEMENTED(FNInputMapping__uget_commonStrings(this%%))))
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNInputMapping__m_add_2__pOO(this%%, p_input%%, p_mappedToInput%%)
+DEF FNInputMapping__m_add_2__pOO__xInput_Input(this%%, p_input%%, p_mappedToInput%%)
   LOCAL l_input%%, l_mappedToInput%%, l_list%%
   l_input%% = p_input%%
   l_mappedToInput%% = p_mappedToInput%%
@@ -126,13 +126,13 @@ DEF FNInputMapping__m_add_2__pOO(this%%, p_input%%, p_mappedToInput%%)
   ENDIF
   = 0
 = 0
-DEF FNInputMapping__m_isMapped_1__pO(this%%, p_input%%)
+DEF FNInputMapping__m_isMapped_1__pO__xInput(this%%, p_input%%)
   LOCAL l_input%%
   l_input%% = p_input%%
   = FNjm_contains_1__hO__xInput(FNInputMapping__uget_mappedList(this%%), l_input%%)
   = 0
 = 0
-DEF FNInputMapping__m_getMappedInput_1__pO(this%%, p_id%%)
+DEF FNInputMapping__m_getMappedInput_1__pO__xInput(this%%, p_id%%)
   LOCAL l_id%%, l_mappingInputCanBeNullList%%, l_list%%
   l_id%% = p_id%%
   l_mappingInputCanBeNullList%% = FNjm_get_1__hO__xInput(FNInputMapping__uget_hashtable(this%%), l_id%%)

@@ -37,7 +37,7 @@ DEF FNSimultaneousCompoundIndexedAnimationInterfaceFactory__m_createArray_1__pI(
   = FNjr_newArray(l_size%%)
   = 0
 = 0
-DEF FNSimultaneousCompoundIndexedAnimationInterfaceFactory__m_createAnimation_1__pA(this%%, p_animationArray%%)
+DEF FNSimultaneousCompoundIndexedAnimationInterfaceFactory__m_createAnimation_1__pA__xAnimationA(this%%, p_animationArray%%)
   LOCAL l_animationArray%%, jt_0%%, jt_1%%
   l_animationArray%% = p_animationArray%%
   jt_1%% = l_animationArray%%

@@ -48,9 +48,9 @@ DEF FNBasicRandomAI__new_4(p_ownerLayerInterface%%, p_gameInput%%, p_inputProbab
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNBasicRandomAI__m_processAI_1__pO(this%%, p_allBinaryLayerManager%%)
+DEF FNBasicRandomAI__m_processAI_1__pO__xAllBinaryLayerManager(this%%, p_allBinaryLayerManager%%)
   LOCAL l_allBinaryLayerManager%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, l_repeat%%, l_repeatLikelyhoodIntegerArray%%, jt_5%%, l_likelyhoodIntegerArray%%, jt_6%%, jt_7%%
-  LOCAL l_size%%, l_likelyhoodIntegerKeyArray%%, l_index%%, jfirst_N78309%%, l_key%%, jt_8%%, jt_9%%
+  LOCAL l_size%%, l_likelyhoodIntegerKeyArray%%, l_index%%, jfirst_N83368%%, l_key%%, jt_8%%, jt_9%%
   l_allBinaryLayerManager%% = p_allBinaryLayerManager%%
   jt_0%% = FNjm_getTimeDelayHelper_0(FNBasicRandomAI__uget_inputProbability(this%%))
   jt_2%% = jt_0%%
@@ -80,12 +80,12 @@ DEF FNBasicRandomAI__m_processAI_1__pO(this%%, p_allBinaryLayerManager%%)
       l_size%% = FNjr_alen(FNBasicRandomAI__uget_keyArray(this%%))
       l_likelyhoodIntegerKeyArray%% = 0
       l_index%% = 0
-      jfirst_N78309%% = TRUE
+      jfirst_N83368%% = TRUE
       REPEAT
-        IF (NOT jfirst_N78309%%) THEN
+        IF (NOT jfirst_N83368%%) THEN
           l_index%% = FNji((l_index%% + 1))
         ENDIF
-        jfirst_N78309%% = FALSE
+        jfirst_N83368%% = FALSE
         IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
         l_key%% = FNjr_aget(FNBasicRandomAI__uget_keyArray(this%%), l_index%%)
         IF (jexc%% <> 0) THEN EXIT REPEAT

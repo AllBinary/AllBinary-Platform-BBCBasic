@@ -24,7 +24,7 @@ DEF FNImageArrayAnimation__init_2(this%%, p_imageArray%%, p_animationBehavior%%)
   jv%% = FNIndexedAnimation__init_1(this%%, l_animationBehavior%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNImageArrayAnimation__initFields(this%%)
-  jv%% = FNjm_setImageArray_1__hA(this%%, l_imageArray%%)
+  jv%% = FNjm_setImageArray_1__hA__xImageA(this%%, l_imageArray%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
@@ -65,7 +65,7 @@ DEF FNImageArrayAnimation__m_getSize_0(this%%)
   = FNImageArrayAnimation__uget_totalFrames(this%%)
   = 0
 = 0
-DEF FNImageArrayAnimation__m_setSequence_1__pA(this%%, p_sequence%%)
+DEF FNImageArrayAnimation__m_setSequence_1__pA__xintA(this%%, p_sequence%%)
   LOCAL l_sequence%%
   l_sequence%% = p_sequence%%
   = 0
@@ -84,7 +84,7 @@ DEF FNImageArrayAnimation__m_getImageArray_0(this%%)
   = FNImageArrayAnimation__uget_imageArray(this%%)
   = 0
 = 0
-DEF FNImageArrayAnimation__m_setImageArray_1__pA(this%%, p_imageArray%%)
+DEF FNImageArrayAnimation__m_setImageArray_1__pA__xImageA(this%%, p_imageArray%%)
   LOCAL l_imageArray%%
   l_imageArray%% = p_imageArray%%
   jv%% = FNImageArrayAnimation__uset_imageArray(this%%, l_imageArray%%)
@@ -93,7 +93,7 @@ DEF FNImageArrayAnimation__m_setImageArray_1__pA(this%%, p_imageArray%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNImageArrayAnimation__m_paintXY_3__pOII(this%%, p_graphics%%, p_x%%, p_y%%)
+DEF FNImageArrayAnimation__m_paintXY_3__pOII__xGraphics_int_int(this%%, p_graphics%%, p_x%%, p_y%%)
   LOCAL l_graphics%%, l_x%%, l_y%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%
   l_graphics%% = p_graphics%%
   l_x%% = p_x%%

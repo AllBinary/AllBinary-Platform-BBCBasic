@@ -63,7 +63,7 @@ DEF FNGameNotificationEvent__m_setString_1__pS(this%%, p_string%%)
   jv%% = FNGameNotificationEvent__uset_string(this%%, l_string%%)
   = 0
 = 0
-DEF FNGameNotificationEvent__m_setBasicColorP_1__pO(this%%, p_basicColor%%)
+DEF FNGameNotificationEvent__m_setBasicColorP_1__pO__xBasicColor(this%%, p_basicColor%%)
   LOCAL l_basicColor%%
   l_basicColor%% = p_basicColor%%
   jv%% = FNGameNotificationEvent__uset_basicColor(this%%, l_basicColor%%)

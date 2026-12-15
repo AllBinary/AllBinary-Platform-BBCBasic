@@ -73,7 +73,7 @@ DEF FNLicenseInitInfo__m_getServerList_0(this%%)
   = FNLicenseInitInfo__uget_serverList(this%%)
   = 0
 = 0
-DEF FNLicenseInitInfo__m_setServerList_1__pO(this%%, p_servers%%)
+DEF FNLicenseInitInfo__m_setServerList_1__pO__xBasicArrayList(this%%, p_servers%%)
   LOCAL l_servers%%
   l_servers%% = p_servers%%
   IF (FNDebugFactory__s_getInstance_0 = FNNoDebug__s_getInstance_0) THEN

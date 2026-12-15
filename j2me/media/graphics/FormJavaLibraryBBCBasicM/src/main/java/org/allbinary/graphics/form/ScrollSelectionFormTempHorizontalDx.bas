@@ -28,7 +28,7 @@ DEF FNScrollSelectionFormTempHorizontalDx__new_1(p_scrollSelectionForm%%)
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNScrollSelectionFormTempHorizontalDx__m_getDx_4__pIOII(this%%, p_index%%, p_item%%, p_dx%%, p_dy%%)
+DEF FNScrollSelectionFormTempHorizontalDx__m_getDx_4__pIOII__xint_ABCustomItem_int_int(this%%, p_index%%, p_item%%, p_dx%%, p_dy%%)
   LOCAL l_index%%, l_item%%, l_dx%%, l_dy%%, jt_0%%
   l_index%% = p_index%%
   l_item%% = p_item%%

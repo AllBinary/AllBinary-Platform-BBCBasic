@@ -39,7 +39,7 @@ DEF FNNullAllBinaryGameCanvas__m_getLayerManager_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNNullAllBinaryGameCanvas__m_addCommand_1__pO(this%%, p_cmd%%)
+DEF FNNullAllBinaryGameCanvas__m_addCommand_1__pO__xCommand(this%%, p_cmd%%)
   LOCAL l_cmd%%
   l_cmd%% = p_cmd%%
   jv%% = FNjthrow(FNRuntimeException__new_0)
@@ -56,14 +56,14 @@ DEF FNNullAllBinaryGameCanvas__m_getWidth_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNNullAllBinaryGameCanvas__m_removeCommand_1__pO(this%%, p_cmd%%)
+DEF FNNullAllBinaryGameCanvas__m_removeCommand_1__pO__xCommand(this%%, p_cmd%%)
   LOCAL l_cmd%%
   l_cmd%% = p_cmd%%
   jv%% = FNjthrow(FNRuntimeException__new_0)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNNullAllBinaryGameCanvas__m_setCommandListener_1__pO(this%%, p_l%%)
+DEF FNNullAllBinaryGameCanvas__m_setCommandListener_1__pO__xCommandListener(this%%, p_l%%)
   LOCAL l_l%%
   l_l%% = p_l%%
   jv%% = FNjthrow(FNRuntimeException__new_0)

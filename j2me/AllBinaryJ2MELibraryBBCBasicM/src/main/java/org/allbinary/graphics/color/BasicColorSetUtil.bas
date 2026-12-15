@@ -40,7 +40,7 @@ DEF FNBasicColorSetUtil__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNBasicColorSetUtil__m_setBasicColorP_2__pOO(this%%, p_graphics%%, p_basicColor%%)
+DEF FNBasicColorSetUtil__m_setBasicColorP_2__pOO__xGraphics_BasicColor(this%%, p_graphics%%, p_basicColor%%)
   LOCAL l_graphics%%, l_basicColor%%
   l_graphics%% = p_graphics%%
   l_basicColor%% = p_basicColor%%
@@ -48,7 +48,7 @@ DEF FNBasicColorSetUtil__m_setBasicColorP_2__pOO(this%%, p_graphics%%, p_basicCo
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNBasicColorSetUtil__m_setBasicColorP3_3__pOOI(this%%, p_graphics%%, p_basicColor%%, p_value%%)
+DEF FNBasicColorSetUtil__m_setBasicColorP3_3__pOOI__xGraphics_BasicColor_int(this%%, p_graphics%%, p_basicColor%%, p_value%%)
   LOCAL l_graphics%%, l_basicColor%%, l_value%%
   l_graphics%% = p_graphics%%
   l_basicColor%% = p_basicColor%%

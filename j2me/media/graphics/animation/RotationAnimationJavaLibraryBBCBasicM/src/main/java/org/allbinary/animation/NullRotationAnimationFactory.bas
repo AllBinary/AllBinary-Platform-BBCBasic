@@ -51,13 +51,13 @@ DEF FNNullRotationAnimationFactory__m_getInstance_1__pI(this%%, p_instanceId%%)
   = FNNullRotationAnimationFactory__uget_NULL_ANIMATION(this%%)
   = 0
 = 0
-DEF FNNullRotationAnimationFactory__m_getInstanceAnimation_1__pO(this%%, p_animationInterface%%)
+DEF FNNullRotationAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation(this%%, p_animationInterface%%)
   LOCAL l_animationInterface%%
   l_animationInterface%% = p_animationInterface%%
   = FNNullRotationAnimationFactory__uget_NULL_ANIMATION(this%%)
   = 0
 = 0
-DEF FNNullRotationAnimationFactory__m_setInitialScale_1__pO(this%%, p_scaleProperties%%)
+DEF FNNullRotationAnimationFactory__m_setInitialScale_1__pO__xScaleProperties(this%%, p_scaleProperties%%)
   LOCAL l_scaleProperties%%
   l_scaleProperties%% = p_scaleProperties%%
   = 0

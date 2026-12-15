@@ -41,7 +41,7 @@ DEF FNPtsDamageFloaters__initFields(this%%)
   = 0
 = 0
 DEF FNPtsDamageFloaters__init_1(this%%, p_layerInterface%%)
-  LOCAL l_layerInterface%%, l_CHAR_ARRAY%%, l_index%%, jfirst_N70671%%
+  LOCAL l_layerInterface%%, l_CHAR_ARRAY%%, l_index%%, jfirst_N72743%%
   l_layerInterface%% = p_layerInterface%%
   jv%% = FNDamageFloaters__init_0(this%%)
   IF (jexc%% <> 0) THEN = 0
@@ -52,12 +52,12 @@ DEF FNPtsDamageFloaters__init_1(this%%, p_layerInterface%%)
   l_CHAR_ARRAY%% = FNjm_getZeroCharArray_0(FNCharArrayFactory__s_getInstance_0)
   IF (jexc%% <> 0) THEN = 0
   l_index%% = FNji((FNjr_alen(FNPtsDamageFloaters__uget_lastDamageString(this%%)) - 1))
-  jfirst_N70671%% = TRUE
+  jfirst_N72743%% = TRUE
   REPEAT
-    IF (NOT jfirst_N70671%%) THEN
+    IF (NOT jfirst_N72743%%) THEN
       l_index%% = FNji((l_index%% - 1))
     ENDIF
-    jfirst_N70671%% = FALSE
+    jfirst_N72743%% = FALSE
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
     jv%% = FNjr_aset(FNPtsDamageFloaters__uget_lastDamageString(this%%), l_index%%, l_CHAR_ARRAY%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -96,8 +96,8 @@ DEF FNPtsDamageFloaters__m_add_1__pI(this%%, p_damage%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNPtsDamageFloaters__m_paint_1__pO(this%%, p_graphics%%)
-  LOCAL l_graphics%%, l_viewPosition%%, l_x%%, l_y%%, l_index%%, jfirst_N71331%%, l_delta%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%
+DEF FNPtsDamageFloaters__m_paint_1__pO__xGraphics(this%%, p_graphics%%)
+  LOCAL l_graphics%%, l_viewPosition%%, l_x%%, l_y%%, l_index%%, jfirst_N73403%%, l_delta%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%
   LOCAL jt_10%%, jt_11%%
   l_graphics%% = p_graphics%%
   l_viewPosition%% = FNjm_getViewPosition_0(FNPtsDamageFloaters__uget_layerInterface(this%%))
@@ -107,12 +107,12 @@ DEF FNPtsDamageFloaters__m_paint_1__pO(this%%, p_graphics%%)
   l_y%% = FNjm_getY_0(l_viewPosition%%)
   IF (jexc%% <> 0) THEN = 0
   l_index%% = FNji((FNjr_alen(FNPtsDamageFloaters__uget_lastDamage(this%%)) - 1))
-  jfirst_N71331%% = TRUE
+  jfirst_N73403%% = TRUE
   REPEAT
-    IF (NOT jfirst_N71331%%) THEN
+    IF (NOT jfirst_N73403%%) THEN
       l_index%% = FNji((l_index%% - 1))
     ENDIF
-    jfirst_N71331%% = FALSE
+    jfirst_N73403%% = FALSE
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
     IF (FNjr_aget(FNPtsDamageFloaters__uget_lastDamage(this%%), l_index%%) <> 0) THEN
       l_delta%% = FNji((10 * FNji((l_index%% + 2))))

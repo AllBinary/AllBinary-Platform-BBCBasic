@@ -56,15 +56,15 @@ DEF FNHealthHudWidget__new_4(p_animationInterface%%, p_healthInterface%%, p_loca
   = this%%
 = 0
 DEF FNHealthHudWidget__m_update_0(this%%)
-  LOCAL l_index%%, jfirst_N70183%%
+  LOCAL l_index%%, jfirst_N69592%%
   IF (FNHealthHudWidget__uget_xArray(this%%) <> 0) THEN
     l_index%% = 0
-    jfirst_N70183%% = TRUE
+    jfirst_N69592%% = TRUE
     REPEAT
-      IF (NOT jfirst_N70183%%) THEN
+      IF (NOT jfirst_N69592%%) THEN
         l_index%% = FNji((l_index%% + 1))
       ENDIF
-      jfirst_N70183%% = FALSE
+      jfirst_N69592%% = FALSE
       IF (NOT (l_index%% < FNjr_alen(FNHealthHudWidget__uget_xArray(this%%)))) THEN EXIT REPEAT
       jv%% = FNjr_aset(FNHealthHudWidget__uget_xArray(this%%), l_index%%, FNji((FNjm_getX_0(this%%) + FNji((l_index%% * 16)))))
       IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -113,18 +113,18 @@ DEF FNHealthHudWidget__m_onHealthChange_0(this%%)
   ENDIF
   = 0
 = 0
-DEF FNHealthHudWidget__m_paint_1__pO(this%%, p_graphics%%)
-  LOCAL l_graphics%%, l_index%%, jfirst_N71174%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%
+DEF FNHealthHudWidget__m_paint_1__pO__xGraphics(this%%, p_graphics%%)
+  LOCAL l_graphics%%, l_index%%, jfirst_N70583%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%
   l_graphics%% = p_graphics%%
   jv%% = FNjm_process_1__hO__xGraphics(FNHealthHudWidget__uget_myFontProcessor(this%%), l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   l_index%% = 0
-  jfirst_N71174%% = TRUE
+  jfirst_N70583%% = TRUE
   REPEAT
-    IF (NOT jfirst_N71174%%) THEN
+    IF (NOT jfirst_N70583%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N71174%% = FALSE
+    jfirst_N70583%% = FALSE
     IF (NOT (l_index%% < FNHealthHudWidget__uget_max(this%%))) THEN EXIT REPEAT
     IF (FNjm_isTime_1__hL(FNHealthHudWidget__uget_timeDelayHelper(this%%), FNjgetf_startTime(FNHealthHudWidget__uget_gameTickTimeDelayHelper(this%%))) <> 0) THEN
       jt_0%% = FNHealthHudWidget__uget_animationInterface(this%%)
@@ -138,7 +138,7 @@ DEF FNHealthHudWidget__m_paint_1__pO(this%%, p_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNHealthHudWidget__m_paintThreed_1__pO(this%%, p_graphics%%)
+DEF FNHealthHudWidget__m_paintThreed_1__pO__xGraphics(this%%, p_graphics%%)
   LOCAL l_graphics%%
   l_graphics%% = p_graphics%%
   = 0

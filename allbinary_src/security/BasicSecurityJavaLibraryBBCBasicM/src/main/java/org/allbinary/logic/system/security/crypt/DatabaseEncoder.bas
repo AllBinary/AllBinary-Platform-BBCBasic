@@ -25,7 +25,7 @@ DEF FNDatabaseEncoder__new_0
   = this%%
 = 0
 DEF FNDatabaseEncoder__s_encode_1__pA(p_value%%)
-  LOCAL l_value%%, l_array%%, l_stringBuffer%%, l_index%%, jfirst_N69125%%, jt_0%%, l_e%%, l_commonStrings%%
+  LOCAL l_value%%, l_array%%, l_stringBuffer%%, l_index%%, jfirst_N67118%%, jreturn_N67362%%, jt_0%%, l_e%%, l_commonStrings%%
   jv%% = FNDatabaseEncoder__clinit
   l_value%% = p_value%%
   REPEAT
@@ -33,12 +33,12 @@ DEF FNDatabaseEncoder__s_encode_1__pA(p_value%%)
     l_stringBuffer%% = FNStringMaker__new_0
     IF (jexc%% <> 0) THEN EXIT REPEAT
     l_index%% = 0
-    jfirst_N69125%% = TRUE
+    jfirst_N67118%% = TRUE
     REPEAT
-      IF (NOT jfirst_N69125%%) THEN
+      IF (NOT jfirst_N67118%%) THEN
         l_index%% = FNji((l_index%% + 1))
       ENDIF
-      jfirst_N69125%% = FALSE
+      jfirst_N67118%% = FALSE
       IF (NOT (l_index%% < FNjr_alen(l_array%%))) THEN EXIT REPEAT
       jv%% = FNjm_append_1__hS(l_stringBuffer%%, FNjm_toString_0(FNByte__new_1(FNjr_aget(l_array%%, l_index%%))))
       IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -48,7 +48,9 @@ DEF FNDatabaseEncoder__s_encode_1__pA(p_value%%)
       ENDIF
     UNTIL FALSE
     IF (jexc%% <> 0) THEN EXIT REPEAT
-    = FNjm_toString_0(l_stringBuffer%%)
+    jreturn_N67362%% = FNjm_toString_0(l_stringBuffer%%)
+    IF (jexc%% <> 0) THEN EXIT REPEAT
+    = jreturn_N67362%%
     EXIT REPEAT
   UNTIL FALSE
   jt_0%% = (jexc%% <> 0)
@@ -68,7 +70,7 @@ DEF FNDatabaseEncoder__s_encode_1__pA(p_value%%)
   = 0
 = 0
 DEF FNDatabaseEncoder__s_decode_1__pS(p_value%%)
-  LOCAL l_value%%, l_tokenizer%%, l_vector%%, l_size%%, l_decode%%, l_byteOfData%%, l_index%%, jfirst_N69908%%, jt_0%%, l_e%%, l_commonStrings%%
+  LOCAL l_value%%, l_tokenizer%%, l_vector%%, l_size%%, l_decode%%, l_byteOfData%%, l_index%%, jfirst_N67901%%, jreturn_N68088%%, jt_0%%, l_e%%, l_commonStrings%%
   jv%% = FNDatabaseEncoder__clinit
   l_value%% = p_value%%
   REPEAT
@@ -82,12 +84,12 @@ DEF FNDatabaseEncoder__s_decode_1__pS(p_value%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     l_byteOfData%% = 0
     l_index%% = 0
-    jfirst_N69908%% = TRUE
+    jfirst_N67901%% = TRUE
     REPEAT
-      IF (NOT jfirst_N69908%%) THEN
+      IF (NOT jfirst_N67901%%) THEN
         l_index%% = FNji((l_index%% + 1))
       ENDIF
-      jfirst_N69908%% = FALSE
+      jfirst_N67901%% = FALSE
       IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
       l_byteOfData%% = FNjr_aget(FNjgetf_objectArray(l_vector%%), l_index%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -95,7 +97,9 @@ DEF FNDatabaseEncoder__s_decode_1__pS(p_value%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
     UNTIL FALSE
     IF (jexc%% <> 0) THEN EXIT REPEAT
-    = l_decode%%
+    jreturn_N68088%% = l_decode%%
+    IF (jexc%% <> 0) THEN EXIT REPEAT
+    = jreturn_N68088%%
     EXIT REPEAT
   UNTIL FALSE
   jt_0%% = (jexc%% <> 0)

@@ -40,7 +40,7 @@ DEF FNSequenceAI__new_3(p_artificialIntelligenceInterfaceArray%%, p_ownerLayerIn
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNSequenceAI__m_processAI_1__pO(this%%, p_allBinaryLayerManager%%)
+DEF FNSequenceAI__m_processAI_1__pO__xAllBinaryLayerManager(this%%, p_allBinaryLayerManager%%)
   LOCAL l_allBinaryLayerManager%%, jt_0%%, jt_1%%, jt_2%%
   l_allBinaryLayerManager%% = p_allBinaryLayerManager%%
   jt_0%% = FNjr_aget(FNjm_getArtificialIntelligenceInterface_0(this%%), FNSequenceAI__uget_index(this%%))

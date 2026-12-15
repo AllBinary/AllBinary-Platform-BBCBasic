@@ -92,18 +92,18 @@ DEF FNDisplayInfoSingleton__s_getInstance_0
   = 0
 = 0
 DEF FNDisplayInfoSingleton__init_0(this%%)
-  LOCAL l_size%%, l_index%%, jfirst_N78942%%
+  LOCAL l_size%%, l_index%%, jfirst_N73227%%
   jv%% = FNObject__init_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNDisplayInfoSingleton__initFields(this%%)
   l_size%% = FNjr_alen(FNDisplayInfoSingleton__uget_last(this%%))
   l_index%% = 0
-  jfirst_N78942%% = TRUE
+  jfirst_N73227%% = TRUE
   REPEAT
-    IF (NOT jfirst_N78942%%) THEN
+    IF (NOT jfirst_N73227%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N78942%% = FALSE
+    jfirst_N73227%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     jv%% = FNjr_aset(FNDisplayInfoSingleton__uget_last(this%%), l_index%%, 0)
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -428,7 +428,7 @@ DEF FNDisplayInfoSingleton__m_processForced_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNDisplayInfoSingleton__m_update_2__pOS(this%%, p_displayable%%, p_reason%%)
+DEF FNDisplayInfoSingleton__m_update_2__pOS__xDisplayable_String(this%%, p_displayable%%, p_reason%%)
   LOCAL l_displayable%%, l_reason%%, l_aLastWidth%%, l_aLastHeight%%, l_aFullWidth%%, l_aFullHeight%%, l_stringMaker%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%
   LOCAL jt_7%%, jt_8%%, jt_9%%, jt_10%%, l_features%%, l_openGLFeatureFactory%%, jt_11%%, jt_12%%, jt_13%%, jt_14%%, jt_15%%, jt_16%%, jt_17%%, jt_18%%, l_operatingSystemInterface%%
   LOCAL jt_19%%, jt_20%%, jt_21%%, jt_22%%, jt_23%%, jt_24%%, jt_25%%, jt_26%%, jt_27%%, jt_28%%, jt_29%%, jt_30%%, jt_31%%, jt_32%%, jt_33%%, jt_34%%, jt_35%%, jt_36%%, jt_37%%
@@ -613,7 +613,7 @@ DEF FNDisplayInfoSingleton__m_toString_0(this%%)
   = FNjm_toStringAppend_1__hO__xStringMaker(this%%, l_stringBuffer%%)
   = 0
 = 0
-DEF FNDisplayInfoSingleton__m_toStringAppend_1__pO(this%%, p_stringBuffer%%)
+DEF FNDisplayInfoSingleton__m_toStringAppend_1__pO__xStringMaker(this%%, p_stringBuffer%%)
   LOCAL l_stringBuffer%%, jt_0%%, jt_1%%
   l_stringBuffer%% = p_stringBuffer%%
   jv%% = FNjm_append_1__hS(l_stringBuffer%%, FNDisplayInfoSingleton__uget_DISPLAY_INFO(this%%))
@@ -672,7 +672,7 @@ DEF FNDisplayInfoSingleton__m_toStringAppend_1__pO(this%%, p_stringBuffer%%)
   ELSE
     jt_0%% = FNDisplayInfoSingleton__uget_LANDSCAPE(this%%)
   ENDIF
-  jv%% = FNjm_append_1(jt_1%%, FNjr_strOf(jt_0%%))
+  jv%% = FNjm_append_1__hO(jt_1%%, jt_0%%)
   IF (jexc%% <> 0) THEN = 0
   = FNjm_toString_0(l_stringBuffer%%)
   = 0
@@ -741,7 +741,7 @@ DEF FNDisplayInfoSingleton__m_setCustom_2__pII(this%%, p_width%%, p_height%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNDisplayInfoSingleton__m_setScalableListener_1__pO(this%%, p_scalableListener%%)
+DEF FNDisplayInfoSingleton__m_setScalableListener_1__pO__xBaseScalable(this%%, p_scalableListener%%)
   LOCAL l_scalableListener%%
   l_scalableListener%% = p_scalableListener%%
   jv%% = FNDisplayInfoSingleton__uset_scalableListener(this%%, l_scalableListener%%)

@@ -44,7 +44,7 @@ DEF FNTextAnimation__new_2(p_text%%, p_animationBehavior%%)
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNTextAnimation__m_updateMeasurement_1__pO(this%%, p_graphics%%)
+DEF FNTextAnimation__m_updateMeasurement_1__pO__xGraphics(this%%, p_graphics%%)
   LOCAL l_graphics%%, l_font%%, l_adjustedFontHeight%%, jt_0%%, jt_1%%
   l_graphics%% = p_graphics%%
   l_font%% = FNjm_getFont_0(l_graphics%%)
@@ -71,7 +71,7 @@ DEF FNTextAnimation__m_updateMeasurement_1__pO(this%%, p_graphics%%)
 DEF FNTextAnimation__m_nextFrame_0(this%%)
   = 0
 = 0
-DEF FNTextAnimation__m_paintXY_3__pOII(this%%, p_graphics%%, p_x%%, p_y%%)
+DEF FNTextAnimation__m_paintXY_3__pOII__xGraphics_int_int(this%%, p_graphics%%, p_x%%, p_y%%)
   LOCAL l_graphics%%, l_x%%, l_y%%
   l_graphics%% = p_graphics%%
   l_x%% = p_x%%
@@ -82,8 +82,8 @@ DEF FNTextAnimation__m_paintXY_3__pOII(this%%, p_graphics%%, p_x%%, p_y%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNTextAnimation__m_paintXYNoUpdate_3__pOII(this%%, p_graphics%%, p_x%%, p_y%%)
-  LOCAL l_graphics%%, l_x%%, l_y%%, l_size%%, l_index%%, jfirst_N77363%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%
+DEF FNTextAnimation__m_paintXYNoUpdate_3__pOII__xGraphics_int_int(this%%, p_graphics%%, p_x%%, p_y%%)
+  LOCAL l_graphics%%, l_x%%, l_y%%, l_size%%, l_index%%, jfirst_N69981%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%
   l_graphics%% = p_graphics%%
   l_x%% = p_x%%
   l_y%% = p_y%%
@@ -91,12 +91,12 @@ DEF FNTextAnimation__m_paintXYNoUpdate_3__pOII(this%%, p_graphics%%, p_x%%, p_y%
   IF (jexc%% <> 0) THEN = 0
   l_size%% = FNjr_alen(FNTextAnimation__uget_textArrayP(this%%))
   l_index%% = 0
-  jfirst_N77363%% = TRUE
+  jfirst_N69981%% = TRUE
   REPEAT
-    IF (NOT jfirst_N77363%%) THEN
+    IF (NOT jfirst_N69981%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N77363%% = FALSE
+    jfirst_N69981%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     jt_3%% = l_graphics%%
     jt_0%% = FNjr_aget(FNTextAnimation__uget_textArrayP(this%%), l_index%%)
@@ -111,7 +111,7 @@ DEF FNTextAnimation__m_paintXYNoUpdate_3__pOII(this%%, p_graphics%%, p_x%%, p_y%
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNTextAnimation__m_setTextWithOnMeasure_2__pSO(this%%, p_text%%, p_textChangeListener%%)
+DEF FNTextAnimation__m_setTextWithOnMeasure_2__pSO__xString_TextChangeListener(this%%, p_text%%, p_textChangeListener%%)
   LOCAL l_text%%, l_textChangeListener%%
   l_text%% = p_text%%
   l_textChangeListener%% = p_textChangeListener%%
@@ -121,7 +121,7 @@ DEF FNTextAnimation__m_setTextWithOnMeasure_2__pSO(this%%, p_text%%, p_textChang
   = 0
 = 0
 DEF FNTextAnimation__m_setText_1__pS(this%%, p_text%%)
-  LOCAL l_text%%, l_list%%, l_index%%, l_startIndex%%, l_endIndex%%, l_textArray%%, l_size%%, jfirst_N78436%%
+  LOCAL l_text%%, l_list%%, l_index%%, l_startIndex%%, l_endIndex%%, l_textArray%%, l_size%%, jfirst_N71054%%
   l_text%% = p_text%%
   l_list%% = FNBasicArrayListD__new_0
   IF (jexc%% <> 0) THEN = 0
@@ -151,12 +151,12 @@ DEF FNTextAnimation__m_setText_1__pS(this%%, p_text%%)
     l_size%% = FNjm_size_0(l_list%%)
     IF (jexc%% <> 0) THEN = 0
     l_index%% = 0
-    jfirst_N78436%% = TRUE
+    jfirst_N71054%% = TRUE
     REPEAT
-      IF (NOT jfirst_N78436%%) THEN
+      IF (NOT jfirst_N71054%%) THEN
         l_index%% = FNji((l_index%% + 1))
       ENDIF
-      jfirst_N78436%% = FALSE
+      jfirst_N71054%% = FALSE
       IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
       jv%% = FNjr_aset(l_textArray%%, l_index%%, FNjm_get_1__hI(l_list%%, l_index%%))
       IF (jexc%% <> 0) THEN EXIT REPEAT

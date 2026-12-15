@@ -44,19 +44,19 @@ DEF FNMakeCountedPartsSingletonArrayFactory__s_getInstance_0
   = FNMakeCountedPartsSingletonArrayFactory__sget_instance
   = 0
 = 0
-DEF FNMakeCountedPartsSingletonArrayFactory__m_getUpdated_1__pA(this%%, p_partInterfaceArray%%)
-  LOCAL l_partInterfaceArray%%, l_index%%, jfirst_N69594%%, l_countedBasicArrayList%%, l_layerInterfaceFactoryInterface%%, l_size%%, jfirst_N69846%%, jt_0%%, jt_1%%, jt_2%%
-  LOCAL l_stringBuffer%%, l_commonStrings%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%, l_newPartInterfaceArray%%, l_newSize%%, jfirst_N70449%%
+DEF FNMakeCountedPartsSingletonArrayFactory__m_getUpdated_1__pA__xPartInterfaceA(this%%, p_partInterfaceArray%%)
+  LOCAL l_partInterfaceArray%%, l_index%%, jfirst_N68508%%, l_countedBasicArrayList%%, l_layerInterfaceFactoryInterface%%, l_size%%, jfirst_N68760%%, jt_0%%, jt_1%%, jt_2%%
+  LOCAL l_stringBuffer%%, l_commonStrings%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%, l_newPartInterfaceArray%%, l_newSize%%, jfirst_N69363%%
   l_partInterfaceArray%% = p_partInterfaceArray%%
   jv%% = FNMakeCountedPartsSingletonArrayFactory__uset_list(this%%, FNBasicArrayListD__new_0)
   IF (jexc%% <> 0) THEN = 0
   l_index%% = 0
-  jfirst_N69594%% = TRUE
+  jfirst_N68508%% = TRUE
   REPEAT
-    IF (NOT jfirst_N69594%%) THEN
+    IF (NOT jfirst_N68508%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N69594%% = FALSE
+    jfirst_N68508%% = FALSE
     IF (NOT (l_index%% < FNjr_alen(l_partInterfaceArray%%))) THEN EXIT REPEAT
     jv%% = FNjm_add_1__hO(FNMakeCountedPartsSingletonArrayFactory__uget_list(this%%), FNjr_aget(l_partInterfaceArray%%, l_index%%))
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -68,12 +68,12 @@ DEF FNMakeCountedPartsSingletonArrayFactory__m_getUpdated_1__pA(this%%, p_partIn
   l_size%% = FNjm_size_0(l_countedBasicArrayList%%)
   IF (jexc%% <> 0) THEN = 0
   l_index%% = 0
-  jfirst_N69846%% = TRUE
+  jfirst_N68760%% = TRUE
   REPEAT
-    IF (NOT jfirst_N69846%%) THEN
+    IF (NOT jfirst_N68760%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N69846%% = FALSE
+    jfirst_N68760%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     l_layerInterfaceFactoryInterface%% = FNjr_aget(FNjgetf_objectArray(l_countedBasicArrayList%%), l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -108,12 +108,12 @@ DEF FNMakeCountedPartsSingletonArrayFactory__m_getUpdated_1__pA(this%%, p_partIn
   IF (jexc%% <> 0) THEN = 0
   l_newSize%% = FNjr_alen(l_newPartInterfaceArray%%)
   l_index%% = 0
-  jfirst_N70449%% = TRUE
+  jfirst_N69363%% = TRUE
   REPEAT
-    IF (NOT jfirst_N70449%%) THEN
+    IF (NOT jfirst_N69363%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N70449%% = FALSE
+    jfirst_N69363%% = FALSE
     IF (NOT (l_index%% < l_newSize%%)) THEN EXIT REPEAT
     jv%% = FNjr_aset(l_newPartInterfaceArray%%, l_index%%, FNjm_get_1__hI(FNMakeCountedPartsSingletonArrayFactory__uget_list(this%%), l_index%%))
     IF (jexc%% <> 0) THEN EXIT REPEAT

@@ -23,7 +23,7 @@ DEF FNOpenGLESGL11ExtImageFactory__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNOpenGLESGL11ExtImageFactory__m_getInstance_3__pOOO(this%%, p_image%%, p_bitmapFactory%%, p_textureFactory%%)
+DEF FNOpenGLESGL11ExtImageFactory__m_getInstance_3__pOOO__xImage_PlatformBitmapBaseFactory_PlatformTextureBaseFactory(this%%, p_image%%, p_bitmapFactory%%, p_textureFactory%%)
   LOCAL l_image%%, l_bitmapFactory%%, l_textureFactory%%
   l_image%% = p_image%%
   l_bitmapFactory%% = p_bitmapFactory%%

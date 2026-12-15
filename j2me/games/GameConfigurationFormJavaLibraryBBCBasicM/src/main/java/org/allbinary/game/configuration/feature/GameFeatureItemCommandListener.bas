@@ -30,7 +30,7 @@ DEF FNGameFeatureItemCommandListener__new_1(p_gameOptionsForm%%)
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNGameFeatureItemCommandListener__m_commandAction_2__pOO(this%%, p_command%%, p_item%%)
+DEF FNGameFeatureItemCommandListener__m_commandAction_2__pOO__xCommand_LcduiItem(this%%, p_command%%, p_item%%)
   LOCAL l_command%%, l_item%%, l_itemLabel%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, l_e%%, l_commonStrings%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%, jt_12%%
   l_command%% = p_command%%
   l_item%% = p_item%%

@@ -45,7 +45,7 @@ DEF FNFileFactory__m_getInstance_1__pS(this%%, p_filePath%%)
   = FNAbFile__s_createAbFileFromRawPath_1__hS(l_filePath%%)
   = 0
 = 0
-DEF FNFileFactory__m_getInstance_2__pOS(this%%, p_file%%, p_childFilePath%%)
+DEF FNFileFactory__m_getInstance_2__pOS__xAbFile_String(this%%, p_file%%, p_childFilePath%%)
   LOCAL l_file%%, l_childFilePath%%
   l_file%% = p_file%%
   l_childFilePath%% = p_childFilePath%%

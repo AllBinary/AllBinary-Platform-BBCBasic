@@ -68,16 +68,12 @@ DEF FNResourceUtil__m_setLoadingPaths_2__pSS(this%%, p_path%%, p_ext%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNResourceUtil__m_setClassLoader_1__pO(this%%, p_classLoader%%)
-  LOCAL l_classLoader%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%
+DEF FNResourceUtil__m_setClassLoader_1__pO__xClassLoader(this%%, p_classLoader%%)
+  LOCAL l_classLoader%%, jt_0%%, jt_1%%
   l_classLoader%% = p_classLoader%%
-  jt_0%% = FNResourceUtil__uget_logUtil(this%%)
-  jt_3%% = jt_0%%
-  jt_1%% = FNjm_toString_0(FNjm_append_1__hS(FNjm_append_1__hS(FNStringMaker__new_0, FNjr_str(jls_986e2fa346344272%%)), FNjr_classNameOf(l_classLoader%%)))
-  jt_4%% = jt_1%%
-  jt_5%% = this%%
-  jt_2%% = FNjr_str(jls_10e41d24cb9bf59d%%)
-  jv%% = FNjm_putF_3__hSOS(jt_3%%, jt_4%%, jt_5%%, jt_2%%)
+  jt_1%% = FNResourceUtil__uget_logUtil(this%%)
+  jt_0%% = FNjm_append_1__hS(FNjm_append_1__hS(FNStringMaker__new_0, FNjr_str(jls_986e2fa346344272%%)), FNjm_getName_0(FNjr_classOfObject(l_classLoader%%)))
+  jv%% = FNjm_putF_3__hSOS(jt_1%%, FNjm_toString_0(jt_0%%), this%%, FNjr_str(jls_10e41d24cb9bf59d%%))
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNResourceUtil__sset_classLoader(l_classLoader%%)
   = 0
@@ -109,7 +105,7 @@ DEF FNResourceUtil__m_getResourceAsStreamAtStart_2__pSI(this%%, p_resource%%, p_
   IF (jexc%% <> 0) THEN = 0
   l_resourcePath%% = FNjm_substring_1__hI(l_resource%%, FNji((l_index%% + l_startIndex%%)))
   IF (jexc%% <> 0) THEN = 0
-  l_inputStream%% = FNjm_getResourceAsStream_1__hS(FNjr_classNameOf(l_resource%%), l_resourcePath%%)
+  l_inputStream%% = FNjm_getResourceAsStream_1__hS(FNjr_classOfObject(l_resource%%), l_resourcePath%%)
   IF (jexc%% <> 0) THEN = 0
   IF (l_inputStream%% <> 0) THEN = l_inputStream%%
   l_classLoader%% = FNResourceUtil__sget_classLoader
@@ -122,7 +118,7 @@ DEF FNResourceUtil__m_getResourceAsStreamAtStart_2__pSI(this%%, p_resource%%, p_
   = l_inputStream%%
   = 0
 = 0
-DEF FNResourceUtil__m_addResource_2__pSO(this%%, p_resource%%, p_value%%)
+DEF FNResourceUtil__m_addResource_2__pSO__xString_Integer(this%%, p_resource%%, p_value%%)
   LOCAL l_resource%%, l_value%%
   l_resource%% = p_resource%%
   l_value%% = p_value%%

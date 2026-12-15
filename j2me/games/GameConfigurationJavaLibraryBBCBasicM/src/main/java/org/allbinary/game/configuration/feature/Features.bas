@@ -55,7 +55,7 @@ DEF FNFeatures__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNFeatures__m_addDefault_1__pO(this%%, p_gameFeature%%)
+DEF FNFeatures__m_addDefault_1__pO__xFeature(this%%, p_gameFeature%%)
   LOCAL l_gameFeature%%
   l_gameFeature%% = p_gameFeature%%
   jv%% = FNjm_add_1__hO__xFeature(this%%, l_gameFeature%%)
@@ -66,7 +66,7 @@ DEF FNFeatures__m_addDefault_1__pO(this%%, p_gameFeature%%)
   ENDIF
   = 0
 = 0
-DEF FNFeatures__m_add_1__pO(this%%, p_gameFeature%%)
+DEF FNFeatures__m_add_1__pO__xFeature(this%%, p_gameFeature%%)
   LOCAL l_gameFeature%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%
   l_gameFeature%% = p_gameFeature%%
   IF ((((FNjm_contains_1__hO__xFeature(FNFeatures__uget_list(this%%), l_gameFeature%%) <> 0) = 0) AND 1) <> 0) THEN
@@ -84,7 +84,7 @@ DEF FNFeatures__m_add_1__pO(this%%, p_gameFeature%%)
   ENDIF
   = 0
 = 0
-DEF FNFeatures__m_removeDefault_1__pO(this%%, p_gameFeature%%)
+DEF FNFeatures__m_removeDefault_1__pO__xFeature(this%%, p_gameFeature%%)
   LOCAL l_gameFeature%%, jt_0%%, jt_1%%
   l_gameFeature%% = p_gameFeature%%
   jt_1%% = FNFeatures__uget_logUtil(this%%)
@@ -97,7 +97,7 @@ DEF FNFeatures__m_removeDefault_1__pO(this%%, p_gameFeature%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNFeatures__m_remove_1__pO(this%%, p_gameFeature%%)
+DEF FNFeatures__m_remove_1__pO__xFeature(this%%, p_gameFeature%%)
   LOCAL l_gameFeature%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%
   l_gameFeature%% = p_gameFeature%%
   IF (FNjm_contains_1__hO__xFeature(FNFeatures__uget_list(this%%), l_gameFeature%%) <> 0) THEN
@@ -185,19 +185,19 @@ DEF FNFeatures__m_init_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNFeatures__m_isDefault_1__pO(this%%, p_gameFeature%%)
+DEF FNFeatures__m_isDefault_1__pO__xFeature(this%%, p_gameFeature%%)
   LOCAL l_gameFeature%%
   l_gameFeature%% = p_gameFeature%%
   = FNjm_contains_1__hO__xFeature(FNFeatures__uget_defaultList(this%%), l_gameFeature%%)
   = 0
 = 0
-DEF FNFeatures__m_isFeature_1__pO(this%%, p_gameFeature%%)
+DEF FNFeatures__m_isFeature_1__pO__xFeature(this%%, p_gameFeature%%)
   LOCAL l_gameFeature%%
   l_gameFeature%% = p_gameFeature%%
   = FNjm_contains_1__hO__xFeature(FNFeatures__uget_list(this%%), l_gameFeature%%)
   = 0
 = 0
-DEF FNFeatures__m_toggle_1__pO(this%%, p_gameFeature%%)
+DEF FNFeatures__m_toggle_1__pO__xFeature(this%%, p_gameFeature%%)
   LOCAL l_gameFeature%%
   l_gameFeature%% = p_gameFeature%%
   IF (FNjm_isFeature_1__hO__xFeature(this%%, l_gameFeature%%) <> 0) THEN

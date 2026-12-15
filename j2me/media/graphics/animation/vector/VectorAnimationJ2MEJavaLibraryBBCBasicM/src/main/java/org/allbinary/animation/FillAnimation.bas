@@ -33,7 +33,7 @@ DEF FNFillAnimation__new_4(p_pixelBuffer%%, p_width%%, p_height%%, p_animationBe
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNFillAnimation__m_setBasicColorP_1__pO(this%%, p_basicColor%%)
+DEF FNFillAnimation__m_setBasicColorP_1__pO__xBasicColor(this%%, p_basicColor%%)
   LOCAL l_basicColor%%, l_changed%%, jt_0%%
   l_basicColor%% = p_basicColor%%
   l_changed%% = 0
@@ -52,7 +52,7 @@ DEF FNFillAnimation__m_setBasicColorP_1__pO(this%%, p_basicColor%%)
   ENDIF
   = 0
 = 0
-DEF FNFillAnimation__m_changeBasicColor_1__pO(this%%, p_basicColor%%)
+DEF FNFillAnimation__m_changeBasicColor_1__pO__xBasicColor(this%%, p_basicColor%%)
   LOCAL l_basicColor%%, l_changed%%, jt_0%%
   l_basicColor%% = p_basicColor%%
   l_changed%% = 0
@@ -101,7 +101,7 @@ DEF FNFillAnimation__m_setMaxScale_2__pDD(this%%, p_maxScaleX%%, p_maxScaleY%%)
 DEF FNFillAnimation__m_updateModifiers_0(this%%)
   = 0
 = 0
-DEF FNFillAnimation__m_paint_1__pO(this%%, p_g%%)
+DEF FNFillAnimation__m_paint_1__pO__xGraphics(this%%, p_g%%)
   LOCAL l_g%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%
   l_g%% = p_g%%
   jt_4%% = l_g%%
@@ -112,7 +112,7 @@ DEF FNFillAnimation__m_paint_1__pO(this%%, p_g%%)
   jt_2%% = FNFillAnimation__uget_width(this%%)
   jt_7%% = jt_2%%
   jt_3%% = FNFillAnimation__uget_height(this%%)
-  jv%% = FNjm_drawRGB_8__hAIIIIIIZ(jt_4%%, jt_5%%, 0, jt_6%%, 0, 0, jt_7%%, jt_3%%, 1)
+  jv%% = FNjm_drawRGB_8__hAIIIIIIZ__xintA_int_int_int_int_int_int_boolean(jt_4%%, jt_5%%, 0, jt_6%%, 0, 0, jt_7%%, jt_3%%, 1)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

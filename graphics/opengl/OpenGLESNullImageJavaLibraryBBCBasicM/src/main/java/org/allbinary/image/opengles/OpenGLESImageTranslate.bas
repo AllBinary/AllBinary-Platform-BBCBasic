@@ -39,7 +39,7 @@ DEF FNOpenGLESImageTranslate__s_getInstance_0
   = FNOpenGLESImageTranslate__sget_instance
   = 0
 = 0
-DEF FNOpenGLESImageTranslate__m_translate_4__pOODD(this%%, p_gl%%, p_openGLESImage%%, p_x%%, p_y%%)
+DEF FNOpenGLESImageTranslate__m_translate_4__pOODD__xGL10_OpenGLESImage_float_float(this%%, p_gl%%, p_openGLESImage%%, p_x%%, p_y%%)
   LOCAL l_gl%%, l_openGLESImage%%, l_x%%, l_y%%
   l_gl%% = p_gl%%
   l_openGLESImage%% = p_openGLESImage%%
@@ -49,7 +49,7 @@ DEF FNOpenGLESImageTranslate__m_translate_4__pOODD(this%%, p_gl%%, p_openGLESIma
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNOpenGLESImageTranslate__m_translate2_2__pOO(this%%, p_gl%%, p_openGLESImage%%)
+DEF FNOpenGLESImageTranslate__m_translate2_2__pOO__xGL10_OpenGLESImage(this%%, p_gl%%, p_openGLESImage%%)
   LOCAL l_gl%%, l_openGLESImage%%
   l_gl%% = p_gl%%
   l_openGLESImage%% = p_openGLESImage%%

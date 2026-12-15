@@ -22,7 +22,7 @@ DEF FNNullUtil__clinit
 DEF FNNullUtil__initFields(this%%)
   jv%% = FNNullUtil__uset_NULL_OBJECT(this%%, FNObject__new_0)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNNullUtil__uset_NULL_CLASS(this%%, FNjr_classNameOf(FNNullUtil__uget_NULL_OBJECT(this%%)))
+  jv%% = FNNullUtil__uset_NULL_CLASS(this%%, FNjr_classOfObject(FNNullUtil__uget_NULL_OBJECT(this%%)))
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNNullUtil__uset_NULL_OBJECT_ARRAY(this%%, FNjr_newArray(0))
   IF (jexc%% <> 0) THEN = 0

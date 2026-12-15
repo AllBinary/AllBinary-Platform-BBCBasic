@@ -42,7 +42,7 @@ DEF FNHashtableUtil__s_getInstance_0
   = FNHashtableUtil__sget_instance
   = 0
 = 0
-DEF FNHashtableUtil__m_putAll_2__pOO(this%%, p_fromHashtable%%, p_hashtable%%)
+DEF FNHashtableUtil__m_putAll_2__pOO__xABHashtable_ABHashtable(this%%, p_fromHashtable%%, p_hashtable%%)
   LOCAL l_fromHashtable%%, l_hashtable%%, l_enumeration%%, l_keyCanBeNull%%, l_valueCanBeNull%%
   l_fromHashtable%% = p_fromHashtable%%
   l_hashtable%% = p_hashtable%%
@@ -64,7 +64,7 @@ DEF FNHashtableUtil__m_putAll_2__pOO(this%%, p_fromHashtable%%, p_hashtable%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNHashtableUtil__m_getKeysAsArray_1__pO(this%%, p_hashtable%%)
+DEF FNHashtableUtil__m_getKeysAsArray_1__pO__xABHashtable(this%%, p_hashtable%%)
   LOCAL l_hashtable%%, l_objectArray%%, l_index%%, l_enumeration%%, jt_0%%, jt_1%%
   l_hashtable%% = p_hashtable%%
   l_objectArray%% = FNjr_newArray(FNjm_size_0(l_hashtable%%))
@@ -83,7 +83,7 @@ DEF FNHashtableUtil__m_getKeysAsArray_1__pO(this%%, p_hashtable%%)
   = l_objectArray%%
   = 0
 = 0
-DEF FNHashtableUtil__m_getKeysAsList_1__pO(this%%, p_hashtable%%)
+DEF FNHashtableUtil__m_getKeysAsList_1__pO__xABHashtable(this%%, p_hashtable%%)
   LOCAL l_hashtable%%, l_list%%, l_enumeration%%
   l_hashtable%% = p_hashtable%%
   l_list%% = FNBasicArrayListS__new_1(FNjm_size_0(l_hashtable%%))
@@ -91,7 +91,7 @@ DEF FNHashtableUtil__m_getKeysAsList_1__pO(this%%, p_hashtable%%)
   l_enumeration%% = FNjm_keys_0(l_hashtable%%)
   IF (jexc%% <> 0) THEN = 0
   WHILE (FNjm_hasMoreElements_1__hO__xEnumeration(FNHashtableUtil__uget_enumerationUtil(this%%), l_enumeration%%) <> 0)
-    jv%% = FNjm_add_1__hU(l_list%%, FNjm_nextElement_1__hO__xEnumeration(FNHashtableUtil__uget_enumerationUtil(this%%), l_enumeration%%))
+    jv%% = FNjm_add_1__hU__xAny(l_list%%, FNjm_nextElement_1__hO__xEnumeration(FNHashtableUtil__uget_enumerationUtil(this%%), l_enumeration%%))
     IF (jexc%% <> 0) THEN EXIT WHILE
   ENDWHILE
   IF (jexc%% <> 0) THEN = 0

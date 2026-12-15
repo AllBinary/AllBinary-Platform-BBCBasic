@@ -34,7 +34,7 @@ DEF FNKeyValueDrawCharArray__new_2(p_label%%, p_x%%)
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNKeyValueDrawCharArray__m_updateMeasurement_1__pO(this%%, p_graphics%%)
+DEF FNKeyValueDrawCharArray__m_updateMeasurement_1__pO__xGraphics(this%%, p_graphics%%)
   LOCAL l_graphics%%, jt_0%%, jt_1%%, jt_2%%, l_labelWidth%%
   l_graphics%% = p_graphics%%
   jt_0%% = FNjm_stringWidth_1__hS(FNjm_getFont_0(l_graphics%%), FNKeyValueDrawCharArray__uget_LABEL(this%%))
@@ -47,7 +47,7 @@ DEF FNKeyValueDrawCharArray__m_updateMeasurement_1__pO(this%%, p_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNKeyValueDrawCharArray__m_paint_2__pOI(this%%, p_graphics%%, p_y%%)
+DEF FNKeyValueDrawCharArray__m_paint_2__pOI__xGraphics_int(this%%, p_graphics%%, p_y%%)
   LOCAL l_graphics%%, l_y%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%
   l_graphics%% = p_graphics%%
   l_y%% = p_y%%
@@ -65,7 +65,7 @@ DEF FNKeyValueDrawCharArray__m_paint_2__pOI(this%%, p_graphics%%, p_y%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNKeyValueDrawCharArray__m_update_2__pAI(this%%, p_value%%, p_len%%)
+DEF FNKeyValueDrawCharArray__m_update_2__pAI__xcharA_int(this%%, p_value%%, p_len%%)
   LOCAL l_value%%, l_len%%
   l_value%% = p_value%%
   l_len%% = p_len%%

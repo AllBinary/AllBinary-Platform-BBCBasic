@@ -26,7 +26,7 @@ DEF FNCollidableCharacterBehavior__new_1(p_collidable%%)
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNCollidableCharacterBehavior__m_collide_2__pOO(this%%, p_ownerLayer%%, p_collidableInterfaceCompositeInterface%%)
+DEF FNCollidableCharacterBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer(this%%, p_ownerLayer%%, p_collidableInterfaceCompositeInterface%%)
   LOCAL l_ownerLayer%%, l_collidableInterfaceCompositeInterface%%, l_collisionTypeFactory%%, l_collisionType%%, l_collidableDestroyableDamageableLayer%%, jt_0%%, jt_1%%, jt_2%%
   LOCAL jt_3%%, jt_4%%, jt_5%%
   l_ownerLayer%% = p_ownerLayer%%
@@ -51,7 +51,7 @@ DEF FNCollidableCharacterBehavior__m_collide_2__pOO(this%%, p_ownerLayer%%, p_co
   ENDIF
   = 0
 = 0
-DEF FNCollidableCharacterBehavior__m_collideInterface_2__pOO(this%%, p_ownerLayer%%, p_collidableInterfaceCompositeInterface%%)
+DEF FNCollidableCharacterBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface(this%%, p_ownerLayer%%, p_collidableInterfaceCompositeInterface%%)
   LOCAL l_ownerLayer%%, l_collidableInterfaceCompositeInterface%%
   l_ownerLayer%% = p_ownerLayer%%
   l_collidableInterfaceCompositeInterface%% = p_collidableInterfaceCompositeInterface%%

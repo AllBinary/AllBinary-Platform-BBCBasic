@@ -41,13 +41,13 @@ DEF FNCaptionAnimationHelperBase__m_isShowing_0(this%%)
 DEF FNCaptionAnimationHelperBase__m_tick_0(this%%)
   = 0
 = 0
-DEF FNCaptionAnimationHelperBase__m_update_2__pSO(this%%, p_message%%, p_basicColor%%)
+DEF FNCaptionAnimationHelperBase__m_update_2__pSO__xString_BasicColor(this%%, p_message%%, p_basicColor%%)
   LOCAL l_message%%, l_basicColor%%
   l_message%% = p_message%%
   l_basicColor%% = p_basicColor%%
   = 0
 = 0
-DEF FNCaptionAnimationHelperBase__m_paintXY_3__pOII(this%%, p_graphics%%, p_x%%, p_y%%)
+DEF FNCaptionAnimationHelperBase__m_paintXY_3__pOII__xGraphics_int_int(this%%, p_graphics%%, p_x%%, p_y%%)
   LOCAL l_graphics%%, l_x%%, l_y%%
   l_graphics%% = p_graphics%%
   l_x%% = p_x%%

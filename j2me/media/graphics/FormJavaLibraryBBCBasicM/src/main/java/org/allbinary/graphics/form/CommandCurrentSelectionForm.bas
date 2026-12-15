@@ -40,7 +40,7 @@ DEF FNCommandCurrentSelectionForm__init_6(this%%, p_title%%, p_items%%, p_border
   jv%% = FNCommandCurrentSelectionForm__initFields(this%%)
   jv%% = FNjm_initAnimations_0(this%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_addAll_1__hA(this%%, l_items%%)
+  jv%% = FNjm_addAll_1__hA__xABCustomItemA(this%%, l_items%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
@@ -61,7 +61,7 @@ DEF FNCommandCurrentSelectionForm__new_6(p_title%%, p_items%%, p_border%%, p_mov
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNCommandCurrentSelectionForm__m_updateMeasurement_1__pO(this%%, p_graphics%%)
+DEF FNCommandCurrentSelectionForm__m_updateMeasurement_1__pO__xGraphics(this%%, p_graphics%%)
   LOCAL l_graphics%%
   l_graphics%% = p_graphics%%
   jv%% = FNjm_updateAll_2__hOU(this%%, l_graphics%%, FNjm_getAllitems_0(this%%))
@@ -71,13 +71,13 @@ DEF FNCommandCurrentSelectionForm__m_updateMeasurement_1__pO(this%%, p_graphics%
   = 0
 = 0
 DEF FNCommandCurrentSelectionForm__m_initAnimations_0(this%%)
-  LOCAL l_nullAnimation%%, l_index%%, jfirst_N75437%%, jfirst_N75551%%
+  LOCAL l_nullAnimation%%, l_index%%, jfirst_N78154%%, jfirst_N78268%%
   l_nullAnimation%% = FNjm_getInstance_1__hI(FNNullAnimationFactory__s_getFactoryInstance_0, 0)
   IF (jexc%% <> 0) THEN = 0
   l_index%% = FNjr_alen(FNCommandCurrentSelectionForm__uget_selectedAnimationArray(this%%))
-  jfirst_N75437%% = TRUE
+  jfirst_N78154%% = TRUE
   REPEAT
-    jfirst_N75437%% = FALSE
+    jfirst_N78154%% = FALSE
     l_index%% = FNji(l_index%% - 1)
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
     jv%% = FNjr_aset(FNCommandCurrentSelectionForm__uget_selectedAnimationArray(this%%), l_index%%, l_nullAnimation%%)
@@ -85,9 +85,9 @@ DEF FNCommandCurrentSelectionForm__m_initAnimations_0(this%%)
   UNTIL FALSE
   IF (jexc%% <> 0) THEN = 0
   l_index%% = FNjr_alen(FNCommandCurrentSelectionForm__uget_unSelectedAnimationArray(this%%))
-  jfirst_N75551%% = TRUE
+  jfirst_N78268%% = TRUE
   REPEAT
-    jfirst_N75551%% = FALSE
+    jfirst_N78268%% = FALSE
     l_index%% = FNji(l_index%% - 1)
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
     jv%% = FNjr_aset(FNCommandCurrentSelectionForm__uget_unSelectedAnimationArray(this%%), l_index%%, l_nullAnimation%%)
@@ -96,13 +96,13 @@ DEF FNCommandCurrentSelectionForm__m_initAnimations_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNCommandCurrentSelectionForm__m_addAll_1__pA(this%%, p_items%%)
-  LOCAL l_items%%, l_index%%, jfirst_N75690%%
+DEF FNCommandCurrentSelectionForm__m_addAll_1__pA__xABCustomItemA(this%%, p_items%%)
+  LOCAL l_items%%, l_index%%, jfirst_N78407%%
   l_items%% = p_items%%
   l_index%% = FNjr_alen(l_items%%)
-  jfirst_N75690%% = TRUE
+  jfirst_N78407%% = TRUE
   REPEAT
-    jfirst_N75690%% = FALSE
+    jfirst_N78407%% = FALSE
     l_index%% = FNji(l_index%% - 1)
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
     jv%% = FNjm_addAt_2__hIO(this%%, l_index%%, FNjr_aget(l_items%%, l_index%%))
@@ -111,7 +111,7 @@ DEF FNCommandCurrentSelectionForm__m_addAll_1__pA(this%%, p_items%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNCommandCurrentSelectionForm__m_addAt_2__pIO(this%%, p_index%%, p_item%%)
+DEF FNCommandCurrentSelectionForm__m_addAt_2__pIO__xint_ABCustomItem(this%%, p_index%%, p_item%%)
   LOCAL l_index%%, l_item%%, l_basicColorFactory%%, l_buttonColor%%, l_selectedButtonColor%%, l_width%%, l_height%%, l_adjustedBorder%%, l_offset%%, l_rectWidth%%, l_rectHeight%%
   LOCAL jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%, jt_12%%, jt_13%%, jt_14%%, jt_15%%, jt_16%%, jt_17%%
   l_index%% = p_index%%
@@ -169,14 +169,14 @@ DEF FNCommandCurrentSelectionForm__m_addAt_2__pIO(this%%, p_index%%, p_item%%)
   ENDIF
   = 0
 = 0
-DEF FNCommandCurrentSelectionForm__m_updateAll_2__pOA(this%%, p_graphics%%, p_items%%)
-  LOCAL l_graphics%%, l_items%%, l_index%%, jfirst_N76875%%
+DEF FNCommandCurrentSelectionForm__m_updateAll_2__pOA__xGraphics_ABCustomItemA(this%%, p_graphics%%, p_items%%)
+  LOCAL l_graphics%%, l_items%%, l_index%%, jfirst_N79592%%
   l_graphics%% = p_graphics%%
   l_items%% = p_items%%
   l_index%% = FNjr_alen(l_items%%)
-  jfirst_N76875%% = TRUE
+  jfirst_N79592%% = TRUE
   REPEAT
-    jfirst_N76875%% = FALSE
+    jfirst_N79592%% = FALSE
     l_index%% = FNji(l_index%% - 1)
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
     jv%% = FNjm_preMeasurement_1__hO__xGraphics(FNjr_aget(l_items%%, l_index%%), l_graphics%%)
@@ -187,7 +187,7 @@ DEF FNCommandCurrentSelectionForm__m_updateAll_2__pOA(this%%, p_graphics%%, p_it
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNCommandCurrentSelectionForm__m_updateAt_2__pIO(this%%, p_index%%, p_item%%)
+DEF FNCommandCurrentSelectionForm__m_updateAt_2__pIO__xint_ABCustomItem(this%%, p_index%%, p_item%%)
   LOCAL l_index%%, l_item%%, l_basicColorFactory%%, l_buttonColor%%, l_selectedButtonColor%%, l_width%%, l_height%%, l_adjustedBorder%%, l_offset%%, l_rectWidth%%, l_rectHeight%%
   LOCAL jt_0%%, l_rectangleAdjustedAnimation%%, jt_1%%
   l_index%% = p_index%%
@@ -278,7 +278,7 @@ DEF FNCommandCurrentSelectionForm__m_getSelectedCommand_0(this%%)
   = FNjm_getCommand_0(l_commandTextItem%%)
   = 0
 = 0
-DEF FNCommandCurrentSelectionForm__m_append_1__pO(this%%, p_item%%)
+DEF FNCommandCurrentSelectionForm__m_append_1__pO__xABCustomItem(this%%, p_item%%)
   LOCAL l_item%%, l_result%%
   l_item%% = p_item%%
   l_result%% = FNScrollCurrentSelectionForm__m_append_1__hO__xABCustomItem(this%%, l_item%%)
@@ -302,7 +302,7 @@ DEF FNCommandCurrentSelectionForm__m_deleteAll_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNCommandCurrentSelectionForm__m_insert_2__pIO(this%%, p_itemNum%%, p_item%%)
+DEF FNCommandCurrentSelectionForm__m_insert_2__pIO__xint_ABCustomItem(this%%, p_itemNum%%, p_item%%)
   LOCAL l_itemNum%%, l_item%%
   l_itemNum%% = p_itemNum%%
   l_item%% = p_item%%
@@ -310,7 +310,7 @@ DEF FNCommandCurrentSelectionForm__m_insert_2__pIO(this%%, p_itemNum%%, p_item%%
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNCommandCurrentSelectionForm__m_set_2__pIO(this%%, p_itemNum%%, p_item%%)
+DEF FNCommandCurrentSelectionForm__m_set_2__pIO__xint_ABCustomItem(this%%, p_itemNum%%, p_item%%)
   LOCAL l_itemNum%%, l_item%%
   l_itemNum%% = p_itemNum%%
   l_item%% = p_item%%
@@ -318,7 +318,7 @@ DEF FNCommandCurrentSelectionForm__m_set_2__pIO(this%%, p_itemNum%%, p_item%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNCommandCurrentSelectionForm__m_paint_1__pO(this%%, p_graphics%%)
+DEF FNCommandCurrentSelectionForm__m_paint_1__pO__xGraphics(this%%, p_graphics%%)
   LOCAL l_graphics%%
   l_graphics%% = p_graphics%%
   jv%% = FNjm_process_1__hO__xGraphics(FNCommandCurrentSelectionForm__uget_myFontProcessor(this%%), l_graphics%%)
@@ -327,7 +327,7 @@ DEF FNCommandCurrentSelectionForm__m_paint_1__pO(this%%, p_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNCommandCurrentSelectionForm__m_paintItem_5__pOIOII(this%%, p_graphics%%, p_index%%, p_item%%, p_x%%, p_y%%)
+DEF FNCommandCurrentSelectionForm__m_paintItem_5__pOIOII__xGraphics_int_ABCustomItem_int_int(this%%, p_graphics%%, p_index%%, p_item%%, p_x%%, p_y%%)
   LOCAL l_graphics%%, l_index%%, l_item%%, l_x%%, l_y%%, jt_0%%
   l_graphics%% = p_graphics%%
   l_index%% = p_index%%
@@ -340,7 +340,7 @@ DEF FNCommandCurrentSelectionForm__m_paintItem_5__pOIOII(this%%, p_graphics%%, p
   = FNScrollCurrentSelectionForm__m_paintItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int(this%%, l_graphics%%, l_index%%, l_item%%, l_x%%, l_y%%)
   = 0
 = 0
-DEF FNCommandCurrentSelectionForm__m_paintUnselectedItem_5__pOIOII(this%%, p_graphics%%, p_index%%, p_item%%, p_x%%, p_y%%)
+DEF FNCommandCurrentSelectionForm__m_paintUnselectedItem_5__pOIOII__xGraphics_int_ABCustomItem_int_int(this%%, p_graphics%%, p_index%%, p_item%%, p_x%%, p_y%%)
   LOCAL l_graphics%%, l_index%%, l_item%%, l_x%%, l_y%%, jt_0%%, jt_1%%, jt_2%%
   l_graphics%% = p_graphics%%
   l_index%% = p_index%%

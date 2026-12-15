@@ -23,17 +23,17 @@ DEF FNLayerManagerEventListener__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNLayerManagerEventListener__m_onEvent_1__pO(this%%, p_eventObject%%)
+DEF FNLayerManagerEventListener__m_onEvent_1__pO__xAllBinaryEventObject(this%%, p_eventObject%%)
   LOCAL l_eventObject%%
   l_eventObject%% = p_eventObject%%
   = 0
 = 0
-DEF FNLayerManagerEventListener__m_onCreateLayerManagerEvent_1__pO(this%%, p_layerManagerEvent%%)
+DEF FNLayerManagerEventListener__m_onCreateLayerManagerEvent_1__pO__xLayerManagerEvent(this%%, p_layerManagerEvent%%)
   LOCAL l_layerManagerEvent%%
   l_layerManagerEvent%% = p_layerManagerEvent%%
   = 0
 = 0
-DEF FNLayerManagerEventListener__m_onDeleteLayerManagerEvent_1__pO(this%%, p_layerManagerEvent%%)
+DEF FNLayerManagerEventListener__m_onDeleteLayerManagerEvent_1__pO__xLayerManagerEvent(this%%, p_layerManagerEvent%%)
   LOCAL l_layerManagerEvent%%
   l_layerManagerEvent%% = p_layerManagerEvent%%
   = 0

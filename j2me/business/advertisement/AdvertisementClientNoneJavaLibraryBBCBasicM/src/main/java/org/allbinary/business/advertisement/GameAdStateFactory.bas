@@ -52,7 +52,7 @@ DEF FNGameAdStateFactory__m_getCurrentInstance_0(this%%)
   = FNGameAdStateFactory__uget_gameAdState(this%%)
   = 0
 = 0
-DEF FNGameAdStateFactory__m_getInstanceForApp_1__pO(this%%, p_softwareInformation%%)
+DEF FNGameAdStateFactory__m_getInstanceForApp_1__pO__xSoftwareInformation(this%%, p_softwareInformation%%)
   LOCAL l_softwareInformation%%
   l_softwareInformation%% = p_softwareInformation%%
   jv%% = FNGameAdStateFactory__uset_gameAdState(this%%, FNjr_aget(FNGameAdStateFactory__uget_gameAdStateArray(this%%), 0))

@@ -74,7 +74,7 @@ DEF FNProgressCanvas__new_3(p_title%%, p_backgroundBasicColor%%, p_foregroundBas
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNProgressCanvas__m_updateMeasurement_1__pO(this%%, p_graphics%%)
+DEF FNProgressCanvas__m_updateMeasurement_1__pO__xGraphics(this%%, p_graphics%%)
   LOCAL l_graphics%%, l_font%%
   l_graphics%% = p_graphics%%
   l_font%% = FNjm_getFont_0(l_graphics%%)
@@ -85,18 +85,18 @@ DEF FNProgressCanvas__m_updateMeasurement_1__pO(this%%, p_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNProgressCanvas__m_init_1__pO(this%%, p_gameMidlet%%)
+DEF FNProgressCanvas__m_init_1__pO__xAllBinaryMidlet(this%%, p_gameMidlet%%)
   LOCAL l_gameMidlet%%
   l_gameMidlet%% = p_gameMidlet%%
   jv%% = FNProgressCanvas__uset_allbinaryMidlet(this%%, l_gameMidlet%%)
   = 0
 = 0
-DEF FNProgressCanvas__m_update_1__pO(this%%, p_graphics%%)
+DEF FNProgressCanvas__m_update_1__pO__xGraphics(this%%, p_graphics%%)
   LOCAL l_graphics%%
   l_graphics%% = p_graphics%%
   = 0
 = 0
-DEF FNProgressCanvas__m_initCommands_1__pO(this%%, p_cmdListener%%)
+DEF FNProgressCanvas__m_initCommands_1__pO__xCommandListener(this%%, p_cmdListener%%)
   LOCAL l_cmdListener%%
   l_cmdListener%% = p_cmdListener%%
   = 0
@@ -276,14 +276,14 @@ DEF FNProgressCanvas__m_setValue_1__pI(this%%, p_value%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNProgressCanvas__m_paint_1__pO(this%%, p_graphics%%)
+DEF FNProgressCanvas__m_paint_1__pO__xGraphics(this%%, p_graphics%%)
   LOCAL l_graphics%%
   l_graphics%% = p_graphics%%
   jv%% = FNjm_paint_1__hO__xGraphics(FNProgressCanvas__uget_paintable(this%%), l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNProgressCanvas__m_paint2_1__pO(this%%, p_graphics%%)
+DEF FNProgressCanvas__m_paint2_1__pO__xGraphics(this%%, p_graphics%%)
   LOCAL l_graphics%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%
   l_graphics%% = p_graphics%%
   jv%% = FNjm_process_1__hO__xGraphics(FNProgressCanvas__uget_myFontProcessor(this%%), l_graphics%%)
@@ -301,7 +301,7 @@ DEF FNProgressCanvas__m_paint2_1__pO(this%%, p_graphics%%)
   jv%% = FNProgressCanvas__uset_hasPainted(this%%, 1)
   = 0
 = 0
-DEF FNProgressCanvas__m_paintThreed_1__pO(this%%, p_graphics%%)
+DEF FNProgressCanvas__m_paintThreed_1__pO__xGraphics(this%%, p_graphics%%)
   LOCAL l_graphics%%
   l_graphics%% = p_graphics%%
   = 0

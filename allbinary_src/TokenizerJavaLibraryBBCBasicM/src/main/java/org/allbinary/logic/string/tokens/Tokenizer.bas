@@ -80,7 +80,7 @@ DEF FNTokenizer__m_getInsideSep_1__pS(this%%, p_string%%)
   = l_tokenList%%
   = 0
 = 0
-DEF FNTokenizer__m_getTokensFromString_2__pSO(this%%, p_string%%, p_tokenVector%%)
+DEF FNTokenizer__m_getTokensFromString_2__pSO__xString_BasicArrayList(this%%, p_string%%, p_tokenVector%%)
   LOCAL l_string%%, l_tokenVector%%, l_index%%, l_end%%
   l_string%% = p_string%%
   l_tokenVector%% = p_tokenVector%%
@@ -104,8 +104,8 @@ DEF FNTokenizer__m_getTokensFromString_2__pSO(this%%, p_string%%, p_tokenVector%
   = l_tokenVector%%
   = 0
 = 0
-DEF FNTokenizer__m_getTokens_1__pO(this%%, p_stringVector%%)
-  LOCAL l_stringVector%%, l_tokenHashtable%%, l_string%%, l_end%%, l_size%%, l_index%%, jfirst_N70873%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%
+DEF FNTokenizer__m_getTokens_1__pO__xBasicArrayList(this%%, p_stringVector%%)
+  LOCAL l_stringVector%%, l_tokenHashtable%%, l_string%%, l_end%%, l_size%%, l_index%%, jfirst_N68080%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%
   l_stringVector%% = p_stringVector%%
   l_tokenHashtable%% = FNjm_createHashtable_0(FNStdUtil__s_getInstance_0)
   IF (jexc%% <> 0) THEN = 0
@@ -115,12 +115,12 @@ DEF FNTokenizer__m_getTokens_1__pO(this%%, p_stringVector%%)
   l_size%% = FNjm_size_0(l_stringVector%%)
   IF (jexc%% <> 0) THEN = 0
   l_index%% = 0
-  jfirst_N70873%% = TRUE
+  jfirst_N68080%% = TRUE
   REPEAT
-    IF (NOT jfirst_N70873%%) THEN
+    IF (NOT jfirst_N68080%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N70873%% = FALSE
+    jfirst_N68080%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     l_string%% = FNjr_aget(FNjgetf_objectArray(l_stringVector%%), l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT

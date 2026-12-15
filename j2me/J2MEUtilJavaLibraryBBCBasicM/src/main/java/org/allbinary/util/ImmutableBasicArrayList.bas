@@ -29,7 +29,7 @@ DEF FNImmutableBasicArrayList__new_2(p_name%%, p_size%%)
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNImmutableBasicArrayList__m_add_1__pO(this%%, p_e%%)
+DEF FNImmutableBasicArrayList__m_add_1__pO__xAny(this%%, p_e%%)
   LOCAL l_e%%
   l_e%% = p_e%%
   jv%% = FNForcedLogUtil__s_log_2__hSO(FNImmutableBasicArrayList__uget_name(this%%), this%%)
@@ -37,7 +37,7 @@ DEF FNImmutableBasicArrayList__m_add_1__pO(this%%, p_e%%)
   = 1
   = 0
 = 0
-DEF FNImmutableBasicArrayList__m_addAt_2__pIO(this%%, p_index%%, p_element%%)
+DEF FNImmutableBasicArrayList__m_addAt_2__pIO__xint_Any(this%%, p_index%%, p_element%%)
   LOCAL l_index%%, l_element%%
   l_index%% = p_index%%
   l_element%% = p_element%%

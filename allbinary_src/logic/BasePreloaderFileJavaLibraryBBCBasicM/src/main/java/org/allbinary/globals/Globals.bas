@@ -43,7 +43,7 @@ DEF FNGlobals__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNGlobals__m_init_2__pOS(this%%, p_classLoader%%, p_pathString%%)
+DEF FNGlobals__m_init_2__pOS__xClassLoader_String(this%%, p_classLoader%%, p_pathString%%)
   LOCAL l_classLoader%%, l_pathString%%, l_commonStrings%%, l_appUrlGlobals%%, l_stringBuffer%%, l_stringValidationUtil%%
   l_classLoader%% = p_classLoader%%
   l_pathString%% = p_pathString%%
@@ -65,7 +65,7 @@ DEF FNGlobals__m_init_2__pOS(this%%, p_classLoader%%, p_pathString%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_append_1__hS(l_stringBuffer%%, FNjr_str(jls_3dccf1cbca914250%%))
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_append_1__hS(l_stringBuffer%%, FNjr_classNameOf(l_classLoader%%))
+  jv%% = FNjm_append_1__hS(l_stringBuffer%%, FNjm_getName_0(FNjr_classOfObject(l_classLoader%%)))
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_putF_3__hSOS(FNGlobals__uget_logUtil(this%%), FNjm_toString_0(l_stringBuffer%%), this%%, FNjgetf_INIT(l_commonStrings%%))
   IF (jexc%% <> 0) THEN = 0

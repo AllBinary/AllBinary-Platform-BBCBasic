@@ -68,7 +68,7 @@ DEF FNMineCountedPickedUpLayerInterfaceFactory__m_getTotal_0(this%%)
   = 3
   = 0
 = 0
-DEF FNMineCountedPickedUpLayerInterfaceFactory__m_getNextInstance_4__pOIII(this%%, p_hashtable%%, p_x%%, p_y%%, p_z%%)
+DEF FNMineCountedPickedUpLayerInterfaceFactory__m_getNextInstance_4__pOIII__xABHashtable_int_int_int(this%%, p_hashtable%%, p_x%%, p_y%%, p_z%%)
   LOCAL l_hashtable%%, l_x%%, l_y%%, l_z%%, l_sourceLayerInterface%%, l_angle%%, l_scoreableInterface%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%
   l_hashtable%% = p_hashtable%%
   l_x%% = p_x%%
@@ -85,7 +85,7 @@ DEF FNMineCountedPickedUpLayerInterfaceFactory__m_getNextInstance_4__pOIII(this%
   jt_5%% = l_x%%
   jt_6%% = l_y%%
   jt_7%% = l_z%%
-  jt_1%% = FNjm_intValue_0(l_angle%%)
+  jt_1%% = FNji(FNjm_intValue_0(l_angle%%))
   jt_8%% = jt_1%%
   jt_2%% = FNMineCountedPickedUpLayerInterfaceFactory__uget_weaponProperties(this%%)
   = FNjm_getInstanceWeaponLayer_8__hOIIIIIOO(jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%, 0, jt_2%%, l_scoreableInterface%%)

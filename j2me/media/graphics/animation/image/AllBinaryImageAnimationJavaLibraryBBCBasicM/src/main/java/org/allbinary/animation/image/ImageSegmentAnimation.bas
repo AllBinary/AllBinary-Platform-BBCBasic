@@ -65,7 +65,7 @@ DEF FNImageSegmentAnimation__m_getSize_0(this%%)
   = FNjm_getSize_0(FNImageSegmentAnimation__uget_circularIndexUtil(this%%))
   = 0
 = 0
-DEF FNImageSegmentAnimation__m_setSequence_1__pA(this%%, p_sequenceArray%%)
+DEF FNImageSegmentAnimation__m_setSequence_1__pA__xintA(this%%, p_sequenceArray%%)
   LOCAL l_sequenceArray%%
   l_sequenceArray%% = p_sequenceArray%%
   jv%% = FNImageSegmentAnimation__uset_sequenceArray(this%%, l_sequenceArray%%)
@@ -75,7 +75,7 @@ DEF FNImageSegmentAnimation__m_getSequence_0(this%%)
   = FNImageSegmentAnimation__uget_sequenceArray(this%%)
   = 0
 = 0
-DEF FNImageSegmentAnimation__m_paintXY_3__pOII(this%%, p_graphics%%, p_x%%, p_y%%)
+DEF FNImageSegmentAnimation__m_paintXY_3__pOII__xGraphics_int_int(this%%, p_graphics%%, p_x%%, p_y%%)
   LOCAL l_graphics%%, l_x%%, l_y%%
   l_graphics%% = p_graphics%%
   l_x%% = p_x%%

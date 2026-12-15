@@ -36,7 +36,7 @@ DEF FNGameInputMapping__new_2(p_name%%, p_gameKey%%)
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNGameInputMapping__m_setGameKey_1__pO(this%%, p_gameKey%%)
+DEF FNGameInputMapping__m_setGameKey_1__pO__xGameKey(this%%, p_gameKey%%)
   LOCAL l_gameKey%%
   l_gameKey%% = p_gameKey%%
   jv%% = FNGameInputMapping__uset_gameKey(this%%, l_gameKey%%)

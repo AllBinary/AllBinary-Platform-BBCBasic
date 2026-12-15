@@ -42,7 +42,7 @@ DEF FNOpenGLESGraphicsCompositeFactory__s_getInstance_0
   = FNOpenGLESGraphicsCompositeFactory__sget_instance
   = 0
 = 0
-DEF FNOpenGLESGraphicsCompositeFactory__m_set_1__pO(this%%, p_openGLESGraphicsFactory%%)
+DEF FNOpenGLESGraphicsCompositeFactory__m_set_1__pO__xOpenGLESGraphicsFactory(this%%, p_openGLESGraphicsFactory%%)
   LOCAL l_openGLESGraphicsFactory%%
   l_openGLESGraphicsFactory%% = p_openGLESGraphicsFactory%%
   jv%% = FNOpenGLESGraphicsCompositeFactory__uset_openGLESGraphicsFactory(this%%, l_openGLESGraphicsFactory%%)

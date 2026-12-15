@@ -47,14 +47,14 @@ DEF FNHealthBar__m_onHealthChange_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNHealthBar__m_paint_1__pO(this%%, p_graphics%%)
+DEF FNHealthBar__m_paint_1__pO__xGraphics(this%%, p_graphics%%)
   LOCAL l_graphics%%
   l_graphics%% = p_graphics%%
   jv%% = FNjm_paintXY_3__hOII__xGraphics_int_int(FNHealthBar__uget_animationInterface(this%%), l_graphics%%, 0, 0)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNHealthBar__m_paintThreed_1__pO(this%%, p_graphics%%)
+DEF FNHealthBar__m_paintThreed_1__pO__xGraphics(this%%, p_graphics%%)
   LOCAL l_graphics%%
   l_graphics%% = p_graphics%%
   jv%% = FNjm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(FNHealthBar__uget_animationInterface(this%%), l_graphics%%, 0, 0, 0)

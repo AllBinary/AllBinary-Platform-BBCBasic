@@ -40,7 +40,7 @@ DEF FNByteUtil__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNByteUtil__m_xor_2__pAI(this%%, p_array%%, p_mask%%)
+DEF FNByteUtil__m_xor_2__pAI__xbyteA_byte(this%%, p_array%%, p_mask%%)
   LOCAL l_array%%, l_mask%%, l_bytes%%, l_size%%, l_index%%, l_currentByte%%
   l_array%% = p_array%%
   l_mask%% = p_mask%%
@@ -60,7 +60,7 @@ DEF FNByteUtil__m_xor_2__pAI(this%%, p_array%%, p_mask%%)
   = l_bytes%%
   = 0
 = 0
-DEF FNByteUtil__m_not_1__pA(this%%, p_array%%)
+DEF FNByteUtil__m_not_1__pA__xbyteA(this%%, p_array%%)
   LOCAL l_array%%, l_bytes%%, l_size%%, l_index%%
   l_array%% = p_array%%
   l_bytes%% = FNjr_newArray(FNjr_alen(l_array%%))
@@ -76,7 +76,7 @@ DEF FNByteUtil__m_not_1__pA(this%%, p_array%%)
   = l_bytes%%
   = 0
 = 0
-DEF FNByteUtil__m_xorByte_2__pAI(this%%, p_array%%, p_index%%)
+DEF FNByteUtil__m_xorByte_2__pAI__xbyteA_int(this%%, p_array%%, p_index%%)
   LOCAL l_array%%, l_index%%, l_mask%%
   l_array%% = p_array%%
   l_index%% = p_index%%
@@ -105,10 +105,10 @@ DEF FNByteUtil__m_xorByte_2__pAI(this%%, p_array%%, p_index%%)
   IF (l_index%% = 7) THEN
     l_mask%% = FNjr_i8((-127))
   ENDIF
-  = FNjm_xor_2__hAI(this%%, l_array%%, l_mask%%)
+  = FNjm_xor_2__hAI__xbyteA_byte(this%%, l_array%%, l_mask%%)
   = 0
 = 0
-DEF FNByteUtil__m_compare_2__pAA(this%%, p_newByteArray%%, p_oldByteArray%%)
+DEF FNByteUtil__m_compare_2__pAA__xbyteA_byteA(this%%, p_newByteArray%%, p_oldByteArray%%)
   LOCAL l_newByteArray%%, l_oldByteArray%%, l_size%%, l_index%%, jfirst_N67088%%
   l_newByteArray%% = p_newByteArray%%
   l_oldByteArray%% = p_oldByteArray%%
@@ -131,7 +131,7 @@ DEF FNByteUtil__m_compare_2__pAA(this%%, p_newByteArray%%, p_oldByteArray%%)
   = 1
   = 0
 = 0
-DEF FNByteUtil__m_compareWithStats_4__pAIAA(this%%, p_newByteArray%%, p_newSize%%, p_oldByteArray%%, p_stats%%)
+DEF FNByteUtil__m_compareWithStats_4__pAIAA__xbyteA_int_byteA_intA(this%%, p_newByteArray%%, p_newSize%%, p_oldByteArray%%, p_stats%%)
   LOCAL l_newByteArray%%, l_newSize%%, l_oldByteArray%%, l_stats%%, l_size%%, l_index%%, jfirst_N67576%%
   l_newByteArray%% = p_newByteArray%%
   l_newSize%% = p_newSize%%

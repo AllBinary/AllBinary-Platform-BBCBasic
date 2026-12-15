@@ -40,13 +40,13 @@ DEF FNInApplicationPurchaseFactory__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNInApplicationPurchaseFactory__m_init_2__pOO(this%%, p_anyType%%, p_stateObject%%)
+DEF FNInApplicationPurchaseFactory__m_init_2__pOO__xAny_Any(this%%, p_anyType%%, p_stateObject%%)
   LOCAL l_anyType%%, l_stateObject%%
   l_anyType%% = p_anyType%%
   l_stateObject%% = p_stateObject%%
   = 0
 = 0
-DEF FNInApplicationPurchaseFactory__m_onCreate_2__pOO(this%%, p_anyType%%, p_stateObject%%)
+DEF FNInApplicationPurchaseFactory__m_onCreate_2__pOO__xAny_Any(this%%, p_anyType%%, p_stateObject%%)
   LOCAL l_anyType%%, l_stateObject%%
   l_anyType%% = p_anyType%%
   l_stateObject%% = p_stateObject%%
@@ -55,14 +55,14 @@ DEF FNInApplicationPurchaseFactory__m_onCreate_2__pOO(this%%, p_anyType%%, p_sta
 DEF FNInApplicationPurchaseFactory__m_onStart_0(this%%)
   = 0
 = 0
-DEF FNInApplicationPurchaseFactory__m_onResult_3__pIIO(this%%, p_requestCode%%, p_resultCode%%, p_data%%)
+DEF FNInApplicationPurchaseFactory__m_onResult_3__pIIO__xint_int_Any(this%%, p_requestCode%%, p_resultCode%%, p_data%%)
   LOCAL l_requestCode%%, l_resultCode%%, l_data%%
   l_requestCode%% = p_requestCode%%
   l_resultCode%% = p_resultCode%%
   l_data%% = p_data%%
   = 0
 = 0
-DEF FNInApplicationPurchaseFactory__m_onSaveState_1__pO(this%%, p_anyType%%)
+DEF FNInApplicationPurchaseFactory__m_onSaveState_1__pO__xAny(this%%, p_anyType%%)
   LOCAL l_anyType%%
   l_anyType%% = p_anyType%%
   = 0
@@ -73,18 +73,18 @@ DEF FNInApplicationPurchaseFactory__m_onStop_0(this%%)
 DEF FNInApplicationPurchaseFactory__m_onDestroy_0(this%%)
   = 0
 = 0
-DEF FNInApplicationPurchaseFactory__m_purchase_1__pO(this%%, p_lockableFeature%%)
+DEF FNInApplicationPurchaseFactory__m_purchase_1__pO__xLockableFeature(this%%, p_lockableFeature%%)
   LOCAL l_lockableFeature%%
   l_lockableFeature%% = p_lockableFeature%%
   = 0
 = 0
-DEF FNInApplicationPurchaseFactory__m_isPurchased_1__pO(this%%, p_lockableFeature%%)
+DEF FNInApplicationPurchaseFactory__m_isPurchased_1__pO__xLockableFeature(this%%, p_lockableFeature%%)
   LOCAL l_lockableFeature%%
   l_lockableFeature%% = p_lockableFeature%%
   = 0
   = 0
 = 0
-DEF FNInApplicationPurchaseFactory__m_add_1__pO(this%%, p_lockableFeature%%)
+DEF FNInApplicationPurchaseFactory__m_add_1__pO__xLockableFeature(this%%, p_lockableFeature%%)
   LOCAL l_lockableFeature%%
   l_lockableFeature%% = p_lockableFeature%%
   = 0

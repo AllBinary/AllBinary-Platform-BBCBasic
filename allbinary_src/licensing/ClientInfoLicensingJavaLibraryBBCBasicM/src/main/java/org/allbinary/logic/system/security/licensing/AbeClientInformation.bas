@@ -33,15 +33,17 @@ DEF FNAbeClientInformation__new_4(p_name%%, p_version%%, p_specialName%%, p_shor
   = this%%
 = 0
 DEF FNAbeClientInformation__m_init_0(this%%)
-  LOCAL l_licenseInitInfo%%, l_stringValidationUtil%%, l_NONE%%, l_commonStrings%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, l_e%%, l_logUtil%%
+  LOCAL jt_0%%, jt_1%%, l_licenseInitInfo%%, l_stringValidationUtil%%, l_NONE%%, l_commonStrings%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, l_e%%, l_logUtil%%
   REPEAT
-    jv%% = FNjm_setOperatingSystemInterface_1__hU(this%%, FNjm_getOperatingSystemInstance_0(FNOperatingSystemFactory__s_getInstance_0))
+    jt_1%% = this%%
+    jt_0%% = FNjm_getOperatingSystemInstance_0(FNOperatingSystemFactory__s_getInstance_0)
+    jv%% = FNjm_setOperatingSystemInterface_1__hU__xGenericOperatingSystem(jt_1%%, jt_0%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     l_licenseInitInfo%% = FNjm_read_0(FNLicenseInitInfoUtil__s_getInstance_0)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     jv%% = FNjm_setLicenseId_1__hS(this%%, FNjm_getLicenseId_0(l_licenseInitInfo%%))
     IF (jexc%% <> 0) THEN EXIT REPEAT
-    jv%% = FNjm_setLicenseServers_1__hU(this%%, FNjm_getServerList_0(l_licenseInitInfo%%))
+    jv%% = FNjm_setLicenseServers_1__hU__xBasicArrayList(this%%, FNjm_getServerList_0(l_licenseInitInfo%%))
     IF (jexc%% <> 0) THEN EXIT REPEAT
     l_stringValidationUtil%% = FNStringValidationUtil__s_getInstance_0
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -52,19 +54,19 @@ DEF FNAbeClientInformation__m_init_0(this%%)
     ENDIF
     l_commonStrings%% = FNCommonStrings__s_getInstance_0
     IF (jexc%% <> 0) THEN EXIT REPEAT
-    jt_0%% = FNjm_toString_0(FNjm_append_1__hU(FNjm_append_1__hS(FNStringMaker__new_0, FNjr_str(jls_b22e358e13fbe658%%)), FNjm_getSpecialName_0(this%%)))
-    jt_2%% = jt_0%%
-    jt_3%% = this%%
-    jt_1%% = FNjgetf_CONSTRUCTOR(l_commonStrings%%)
-    jv%% = FNPreLogUtil__s_put_3__hSOS(jt_2%%, jt_3%%, jt_1%%)
+    jt_2%% = FNjm_toString_0(FNjm_append_1__hU(FNjm_append_1__hS(FNStringMaker__new_0, FNjr_str(jls_b22e358e13fbe658%%)), FNjm_getSpecialName_0(this%%)))
+    jt_4%% = jt_2%%
+    jt_5%% = this%%
+    jt_3%% = FNjgetf_CONSTRUCTOR(l_commonStrings%%)
+    jv%% = FNPreLogUtil__s_put_3__hSOS(jt_4%%, jt_5%%, jt_3%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     EXIT REPEAT
   UNTIL FALSE
-  jt_4%% = (jexc%% <> 0)
-  IF jt_4%% THEN
-    jt_4%% = FNjr_catch(jcid_Exception%%)
+  jt_6%% = (jexc%% <> 0)
+  IF jt_6%% THEN
+    jt_6%% = FNjr_catch(jcid_Exception%%)
   ENDIF
-  IF jt_4%% THEN
+  IF jt_6%% THEN
     l_e%% = jexc%%
     jexc%% = 0
     l_logUtil%% = FNLogUtil__s_getInstance_0

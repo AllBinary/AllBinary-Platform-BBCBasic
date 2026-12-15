@@ -68,7 +68,7 @@ DEF FNAllBinaryMidlet__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNAllBinaryMidlet__m_setDisplay_1__pO(this%%, p_newDisplay%%)
+DEF FNAllBinaryMidlet__m_setDisplay_1__pO__xDisplayable(this%%, p_newDisplay%%)
   LOCAL l_newDisplay%%, l_title%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, l_display%%
   l_newDisplay%% = p_newDisplay%%
   l_title%% = FNjgetf_EMPTY_STRING(FNStringUtil__s_getInstance_0)
@@ -153,7 +153,7 @@ DEF FNAllBinaryMidlet__m_destroyApp_1__pZ(this%%, p_unconditional%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNAllBinaryMidlet__m_setStartStateHashtable_1__pO(this%%, p_hashtable%%)
+DEF FNAllBinaryMidlet__m_setStartStateHashtable_1__pO__xABHashtable(this%%, p_hashtable%%)
   LOCAL l_hashtable%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%
   l_hashtable%% = p_hashtable%%
   jt_3%% = FNAllBinaryMidlet__uget_logUtil(this%%)
@@ -199,7 +199,7 @@ DEF FNAllBinaryMidlet__m_getCurrentStateHashtable_0(this%%)
   = FNjgetf_NULL_TABLE(FNStdUtil__s_getInstance_0)
   = 0
 = 0
-DEF FNAllBinaryMidlet__m_commandAction_2__pOO(this%%, p_command%%, p_displayable%%)
+DEF FNAllBinaryMidlet__m_commandAction_2__pOO__xCommand_Displayable(this%%, p_command%%, p_displayable%%)
   LOCAL l_command%%, l_displayable%%
   l_command%% = p_command%%
   l_displayable%% = p_displayable%%

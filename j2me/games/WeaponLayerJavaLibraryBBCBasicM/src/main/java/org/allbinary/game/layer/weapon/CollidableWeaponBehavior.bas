@@ -53,7 +53,7 @@ DEF FNCollidableWeaponBehavior__new_1(p_collidable%%)
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNCollidableWeaponBehavior__m_init_1__pO(this%%, p_sourceLayerInterface%%)
+DEF FNCollidableWeaponBehavior__m_init_1__pO__xAllBinaryLayer(this%%, p_sourceLayerInterface%%)
   LOCAL l_sourceLayerInterface%%
   l_sourceLayerInterface%% = p_sourceLayerInterface%%
   jv%% = FNjm_setCollided_1__hZ(this%%, 0)
@@ -62,7 +62,7 @@ DEF FNCollidableWeaponBehavior__m_init_1__pO(this%%, p_sourceLayerInterface%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNCollidableWeaponBehavior__m_isCollision_2__pOO(this%%, p_ownerLayer%%, p_collisionLayer%%)
+DEF FNCollidableWeaponBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer(this%%, p_ownerLayer%%, p_collisionLayer%%)
   LOCAL l_ownerLayer%%, l_collisionLayer%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%
   l_ownerLayer%% = p_ownerLayer%%
   l_collisionLayer%% = p_collisionLayer%%
@@ -78,7 +78,7 @@ DEF FNCollidableWeaponBehavior__m_isCollision_2__pOO(this%%, p_ownerLayer%%, p_c
   = 0
   = 0
 = 0
-DEF FNCollidableWeaponBehavior__m_collide_2__pOO(this%%, p_ownerLayer%%, p_collisionLayer%%)
+DEF FNCollidableWeaponBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer(this%%, p_ownerLayer%%, p_collisionLayer%%)
   LOCAL l_ownerLayer%%, l_collisionLayer%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%
   l_ownerLayer%% = p_ownerLayer%%
   l_collisionLayer%% = p_collisionLayer%%
@@ -91,7 +91,7 @@ DEF FNCollidableWeaponBehavior__m_collide_2__pOO(this%%, p_ownerLayer%%, p_colli
   jv%% = FNCollidableWeaponBehavior__uset_collided(this%%, 1)
   = 0
 = 0
-DEF FNCollidableWeaponBehavior__m_isCollisionInterface_2__pOO(this%%, p_ownerLayer%%, p_collidableInterfaceCompositeInterface%%)
+DEF FNCollidableWeaponBehavior__m_isCollisionInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface(this%%, p_ownerLayer%%, p_collidableInterfaceCompositeInterface%%)
   LOCAL l_ownerLayer%%, l_collidableInterfaceCompositeInterface%%, jt_0%%, jt_1%%, jt_2%%, l_layerInterface%%, jt_3%%
   l_ownerLayer%% = p_ownerLayer%%
   l_collidableInterfaceCompositeInterface%% = p_collidableInterfaceCompositeInterface%%
@@ -108,7 +108,7 @@ DEF FNCollidableWeaponBehavior__m_isCollisionInterface_2__pOO(this%%, p_ownerLay
   = 0
   = 0
 = 0
-DEF FNCollidableWeaponBehavior__m_collideInterface_2__pOO(this%%, p_ownerLayer%%, p_collidableInterfaceCompositeInterface%%)
+DEF FNCollidableWeaponBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface(this%%, p_ownerLayer%%, p_collidableInterfaceCompositeInterface%%)
   LOCAL l_ownerLayer%%, l_collidableInterfaceCompositeInterface%%, l_ownerDamageableInterface%%, l_damageableInterface%%, jt_0%%, jt_1%%, jt_2%%
   l_ownerLayer%% = p_ownerLayer%%
   l_collidableInterfaceCompositeInterface%% = p_collidableInterfaceCompositeInterface%%
@@ -122,7 +122,7 @@ DEF FNCollidableWeaponBehavior__m_collideInterface_2__pOO(this%%, p_ownerLayer%%
   jv%% = FNCollidableWeaponBehavior__uset_collided(this%%, 1)
   = 0
 = 0
-DEF FNCollidableWeaponBehavior__m_getCollisionTypeWith_1__pO(this%%, p_layerInterface%%)
+DEF FNCollidableWeaponBehavior__m_getCollisionTypeWith_1__pO__xAllBinaryLayer(this%%, p_layerInterface%%)
   LOCAL l_layerInterface%%
   l_layerInterface%% = p_layerInterface%%
   = FNjgetf_COLLISION(FNCollisionTypeFactory__s_getInstance_0)

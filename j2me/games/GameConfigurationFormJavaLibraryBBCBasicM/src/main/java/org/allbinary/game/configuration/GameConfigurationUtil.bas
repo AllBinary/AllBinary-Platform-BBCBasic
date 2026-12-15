@@ -52,7 +52,7 @@ DEF FNGameConfigurationUtil__s_getInstance_0
   = FNGameConfigurationUtil__sget_instance
   = 0
 = 0
-DEF FNGameConfigurationUtil__m_change_2__pOO(this%%, p_gameOptionsForm%%, p_gauge%%)
+DEF FNGameConfigurationUtil__m_change_2__pOO__xGameOptionsForm_GameConfigurationGauge(this%%, p_gameOptionsForm%%, p_gauge%%)
   LOCAL l_gameOptionsForm%%, l_gauge%%, l_gameConfigurationSingleton%%, l_gameConfiguration%%
   l_gameOptionsForm%% = p_gameOptionsForm%%
   l_gauge%% = p_gauge%%
@@ -66,7 +66,7 @@ DEF FNGameConfigurationUtil__m_change_2__pOO(this%%, p_gameOptionsForm%%, p_gaug
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNGameConfigurationUtil__m_update_1__pO(this%%, p_gauge%%)
+DEF FNGameConfigurationUtil__m_update_1__pO__xGameConfigurationGauge(this%%, p_gauge%%)
   LOCAL l_gauge%%, l_gameConfigurationSingleton%%, l_gameConfiguration%%, l_smallIntegerSingletonFactory%%, l_value%%, l_stringBuffer%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%
   LOCAL jt_5%%
   l_gauge%% = p_gauge%%
@@ -76,7 +76,7 @@ DEF FNGameConfigurationUtil__m_update_1__pO(this%%, p_gauge%%)
   IF (jexc%% <> 0) THEN = 0
   l_smallIntegerSingletonFactory%% = FNSmallIntegerSingletonFactory__s_getInstance_0
   IF (jexc%% <> 0) THEN = 0
-  l_value%% = FNjm_getAt_1__hU(l_smallIntegerSingletonFactory%%, FNji((FNjm_getValue_0(l_gauge%%) + FNjm_intValue_0(FNjm_getMinValue_0(l_gameConfiguration%%)))))
+  l_value%% = FNjm_getAt_1__hU(l_smallIntegerSingletonFactory%%, FNjladd(FNjm_getValue_0(l_gauge%%), FNjm_intValue_0(FNjm_getMinValue_0(l_gameConfiguration%%))))
   IF (jexc%% <> 0) THEN = 0
   l_stringBuffer%% = FNStringMaker__new_0
   IF (jexc%% <> 0) THEN = 0
@@ -86,11 +86,11 @@ DEF FNGameConfigurationUtil__m_update_1__pO(this%%, p_gauge%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_append_1__hS(l_stringBuffer%%, FNGameConfigurationUtil__uget_FROM(this%%))
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_appendint_1__hI(l_stringBuffer%%, FNjm_intValue_0(FNjm_getValue_0(l_gameConfiguration%%)))
+  jv%% = FNjm_appendint_1__hU(l_stringBuffer%%, FNji(FNjm_intValue_0(FNjm_getValue_0(l_gameConfiguration%%))))
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_append_1__hS(l_stringBuffer%%, FNGameConfigurationUtil__uget_TO(this%%))
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_appendint_1__hI(l_stringBuffer%%, FNjm_intValue_0(l_value%%))
+  jv%% = FNjm_appendint_1__hU(l_stringBuffer%%, FNji(FNjm_intValue_0(l_value%%)))
   IF (jexc%% <> 0) THEN = 0
   jt_0%% = FNGameConfigurationUtil__uget_logUtil(this%%)
   jt_3%% = jt_0%%
@@ -104,7 +104,7 @@ DEF FNGameConfigurationUtil__m_update_1__pO(this%%, p_gauge%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNGameConfigurationUtil__m_setDefault_1__pO(this%%, p_gauge%%)
+DEF FNGameConfigurationUtil__m_setDefault_1__pO__xGameConfigurationGauge(this%%, p_gauge%%)
   LOCAL l_gauge%%, l_gameConfigurationSingleton%%, l_gameConfiguration%%, l_stringBuffer%%, jt_0%%, jt_1%%
   l_gauge%% = p_gauge%%
   l_gameConfigurationSingleton%% = FNGameConfigurationSingleton__s_getInstance_0
@@ -119,21 +119,21 @@ DEF FNGameConfigurationUtil__m_setDefault_1__pO(this%%, p_gauge%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_append_1__hS(l_stringBuffer%%, FNGameConfigurationUtil__uget_TO(this%%))
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_appendint_1__hI(l_stringBuffer%%, FNjm_intValue_0(FNjm_getDefaultValue_0(l_gameConfiguration%%)))
+  jv%% = FNjm_appendint_1__hU(l_stringBuffer%%, FNji(FNjm_intValue_0(FNjm_getDefaultValue_0(l_gameConfiguration%%))))
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_putF_3__hSOS(FNGameConfigurationUtil__uget_logUtil(this%%), FNjm_toString_0(l_stringBuffer%%), this%%, FNjr_str(jls_d16b26f218cfb8cd%%))
   IF (jexc%% <> 0) THEN = 0
   jt_1%% = l_gauge%%
-  jt_0%% = FNji((FNjm_intValue_0(FNjm_getDefaultValue_0(l_gameConfiguration%%)) - FNjm_intValue_0(FNjm_getMinValue_0(l_gameConfiguration%%))))
-  jv%% = FNjm_setValue_1__hI(jt_1%%, jt_0%%)
+  jt_0%% = FNjlsub(FNjm_intValue_0(FNjm_getDefaultValue_0(l_gameConfiguration%%)), FNjm_intValue_0(FNjm_getMinValue_0(l_gameConfiguration%%)))
+  jv%% = FNjm_setValue_1__hU(jt_1%%, jt_0%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_setValue_1__hU(l_gameConfiguration%%, FNjm_getDefaultValue_0(l_gameConfiguration%%))
+  jv%% = FNjm_setValue_1__hU__xInteger(l_gameConfiguration%%, FNjm_getDefaultValue_0(l_gameConfiguration%%))
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNGameConfigurationUtil__m_updateChallange_2__pOO(this%%, p_gameOptionsForm%%, p_gameConfiguration%%)
+DEF FNGameConfigurationUtil__m_updateChallange_2__pOO__xGameOptionsForm_GameConfiguration(this%%, p_gameOptionsForm%%, p_gameConfiguration%%)
   LOCAL l_gameOptionsForm%%, l_gameConfiguration%%, l_gameConfigurationSingleton%%, l_gameConfigurationCentral%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, l_size%%
-  LOCAL l_index%%, jfirst_N81035%%, l_item%%, l_gauge%%, l_name%%, l_nextGameConfiguration%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%, jt_12%%, jt_13%%, jt_14%%
+  LOCAL l_index%%, jfirst_N77423%%, l_item%%, l_gauge%%, l_name%%, l_nextGameConfiguration%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%, jt_12%%, jt_13%%, jt_14%%
   LOCAL jt_15%%, jt_16%%, jt_17%%, jt_18%%, jt_19%%, jt_20%%, jt_21%%
   l_gameOptionsForm%% = p_gameOptionsForm%%
   l_gameConfiguration%% = p_gameConfiguration%%
@@ -150,23 +150,23 @@ DEF FNGameConfigurationUtil__m_updateChallange_2__pOO(this%%, p_gameOptionsForm%
     jt_2%% = FNjr_str(jls_7df846e82d44dbf1%%)
     jv%% = FNjm_putF_3__hSOS(jt_3%%, jt_4%%, jt_5%%, jt_2%%)
     IF (jexc%% <> 0) THEN = 0
-    jv%% = FNjm_setValue_1__hU(FNjgetf_COLLIDE_DAMAGE(l_gameConfigurationCentral%%), FNjm_getValue_0(l_gameConfiguration%%))
+    jv%% = FNjm_setValue_1__hU__xInteger(FNjgetf_COLLIDE_DAMAGE(l_gameConfigurationCentral%%), FNjm_getValue_0(l_gameConfiguration%%))
     IF (jexc%% <> 0) THEN = 0
-    jv%% = FNjm_setValue_1__hU(FNjgetf_ATTACK_CHALLENGE_LEVEL(l_gameConfigurationCentral%%), FNjm_getValue_0(l_gameConfiguration%%))
+    jv%% = FNjm_setValue_1__hU__xInteger(FNjgetf_ATTACK_CHALLENGE_LEVEL(l_gameConfigurationCentral%%), FNjm_getValue_0(l_gameConfiguration%%))
     IF (jexc%% <> 0) THEN = 0
-    jv%% = FNjm_setValue_1__hU(FNjgetf_DURABILITY_CHALLENGE_LEVEL(l_gameConfigurationCentral%%), FNjm_getValue_0(l_gameConfiguration%%))
+    jv%% = FNjm_setValue_1__hU__xInteger(FNjgetf_DURABILITY_CHALLENGE_LEVEL(l_gameConfigurationCentral%%), FNjm_getValue_0(l_gameConfiguration%%))
     IF (jexc%% <> 0) THEN = 0
-    jv%% = FNjm_setValue_1__hU(FNjgetf_SPEED_CHALLENGE_LEVEL(l_gameConfigurationCentral%%), FNjm_getValue_0(l_gameConfiguration%%))
+    jv%% = FNjm_setValue_1__hU__xInteger(FNjgetf_SPEED_CHALLENGE_LEVEL(l_gameConfigurationCentral%%), FNjm_getValue_0(l_gameConfiguration%%))
     IF (jexc%% <> 0) THEN = 0
     l_size%% = FNjm_size_0(l_gameOptionsForm%%)
     IF (jexc%% <> 0) THEN = 0
     l_index%% = 0
-    jfirst_N81035%% = TRUE
+    jfirst_N77423%% = TRUE
     REPEAT
-      IF (NOT jfirst_N81035%%) THEN
+      IF (NOT jfirst_N77423%%) THEN
         l_index%% = FNji((l_index%% + 1))
       ENDIF
-      jfirst_N81035%% = FALSE
+      jfirst_N77423%% = FALSE
       IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
       l_item%% = FNjm_get_1__hI(l_gameOptionsForm%%, l_index%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -181,7 +181,7 @@ DEF FNGameConfigurationUtil__m_updateChallange_2__pOO(this%%, p_gameOptionsForm%
           jt_6%% = FNjm_intValue_0(FNjm_getValue_0(FNjgetf_COLLIDE_DAMAGE(l_gameConfigurationCentral%%)))
           jt_8%% = jt_6%%
           jt_7%% = FNjm_intValue_0(FNjm_getMinValue_0(l_gameConfiguration%%))
-          jv%% = FNjm_setValue_1__hI(jt_9%%, FNji((jt_8%% - jt_7%%)))
+          jv%% = FNjm_setValue_1__hU(jt_9%%, FNjlsub(jt_8%%, jt_7%%))
           IF (jexc%% <> 0) THEN EXIT REPEAT
         ELSE
           IF (l_nextGameConfiguration%% = FNjgetf_DURABILITY_CHALLENGE_LEVEL(l_gameConfigurationCentral%%)) THEN
@@ -189,7 +189,7 @@ DEF FNGameConfigurationUtil__m_updateChallange_2__pOO(this%%, p_gameOptionsForm%
             jt_10%% = FNjm_intValue_0(FNjm_getValue_0(FNjgetf_DURABILITY_CHALLENGE_LEVEL(l_gameConfigurationCentral%%)))
             jt_12%% = jt_10%%
             jt_11%% = FNjm_intValue_0(FNjm_getMinValue_0(l_gameConfiguration%%))
-            jv%% = FNjm_setValue_1__hI(jt_13%%, FNji((jt_12%% - jt_11%%)))
+            jv%% = FNjm_setValue_1__hU(jt_13%%, FNjlsub(jt_12%%, jt_11%%))
             IF (jexc%% <> 0) THEN EXIT REPEAT
           ELSE
             IF (l_nextGameConfiguration%% = FNjgetf_ATTACK_CHALLENGE_LEVEL(l_gameConfigurationCentral%%)) THEN
@@ -197,7 +197,7 @@ DEF FNGameConfigurationUtil__m_updateChallange_2__pOO(this%%, p_gameOptionsForm%
               jt_14%% = FNjm_intValue_0(FNjm_getValue_0(FNjgetf_ATTACK_CHALLENGE_LEVEL(l_gameConfigurationCentral%%)))
               jt_16%% = jt_14%%
               jt_15%% = FNjm_intValue_0(FNjm_getMinValue_0(l_gameConfiguration%%))
-              jv%% = FNjm_setValue_1__hI(jt_17%%, FNji((jt_16%% - jt_15%%)))
+              jv%% = FNjm_setValue_1__hU(jt_17%%, FNjlsub(jt_16%%, jt_15%%))
               IF (jexc%% <> 0) THEN EXIT REPEAT
             ELSE
               IF (l_nextGameConfiguration%% = FNjgetf_SPEED_CHALLENGE_LEVEL(l_gameConfigurationCentral%%)) THEN
@@ -205,7 +205,7 @@ DEF FNGameConfigurationUtil__m_updateChallange_2__pOO(this%%, p_gameOptionsForm%
                 jt_18%% = FNjm_intValue_0(FNjm_getValue_0(FNjgetf_SPEED_CHALLENGE_LEVEL(l_gameConfigurationCentral%%)))
                 jt_20%% = jt_18%%
                 jt_19%% = FNjm_intValue_0(FNjm_getMinValue_0(l_gameConfiguration%%))
-                jv%% = FNjm_setValue_1__hI(jt_21%%, FNji((jt_20%% - jt_19%%)))
+                jv%% = FNjm_setValue_1__hU(jt_21%%, FNjlsub(jt_20%%, jt_19%%))
                 IF (jexc%% <> 0) THEN EXIT REPEAT
               ENDIF
             ENDIF
@@ -233,10 +233,10 @@ DEF FNGameConfigurationUtil__m_updateCompetitionValue_0(this%%)
   jt_6%% = FNjm_intValue_0(FNjm_getValue_0(FNjgetf_COLLIDE_DAMAGE(l_gameConfigurationCentral%%)))
   jt_8%% = jt_6%%
   jt_7%% = FNjm_intValue_0(FNjm_getValue_0(FNjgetf_ATTACK_CHALLENGE_LEVEL(l_gameConfigurationCentral%%)))
-  jt_9%% = FNji((FNji((jt_8%% + jt_7%%)) + FNjm_intValue_0(FNjm_getValue_0(FNjgetf_DURABILITY_CHALLENGE_LEVEL(l_gameConfigurationCentral%%)))))
+  jt_9%% = FNjladd(FNjladd(jt_8%%, jt_7%%), FNjm_intValue_0(FNjm_getValue_0(FNjgetf_DURABILITY_CHALLENGE_LEVEL(l_gameConfigurationCentral%%))))
   jt_11%% = jt_9%%
   jt_10%% = FNjm_intValue_0(FNjm_getValue_0(FNjgetf_SPEED_CHALLENGE_LEVEL(l_gameConfigurationCentral%%)))
-  jv%% = FNGameConfigurationUtil__uset_COMPETITION_VALUE(jt_12%%, FNji((jt_11%% + jt_10%%)))
+  jv%% = FNGameConfigurationUtil__uset_COMPETITION_VALUE(jt_12%%, FNjladd(jt_11%%, jt_10%%))
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNGameConfigurationUtil__uset_COMPETITION_VALUE(this%%, FNjishr(FNGameConfigurationUtil__uget_COMPETITION_VALUE(this%%), 2))
   = 0

@@ -27,19 +27,19 @@ DEF FNGLHolder__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNGLHolder__m_runOnSurfaceCreated_1__pO(this%%, p_renderer%%)
+DEF FNGLHolder__m_runOnSurfaceCreated_1__pO__xAny(this%%, p_renderer%%)
   LOCAL l_renderer%%
   l_renderer%% = p_renderer%%
   = 0
 = 0
-DEF FNGLHolder__m_runOnSurfaceChanged_3__pOII(this%%, p_renderer%%, p_width%%, p_height%%)
+DEF FNGLHolder__m_runOnSurfaceChanged_3__pOII__xAny_int_int(this%%, p_renderer%%, p_width%%, p_height%%)
   LOCAL l_renderer%%, l_width%%, l_height%%
   l_renderer%% = p_renderer%%
   l_width%% = p_width%%
   l_height%% = p_height%%
   = 0
 = 0
-DEF FNGLHolder__m_run_1__pO(this%%, p_renderer%%)
+DEF FNGLHolder__m_run_1__pO__xAny(this%%, p_renderer%%)
   LOCAL l_renderer%%
   l_renderer%% = p_renderer%%
   = 0

@@ -49,7 +49,7 @@ DEF FNDownKeyEventHandlerBase__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNDownKeyEventHandlerBase__m_addListener_1__pO(this%%, p_playerGameInput%%)
+DEF FNDownKeyEventHandlerBase__m_addListener_1__pO__xPlayerGameInput(this%%, p_playerGameInput%%)
   LOCAL l_playerGameInput%%
   l_playerGameInput%% = p_playerGameInput%%
   IF ((((FNjm_contains_1__hO__xPlayerGameInput(FNDownKeyEventHandlerBase__uget_list(this%%), l_playerGameInput%%) <> 0) = 0) AND 1) <> 0) THEN
@@ -65,7 +65,7 @@ DEF FNDownKeyEventHandlerBase__m_removeAllListeners_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNDownKeyEventHandlerBase__m_removeListenerSingleThreaded_1__pO(this%%, p_eventListenerInterface%%)
+DEF FNDownKeyEventHandlerBase__m_removeListenerSingleThreaded_1__pO__xEventListenerInterface(this%%, p_eventListenerInterface%%)
   LOCAL l_eventListenerInterface%%
   l_eventListenerInterface%% = p_eventListenerInterface%%
   jv%% = FNjm_remove_1__hO__xEventListenerInterface(FNDownKeyEventHandlerBase__uget_list(this%%), l_eventListenerInterface%%)
@@ -74,7 +74,7 @@ DEF FNDownKeyEventHandlerBase__m_removeListenerSingleThreaded_1__pO(this%%, p_ev
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNDownKeyEventHandlerBase__m_removeListener_1__pO(this%%, p_eventListenerInterface%%)
+DEF FNDownKeyEventHandlerBase__m_removeListener_1__pO__xEventListenerInterface(this%%, p_eventListenerInterface%%)
   LOCAL l_eventListenerInterface%%
   l_eventListenerInterface%% = p_eventListenerInterface%%
   jv%% = FNjm_remove_1__hO__xEventListenerInterface(FNDownKeyEventHandlerBase__uget_list(this%%), l_eventListenerInterface%%)
@@ -83,14 +83,14 @@ DEF FNDownKeyEventHandlerBase__m_removeListener_1__pO(this%%, p_eventListenerInt
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNDownKeyEventHandlerBase__m_fireEventI_1__pO(this%%, p_eventObject%%)
-  LOCAL l_eventObject%%, l_index%%, jfirst_N68394%%, l_playerGameInput%%, jt_0%%, l_e%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, l_eventListenerInterface%%, jt_7%%
+DEF FNDownKeyEventHandlerBase__m_fireEventI_1__pO__xInteger(this%%, p_eventObject%%)
+  LOCAL l_eventObject%%, l_index%%, jfirst_N67845%%, l_playerGameInput%%, jt_0%%, l_e%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, l_eventListenerInterface%%, jt_7%%
   LOCAL jt_8%%, jt_9%%, jt_10%%, jt_11%%, jt_12%%, jt_13%%
   l_eventObject%% = p_eventObject%%
   l_index%% = FNjm_size_0(FNDownKeyEventHandlerBase__uget_list(this%%))
-  jfirst_N68394%% = TRUE
+  jfirst_N67845%% = TRUE
   REPEAT
-    jfirst_N68394%% = FALSE
+    jfirst_N67845%% = FALSE
     l_index%% = FNji(l_index%% - 1)
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
     REPEAT
@@ -151,16 +151,16 @@ DEF FNDownKeyEventHandlerBase__m_fireEventI_1__pO(this%%, p_eventObject%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNDownKeyEventHandlerBase__m_fireEventForGameKeyEvent_1__pO(this%%, p_eventObject%%)
-  LOCAL l_eventObject%%, l_size%%, l_index%%, jfirst_N69144%%, l_playerGameInput%%, jt_0%%, l_e%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, l_eventListenerInterface%%
+DEF FNDownKeyEventHandlerBase__m_fireEventForGameKeyEvent_1__pO__xGameKeyEvent(this%%, p_eventObject%%)
+  LOCAL l_eventObject%%, l_size%%, l_index%%, jfirst_N68595%%, l_playerGameInput%%, jt_0%%, l_e%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, l_eventListenerInterface%%
   LOCAL jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%, jt_12%%, jt_13%%
   l_eventObject%% = p_eventObject%%
   l_size%% = FNjm_size_0(FNDownKeyEventHandlerBase__uget_list(this%%))
   IF (jexc%% <> 0) THEN = 0
   l_index%% = l_size%%
-  jfirst_N69144%% = TRUE
+  jfirst_N68595%% = TRUE
   REPEAT
-    jfirst_N69144%% = FALSE
+    jfirst_N68595%% = FALSE
     l_index%% = FNji(l_index%% - 1)
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
     REPEAT
@@ -221,7 +221,7 @@ DEF FNDownKeyEventHandlerBase__m_fireEventForGameKeyEvent_1__pO(this%%, p_eventO
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNDownKeyEventHandlerBase__m_processI_2__pOO(this%%, p_eventObject%%, p_eventListenerInterface%%)
+DEF FNDownKeyEventHandlerBase__m_processI_2__pOO__xInteger_EventListenerInterface(this%%, p_eventObject%%, p_eventListenerInterface%%)
   LOCAL l_eventObject%%, l_eventListenerInterface%%, l_downKeyEventListenerInterface%%
   l_eventObject%% = p_eventObject%%
   l_eventListenerInterface%% = p_eventListenerInterface%%
@@ -230,7 +230,7 @@ DEF FNDownKeyEventHandlerBase__m_processI_2__pOO(this%%, p_eventObject%%, p_even
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNDownKeyEventHandlerBase__m_processEvent_2__pOO(this%%, p_eventObject%%, p_eventListenerInterface%%)
+DEF FNDownKeyEventHandlerBase__m_processEvent_2__pOO__xGameKeyEvent_EventListenerInterface(this%%, p_eventObject%%, p_eventListenerInterface%%)
   LOCAL l_eventObject%%, l_eventListenerInterface%%, l_downKeyEventListenerInterface%%
   l_eventObject%% = p_eventObject%%
   l_eventListenerInterface%% = p_eventListenerInterface%%
@@ -240,7 +240,7 @@ DEF FNDownKeyEventHandlerBase__m_processEvent_2__pOO(this%%, p_eventObject%%, p_
   = 0
 = 0
 DEF FNDownKeyEventHandlerBase__m_toString_0(this%%)
-  LOCAL l_stringBuffer%%, l_eventListenerInterface%%, l_index%%, jfirst_N70442%%, jt_0%%, l_e%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%
+  LOCAL l_stringBuffer%%, l_eventListenerInterface%%, l_index%%, jfirst_N69893%%, jt_0%%, l_e%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%
   l_stringBuffer%% = FNStringMaker__new_0
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_append_1__hS(l_stringBuffer%%, FNBasicEventHandler__m_toString_0(this%%))
@@ -251,12 +251,12 @@ DEF FNDownKeyEventHandlerBase__m_toString_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   l_eventListenerInterface%% = 0
   l_index%% = 0
-  jfirst_N70442%% = TRUE
+  jfirst_N69893%% = TRUE
   REPEAT
-    IF (NOT jfirst_N70442%%) THEN
+    IF (NOT jfirst_N69893%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N70442%% = FALSE
+    jfirst_N69893%% = FALSE
     IF (NOT (l_index%% < FNjm_size_0(FNDownKeyEventHandlerBase__uget_list(this%%)))) THEN EXIT REPEAT
     REPEAT
       l_eventListenerInterface%% = FNjm_get_1__hI(FNDownKeyEventHandlerBase__uget_list(this%%), l_index%%)

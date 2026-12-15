@@ -56,14 +56,14 @@ DEF FNCompositeShaderUpdater__new_4(p_uniformBlockArray%%, p_uniformArray%%, p_a
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNCompositeShaderUpdater__m_onSurfaceCreated_3__pOOI(this%%, p_gl%%, p_eglConfig%%, p_programHandle%%)
+DEF FNCompositeShaderUpdater__m_onSurfaceCreated_3__pOOI__xGL10_EGLConfig_int(this%%, p_gl%%, p_eglConfig%%, p_programHandle%%)
   LOCAL l_gl%%, l_eglConfig%%, l_programHandle%%
   l_gl%% = p_gl%%
   l_eglConfig%% = p_eglConfig%%
   l_programHandle%% = p_programHandle%%
   = 0
 = 0
-DEF FNCompositeShaderUpdater__m_onSurfaceDestroyed_1__pO(this%%, p_gl%%)
+DEF FNCompositeShaderUpdater__m_onSurfaceDestroyed_1__pO__xGL10(this%%, p_gl%%)
   LOCAL l_gl%%
   l_gl%% = p_gl%%
   = 0

@@ -24,7 +24,7 @@ DEF FNArtificialIntelligenceLayerProcessor__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNArtificialIntelligenceLayerProcessor__m_processAt_3__pOOI(this%%, p_allBinaryLayerManager%%, p_layerInterface%%, p_index%%)
+DEF FNArtificialIntelligenceLayerProcessor__m_processAt_3__pOOI__xAllBinaryLayerManager_AllBinaryLayer_int(this%%, p_allBinaryLayerManager%%, p_layerInterface%%, p_index%%)
   LOCAL l_allBinaryLayerManager%%, l_layerInterface%%, l_index%%, l_artificialIntelligenceCompositeInterface%%, jt_0%%, jt_1%%, jt_2%%
   l_allBinaryLayerManager%% = p_allBinaryLayerManager%%
   l_layerInterface%% = p_layerInterface%%
@@ -37,7 +37,7 @@ DEF FNArtificialIntelligenceLayerProcessor__m_processAt_3__pOOI(this%%, p_allBin
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNArtificialIntelligenceLayerProcessor__m_isProcessorLayer_1__pO(this%%, p_layerInterface%%)
+DEF FNArtificialIntelligenceLayerProcessor__m_isProcessorLayer_1__pO__xAllBinaryLayer(this%%, p_layerInterface%%)
   LOCAL l_layerInterface%%
   l_layerInterface%% = p_layerInterface%%
   IF (FNjm_implmentsArtificialIntelligenceCompositeInterface_0(l_layerInterface%%) <> 0) THEN

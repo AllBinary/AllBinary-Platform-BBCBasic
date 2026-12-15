@@ -47,10 +47,12 @@ DEF FNNullGameCanvas__initFields(this%%)
   = 0
 = 0
 DEF FNNullGameCanvas__s_createNull_0
-  LOCAL jt_0%%, l_e%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%
+  LOCAL jreturn_N88555%%, jt_0%%, l_e%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%
   jv%% = FNNullGameCanvas__clinit
   REPEAT
-    = FNNullGameCanvas__new_1(FNAllBinaryGameLayerManager__s_getNullInstance_0)
+    jreturn_N88555%% = FNNullGameCanvas__new_1(FNAllBinaryGameLayerManager__s_getNullInstance_0)
+    IF (jexc%% <> 0) THEN EXIT REPEAT
+    = jreturn_N88555%%
     EXIT REPEAT
   UNTIL FALSE
   jt_0%% = (jexc%% <> 0)
@@ -146,7 +148,7 @@ DEF FNNullGameCanvas__m_unPause_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNNullGameCanvas__m_initCommands_1__pO(this%%, p_cmdListener%%)
+DEF FNNullGameCanvas__m_initCommands_1__pO__xCommandListener(this%%, p_cmdListener%%)
   LOCAL l_cmdListener%%
   l_cmdListener%% = p_cmdListener%%
   jv%% = FNjm_removeAllCommands_0(this%%)
@@ -160,7 +162,7 @@ DEF FNNullGameCanvas__m_buildGameInit_1__pZ(this%%, p_isProgress%%)
   l_isProgress%% = p_isProgress%%
   = 0
 = 0
-DEF FNNullGameCanvas__m_draw_1__pO(this%%, p_graphics%%)
+DEF FNNullGameCanvas__m_draw_1__pO__xGraphics(this%%, p_graphics%%)
   LOCAL l_graphics%%
   l_graphics%% = p_graphics%%
   = 0

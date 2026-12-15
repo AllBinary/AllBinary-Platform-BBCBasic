@@ -44,7 +44,7 @@ DEF FNOpenGLImageSpecificFactory__s_getInstance_0
   = FNOpenGLImageSpecificFactory__sget_instance
   = 0
 = 0
-DEF FNOpenGLImageSpecificFactory__m_setImageFactory_1__pO(this%%, p_imageFactory%%)
+DEF FNOpenGLImageSpecificFactory__m_setImageFactory_1__pO__xOpenGLImageFactory(this%%, p_imageFactory%%)
   LOCAL l_imageFactory%%, jt_0%%, jt_1%%, jt_2%%
   l_imageFactory%% = p_imageFactory%%
   jv%% = FNOpenGLImageSpecificFactory__uset_imageFactory(this%%, l_imageFactory%%)

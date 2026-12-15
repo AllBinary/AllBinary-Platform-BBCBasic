@@ -68,7 +68,7 @@ DEF FNBasicDecimal__m_setlong_1__pL(this%%, p_value%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNBasicDecimal__m_set_1__pO(this%%, p_bigDecimal%%)
+DEF FNBasicDecimal__m_set_1__pO__xBasicDecimal(this%%, p_bigDecimal%%)
   LOCAL l_bigDecimal%%
   l_bigDecimal%% = p_bigDecimal%%
   jv%% = FNBasicDecimal__uset_units(this%%, FNjm_getUnscaled_0(l_bigDecimal%%))
@@ -93,7 +93,7 @@ DEF FNBasicDecimal__m_addlong_1__pL(this%%, p_value%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNBasicDecimal__m_add_1__pO(this%%, p_bigDecimal%%)
+DEF FNBasicDecimal__m_add_1__pO__xBasicDecimal(this%%, p_bigDecimal%%)
   LOCAL l_bigDecimal%%
   l_bigDecimal%% = p_bigDecimal%%
   jv%% = FNBasicDecimal__uset_units(this%%, FNjladd(FNBasicDecimal__uget_units(this%%), FNjm_getUnscaled_0(l_bigDecimal%%)))
@@ -118,7 +118,7 @@ DEF FNBasicDecimal__m_subtractlong_1__pL(this%%, p_value%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNBasicDecimal__m_subtract_1__pO(this%%, p_bigDecimal%%)
+DEF FNBasicDecimal__m_subtract_1__pO__xBasicDecimal(this%%, p_bigDecimal%%)
   LOCAL l_bigDecimal%%
   l_bigDecimal%% = p_bigDecimal%%
   jv%% = FNBasicDecimal__uset_units(this%%, FNjlsub(FNBasicDecimal__uget_units(this%%), FNjm_getUnscaled_0(l_bigDecimal%%)))
@@ -143,7 +143,7 @@ DEF FNBasicDecimal__m_multiplylong_1__pL(this%%, p_value%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNBasicDecimal__m_multiply_1__pO(this%%, p_bigDecimal%%)
+DEF FNBasicDecimal__m_multiply_1__pO__xBasicDecimal(this%%, p_bigDecimal%%)
   LOCAL l_bigDecimal%%
   l_bigDecimal%% = p_bigDecimal%%
   jv%% = FNBasicDecimal__uset_units(this%%, FNjlmul(FNBasicDecimal__uget_units(this%%), FNjm_getUnscaled_0(l_bigDecimal%%)))
@@ -168,7 +168,7 @@ DEF FNBasicDecimal__m_dividelong_1__pL(this%%, p_value%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNBasicDecimal__m_divide_1__pO(this%%, p_bigDecimal%%)
+DEF FNBasicDecimal__m_divide_1__pO__xBasicDecimal(this%%, p_bigDecimal%%)
   LOCAL l_bigDecimal%%
   l_bigDecimal%% = p_bigDecimal%%
   jv%% = FNBasicDecimal__uset_units(this%%, FNjldiv(FNBasicDecimal__uget_units(this%%), FNjm_getUnscaled_0(l_bigDecimal%%)))

@@ -23,12 +23,12 @@ DEF FNCompleteMotionGestureInputEventListener__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNCompleteMotionGestureInputEventListener__m_onEvent_1__pO(this%%, p_eventObject%%)
+DEF FNCompleteMotionGestureInputEventListener__m_onEvent_1__pO__xAllBinaryEventObject(this%%, p_eventObject%%)
   LOCAL l_eventObject%%
   l_eventObject%% = p_eventObject%%
   = 0
 = 0
-DEF FNCompleteMotionGestureInputEventListener__m_onCompleteMotionGestureInputEvent_1__pO(this%%, p_completeMotionGestureInputEvent%%)
+DEF FNCompleteMotionGestureInputEventListener__m_onCompleteMotionGestureInputEvent_1__pO__xCompleteMotionGestureInputEvent(this%%, p_completeMotionGestureInputEvent%%)
   LOCAL l_completeMotionGestureInputEvent%%
   l_completeMotionGestureInputEvent%% = p_completeMotionGestureInputEvent%%
   = 0

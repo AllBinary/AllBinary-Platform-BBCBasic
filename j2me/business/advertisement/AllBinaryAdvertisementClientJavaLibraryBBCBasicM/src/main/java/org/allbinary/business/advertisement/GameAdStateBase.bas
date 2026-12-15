@@ -30,12 +30,12 @@ DEF FNGameAdStateBase__new_1(p_adConfiguration%%)
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNGameAdStateBase__m_initViewArray_1__pA(this%%, p_viewArray%%)
+DEF FNGameAdStateBase__m_initViewArray_1__pA__xAnyA(this%%, p_viewArray%%)
   LOCAL l_viewArray%%
   l_viewArray%% = p_viewArray%%
   = 0
 = 0
-DEF FNGameAdStateBase__m_onStart_1__pO(this%%, p_anyType%%)
+DEF FNGameAdStateBase__m_onStart_1__pO__xAny(this%%, p_anyType%%)
   LOCAL l_anyType%%
   l_anyType%% = p_anyType%%
   jv%% = FNjm_init_0(this%%)
@@ -61,14 +61,14 @@ DEF FNGameAdStateBase__m_show_0(this%%)
 DEF FNGameAdStateBase__m_hide_0(this%%)
   = 0
 = 0
-DEF FNGameAdStateBase__m_onEvent_1__pO(this%%, p_eventObject%%)
+DEF FNGameAdStateBase__m_onEvent_1__pO__xAllBinaryEventObject(this%%, p_eventObject%%)
   LOCAL l_eventObject%%
   l_eventObject%% = p_eventObject%%
   jv%% = FNForcedLogUtil__s_log_2__hSO(FNjgetf_PERFORMANCE_MESSAGE(FNEventStrings__s_getInstance_0), this%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNGameAdStateBase__m_processAdState_2__pOO(this%%, p_gameState%%, p_gameType%%)
+DEF FNGameAdStateBase__m_processAdState_2__pOO__xGameState_GameType(this%%, p_gameState%%, p_gameType%%)
   LOCAL l_gameState%%, l_gameType%%
   l_gameState%% = p_gameState%%
   l_gameType%% = p_gameType%%

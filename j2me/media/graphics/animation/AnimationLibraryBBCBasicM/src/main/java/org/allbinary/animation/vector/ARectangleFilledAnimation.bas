@@ -28,7 +28,7 @@ DEF FNARectangleFilledAnimation__new_0
 DEF FNARectangleFilledAnimation__m_nextFrame_0(this%%)
   = 0
 = 0
-DEF FNARectangleFilledAnimation__m_paintXY_3__pOII(this%%, p_graphics%%, p_unusedX%%, p_unusedY%%)
+DEF FNARectangleFilledAnimation__m_paintXY_3__pOII__xGraphics_int_int(this%%, p_graphics%%, p_unusedX%%, p_unusedY%%)
   LOCAL l_graphics%%, l_unusedX%%, l_unusedY%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%
   l_graphics%% = p_graphics%%
   l_unusedX%% = p_unusedX%%

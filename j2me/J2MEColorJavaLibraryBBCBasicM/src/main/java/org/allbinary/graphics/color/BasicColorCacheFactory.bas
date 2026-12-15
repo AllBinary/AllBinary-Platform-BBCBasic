@@ -43,7 +43,7 @@ DEF FNBasicColorCacheFactory__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNBasicColorCacheFactory__m_add_1__pO(this%%, p_basicDefaultColor%%)
+DEF FNBasicColorCacheFactory__m_add_1__pO__xBasicColor(this%%, p_basicDefaultColor%%)
   LOCAL l_basicDefaultColor%%, jt_0%%, jt_1%%, jt_2%%
   l_basicDefaultColor%% = p_basicDefaultColor%%
   jt_0%% = FNBasicColorCacheFactory__uget_hashtable(this%%)
@@ -53,7 +53,7 @@ DEF FNBasicColorCacheFactory__m_add_1__pO(this%%, p_basicDefaultColor%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNBasicColorCacheFactory__m_getAndOrCreate_1__pO(this%%, p_integer%%)
+DEF FNBasicColorCacheFactory__m_getAndOrCreate_1__pO__xInteger(this%%, p_integer%%)
   LOCAL l_integer%%, l_basicColor%%
   l_integer%% = p_integer%%
   l_basicColor%% = FNjm_get_1__hO__xInteger(FNBasicColorCacheFactory__uget_hashtable(this%%), l_integer%%)

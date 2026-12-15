@@ -27,7 +27,7 @@ DEF FNTextItemUserIdentifierVisitor__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNTextItemUserIdentifierVisitor__m_visit_1__pO(this%%, p_anyType%%)
+DEF FNTextItemUserIdentifierVisitor__m_visit_1__pO__xAny(this%%, p_anyType%%)
   LOCAL l_anyType%%, l_value%%, l_charValue%%, l_stringValidationUtil%%, jt_0%%, l_e%%, l_commonStrings%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%
   l_anyType%% = p_anyType%%
   l_value%% = l_anyType%%

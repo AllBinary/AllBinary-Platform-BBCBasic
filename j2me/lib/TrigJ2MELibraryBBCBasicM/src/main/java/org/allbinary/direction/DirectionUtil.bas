@@ -66,13 +66,13 @@ DEF FNDirectionUtil__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNDirectionUtil__m_getAngle_1__pO(this%%, p_direction%%)
+DEF FNDirectionUtil__m_getAngle_1__pO__xDirection(this%%, p_direction%%)
   LOCAL l_direction%%
   l_direction%% = p_direction%%
   = FNjr_aget(FNDirectionUtil__uget_directionArray2(this%%), FNjm_getValue_0(l_direction%%))
   = 0
 = 0
-DEF FNDirectionUtil__m_getFrameAngle_1__pO(this%%, p_direction%%)
+DEF FNDirectionUtil__m_getFrameAngle_1__pO__xDirection(this%%, p_direction%%)
   LOCAL l_direction%%
   l_direction%% = p_direction%%
   = FNjr_aget(FNDirectionUtil__uget_directionArray(this%%), FNjm_getValue_0(l_direction%%))

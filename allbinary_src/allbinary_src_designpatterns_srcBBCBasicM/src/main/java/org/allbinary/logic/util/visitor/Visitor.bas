@@ -37,7 +37,7 @@ DEF FNVisitor__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNVisitor__m_visit_1__pO(this%%, p_anyType%%)
+DEF FNVisitor__m_visit_1__pO__xAny(this%%, p_anyType%%)
   LOCAL l_anyType%%
   l_anyType%% = p_anyType%%
   = FNjgetf_NULL_OBJECT(FNVisitor__uget_nullUtil(this%%))

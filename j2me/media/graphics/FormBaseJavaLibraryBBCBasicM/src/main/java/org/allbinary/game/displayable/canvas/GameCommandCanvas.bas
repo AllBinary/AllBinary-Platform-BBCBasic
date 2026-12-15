@@ -104,7 +104,7 @@ DEF FNGameCommandCanvas__new_4(p_cmdListener%%, p_name%%, p_backgroundBasicColor
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNGameCommandCanvas__m_updateMeasurement_1__pO(this%%, p_graphics%%)
+DEF FNGameCommandCanvas__m_updateMeasurement_1__pO__xGraphics(this%%, p_graphics%%)
   LOCAL l_graphics%%, l_font%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%, l_rectangle%%, jt_12%%, l_e%%, jt_13%%, jt_14%%
   LOCAL jt_15%%, jt_16%%, jt_17%%, jt_18%%
   l_graphics%% = p_graphics%%
@@ -156,14 +156,14 @@ DEF FNGameCommandCanvas__m_updateMeasurement_1__pO(this%%, p_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNGameCommandCanvas__m_onEvent_1__pO(this%%, p_eventObject%%)
+DEF FNGameCommandCanvas__m_onEvent_1__pO__xAllBinaryEventObject(this%%, p_eventObject%%)
   LOCAL l_eventObject%%
   l_eventObject%% = p_eventObject%%
   jv%% = FNForcedLogUtil__s_log_2__hSO(FNjgetf_PERFORMANCE_MESSAGE(FNEventStrings__s_getInstance_0), this%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNGameCommandCanvas__m_onDisplayChangeEvent_1__pO(this%%, p_displayChangeEvent%%)
+DEF FNGameCommandCanvas__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent(this%%, p_displayChangeEvent%%)
   LOCAL l_displayChangeEvent%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%
   l_displayChangeEvent%% = p_displayChangeEvent%%
   jt_3%% = FNGameCommandCanvas__uget_logUtil(this%%)
@@ -180,7 +180,7 @@ DEF FNGameCommandCanvas__m_onDisplayChangeEvent_1__pO(this%%, p_displayChangeEve
   jv%% = FNGameCommandCanvas__uset_myFontProcessor(this%%, FNGameCommandCanvas__uget_updateMyFontProcessor(this%%))
   = 0
 = 0
-DEF FNGameCommandCanvas__m_initCommands_1__pO(this%%, p_cmdListener%%)
+DEF FNGameCommandCanvas__m_initCommands_1__pO__xCommandListener(this%%, p_cmdListener%%)
   LOCAL l_cmdListener%%
   l_cmdListener%% = p_cmdListener%%
   jv%% = FNjm_removeAllCommands_0(this%%)
@@ -445,7 +445,7 @@ DEF FNGameCommandCanvas__m_removeGameKeyEvent_3__pIIZ(this%%, p_keyCode%%, p_dev
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNGameCommandCanvas__m_paint_1__pO(this%%, p_graphics%%)
+DEF FNGameCommandCanvas__m_paint_1__pO__xGraphics(this%%, p_graphics%%)
   LOCAL l_graphics%%
   l_graphics%% = p_graphics%%
   jv%% = FNjm_process_1__hO__xGraphics(FNGameCommandCanvas__uget_myFontProcessor(this%%), l_graphics%%)
@@ -456,7 +456,7 @@ DEF FNGameCommandCanvas__m_paint_1__pO(this%%, p_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNGameCommandCanvas__m_setMenuInputProcessor_1__pO(this%%, p_menuInputProcessor%%)
+DEF FNGameCommandCanvas__m_setMenuInputProcessor_1__pO__xBasicMenuInputProcessor(this%%, p_menuInputProcessor%%)
   LOCAL l_menuInputProcessor%%
   l_menuInputProcessor%% = p_menuInputProcessor%%
   jv%% = FNGameCommandCanvas__uset_menuInputProcessor(this%%, l_menuInputProcessor%%)

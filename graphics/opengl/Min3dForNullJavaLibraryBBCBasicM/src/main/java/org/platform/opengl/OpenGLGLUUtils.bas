@@ -39,7 +39,7 @@ DEF FNOpenGLGLUUtils__s_getInstance_0
   = FNOpenGLGLUUtils__sget_instance
   = 0
 = 0
-DEF FNOpenGLGLUUtils__m_makeByteBuffer_2__pOZ(this%%, p_bmp%%, p_flip%%)
+DEF FNOpenGLGLUUtils__m_makeByteBuffer_2__pOZ__xOpenGLBitmap_boolean(this%%, p_bmp%%, p_flip%%)
   LOCAL l_bmp%%, l_flip%%
   l_bmp%% = p_bmp%%
   l_flip%% = p_flip%%

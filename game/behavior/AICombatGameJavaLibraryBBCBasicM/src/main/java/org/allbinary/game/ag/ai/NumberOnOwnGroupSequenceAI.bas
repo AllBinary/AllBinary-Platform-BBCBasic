@@ -31,7 +31,7 @@ DEF FNNumberOnOwnGroupSequenceAI__new_4(p_numberOnSameTeam%%, p_artificialIntell
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNNumberOnOwnGroupSequenceAI__m_processAI_1__pO(this%%, p_allBinaryLayerManager%%)
+DEF FNNumberOnOwnGroupSequenceAI__m_processAI_1__pO__xAllBinaryLayerManager(this%%, p_allBinaryLayerManager%%)
   LOCAL l_allBinaryLayerManager%%, l_layerInterface%%, l_index%%, l_size%%
   l_allBinaryLayerManager%% = p_allBinaryLayerManager%%
   l_layerInterface%% = FNjm_getOwnerLayerInterface_0(this%%)

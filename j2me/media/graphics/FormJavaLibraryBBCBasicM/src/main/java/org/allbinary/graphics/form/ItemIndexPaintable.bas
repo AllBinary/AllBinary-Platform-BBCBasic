@@ -39,7 +39,7 @@ DEF FNItemIndexPaintable__s_getInstance_0
   = FNItemIndexPaintable__sget_instance
   = 0
 = 0
-DEF FNItemIndexPaintable__m_paint_5__pOIOII(this%%, p_graphics%%, p_index%%, p_item%%, p_dx%%, p_dy%%)
+DEF FNItemIndexPaintable__m_paint_5__pOIOII__xGraphics_int_ABCustomItem_int_int(this%%, p_graphics%%, p_index%%, p_item%%, p_dx%%, p_dy%%)
   LOCAL l_graphics%%, l_index%%, l_item%%, l_dx%%, l_dy%%
   l_graphics%% = p_graphics%%
   l_index%% = p_index%%

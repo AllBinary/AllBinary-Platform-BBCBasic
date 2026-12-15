@@ -44,7 +44,7 @@ DEF FNDrawStringUtil__s_getInstance_0
   = FNDrawStringUtil__sget_instance
   = 0
 = 0
-DEF FNDrawStringUtil__m_drawCenterString_6__pOSIIII(this%%, p_graphics%%, p_string%%, p_offset%%, p_length%%, p_x%%, p_y%%)
+DEF FNDrawStringUtil__m_drawCenterString_6__pOSIIII__xGraphics_String_int_int_int_int(this%%, p_graphics%%, p_string%%, p_offset%%, p_length%%, p_x%%, p_y%%)
   LOCAL l_graphics%%, l_string%%, l_offset%%, l_length%%, l_x%%, l_y%%, l_width%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%, l_e%%, jt_9%%, jt_10%%
   LOCAL jt_11%%, jt_12%%
   l_graphics%% = p_graphics%%
@@ -85,8 +85,8 @@ DEF FNDrawStringUtil__m_drawCenterString_6__pOSIIII(this%%, p_graphics%%, p_stri
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNDrawStringUtil__m_drawCenterStrings_6__pOAIIII(this%%, p_graphics%%, p_stringArray%%, p_maxWidth%%, p_charHeight%%, p_x%%, p_y%%)
-  LOCAL l_graphics%%, l_stringArray%%, l_maxWidth%%, l_charHeight%%, l_x%%, l_y%%, l_extraLines%%, l_index%%, jfirst_N69122%%, l_string%%, l_width%%, l_minTotalLines%%, l_linePortion%%
+DEF FNDrawStringUtil__m_drawCenterStrings_6__pOAIIII__xGraphics_StringA_int_int_int_int(this%%, p_graphics%%, p_stringArray%%, p_maxWidth%%, p_charHeight%%, p_x%%, p_y%%)
+  LOCAL l_graphics%%, l_stringArray%%, l_maxWidth%%, l_charHeight%%, l_x%%, l_y%%, l_extraLines%%, l_index%%, jfirst_N68218%%, l_string%%, l_width%%, l_minTotalLines%%, l_linePortion%%
   LOCAL l_offset%%, l_currentLength%%, l_size%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%
   l_graphics%% = p_graphics%%
   l_stringArray%% = p_stringArray%%
@@ -96,12 +96,12 @@ DEF FNDrawStringUtil__m_drawCenterStrings_6__pOAIIII(this%%, p_graphics%%, p_str
   l_y%% = p_y%%
   l_extraLines%% = 0
   l_index%% = 0
-  jfirst_N69122%% = TRUE
+  jfirst_N68218%% = TRUE
   REPEAT
-    IF (NOT jfirst_N69122%%) THEN
+    IF (NOT jfirst_N68218%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N69122%% = FALSE
+    jfirst_N68218%% = FALSE
     IF (NOT (l_index%% < FNjr_alen(l_stringArray%%))) THEN EXIT REPEAT
     l_string%% = FNjr_aget(l_stringArray%%, l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT

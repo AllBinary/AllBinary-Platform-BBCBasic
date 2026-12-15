@@ -25,7 +25,7 @@ DEF FNAllBinarySpriteRotationAnimation__init_3(this%%, p_sprite%%, p_image%%, p_
   jt_4%% = FNAllBinarySpriteRotationAnimation__uget_angleInfo(this%%)
   jt_6%% = jt_4%%
   jt_5%% = FNjm_getFrame_0(FNAllBinarySpriteRotationAnimation__uget_sprite(this%%))
-  jv%% = FNjm_adjustAngle_1__hU(jt_6%%, jt_5%%)
+  jv%% = FNjm_adjustAngle_1__hI(jt_6%%, jt_5%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
@@ -44,7 +44,7 @@ DEF FNAllBinarySpriteRotationAnimation__m_nextRotation_0(this%%)
   jt_0%% = FNAllBinarySpriteRotationAnimation__uget_angleInfo(this%%)
   jt_2%% = jt_0%%
   jt_1%% = FNjm_getFrame_0(FNAllBinarySpriteRotationAnimation__uget_sprite(this%%))
-  jv%% = FNjm_adjustAngle_1__hU(jt_2%%, jt_1%%)
+  jv%% = FNjm_adjustAngle_1__hI(jt_2%%, jt_1%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
@@ -55,11 +55,11 @@ DEF FNAllBinarySpriteRotationAnimation__m_previousRotation_0(this%%)
   jt_0%% = FNAllBinarySpriteRotationAnimation__uget_angleInfo(this%%)
   jt_2%% = jt_0%%
   jt_1%% = FNjm_getFrame_0(FNAllBinarySpriteRotationAnimation__uget_sprite(this%%))
-  jv%% = FNjm_adjustAngle_1__hU(jt_2%%, jt_1%%)
+  jv%% = FNjm_adjustAngle_1__hI(jt_2%%, jt_1%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNAllBinarySpriteRotationAnimation__m_setFrameByDirection_1__pO(this%%, p_direction%%)
+DEF FNAllBinarySpriteRotationAnimation__m_setFrameByDirection_1__pO__xDirection(this%%, p_direction%%)
   LOCAL l_direction%%, l_angle%%
   l_direction%% = p_direction%%
   l_angle%% = FNjm_getFrameAngle_1__hO__xDirection(FNAllBinarySpriteRotationAnimation__uget_directionUtil(this%%), l_direction%%)
@@ -68,7 +68,7 @@ DEF FNAllBinarySpriteRotationAnimation__m_setFrameByDirection_1__pO(this%%, p_di
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNAllBinarySpriteRotationAnimation__m_setFrameToAngle_1__pO(this%%, p_angle%%)
+DEF FNAllBinarySpriteRotationAnimation__m_setFrameToAngle_1__pO__xAngle(this%%, p_angle%%)
   LOCAL l_angle%%
   l_angle%% = p_angle%%
   jv%% = FNjm_adjustFrameToAngle_1__hO__xAngle(this%%, l_angle%%)
@@ -84,7 +84,7 @@ DEF FNAllBinarySpriteRotationAnimation__m_setFrame_1__pI(this%%, p_index%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNAllBinarySpriteRotationAnimation__m_adjustFrameToAngle_1__pO(this%%, p_angle%%)
+DEF FNAllBinarySpriteRotationAnimation__m_adjustFrameToAngle_1__pO__xAngle(this%%, p_angle%%)
   LOCAL l_angle%%
   l_angle%% = p_angle%%
   jv%% = FNjm_adjustFrame_1__hI(this%%, FNjm_getValue_0(l_angle%%))

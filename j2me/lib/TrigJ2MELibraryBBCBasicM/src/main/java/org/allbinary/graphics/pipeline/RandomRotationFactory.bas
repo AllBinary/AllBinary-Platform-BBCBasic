@@ -44,7 +44,7 @@ DEF FNRandomRotationFactory__s_getInstance_0
   = FNRandomRotationFactory__sget_instance
   = 0
 = 0
-DEF FNRandomRotationFactory__m_getInstanceList_2__pOI(this%%, p_vector%%, p_howMuch%%)
+DEF FNRandomRotationFactory__m_getInstanceList_2__pOI__xBasicArrayList_int(this%%, p_vector%%, p_howMuch%%)
   LOCAL l_vector%%, l_howMuch%%, l_graphicsPipe%%, jt_0%%, jt_1%%
   l_vector%% = p_vector%%
   l_howMuch%% = p_howMuch%%
@@ -54,7 +54,7 @@ DEF FNRandomRotationFactory__m_getInstanceList_2__pOI(this%%, p_vector%%, p_howM
   IF (jexc%% <> 0) THEN = 0
   jt_1%% = l_graphicsPipe%%
   jt_0%% = FNjm_getAt_1__hI(FNRandomRotationFactory__uget_angleFactory(this%%), FNjm_getNextRandomAngle_1__hI(this%%, l_howMuch%%))
-  jv%% = FNjm_rotateToAngle_1__hU(jt_1%%, jt_0%%)
+  jv%% = FNjm_rotateToAngle_1__hU__xAngle(jt_1%%, jt_0%%)
   IF (jexc%% <> 0) THEN = 0
   = FNjm_getMatrix_0(l_graphicsPipe%%)
   = 0

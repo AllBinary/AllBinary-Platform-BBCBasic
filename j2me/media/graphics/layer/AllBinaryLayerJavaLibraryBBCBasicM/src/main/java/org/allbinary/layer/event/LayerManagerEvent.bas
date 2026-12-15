@@ -35,7 +35,7 @@ DEF FNLayerManagerEvent__m_getLayerInterface_0(this%%)
   = FNLayerManagerEvent__uget_layerInterface(this%%)
   = 0
 = 0
-DEF FNLayerManagerEvent__m_setLayerInterface_1__pO(this%%, p_layerInterface%%)
+DEF FNLayerManagerEvent__m_setLayerInterface_1__pO__xAllBinaryLayer(this%%, p_layerInterface%%)
   LOCAL l_layerInterface%%
   l_layerInterface%% = p_layerInterface%%
   jv%% = FNLayerManagerEvent__uset_layerInterface(this%%, l_layerInterface%%)

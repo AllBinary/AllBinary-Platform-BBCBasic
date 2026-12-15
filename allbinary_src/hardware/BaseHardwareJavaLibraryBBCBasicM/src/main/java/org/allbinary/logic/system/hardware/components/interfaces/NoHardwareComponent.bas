@@ -39,7 +39,7 @@ DEF FNNoHardwareComponent__s_getInstance_0
   = FNNoHardwareComponent__sget_instance
   = 0
 = 0
-DEF FNNoHardwareComponent__m_compareTo_1__pO(this%%, p_componentInterface%%)
+DEF FNNoHardwareComponent__m_compareTo_1__pO__xHardwareComponentInterface(this%%, p_componentInterface%%)
   LOCAL l_componentInterface%%
   l_componentInterface%% = p_componentInterface%%
   IF (this%% = l_componentInterface%%) THEN = 1

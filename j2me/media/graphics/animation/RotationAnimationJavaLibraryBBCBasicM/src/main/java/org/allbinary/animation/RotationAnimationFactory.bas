@@ -48,10 +48,10 @@ DEF FNRotationAnimationFactory__m_getInstance_1__pI(this%%, p_instanceId%%)
   jt_1%% = FNRotationAnimationFactory__uget_totalAngle(this%%)
   jt_4%% = jt_1%%
   jt_2%% = FNAnimationBehavior__s_getInstance_0
-  = FNNullRotationAnimation__s_createTotalAngle_3__hUIU(jt_3%%, jt_4%%, jt_2%%)
+  = FNNullRotationAnimation__s_createTotalAngle_3__hUIU__xAngleInfo_short_AnimationBehavior(jt_3%%, jt_4%%, jt_2%%)
   = 0
 = 0
-DEF FNRotationAnimationFactory__m_getInstanceAnimation_1__pO(this%%, p_animationInterface%%)
+DEF FNRotationAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation(this%%, p_animationInterface%%)
   LOCAL l_animationInterface%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%
   l_animationInterface%% = p_animationInterface%%
   jt_0%% = FNAngleInfo__s_getInstance_1__hI(FNRotationAnimationFactory__uget_angleIncrement(this%%))
@@ -59,10 +59,10 @@ DEF FNRotationAnimationFactory__m_getInstanceAnimation_1__pO(this%%, p_animation
   jt_1%% = FNRotationAnimationFactory__uget_totalAngle(this%%)
   jt_4%% = jt_1%%
   jt_2%% = FNAnimationBehavior__s_getInstance_0
-  = FNNullRotationAnimation__s_createTotalAngle_3__hUIU(jt_3%%, jt_4%%, jt_2%%)
+  = FNNullRotationAnimation__s_createTotalAngle_3__hUIU__xAngleInfo_short_AnimationBehavior(jt_3%%, jt_4%%, jt_2%%)
   = 0
 = 0
-DEF FNRotationAnimationFactory__m_setInitialScale_1__pO(this%%, p_scaleProperties%%)
+DEF FNRotationAnimationFactory__m_setInitialScale_1__pO__xScaleProperties(this%%, p_scaleProperties%%)
   LOCAL l_scaleProperties%%
   l_scaleProperties%% = p_scaleProperties%%
   = 0

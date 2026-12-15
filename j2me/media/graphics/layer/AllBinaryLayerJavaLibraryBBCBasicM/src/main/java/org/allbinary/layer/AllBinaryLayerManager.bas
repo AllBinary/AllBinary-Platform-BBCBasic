@@ -42,22 +42,22 @@ DEF FNAllBinaryLayerManager__m_getLayerProcessorArray_0(this%%)
   = FNAllBinaryLayerManager__uget_basicLayerProcessorArray(this%%)
   = 0
 = 0
-DEF FNAllBinaryLayerManager__m_setLayerProcessorArray_1__pA(this%%, p_layerProcessorArray%%)
+DEF FNAllBinaryLayerManager__m_setLayerProcessorArray_1__pA__xLayerProcessorA(this%%, p_layerProcessorArray%%)
   LOCAL l_layerProcessorArray%%
   l_layerProcessorArray%% = p_layerProcessorArray%%
   jv%% = FNAllBinaryLayerManager__uset_basicLayerProcessorArray(this%%, l_layerProcessorArray%%)
   = 0
 = 0
 DEF FNAllBinaryLayerManager__m_log_0(this%%)
-  LOCAL l_size%%, l_index%%, jfirst_N70023%%, l_layerProcessorInterface%%
+  LOCAL l_size%%, l_index%%, jfirst_N71944%%, l_layerProcessorInterface%%
   l_size%% = FNjr_alen(FNAllBinaryLayerManager__uget_basicLayerProcessorArray(this%%))
   l_index%% = 0
-  jfirst_N70023%% = TRUE
+  jfirst_N71944%% = TRUE
   REPEAT
-    IF (NOT jfirst_N70023%%) THEN
+    IF (NOT jfirst_N71944%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N70023%% = FALSE
+    jfirst_N71944%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     l_layerProcessorInterface%% = FNjr_aget(FNAllBinaryLayerManager__uget_basicLayerProcessorArray(this%%), l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -65,7 +65,7 @@ DEF FNAllBinaryLayerManager__m_log_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNAllBinaryLayerManager__m_append_1__pO(this%%, p_layerInterface%%)
+DEF FNAllBinaryLayerManager__m_append_1__pO__xAllBinaryLayer(this%%, p_layerInterface%%)
   LOCAL l_layerInterface%%
   l_layerInterface%% = p_layerInterface%%
   IF ((((FNjm_contains_1__hO__xAllBinaryLayer(this%%, l_layerInterface%%) <> 0) = 0) AND 1) <> 0) THEN
@@ -76,7 +76,7 @@ DEF FNAllBinaryLayerManager__m_append_1__pO(this%%, p_layerInterface%%)
   ENDIF
   = 0
 = 0
-DEF FNAllBinaryLayerManager__m_appendAt_2__pOI(this%%, p_layerInterface%%, p_index%%)
+DEF FNAllBinaryLayerManager__m_appendAt_2__pOI__xAllBinaryLayer_int(this%%, p_layerInterface%%, p_index%%)
   LOCAL l_layerInterface%%, l_index%%
   l_layerInterface%% = p_layerInterface%%
   l_index%% = p_index%%
@@ -88,8 +88,8 @@ DEF FNAllBinaryLayerManager__m_appendAt_2__pOI(this%%, p_layerInterface%%, p_ind
   ENDIF
   = 0
 = 0
-DEF FNAllBinaryLayerManager__m_appendProcessors_1__pO(this%%, p_layerInterface%%)
-  LOCAL l_layerInterface%%, l_layerProcessorInterface%%, l_index%%, jfirst_N70634%%
+DEF FNAllBinaryLayerManager__m_appendProcessors_1__pO__xAllBinaryLayer(this%%, p_layerInterface%%)
+  LOCAL l_layerInterface%%, l_layerProcessorInterface%%, l_index%%, jfirst_N72555%%
   l_layerInterface%% = p_layerInterface%%
   jv%% = FNjm_setLayerInterface_1__hO__xAllBinaryLayer(FNAllBinaryLayerManager__uget_createLayerManagerEvent(this%%), l_layerInterface%%)
   IF (jexc%% <> 0) THEN = 0
@@ -97,9 +97,9 @@ DEF FNAllBinaryLayerManager__m_appendProcessors_1__pO(this%%, p_layerInterface%%
   IF (jexc%% <> 0) THEN = 0
   l_layerProcessorInterface%% = 0
   l_index%% = FNjr_alen(FNAllBinaryLayerManager__uget_basicLayerProcessorArray(this%%))
-  jfirst_N70634%% = TRUE
+  jfirst_N72555%% = TRUE
   REPEAT
-    jfirst_N70634%% = FALSE
+    jfirst_N72555%% = FALSE
     l_index%% = FNji(l_index%% - 1)
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
     l_layerProcessorInterface%% = FNjr_aget(FNAllBinaryLayerManager__uget_basicLayerProcessorArray(this%%), l_index%%)
@@ -112,8 +112,8 @@ DEF FNAllBinaryLayerManager__m_appendProcessors_1__pO(this%%, p_layerInterface%%
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNAllBinaryLayerManager__m_remove_1__pO(this%%, p_layerInterface%%)
-  LOCAL l_layerInterface%%, jt_0%%, jt_1%%, jt_2%%, l_layerProcessorInterface%%, l_index%%, jfirst_N71002%%
+DEF FNAllBinaryLayerManager__m_remove_1__pO__xAllBinaryLayer(this%%, p_layerInterface%%)
+  LOCAL l_layerInterface%%, jt_0%%, jt_1%%, jt_2%%, l_layerProcessorInterface%%, l_index%%, jfirst_N72923%%
   l_layerInterface%% = p_layerInterface%%
   jv%% = FNjm_setLayerInterface_1__hO__xAllBinaryLayer(FNAllBinaryLayerManager__uget_deleteLayerManagerEvent(this%%), l_layerInterface%%)
   IF (jexc%% <> 0) THEN = 0
@@ -124,9 +124,9 @@ DEF FNAllBinaryLayerManager__m_remove_1__pO(this%%, p_layerInterface%%)
   IF (jexc%% <> 0) THEN = 0
   l_layerProcessorInterface%% = 0
   l_index%% = FNjr_alen(FNAllBinaryLayerManager__uget_basicLayerProcessorArray(this%%))
-  jfirst_N71002%% = TRUE
+  jfirst_N72923%% = TRUE
   REPEAT
-    jfirst_N71002%% = FALSE
+    jfirst_N72923%% = FALSE
     l_index%% = FNji(l_index%% - 1)
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
     l_layerProcessorInterface%% = FNjr_aget(FNAllBinaryLayerManager__uget_basicLayerProcessorArray(this%%), l_index%%)
@@ -140,16 +140,16 @@ DEF FNAllBinaryLayerManager__m_remove_1__pO(this%%, p_layerInterface%%)
   = 0
 = 0
 DEF FNAllBinaryLayerManager__m_process_0(this%%)
-  LOCAL l_layerProcessorInterface%%, l_size%%, l_index%%, jfirst_N71332%%
+  LOCAL l_layerProcessorInterface%%, l_size%%, l_index%%, jfirst_N73253%%
   l_layerProcessorInterface%% = 0
   l_size%% = FNjr_alen(FNAllBinaryLayerManager__uget_basicLayerProcessorArray(this%%))
   l_index%% = 0
-  jfirst_N71332%% = TRUE
+  jfirst_N73253%% = TRUE
   REPEAT
-    IF (NOT jfirst_N71332%%) THEN
+    IF (NOT jfirst_N73253%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N71332%% = FALSE
+    jfirst_N73253%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     l_layerProcessorInterface%% = FNjr_aget(FNAllBinaryLayerManager__uget_basicLayerProcessorArray(this%%), l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -160,16 +160,16 @@ DEF FNAllBinaryLayerManager__m_process_0(this%%)
   = 0
 = 0
 DEF FNAllBinaryLayerManager__m_cleanup_0(this%%)
-  LOCAL l_layerProcessorInterface%%, l_size%%, l_index%%, jfirst_N71589%%
+  LOCAL l_layerProcessorInterface%%, l_size%%, l_index%%, jfirst_N73510%%
   l_layerProcessorInterface%% = 0
   l_size%% = FNjr_alen(FNAllBinaryLayerManager__uget_basicLayerProcessorArray(this%%))
   l_index%% = 0
-  jfirst_N71589%% = TRUE
+  jfirst_N73510%% = TRUE
   REPEAT
-    IF (NOT jfirst_N71589%%) THEN
+    IF (NOT jfirst_N73510%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N71589%% = FALSE
+    jfirst_N73510%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     l_layerProcessorInterface%% = FNjr_aget(FNAllBinaryLayerManager__uget_basicLayerProcessorArray(this%%), l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT

@@ -44,7 +44,7 @@ DEF FNShaderUpdater__s_getInstance_0
   = FNShaderUpdater__sget_instance
   = 0
 = 0
-DEF FNShaderUpdater__m_onSurfaceCreated_2__pOO(this%%, p_gl%%, p_eglConfig%%)
+DEF FNShaderUpdater__m_onSurfaceCreated_2__pOO__xGL10_EGLConfig(this%%, p_gl%%, p_eglConfig%%)
   LOCAL l_gl%%, l_eglConfig%%
   l_gl%% = p_gl%%
   l_eglConfig%% = p_eglConfig%%

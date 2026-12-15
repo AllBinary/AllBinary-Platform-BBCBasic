@@ -30,7 +30,7 @@ DEF FNBasicTouchButtonsBuilder__m_getList_0(this%%)
   LOCAL jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, l_list%%, l_commonButtons%%, l_touchButtonLocationHelper%%, l_basicTouchButtonCellPositionFactory%%, jt_6%%, jt_7%%
   LOCAL jt_8%%, jt_9%%, jt_10%%, jt_11%%, jt_12%%, jt_13%%, jt_14%%, jt_15%%, jt_16%%, l_UP%%, jt_17%%, jt_18%%, jt_19%%, jt_20%%, jt_21%%, jt_22%%, jt_23%%, jt_24%%, jt_25%%
   LOCAL jt_26%%, jt_27%%, l_DOWN%%, jt_28%%, jt_29%%, jt_30%%, jt_31%%, jt_32%%, jt_33%%, jt_34%%, jt_35%%, jt_36%%, jt_37%%, jt_38%%, l_LEFT%%, jt_39%%, jt_40%%, jt_41%%
-  LOCAL jt_42%%, jt_43%%, jt_44%%, jt_45%%, jt_46%%, jt_47%%, jt_48%%, jt_49%%, l_RIGHT%%, jt_50%%, l_e%%, jt_51%%, jt_52%%, jt_53%%, jt_54%%, jt_55%%, jt_56%%
+  LOCAL jt_42%%, jt_43%%, jt_44%%, jt_45%%, jt_46%%, jt_47%%, jt_48%%, jt_49%%, l_RIGHT%%, jreturn_N69073%%, jt_50%%, l_e%%, jt_51%%, jt_52%%, jt_53%%, jt_54%%, jt_55%%, jt_56%%
   REPEAT
     jt_0%% = FNBasicTouchButtonsBuilder__uget_logUtil(this%%)
     jt_3%% = jt_0%%
@@ -108,7 +108,9 @@ DEF FNBasicTouchButtonsBuilder__m_getList_0(this%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     jv%% = FNjm_add_1__hO__xTouchButton(l_list%%, l_DOWN%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
-    = l_list%%
+    jreturn_N69073%% = l_list%%
+    IF (jexc%% <> 0) THEN EXIT REPEAT
+    = jreturn_N69073%%
     EXIT REPEAT
   UNTIL FALSE
   jt_50%% = (jexc%% <> 0)

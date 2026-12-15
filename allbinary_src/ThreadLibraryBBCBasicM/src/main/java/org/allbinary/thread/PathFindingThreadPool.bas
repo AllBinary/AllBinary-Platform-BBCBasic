@@ -44,26 +44,26 @@ DEF FNPathFindingThreadPool__new_3(p_poolName%%, p_numThreads%%, p_priority%%)
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNPathFindingThreadPool__m_runTaskWithPriority_1__pO(this%%, p_task%%)
+DEF FNPathFindingThreadPool__m_runTaskWithPriority_1__pO__xPriorityRunnable(this%%, p_task%%)
   LOCAL l_task%%
   l_task%% = p_task%%
   jv%% = FNThreadPool__m_runTaskWithPriority_1__hO__xPriorityRunnable(this%%, l_task%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNPathFindingThreadPool__m_runTask_1__pO(this%%, p_task%%)
+DEF FNPathFindingThreadPool__m_runTask_1__pO__xRunnable(this%%, p_task%%)
   LOCAL l_task%%
   l_task%% = p_task%%
   jv%% = FNThreadPool__m_runTask_1__hO__xRunnable(this%%, l_task%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNPathFindingThreadPool__m_startTask_1__pO(this%%, p_task%%)
+DEF FNPathFindingThreadPool__m_startTask_1__pO__xRunnable(this%%, p_task%%)
   LOCAL l_task%%
   l_task%% = p_task%%
   = 0
 = 0
-DEF FNPathFindingThreadPool__m_completedTask_1__pO(this%%, p_task%%)
+DEF FNPathFindingThreadPool__m_completedTask_1__pO__xRunnable(this%%, p_task%%)
   LOCAL l_task%%
   l_task%% = p_task%%
   = 0

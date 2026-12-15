@@ -56,7 +56,7 @@ DEF FNEndGameProcessor__m_process_0(this%%)
           jt_6%% = FNEndGameProcessor__uget_gameCanvas(this%%)
           jt_8%% = jt_6%%
           jt_7%% = FNjm_getRealHighScoresPaintable_0(FNEndGameProcessor__uget_gameCanvas(this%%))
-          jv%% = FNjm_setHighScoresPaintable_1__hU(jt_8%%, jt_7%%)
+          jv%% = FNjm_setHighScoresPaintable_1__hU__xHighScoresPaintable(jt_8%%, jt_7%%)
           IF (jexc%% <> 0) THEN = 0
         ENDIF
       ELSE
@@ -69,7 +69,7 @@ DEF FNEndGameProcessor__m_process_0(this%%)
           jt_13%% = FNjgetf_SHOW_END_RESULT_GAME_STATE(FNEndGameProcessor__uget_gameStateFactory(this%%))
           jv%% = FNjm_setGameState_1__hU(jt_14%%, jt_13%%)
           IF (jexc%% <> 0) THEN = 0
-          jv%% = FNjm_setHighScoresPaintable_1__hU(FNEndGameProcessor__uget_gameCanvas(this%%), FNNullPaintable__s_getInstance_0)
+          jv%% = FNjm_setHighScoresPaintable_1__hU__xPaintable(FNEndGameProcessor__uget_gameCanvas(this%%), FNNullPaintable__s_getInstance_0)
           IF (jexc%% <> 0) THEN = 0
         ENDIF
       ENDIF

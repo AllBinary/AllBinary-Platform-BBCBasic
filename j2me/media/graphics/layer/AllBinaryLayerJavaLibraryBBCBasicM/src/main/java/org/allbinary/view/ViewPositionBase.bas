@@ -51,7 +51,7 @@ DEF FNViewPositionBase__m_getZ2_0(this%%)
   = FNjm_getZ_0(this%%)
   = 0
 = 0
-DEF FNViewPositionBase__m_setAllbinaryLayer_1__pO(this%%, p_allbinaryLayer%%)
+DEF FNViewPositionBase__m_setAllbinaryLayer_1__pO__xAny(this%%, p_allbinaryLayer%%)
   LOCAL l_allbinaryLayer%%
   l_allbinaryLayer%% = p_allbinaryLayer%%
   = 0

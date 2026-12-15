@@ -59,7 +59,7 @@ DEF FNHudGraphicsPosition__m_getPoint_0(this%%)
   = FNHudGraphicsPosition__uget_point(this%%)
   = 0
 = 0
-DEF FNHudGraphicsPosition__m_setPoint_1__pO(this%%, p_point%%)
+DEF FNHudGraphicsPosition__m_setPoint_1__pO__xGPoint(this%%, p_point%%)
   LOCAL l_point%%
   l_point%% = p_point%%
   jv%% = FNHudGraphicsPosition__uset_point(this%%, l_point%%)

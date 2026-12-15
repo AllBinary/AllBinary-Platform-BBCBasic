@@ -26,7 +26,7 @@ DEF FNAllBinaryRendererBase3__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNAllBinaryRendererBase3__m_update_1__pO(this%%, p_gl%%)
+DEF FNAllBinaryRendererBase3__m_update_1__pO__xGL10(this%%, p_gl%%)
   LOCAL l_gl%%, l_openGLESImage%%
   l_gl%% = p_gl%%
   WHILE (FNjm_size_0(FNAllBinaryRendererBase3__uget_list(this%%)) > 0)
@@ -40,7 +40,7 @@ DEF FNAllBinaryRendererBase3__m_update_1__pO(this%%, p_gl%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNAllBinaryRendererBase3__m_add_1__pO(this%%, p_image%%)
+DEF FNAllBinaryRendererBase3__m_add_1__pO__xImage(this%%, p_image%%)
   LOCAL l_image%%
   l_image%% = p_image%%
   jv%% = FNjm_add_1__hO__xImage(FNAllBinaryRendererBase3__uget_list(this%%), l_image%%)

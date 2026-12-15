@@ -18,9 +18,9 @@ DEF FNGameConfigurationGauge__init_1(this%%, p_gameConfiguration%%)
   jt_5%% = jt_0%%
   jt_1%% = FNjm_booleanValue_0(FNjm_isModifiable_0(l_gameConfiguration%%))
   jt_6%% = jt_1%%
-  jt_2%% = FNji((FNjm_intValue_0(FNjm_getMaxValue_0(l_gameConfiguration%%)) - FNjm_intValue_0(FNjm_getMinValue_0(l_gameConfiguration%%))))
+  jt_2%% = FNjlsub(FNjm_intValue_0(FNjm_getMaxValue_0(l_gameConfiguration%%)), FNjm_intValue_0(FNjm_getMinValue_0(l_gameConfiguration%%)))
   jt_7%% = jt_2%%
-  jt_3%% = FNji((FNjm_intValue_0(FNjm_getValue_0(l_gameConfiguration%%)) - FNjm_intValue_0(FNjm_getMinValue_0(l_gameConfiguration%%))))
+  jt_3%% = FNjlsub(FNjm_intValue_0(FNjm_getValue_0(l_gameConfiguration%%)), FNjm_intValue_0(FNjm_getMinValue_0(l_gameConfiguration%%)))
   jv%% = FNGauge__init_4(jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_3%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNGameConfigurationGauge__initFields(this%%)

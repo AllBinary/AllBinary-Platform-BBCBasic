@@ -39,7 +39,7 @@ DEF FNNullOutputStream__m_write_1__pI(this%%, p_b%%)
   l_b%% = p_b%%
   = 0
 = 0
-DEF FNNullOutputStream__m_write_3__pAII(this%%, p_b%%, p_off%%, p_len%%)
+DEF FNNullOutputStream__m_write_3__pAII__xbyteA_int_int(this%%, p_b%%, p_off%%, p_len%%)
   LOCAL l_b%%, l_off%%, l_len%%
   l_b%% = p_b%%
   l_off%% = p_off%%

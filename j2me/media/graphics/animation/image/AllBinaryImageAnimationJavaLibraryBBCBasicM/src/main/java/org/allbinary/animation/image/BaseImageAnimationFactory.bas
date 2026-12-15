@@ -71,7 +71,7 @@ DEF FNBaseImageAnimationFactory__m_getSequenceArray_0(this%%)
   = FNBaseImageAnimationFactory__uget_sequenceArray(this%%)
   = 0
 = 0
-DEF FNBaseImageAnimationFactory__m_setInitialScale_1__pO(this%%, p_scaleProperties%%)
+DEF FNBaseImageAnimationFactory__m_setInitialScale_1__pO__xScaleProperties(this%%, p_scaleProperties%%)
   LOCAL l_scaleProperties%%, jt_0#, jt_1#, jt_2#, jt_3%%, jt_4#, jt_5#, jt_6#, jt_7%%
   l_scaleProperties%% = p_scaleProperties%%
   jv%% = FNBaseImageAnimationFactory__uset_scaleProperties(this%%, l_scaleProperties%%)

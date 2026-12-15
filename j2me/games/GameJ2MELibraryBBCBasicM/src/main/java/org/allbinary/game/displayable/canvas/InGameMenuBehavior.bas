@@ -39,7 +39,7 @@ DEF FNInGameMenuBehavior__s_getInstance_0
   = FNInGameMenuBehavior__sget_instanceC
   = 0
 = 0
-DEF FNInGameMenuBehavior__m_onDisplayChangeEvent_2__pOO(this%%, p_allBinaryGameCanvas%%, p_displayChangeEvent%%)
+DEF FNInGameMenuBehavior__m_onDisplayChangeEvent_2__pOO__xAllBinaryGameCanvas_DisplayChangeEvent(this%%, p_allBinaryGameCanvas%%, p_displayChangeEvent%%)
   LOCAL l_allBinaryGameCanvas%%, l_displayChangeEvent%%
   l_allBinaryGameCanvas%% = p_allBinaryGameCanvas%%
   l_displayChangeEvent%% = p_displayChangeEvent%%
@@ -47,35 +47,35 @@ DEF FNInGameMenuBehavior__m_onDisplayChangeEvent_2__pOO(this%%, p_allBinaryGameC
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNInGameMenuBehavior__m_initSpecialPaint_1__pO(this%%, p_allBinaryGameCanvas%%)
+DEF FNInGameMenuBehavior__m_initSpecialPaint_1__pO__xAllBinaryGameCanvas(this%%, p_allBinaryGameCanvas%%)
   LOCAL l_allBinaryGameCanvas%%
   l_allBinaryGameCanvas%% = p_allBinaryGameCanvas%%
   jv%% = FNjm_setNonBotPaintableP_1__hO__xGameCanvasNonBotPaintable(l_allBinaryGameCanvas%%, FNGameCanvasNonBotPaintable__new_1(l_allBinaryGameCanvas%%))
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNInGameMenuBehavior__m_initMenu_1__pO(this%%, p_allBinaryGameCanvas%%)
+DEF FNInGameMenuBehavior__m_initMenu_1__pO__xAllBinaryGameCanvas(this%%, p_allBinaryGameCanvas%%)
   LOCAL l_allBinaryGameCanvas%%
   l_allBinaryGameCanvas%% = p_allBinaryGameCanvas%%
   jv%% = FNjm_initMenu2_0(l_allBinaryGameCanvas%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNInGameMenuBehavior__m_updateMenu_1__pO(this%%, p_allBinaryGameCanvas%%)
+DEF FNInGameMenuBehavior__m_updateMenu_1__pO__xAllBinaryGameCanvas(this%%, p_allBinaryGameCanvas%%)
   LOCAL l_allBinaryGameCanvas%%
   l_allBinaryGameCanvas%% = p_allBinaryGameCanvas%%
   jv%% = FNjm_initMenu2_0(l_allBinaryGameCanvas%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNInGameMenuBehavior__m_popupMenu_1__pO(this%%, p_allBinaryGameCanvas%%)
+DEF FNInGameMenuBehavior__m_popupMenu_1__pO__xAllBinaryGameCanvas(this%%, p_allBinaryGameCanvas%%)
   LOCAL l_allBinaryGameCanvas%%
   l_allBinaryGameCanvas%% = p_allBinaryGameCanvas%%
   jv%% = FNjm_popupMenu2_0(l_allBinaryGameCanvas%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNInGameMenuBehavior__m_closeMenu_1__pO(this%%, p_allBinaryGameCanvas%%)
+DEF FNInGameMenuBehavior__m_closeMenu_1__pO__xAllBinaryGameCanvas(this%%, p_allBinaryGameCanvas%%)
   LOCAL l_allBinaryGameCanvas%%
   l_allBinaryGameCanvas%% = p_allBinaryGameCanvas%%
   jv%% = FNjm_closeMenu2_0(l_allBinaryGameCanvas%%)

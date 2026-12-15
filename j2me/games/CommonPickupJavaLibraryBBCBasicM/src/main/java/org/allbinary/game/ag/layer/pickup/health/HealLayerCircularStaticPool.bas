@@ -31,7 +31,7 @@ DEF FNHealLayerCircularStaticPool__new_2(p_allbinaryLayerFactoryInterface%%, p_t
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNHealLayerCircularStaticPool__m_visit_1__pO(this%%, p_sourceLayerInterface%%)
+DEF FNHealLayerCircularStaticPool__m_visit_1__pO__xAllBinaryLayer(this%%, p_sourceLayerInterface%%)
   LOCAL l_sourceLayerInterface%%, l_healLayer%%, l_healthInterfaceCompositeInterface%%, l_healthInterface%%
   l_sourceLayerInterface%% = p_sourceLayerInterface%%
   l_healLayer%% = FNjm_getNextInstance_0(this%%)

@@ -41,13 +41,13 @@ DEF FNDestroyedEvent__m_getLayerInterface_0(this%%)
   = FNDestroyedEvent__uget_allBinaryLayerInterface(this%%)
   = 0
 = 0
-DEF FNDestroyedEvent__m_setAllBinaryGameCanvas_1__pO(this%%, p_allBinaryGameCanvas%%)
+DEF FNDestroyedEvent__m_setAllBinaryGameCanvas_1__pO__xAllBinaryGameCanvas(this%%, p_allBinaryGameCanvas%%)
   LOCAL l_allBinaryGameCanvas%%
   l_allBinaryGameCanvas%% = p_allBinaryGameCanvas%%
   jv%% = FNDestroyedEvent__uset_allBinaryGameCanvas(this%%, l_allBinaryGameCanvas%%)
   = 0
 = 0
-DEF FNDestroyedEvent__m_setLayerInterfaceForCircularStaticPool_1__pO(this%%, p_allBinaryLayerInterface%%)
+DEF FNDestroyedEvent__m_setLayerInterfaceForCircularStaticPool_1__pO__xAllBinaryLayer(this%%, p_allBinaryLayerInterface%%)
   LOCAL l_allBinaryLayerInterface%%
   l_allBinaryLayerInterface%% = p_allBinaryLayerInterface%%
   jv%% = FNDestroyedEvent__uset_allBinaryLayerInterface(this%%, l_allBinaryLayerInterface%%)

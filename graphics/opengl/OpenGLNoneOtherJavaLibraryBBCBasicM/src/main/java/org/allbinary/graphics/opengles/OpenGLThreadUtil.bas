@@ -39,7 +39,7 @@ DEF FNOpenGLThreadUtil__s_getInstance_0
   = FNOpenGLThreadUtil__sget_instance
   = 0
 = 0
-DEF FNOpenGLThreadUtil__m_set_1__pO(this%%, p_glSurfaceView%%)
+DEF FNOpenGLThreadUtil__m_set_1__pO__xAny(this%%, p_glSurfaceView%%)
   LOCAL l_glSurfaceView%%
   l_glSurfaceView%% = p_glSurfaceView%%
   = 0

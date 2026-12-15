@@ -54,7 +54,7 @@ DEF FNLicenseInitInfoUtil__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNLicenseInitInfoUtil__m_write_1__pO(this%%, p_initData%%)
+DEF FNLicenseInitInfoUtil__m_write_1__pO__xLicenseInitInfo(this%%, p_initData%%)
   LOCAL l_initData%%
   l_initData%% = p_initData%%
   = 0

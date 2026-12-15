@@ -53,7 +53,7 @@ DEF FNImageFactory__m_createImage_3__pSII(this%%, p_caller%%, p_width%%, p_heigh
   = FNjm_createImageWH_2__hII(FNMIDPUtil__s_getInstance_0, l_width%%, l_height%%)
   = 0
 = 0
-DEF FNImageFactory__m_createImageFromInputStream_2__pOO(this%%, p_key%%, p_inputStream%%)
+DEF FNImageFactory__m_createImageFromInputStream_2__pOO__xAny_InputStream(this%%, p_key%%, p_inputStream%%)
   LOCAL l_key%%, l_inputStream%%, l_image%%
   l_key%% = p_key%%
   l_inputStream%% = p_inputStream%%
@@ -62,7 +62,7 @@ DEF FNImageFactory__m_createImageFromInputStream_2__pOO(this%%, p_key%%, p_input
   = l_image%%
   = 0
 = 0
-DEF FNImageFactory__m_createImageFromInputStream_1__pO(this%%, p_inputStream%%)
+DEF FNImageFactory__m_createImageFromInputStream_1__pO__xInputStream(this%%, p_inputStream%%)
   LOCAL l_inputStream%%
   l_inputStream%% = p_inputStream%%
   = FNjm_createImageFromInputStream_1__hO__xInputStream(FNMIDPUtil__s_getInstance_0, l_inputStream%%)

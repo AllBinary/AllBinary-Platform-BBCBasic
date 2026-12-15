@@ -40,7 +40,7 @@ DEF FNSWTRunnableProcessor__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNSWTRunnableProcessor__m_process_1__pO(this%%, p_display%%)
+DEF FNSWTRunnableProcessor__m_process_1__pO__xEclipseDisplay(this%%, p_display%%)
   LOCAL l_display%%
   l_display%% = p_display%%
   jv%% = FNjm_run_0(FNSWTRunnableProcessor__uget_runnable(this%%))

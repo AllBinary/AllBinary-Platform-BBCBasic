@@ -47,14 +47,14 @@ DEF FNIconLayer__new_3(p_animationInterface%%, p_width%%, p_height%%)
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNIconLayer__m_paint_1__pO(this%%, p_graphics%%)
+DEF FNIconLayer__m_paint_1__pO__xGraphics(this%%, p_graphics%%)
   LOCAL l_graphics%%
   l_graphics%% = p_graphics%%
   jv%% = FNjm_paintXY_3__hOUU(FNIconLayer__uget_animationInterface(this%%), l_graphics%%, FNIconLayer__uget_x(this%%), FNIconLayer__uget_y(this%%))
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNIconLayer__m_paintThreed_1__pO(this%%, p_graphics%%)
+DEF FNIconLayer__m_paintThreed_1__pO__xGraphics(this%%, p_graphics%%)
   LOCAL l_graphics%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%
   l_graphics%% = p_graphics%%
   jt_0%% = FNIconLayer__uget_animationInterface(this%%)

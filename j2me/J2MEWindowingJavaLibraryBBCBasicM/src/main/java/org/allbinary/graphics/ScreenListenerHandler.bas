@@ -42,7 +42,7 @@ DEF FNScreenListenerHandler__s_getInstance_0
   = FNScreenListenerHandler__sget_instance
   = 0
 = 0
-DEF FNScreenListenerHandler__m_setListener_1__pO(this%%, p_screenListenerInterface%%)
+DEF FNScreenListenerHandler__m_setListener_1__pO__xScreenListenerInterface(this%%, p_screenListenerInterface%%)
   LOCAL l_screenListenerInterface%%
   l_screenListenerInterface%% = p_screenListenerInterface%%
   jv%% = FNScreenListenerHandler__uset_screenListenerInterface(this%%, l_screenListenerInterface%%)

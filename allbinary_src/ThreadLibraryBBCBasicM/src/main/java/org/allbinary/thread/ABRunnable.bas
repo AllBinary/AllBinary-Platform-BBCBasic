@@ -26,7 +26,7 @@ DEF FNABRunnable__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNABRunnable__m_setThread_1__pO(this%%, p_thread%%)
+DEF FNABRunnable__m_setThread_1__pO__xThread(this%%, p_thread%%)
   LOCAL l_thread%%
   l_thread%% = p_thread%%
   = 0

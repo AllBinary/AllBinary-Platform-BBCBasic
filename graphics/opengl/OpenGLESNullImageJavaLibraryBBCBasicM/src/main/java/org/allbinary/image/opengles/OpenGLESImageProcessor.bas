@@ -39,27 +39,27 @@ DEF FNOpenGLESImageProcessor__s_getInstance_0
   = FNOpenGLESImageProcessor__sget_instance
   = 0
 = 0
-DEF FNOpenGLESImageProcessor__m_translate_3__pODD(this%%, p_gl%%, p_translateX%%, p_translateY%%)
+DEF FNOpenGLESImageProcessor__m_translate_3__pODD__xGL10_float_float(this%%, p_gl%%, p_translateX%%, p_translateY%%)
   LOCAL l_gl%%, l_translateX%%, l_translateY%%
   l_gl%% = p_gl%%
   l_translateX%% = p_translateX%%
   l_translateY%% = p_translateY%%
   = 0
 = 0
-DEF FNOpenGLESImageProcessor__m_rotate_2__pOD(this%%, p_gl%%, p_angle%%)
+DEF FNOpenGLESImageProcessor__m_rotate_2__pOD__xGL10_float(this%%, p_gl%%, p_angle%%)
   LOCAL l_gl%%, l_angle%%
   l_gl%% = p_gl%%
   l_angle%% = p_angle%%
   = 0
 = 0
-DEF FNOpenGLESImageProcessor__m_scale_3__pODD(this%%, p_gl%%, p_scaleX%%, p_scaleY%%)
+DEF FNOpenGLESImageProcessor__m_scale_3__pODD__xGL10_float_float(this%%, p_gl%%, p_scaleX%%, p_scaleY%%)
   LOCAL l_gl%%, l_scaleX%%, l_scaleY%%
   l_gl%% = p_gl%%
   l_scaleX%% = p_scaleX%%
   l_scaleY%% = p_scaleY%%
   = 0
 = 0
-DEF FNOpenGLESImageProcessor__m_colorMask_5__pODDDD(this%%, p_gl%%, p_red%%, p_green%%, p_blue%%, p_alpha%%)
+DEF FNOpenGLESImageProcessor__m_colorMask_5__pODDDD__xGL10_float_float_float_float(this%%, p_gl%%, p_red%%, p_green%%, p_blue%%, p_alpha%%)
   LOCAL l_gl%%, l_red%%, l_green%%, l_blue%%, l_alpha%%
   l_gl%% = p_gl%%
   l_red%% = p_red%%

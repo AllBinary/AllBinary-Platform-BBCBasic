@@ -28,7 +28,7 @@ DEF FNLockableFormPaintableFactory__new_1(p_lockedIndex%%)
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNLockableFormPaintableFactory__m_getInstanceItemPaintable_1__pO(this%%, p_paintableForm%%)
+DEF FNLockableFormPaintableFactory__m_getInstanceItemPaintable_1__pO__xPaintableForm(this%%, p_paintableForm%%)
   LOCAL l_paintableForm%%
   l_paintableForm%% = p_paintableForm%%
   = FNLockablePaintable__new_1(FNLockableFormPaintableFactory__uget_lockedIndex(this%%))

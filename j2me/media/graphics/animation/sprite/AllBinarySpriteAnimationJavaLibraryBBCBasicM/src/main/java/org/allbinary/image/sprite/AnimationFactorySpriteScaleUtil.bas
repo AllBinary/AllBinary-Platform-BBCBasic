@@ -50,7 +50,7 @@ DEF FNAnimationFactorySpriteScaleUtil__s_getInstance_0
   = FNAnimationFactorySpriteScaleUtil__sget_instance
   = 0
 = 0
-DEF FNAnimationFactorySpriteScaleUtil__m_createImage_5__pOIIII(this%%, p_image%%, p_width%%, p_height%%, p_scaleWidth%%, p_scaleHeight%%)
+DEF FNAnimationFactorySpriteScaleUtil__m_createImage_5__pOIIII__xImage_int_int_int_int(this%%, p_image%%, p_width%%, p_height%%, p_scaleWidth%%, p_scaleHeight%%)
   LOCAL l_image%%, l_width%%, l_height%%, l_scaleWidth%%, l_scaleHeight%%, l_spriteFactory%%, l_sprite%%, l_scaledImage%%, l_scaleX%%, l_scaleY%%, jt_0%%, jt_1%%, jt_2%%
   LOCAL jt_3%%, jt_4%%, jt_5%%, l_width2%%, jt_6%%, jt_7%%, jt_8%%, l_height2%%, l_multiplesOf16Width%%, l_by16Width%%, l_multiplesOf16Height%%, l_by16Height%%, jt_9%%, jt_10%%
   LOCAL jt_11%%, jt_12%%, jt_13%%, jt_14%%, jt_15%%, jt_16%%

@@ -50,8 +50,8 @@ DEF FNGameFeatureUtil__s_getInstance_0
   = FNGameFeatureUtil__sget_instance
   = 0
 = 0
-DEF FNGameFeatureUtil__m_setDefault_1__pO(this%%, p_choiceGroup%%)
-  LOCAL l_choiceGroup%%, l_stringBuffer%%, l_METHOD_NAME%%, l_SELECTED_ARRAY_RETURN%%, l_SELECTED_SEP%%, l_selectedArray_return%%, l_total%%, l_features%%, l_index%%, jfirst_N75258%%
+DEF FNGameFeatureUtil__m_setDefault_1__pO__xChoiceGroup(this%%, p_choiceGroup%%)
+  LOCAL l_choiceGroup%%, l_stringBuffer%%, l_METHOD_NAME%%, l_SELECTED_ARRAY_RETURN%%, l_SELECTED_SEP%%, l_selectedArray_return%%, l_total%%, l_features%%, l_index%%, jfirst_N78227%%
   LOCAL l_isSelected%%, l_selectedChoiceLabel%%, l_gameFeature%%
   l_choiceGroup%% = p_choiceGroup%%
   l_stringBuffer%% = FNStringMaker__new_0
@@ -61,7 +61,7 @@ DEF FNGameFeatureUtil__m_setDefault_1__pO(this%%, p_choiceGroup%%)
   l_SELECTED_SEP%% = FNjr_str(jls_c2f23c359105ac30%%)
   l_selectedArray_return%% = FNjr_newArray(FNjm_size_0(l_choiceGroup%%))
   IF (jexc%% <> 0) THEN = 0
-  l_total%% = FNjm_getSelectedFlags_1__hA(l_choiceGroup%%, l_selectedArray_return%%)
+  l_total%% = FNjm_getSelectedFlags_1__hA__xbooleanA(l_choiceGroup%%, l_selectedArray_return%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_append_1__hS(l_stringBuffer%%, FNjr_str(jls_f3761798349ce3be%%))
   IF (jexc%% <> 0) THEN = 0
@@ -72,12 +72,12 @@ DEF FNGameFeatureUtil__m_setDefault_1__pO(this%%, p_choiceGroup%%)
   l_features%% = FNFeatures__s_getInstance_0
   IF (jexc%% <> 0) THEN = 0
   l_index%% = 0
-  jfirst_N75258%% = TRUE
+  jfirst_N78227%% = TRUE
   REPEAT
-    IF (NOT jfirst_N75258%%) THEN
+    IF (NOT jfirst_N78227%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N75258%% = FALSE
+    jfirst_N78227%% = FALSE
     IF (NOT (l_index%% < FNjr_alen(l_selectedArray_return%%))) THEN EXIT REPEAT
     l_isSelected%% = FNjr_aget(l_selectedArray_return%%, l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -112,8 +112,8 @@ DEF FNGameFeatureUtil__m_setDefault_1__pO(this%%, p_choiceGroup%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNGameFeatureUtil__m_updateMultiple_1__pO(this%%, p_choiceGroup%%)
-  LOCAL l_choiceGroup%%, l_stringBuffer%%, l_METHOD_NAME%%, l_SELECTED_ARRAY_RETURN%%, l_SELECTED_SEP%%, l_selectedArray_return%%, l_total%%, l_features%%, l_index%%, jfirst_N76360%%
+DEF FNGameFeatureUtil__m_updateMultiple_1__pO__xChoiceGroup(this%%, p_choiceGroup%%)
+  LOCAL l_choiceGroup%%, l_stringBuffer%%, l_METHOD_NAME%%, l_SELECTED_ARRAY_RETURN%%, l_SELECTED_SEP%%, l_selectedArray_return%%, l_total%%, l_features%%, l_index%%, jfirst_N79329%%
   LOCAL l_isSelected%%, l_selectedChoiceLabel%%, l_gameFeature%%, jt_0%%, jt_1%%
   l_choiceGroup%% = p_choiceGroup%%
   l_stringBuffer%% = FNStringMaker__new_0
@@ -123,7 +123,7 @@ DEF FNGameFeatureUtil__m_updateMultiple_1__pO(this%%, p_choiceGroup%%)
   l_SELECTED_SEP%% = FNjr_str(jls_c2f23c359105ac30%%)
   l_selectedArray_return%% = FNjr_newArray(FNjm_size_0(l_choiceGroup%%))
   IF (jexc%% <> 0) THEN = 0
-  l_total%% = FNjm_getSelectedFlags_1__hA(l_choiceGroup%%, l_selectedArray_return%%)
+  l_total%% = FNjm_getSelectedFlags_1__hA__xbooleanA(l_choiceGroup%%, l_selectedArray_return%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_append_1__hS(l_stringBuffer%%, FNjr_str(jls_f3761798349ce3be%%))
   IF (jexc%% <> 0) THEN = 0
@@ -134,12 +134,12 @@ DEF FNGameFeatureUtil__m_updateMultiple_1__pO(this%%, p_choiceGroup%%)
   l_features%% = FNFeatures__s_getInstance_0
   IF (jexc%% <> 0) THEN = 0
   l_index%% = 0
-  jfirst_N76360%% = TRUE
+  jfirst_N79329%% = TRUE
   REPEAT
-    IF (NOT jfirst_N76360%%) THEN
+    IF (NOT jfirst_N79329%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N76360%% = FALSE
+    jfirst_N79329%% = FALSE
     IF (NOT (l_index%% < FNjr_alen(l_selectedArray_return%%))) THEN EXIT REPEAT
     l_isSelected%% = FNjr_aget(l_selectedArray_return%%, l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -180,8 +180,8 @@ DEF FNGameFeatureUtil__m_updateMultiple_1__pO(this%%, p_choiceGroup%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNGameFeatureUtil__m_updateExclusiveForChoiceGroup_1__pO(this%%, p_choiceGroup%%)
-  LOCAL l_choiceGroup%%, l_stringBuffer%%, l_METHOD_NAME%%, l_SELECTED_ARRAY_RETURN%%, l_SELECTED_SEP%%, l_selectedArray_return%%, l_total%%, l_index%%, jfirst_N77416%%, l_isSelected%%
+DEF FNGameFeatureUtil__m_updateExclusiveForChoiceGroup_1__pO__xChoiceGroup(this%%, p_choiceGroup%%)
+  LOCAL l_choiceGroup%%, l_stringBuffer%%, l_METHOD_NAME%%, l_SELECTED_ARRAY_RETURN%%, l_SELECTED_SEP%%, l_selectedArray_return%%, l_total%%, l_index%%, jfirst_N80385%%, l_isSelected%%
   LOCAL l_selectedChoiceLabel%%
   l_choiceGroup%% = p_choiceGroup%%
   l_stringBuffer%% = FNStringMaker__new_0
@@ -191,7 +191,7 @@ DEF FNGameFeatureUtil__m_updateExclusiveForChoiceGroup_1__pO(this%%, p_choiceGro
   l_SELECTED_SEP%% = FNjr_str(jls_c2f23c359105ac30%%)
   l_selectedArray_return%% = FNjr_newArray(FNjm_size_0(l_choiceGroup%%))
   IF (jexc%% <> 0) THEN = 0
-  l_total%% = FNjm_getSelectedFlags_1__hA(l_choiceGroup%%, l_selectedArray_return%%)
+  l_total%% = FNjm_getSelectedFlags_1__hA__xbooleanA(l_choiceGroup%%, l_selectedArray_return%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_append_1__hS(l_stringBuffer%%, FNjr_str(jls_23349de642251f6a%%))
   IF (jexc%% <> 0) THEN = 0
@@ -200,12 +200,12 @@ DEF FNGameFeatureUtil__m_updateExclusiveForChoiceGroup_1__pO(this%%, p_choiceGro
   jv%% = FNjm_putF_3__hSOS(FNGameFeatureUtil__uget_logUtil(this%%), FNjm_toString_0(l_stringBuffer%%), this%%, l_METHOD_NAME%%)
   IF (jexc%% <> 0) THEN = 0
   l_index%% = 0
-  jfirst_N77416%% = TRUE
+  jfirst_N80385%% = TRUE
   REPEAT
-    IF (NOT jfirst_N77416%%) THEN
+    IF (NOT jfirst_N80385%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N77416%% = FALSE
+    jfirst_N80385%% = FALSE
     IF (NOT (l_index%% < FNjr_alen(l_selectedArray_return%%))) THEN EXIT REPEAT
     l_isSelected%% = FNjr_aget(l_selectedArray_return%%, l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -247,7 +247,7 @@ DEF FNGameFeatureUtil__m_isExclusive_1__pS(this%%, p_itemLabel%%)
   = 0
 = 0
 DEF FNGameFeatureUtil__m_updateExclusive_1__pS(this%%, p_selectedChoiceLabel%%)
-  LOCAL l_selectedChoiceLabel%%, jt_0%%, jt_1%%, l_gameFeature%%, l_hashtable%%, l_objectArray%%, l_basicArrayList%%, l_anyType%%, l_size%%, l_index%%, jfirst_N78641%%
+  LOCAL l_selectedChoiceLabel%%, jt_0%%, jt_1%%, l_gameFeature%%, l_hashtable%%, l_objectArray%%, l_basicArrayList%%, l_anyType%%, l_size%%, l_index%%, jfirst_N81610%%
   l_selectedChoiceLabel%% = p_selectedChoiceLabel%%
   jt_1%% = FNGameFeatureUtil__uget_logUtil(this%%)
   jt_0%% = FNjm_append_1__hS(FNjm_append_1__hS(FNStringMaker__new_0, FNjgetf_ITEM_LABEL(FNCommonLabels__s_getInstance_0)), l_selectedChoiceLabel%%)
@@ -263,12 +263,12 @@ DEF FNGameFeatureUtil__m_updateExclusive_1__pS(this%%, p_selectedChoiceLabel%%)
   l_anyType%% = 0
   l_size%% = FNjr_alen(l_objectArray%%)
   l_index%% = 0
-  jfirst_N78641%% = TRUE
+  jfirst_N81610%% = TRUE
   REPEAT
-    IF (NOT jfirst_N78641%%) THEN
+    IF (NOT jfirst_N81610%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N78641%% = FALSE
+    jfirst_N81610%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     l_anyType%% = FNjr_aget(l_objectArray%%, l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -280,8 +280,8 @@ DEF FNGameFeatureUtil__m_updateExclusive_1__pS(this%%, p_selectedChoiceLabel%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNGameFeatureUtil__m_updateExclusiveList_2__pOO(this%%, p_gameFeature%%, p_list%%)
-  LOCAL l_gameFeature%%, l_list%%, l_features%%, l_addIndex%%, l_size%%, l_index%%, jfirst_N79084%%
+DEF FNGameFeatureUtil__m_updateExclusiveList_2__pOO__xFeature_BasicArrayList(this%%, p_gameFeature%%, p_list%%)
+  LOCAL l_gameFeature%%, l_list%%, l_features%%, l_addIndex%%, l_size%%, l_index%%, jfirst_N82053%%
   l_gameFeature%% = p_gameFeature%%
   l_list%% = p_list%%
   IF (FNjm_contains_1__hO__xFeature(l_list%%, l_gameFeature%%) <> 0) THEN
@@ -292,12 +292,12 @@ DEF FNGameFeatureUtil__m_updateExclusiveList_2__pOO(this%%, p_gameFeature%%, p_l
     l_size%% = FNjm_size_0(l_list%%)
     IF (jexc%% <> 0) THEN = 0
     l_index%% = 0
-    jfirst_N79084%% = TRUE
+    jfirst_N82053%% = TRUE
     REPEAT
-      IF (NOT jfirst_N79084%%) THEN
+      IF (NOT jfirst_N82053%%) THEN
         l_index%% = FNji((l_index%% + 1))
       ENDIF
-      jfirst_N79084%% = FALSE
+      jfirst_N82053%% = FALSE
       IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
       IF (l_addIndex%% <> l_index%%) THEN
         jv%% = FNjm_remove_1__hO__xFeature(l_features%%, FNjr_aget(FNjgetf_objectArray(l_list%%), l_index%%))

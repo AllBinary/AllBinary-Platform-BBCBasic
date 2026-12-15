@@ -40,7 +40,7 @@ DEF FNBasicLayerProcessor__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNBasicLayerProcessor__m_add_1__pO(this%%, p_layerInterface%%)
+DEF FNBasicLayerProcessor__m_add_1__pO__xAllBinaryLayer(this%%, p_layerInterface%%)
   LOCAL l_layerInterface%%
   l_layerInterface%% = p_layerInterface%%
   IF ((((FNjm_contains_1__hO__xAllBinaryLayer(FNBasicLayerProcessor__uget_list(this%%), l_layerInterface%%) <> 0) = 0) AND 1) <> 0) THEN
@@ -49,7 +49,7 @@ DEF FNBasicLayerProcessor__m_add_1__pO(this%%, p_layerInterface%%)
   ENDIF
   = 0
 = 0
-DEF FNBasicLayerProcessor__m_process_1__pO(this%%, p_allBinaryLayerManager%%)
+DEF FNBasicLayerProcessor__m_process_1__pO__xAllBinaryLayerManager(this%%, p_allBinaryLayerManager%%)
   LOCAL l_allBinaryLayerManager%%
   l_allBinaryLayerManager%% = p_allBinaryLayerManager%%
   jv%% = FNjthrow(FNException__new_1(FNjgetf_NOT_IMPLEMENTED(FNCommonStrings__s_getInstance_0)))

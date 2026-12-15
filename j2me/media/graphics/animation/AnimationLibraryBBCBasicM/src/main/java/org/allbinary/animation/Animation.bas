@@ -40,7 +40,7 @@ DEF FNAnimation__m_setAlpha_1__pI(this%%, p_alpha%%)
 DEF FNAnimation__m_nextFrame_0(this%%)
   = 0
 = 0
-DEF FNAnimation__m_paintXY_3__pOII(this%%, p_graphics%%, p_x%%, p_y%%)
+DEF FNAnimation__m_paintXY_3__pOII__xGraphics_int_int(this%%, p_graphics%%, p_x%%, p_y%%)
   LOCAL l_graphics%%, l_x%%, l_y%%
   l_graphics%% = p_graphics%%
   l_x%% = p_x%%
@@ -49,7 +49,7 @@ DEF FNAnimation__m_paintXY_3__pOII(this%%, p_graphics%%, p_x%%, p_y%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNAnimation__m_paintThreedXYZ_4__pOIII(this%%, p_graphics%%, p_x%%, p_y%%, p_z%%)
+DEF FNAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int(this%%, p_graphics%%, p_x%%, p_y%%, p_z%%)
   LOCAL l_graphics%%, l_x%%, l_y%%, l_z%%
   l_graphics%% = p_graphics%%
   l_x%% = p_x%%
@@ -65,7 +65,7 @@ DEF FNAnimation__m_getBasicColorP_0(this%%)
   = FNAnimation__uget_basicColor(this%%)
   = 0
 = 0
-DEF FNAnimation__m_setBasicColorP_1__pO(this%%, p_basicColor%%)
+DEF FNAnimation__m_setBasicColorP_1__pO__xBasicColor(this%%, p_basicColor%%)
   LOCAL l_basicColor%%
   l_basicColor%% = p_basicColor%%
   jv%% = FNAnimation__uset_basicColor(this%%, l_basicColor%%)
@@ -73,7 +73,7 @@ DEF FNAnimation__m_setBasicColorP_1__pO(this%%, p_basicColor%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNAnimation__m_setBackgroundBasicColorP_1__pO(this%%, p_basicColor%%)
+DEF FNAnimation__m_setBackgroundBasicColorP_1__pO__xBasicColor(this%%, p_basicColor%%)
   LOCAL l_basicColor%%
   l_basicColor%% = p_basicColor%%
   = 0
@@ -82,7 +82,7 @@ DEF FNAnimation__m_getChangeBasicColor_0(this%%)
   = FNAnimation__uget_changeBasicColorP(this%%)
   = 0
 = 0
-DEF FNAnimation__m_changeBasicColor_1__pO(this%%, p_basicColor%%)
+DEF FNAnimation__m_changeBasicColor_1__pO__xBasicColor(this%%, p_basicColor%%)
   LOCAL l_basicColor%%
   l_basicColor%% = p_basicColor%%
   jv%% = FNAnimation__uset_changeBasicColorP(this%%, l_basicColor%%)
@@ -110,7 +110,7 @@ DEF FNAnimation__m_setMaxScale_2__pDD(this%%, p_maxScaleX%%, p_maxScaleY%%)
   l_maxScaleY%% = p_maxScaleY%%
   = 0
 = 0
-DEF FNAnimation__m_set_1__pO(this%%, p_gl%%)
+DEF FNAnimation__m_set_1__pO__xGL(this%%, p_gl%%)
   LOCAL l_gl%%
   l_gl%% = p_gl%%
   = 0

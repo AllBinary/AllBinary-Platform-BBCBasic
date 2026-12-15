@@ -27,7 +27,7 @@ DEF FNUniformLightColorOpenGLProcessor__new_2(p_shaderComposite%%, p_handleIndex
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNUniformLightColorOpenGLProcessor__m_process_2__pOO(this%%, p_gl%%, p_unused%%)
+DEF FNUniformLightColorOpenGLProcessor__m_process_2__pOO__xGL10_Any(this%%, p_gl%%, p_unused%%)
   LOCAL l_gl%%, l_unused%%
   l_gl%% = p_gl%%
   l_unused%% = p_unused%%

@@ -32,7 +32,7 @@ DEF FNInputProcessor__m_keyPressedByDevice_2__pII(this%%, p_keyCode%%, p_deviceI
   l_deviceId%% = p_deviceId%%
   = 0
 = 0
-DEF FNInputProcessor__m_keyReleasedByDevice_3__pOII(this%%, p_canvas%%, p_keyCode%%, p_deviceId%%)
+DEF FNInputProcessor__m_keyReleasedByDevice_3__pOII__xCanvas_int_int(this%%, p_canvas%%, p_keyCode%%, p_deviceId%%)
   LOCAL l_canvas%%, l_keyCode%%, l_deviceId%%
   l_canvas%% = p_canvas%%
   l_keyCode%% = p_keyCode%%

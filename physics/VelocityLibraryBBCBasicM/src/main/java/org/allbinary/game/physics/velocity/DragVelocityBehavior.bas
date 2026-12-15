@@ -34,7 +34,7 @@ DEF FNDragVelocityBehavior__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNDragVelocityBehavior__m_reduce_3__pOII(this%%, p_velocityProperties%%, p_nominator%%, p_denominator%%)
+DEF FNDragVelocityBehavior__m_reduce_3__pOII__xBasicVelocityProperties_int_int(this%%, p_velocityProperties%%, p_nominator%%, p_denominator%%)
   LOCAL l_velocityProperties%%, l_nominator%%, l_denominator%%, l_basicDecimal%%
   l_velocityProperties%% = p_velocityProperties%%
   l_nominator%% = p_nominator%%
@@ -57,7 +57,7 @@ DEF FNDragVelocityBehavior__m_reduce_3__pOII(this%%, p_velocityProperties%%, p_n
   ENDIF
   = 0
 = 0
-DEF FNDragVelocityBehavior__m_reduceX_3__pOII(this%%, p_velocityProperties%%, p_nominator%%, p_denominator%%)
+DEF FNDragVelocityBehavior__m_reduceX_3__pOII__xBasicVelocityProperties_int_int(this%%, p_velocityProperties%%, p_nominator%%, p_denominator%%)
   LOCAL l_velocityProperties%%, l_nominator%%, l_denominator%%, l_basicDecimal%%
   l_velocityProperties%% = p_velocityProperties%%
   l_nominator%% = p_nominator%%
@@ -72,7 +72,7 @@ DEF FNDragVelocityBehavior__m_reduceX_3__pOII(this%%, p_velocityProperties%%, p_
   ENDIF
   = 0
 = 0
-DEF FNDragVelocityBehavior__m_reduceY_3__pOII(this%%, p_velocityProperties%%, p_nominator%%, p_denominator%%)
+DEF FNDragVelocityBehavior__m_reduceY_3__pOII__xBasicVelocityProperties_int_int(this%%, p_velocityProperties%%, p_nominator%%, p_denominator%%)
   LOCAL l_velocityProperties%%, l_nominator%%, l_denominator%%, l_basicDecimal%%
   l_velocityProperties%% = p_velocityProperties%%
   l_nominator%% = p_nominator%%

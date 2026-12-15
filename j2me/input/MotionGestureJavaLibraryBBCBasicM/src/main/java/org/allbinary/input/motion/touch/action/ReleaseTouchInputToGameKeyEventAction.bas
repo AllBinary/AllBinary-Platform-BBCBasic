@@ -49,7 +49,7 @@ DEF FNReleaseTouchInputToGameKeyEventAction__init_0(this%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     jt_7%% = this%%
     jt_6%% = FNjm_getInstanceForInput_2__hOO(FNGameKeyEventFactory__s_getInstance_0, this%%, FNReleaseTouchInputToGameKeyEventAction__uget_NONE(this%%))
-    jv%% = FNjm_setGameKeyEvent_1__hU(jt_7%%, jt_6%%)
+    jv%% = FNjm_setGameKeyEvent_1__hU__xGameKeyEvent(jt_7%%, jt_6%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     EXIT REPEAT
   UNTIL FALSE

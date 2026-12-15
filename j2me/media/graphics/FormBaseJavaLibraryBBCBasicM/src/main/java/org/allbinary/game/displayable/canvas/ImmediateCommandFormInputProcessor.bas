@@ -33,7 +33,7 @@ DEF FNImmediateCommandFormInputProcessor__new_4(p_gameKeyEventList%%, p_playerIn
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNImmediateCommandFormInputProcessor__m_onPressGameKeyEvent_1__pO(this%%, p_gameKeyEvent%%)
+DEF FNImmediateCommandFormInputProcessor__m_onPressGameKeyEvent_1__pO__xGameKeyEvent(this%%, p_gameKeyEvent%%)
   LOCAL l_gameKeyEvent%%, jt_0%%, l_e%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%
   l_gameKeyEvent%% = p_gameKeyEvent%%
   REPEAT
@@ -66,7 +66,7 @@ DEF FNImmediateCommandFormInputProcessor__m_onPressGameKeyEvent_1__pO(this%%, p_
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNImmediateCommandFormInputProcessor__m_onDownGameKeyEvent_1__pO(this%%, p_gameKeyEvent%%)
+DEF FNImmediateCommandFormInputProcessor__m_onDownGameKeyEvent_1__pO__xGameKeyEvent(this%%, p_gameKeyEvent%%)
   LOCAL l_gameKeyEvent%%, jt_0%%, l_e%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%
   l_gameKeyEvent%% = p_gameKeyEvent%%
   REPEAT
@@ -99,7 +99,7 @@ DEF FNImmediateCommandFormInputProcessor__m_onDownGameKeyEvent_1__pO(this%%, p_g
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNImmediateCommandFormInputProcessor__m_onUpGameKeyEvent_1__pO(this%%, p_gameKeyEvent%%)
+DEF FNImmediateCommandFormInputProcessor__m_onUpGameKeyEvent_1__pO__xGameKeyEvent(this%%, p_gameKeyEvent%%)
   LOCAL l_gameKeyEvent%%, jt_0%%, l_e%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%
   l_gameKeyEvent%% = p_gameKeyEvent%%
   REPEAT
@@ -132,7 +132,7 @@ DEF FNImmediateCommandFormInputProcessor__m_onUpGameKeyEvent_1__pO(this%%, p_gam
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNImmediateCommandFormInputProcessor__m_onMotionGestureEvent_1__pO(this%%, p_motionGestureEvent%%)
+DEF FNImmediateCommandFormInputProcessor__m_onMotionGestureEvent_1__pO__xMotionGestureEvent(this%%, p_motionGestureEvent%%)
   LOCAL l_motionGestureEvent%%, jt_0%%, l_e%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%
   l_motionGestureEvent%% = p_motionGestureEvent%%
   REPEAT

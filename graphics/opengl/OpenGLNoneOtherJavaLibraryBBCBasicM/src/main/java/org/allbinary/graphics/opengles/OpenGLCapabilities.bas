@@ -69,7 +69,7 @@ DEF FNOpenGLCapabilities__m_isInitialized_0(this%%)
   = 1
   = 0
 = 0
-DEF FNOpenGLCapabilities__m_initCapabilities_1__pO(this%%, p_gl%%)
+DEF FNOpenGLCapabilities__m_initCapabilities_1__pO__xAny(this%%, p_gl%%)
   LOCAL l_gl%%
   l_gl%% = p_gl%%
   = 0

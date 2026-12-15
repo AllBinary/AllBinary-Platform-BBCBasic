@@ -142,7 +142,7 @@ DEF FNImageCaptionIndexedAnimationFactory__m_getInstance_1__pI(this%%, p_instanc
   = FNCaptionIndexedAnimation__new_9(jt_35%%, jt_36%%, jt_37%%, jt_38%%, jt_39%%, jt_40%%, jt_41%%, jt_42%%, jt_34%%)
   = 0
 = 0
-DEF FNImageCaptionIndexedAnimationFactory__m_setInitialScale_1__pO(this%%, p_scaleProperties%%)
+DEF FNImageCaptionIndexedAnimationFactory__m_setInitialScale_1__pO__xScaleProperties(this%%, p_scaleProperties%%)
   LOCAL l_scaleProperties%%
   l_scaleProperties%% = p_scaleProperties%%
   jv%% = FNImageCaptionIndexedAnimationFactory__uset_scaleProperties(this%%, l_scaleProperties%%)

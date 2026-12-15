@@ -42,7 +42,7 @@ DEF FNDisposalUtil__s_getInstance_0
   = FNDisposalUtil__sget_instance
   = 0
 = 0
-DEF FNDisposalUtil__m_disposeImage_1__pO(this%%, p_image%%)
+DEF FNDisposalUtil__m_disposeImage_1__pO__xImage(this%%, p_image%%)
   LOCAL l_image%%, l_mutableImage%%
   l_image%% = p_image%%
   IF (l_image%% = 0) THEN = 0
@@ -54,7 +54,7 @@ DEF FNDisposalUtil__m_disposeImage_1__pO(this%%, p_image%%)
   ENDIF
   = 0
 = 0
-DEF FNDisposalUtil__m_disposeResource_1__pO(this%%, p_resource%%)
+DEF FNDisposalUtil__m_disposeResource_1__pO__xResource(this%%, p_resource%%)
   LOCAL l_resource%%
   l_resource%% = p_resource%%
   IF ((((FNjm_isDisposed_0(l_resource%%) <> 0) = 0) AND 1) <> 0) THEN

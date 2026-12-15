@@ -28,7 +28,7 @@ DEF FNCollisionHelper__new_1(p_sourceLayerInterface%%)
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNCollisionHelper__m_isCollidable_1__pO(this%%, p_layerInterface%%)
+DEF FNCollisionHelper__m_isCollidable_1__pO__xCollidableCompositeLayer(this%%, p_layerInterface%%)
   LOCAL l_layerInterface%%
   l_layerInterface%% = p_layerInterface%%
   = 1
@@ -38,7 +38,7 @@ DEF FNCollisionHelper__m_getOwnerLayerInterface_0(this%%)
   = FNCollisionHelper__uget_sourceLayerInterface(this%%)
   = 0
 = 0
-DEF FNCollisionHelper__m_setOwnerLayerInterface_1__pO(this%%, p_sourceLayerInterface%%)
+DEF FNCollisionHelper__m_setOwnerLayerInterface_1__pO__xAllBinaryLayer(this%%, p_sourceLayerInterface%%)
   LOCAL l_sourceLayerInterface%%
   l_sourceLayerInterface%% = p_sourceLayerInterface%%
   jv%% = FNCollisionHelper__uset_sourceLayerInterface(this%%, l_sourceLayerInterface%%)

@@ -32,14 +32,14 @@ DEF FNBaseChangedGameFeatureListener__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNBaseChangedGameFeatureListener__m_onEvent_1__pO(this%%, p_eventObject%%)
+DEF FNBaseChangedGameFeatureListener__m_onEvent_1__pO__xAllBinaryEventObject(this%%, p_eventObject%%)
   LOCAL l_eventObject%%
   l_eventObject%% = p_eventObject%%
   jv%% = FNForcedLogUtil__s_log_2__hSO(FNjgetf_NOT_IMPLEMENTED(FNCommonStrings__s_getInstance_0), this%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNBaseChangedGameFeatureListener__m_onGameFeatureChange_1__pO(this%%, p_gameFeatureEvent%%)
+DEF FNBaseChangedGameFeatureListener__m_onGameFeatureChange_1__pO__xGameFeatureEvent(this%%, p_gameFeatureEvent%%)
   LOCAL l_gameFeatureEvent%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%
   l_gameFeatureEvent%% = p_gameFeatureEvent%%
   jt_3%% = FNBaseChangedGameFeatureListener__uget_logUtil(this%%)
@@ -53,20 +53,20 @@ DEF FNBaseChangedGameFeatureListener__m_onGameFeatureChange_1__pO(this%%, p_game
   jt_5%% = FNjgetf_ON_GAME_FEATURE_CHANGE(FNBaseChangedGameFeatureListener__uget_gameFeatureUtil(this%%))
   jv%% = FNjm_putF_3__hSOS(jt_6%%, jt_7%%, jt_8%%, jt_5%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_add_1__hU(FNBaseChangedGameFeatureListener__uget_list(this%%), FNjm_getGameOption_0(l_gameFeatureEvent%%))
+  jv%% = FNjm_add_1__hU__xAny(FNBaseChangedGameFeatureListener__uget_list(this%%), FNjm_getGameOption_0(l_gameFeatureEvent%%))
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_setChanged_1__hZ(this%%, 1)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNBaseChangedGameFeatureListener__m_add_1__pO(this%%, p_gameFeature%%)
+DEF FNBaseChangedGameFeatureListener__m_add_1__pO__xFeature(this%%, p_gameFeature%%)
   LOCAL l_gameFeature%%
   l_gameFeature%% = p_gameFeature%%
   jv%% = FNjm_add_1__hO__xFeature(FNBaseChangedGameFeatureListener__uget_list(this%%), l_gameFeature%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNBaseChangedGameFeatureListener__m_remove_1__pO(this%%, p_gameFeature%%)
+DEF FNBaseChangedGameFeatureListener__m_remove_1__pO__xFeature(this%%, p_gameFeature%%)
   LOCAL l_gameFeature%%
   l_gameFeature%% = p_gameFeature%%
   jv%% = FNjm_remove_1__hO__xFeature(FNBaseChangedGameFeatureListener__uget_list(this%%), l_gameFeature%%)
@@ -83,7 +83,7 @@ DEF FNBaseChangedGameFeatureListener__m_setChanged_1__pZ(this%%, p_initialized%%
   ENDIF
   = 0
 = 0
-DEF FNBaseChangedGameFeatureListener__m_isChangedFeature_1__pO(this%%, p_gameFeature%%)
+DEF FNBaseChangedGameFeatureListener__m_isChangedFeature_1__pO__xFeature(this%%, p_gameFeature%%)
   LOCAL l_gameFeature%%, l_isChanged%%, l_stringBuffer%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%
   l_gameFeature%% = p_gameFeature%%
   l_isChanged%% = FNjm_contains_1__hO__xFeature(FNBaseChangedGameFeatureListener__uget_list(this%%), l_gameFeature%%)

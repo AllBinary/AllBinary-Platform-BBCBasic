@@ -28,7 +28,7 @@ DEF FNHighScoresHelperBase__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNHighScoresHelperBase__m_setHighScoresArray_1__pA(this%%, p_highScoresArrayP%%)
+DEF FNHighScoresHelperBase__m_setHighScoresArray_1__pA__xHighScoresA(this%%, p_highScoresArrayP%%)
   LOCAL l_highScoresArrayP%%, l_commonStrings%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%
   l_highScoresArrayP%% = p_highScoresArrayP%%
   IF (l_highScoresArrayP%% <> 0) THEN
@@ -60,7 +60,7 @@ DEF FNHighScoresHelperBase__m_isAnyHighScores_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNHighScoresHelperBase__m_setSelectedHighScores_1__pO(this%%, p_selectedHighScores%%)
+DEF FNHighScoresHelperBase__m_setSelectedHighScores_1__pO__xHighScores(this%%, p_selectedHighScores%%)
   LOCAL l_selectedHighScores%%
   l_selectedHighScores%% = p_selectedHighScores%%
   = 0

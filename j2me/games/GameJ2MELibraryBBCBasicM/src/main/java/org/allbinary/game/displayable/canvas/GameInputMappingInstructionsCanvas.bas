@@ -72,7 +72,7 @@ DEF FNGameInputMappingInstructionsCanvas__initFields(this%%)
 = 0
 DEF FNGameInputMappingInstructionsCanvas__init_2(this%%, p_commandListener%%, p_allBinaryGameLayerManager%%)
   LOCAL l_commandListener%%, l_allBinaryGameLayerManager%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%, jt_12%%, jt_13%%
-  LOCAL jt_14%%
+  LOCAL jt_14%%, jt_15%%, jt_16%%
   l_commandListener%% = p_commandListener%%
   l_allBinaryGameLayerManager%% = p_allBinaryGameLayerManager%%
   jt_3%% = this%%
@@ -93,9 +93,11 @@ DEF FNGameInputMappingInstructionsCanvas__init_2(this%%, p_commandListener%%, p_
   jt_9%% = FNjgetf_CONSTRUCTOR(FNGameInputMappingInstructionsCanvas__uget_commonStrings(this%%))
   jv%% = FNjm_putF_3__hSOS(jt_10%%, jt_11%%, jt_12%%, jt_9%%)
   IF (jexc%% <> 0) THEN = 0
-  jt_14%% = this%%
-  jt_13%% = FNjm_getInstance_2__hUZ(FNColorFillPaintableFactory__s_getInstance_0, FNjm_getBackgroundBasicColor_0(l_allBinaryGameLayerManager%%), 0)
-  jv%% = FNGameInputMappingInstructionsCanvas__uset_colorFillPaintable(jt_14%%, jt_13%%)
+  jt_16%% = this%%
+  jt_13%% = FNColorFillPaintableFactory__s_getInstance_0
+  jt_15%% = jt_13%%
+  jt_14%% = FNjm_getBackgroundBasicColor_0(l_allBinaryGameLayerManager%%)
+  jv%% = FNGameInputMappingInstructionsCanvas__uset_colorFillPaintable(jt_16%%, FNjm_getInstance_2__hUZ__xBasicColor_boolean(jt_15%%, jt_14%%, 0))
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
@@ -107,7 +109,7 @@ DEF FNGameInputMappingInstructionsCanvas__new_2(p_commandListener%%, p_allBinary
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNGameInputMappingInstructionsCanvas__m_initCommands_1__pO(this%%, p_cmdListener%%)
+DEF FNGameInputMappingInstructionsCanvas__m_initCommands_1__pO__xCommandListener(this%%, p_cmdListener%%)
   LOCAL l_cmdListener%%
   l_cmdListener%% = p_cmdListener%%
   jv%% = FNjm_removeAllCommands_0(this%%)
@@ -118,7 +120,7 @@ DEF FNGameInputMappingInstructionsCanvas__m_initCommands_1__pO(this%%, p_cmdList
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNGameInputMappingInstructionsCanvas__m_paint_1__pO(this%%, p_graphics%%)
+DEF FNGameInputMappingInstructionsCanvas__m_paint_1__pO__xGraphics(this%%, p_graphics%%)
   LOCAL l_graphics%%, l_halfWidth%%, l_beginWidth%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%, jt_12%%, jt_13%%, jt_14%%
   LOCAL jt_15%%, jt_16%%, jt_17%%, jt_18%%
   l_graphics%% = p_graphics%%

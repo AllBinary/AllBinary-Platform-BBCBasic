@@ -34,7 +34,7 @@ DEF FNNullClip__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNNullClip__m_open_4__pOAII(this%%, p_format%%, p_data%%, p_offset%%, p_bufferSize%%)
+DEF FNNullClip__m_open_4__pOAII__xAudioFormat_byteA_int_int(this%%, p_format%%, p_data%%, p_offset%%, p_bufferSize%%)
   LOCAL l_format%%, l_data%%, l_offset%%, l_bufferSize%%
   l_format%% = p_format%%
   l_data%% = p_data%%
@@ -42,7 +42,7 @@ DEF FNNullClip__m_open_4__pOAII(this%%, p_format%%, p_data%%, p_offset%%, p_buff
   l_bufferSize%% = p_bufferSize%%
   = 0
 = 0
-DEF FNNullClip__m_open_1__pO(this%%, p_stream%%)
+DEF FNNullClip__m_open_1__pO__xAudioInputStream(this%%, p_stream%%)
   LOCAL l_stream%%
   l_stream%% = p_stream%%
   = 0
@@ -125,7 +125,7 @@ DEF FNNullClip__m_getLevel_0(this%%)
   = 0
 = 0
 DEF FNNullClip__m_getLineInfo_0(this%%)
-  = FNInfo__new_2(FNjr_classNameOf(this%%), FNNullAudioFormat__sget_NULL_AUDIO_FORMAT)
+  = FNInfo__new_2(FNjr_classOfObject(this%%), FNNullAudioFormat__sget_NULL_AUDIO_FORMAT)
   = 0
 = 0
 DEF FNNullClip__m_open_0(this%%)
@@ -142,24 +142,24 @@ DEF FNNullClip__m_getControls_0(this%%)
   = FNjr_newArray(0)
   = 0
 = 0
-DEF FNNullClip__m_isControlSupported_1__pO(this%%, p_control%%)
+DEF FNNullClip__m_isControlSupported_1__pO__xType(this%%, p_control%%)
   LOCAL l_control%%
   l_control%% = p_control%%
   = 0
   = 0
 = 0
-DEF FNNullClip__m_getControl_1__pO(this%%, p_control%%)
+DEF FNNullClip__m_getControl_1__pO__xType(this%%, p_control%%)
   LOCAL l_control%%
   l_control%% = p_control%%
   = FNNullClip__sget_NULL_CONTROL
   = 0
 = 0
-DEF FNNullClip__m_addLineListener_1__pO(this%%, p_listener%%)
+DEF FNNullClip__m_addLineListener_1__pO__xLineListener(this%%, p_listener%%)
   LOCAL l_listener%%
   l_listener%% = p_listener%%
   = 0
 = 0
-DEF FNNullClip__m_removeLineListener_1__pO(this%%, p_listener%%)
+DEF FNNullClip__m_removeLineListener_1__pO__xLineListener(this%%, p_listener%%)
   LOCAL l_listener%%
   l_listener%% = p_listener%%
   = 0

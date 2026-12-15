@@ -43,7 +43,7 @@ DEF FNSWTProcessor__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNSWTProcessor__m_process_1__pO(this%%, p_display%%)
+DEF FNSWTProcessor__m_process_1__pO__xEclipseDisplay(this%%, p_display%%)
   LOCAL l_display%%
   l_display%% = p_display%%
   jv%% = FNjm_sleep_0(l_display%%)

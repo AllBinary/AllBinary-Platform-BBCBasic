@@ -51,19 +51,19 @@ DEF FNNullCanvas__m_getCommandStack_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNNullCanvas__m_isCommand_1__pO(this%%, p_command%%)
+DEF FNNullCanvas__m_isCommand_1__pO__xCommand(this%%, p_command%%)
   LOCAL l_command%%
   l_command%% = p_command%%
   jv%% = FNjthrow(FNRuntimeException__new_0)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNNullCanvas__m_addCommand_1__pO(this%%, p_command%%)
+DEF FNNullCanvas__m_addCommand_1__pO__xCommand(this%%, p_command%%)
   LOCAL l_command%%
   l_command%% = p_command%%
   = 0
 = 0
-DEF FNNullCanvas__m_removeCommand_1__pO(this%%, p_command%%)
+DEF FNNullCanvas__m_removeCommand_1__pO__xCommand(this%%, p_command%%)
   LOCAL l_command%%
   l_command%% = p_command%%
   = 0
@@ -71,7 +71,7 @@ DEF FNNullCanvas__m_removeCommand_1__pO(this%%, p_command%%)
 DEF FNNullCanvas__m_removeAllCommands_0(this%%)
   = 0
 = 0
-DEF FNNullCanvas__m_setCommandListener_1__pO(this%%, p_l%%)
+DEF FNNullCanvas__m_setCommandListener_1__pO__xCommandListener(this%%, p_l%%)
   LOCAL l_l%%
   l_l%% = p_l%%
   = 0
@@ -98,7 +98,7 @@ DEF FNNullCanvas__m_unPause_0(this%%)
 DEF FNNullCanvas__m_process_0(this%%)
   = 0
 = 0
-DEF FNNullCanvas__m_paint_1__pO(this%%, p_graphics%%)
+DEF FNNullCanvas__m_paint_1__pO__xGraphics(this%%, p_graphics%%)
   LOCAL l_graphics%%
   l_graphics%% = p_graphics%%
   = 0

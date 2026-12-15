@@ -31,7 +31,7 @@ DEF FNGameCanvasPaintHelper__new_1(p_gameCanvas%%)
 DEF FNGameCanvasPaintHelper__m_process_0(this%%)
   = 0
 = 0
-DEF FNGameCanvasPaintHelper__m_paint_1__pO(this%%, p_graphics%%)
+DEF FNGameCanvasPaintHelper__m_paint_1__pO__xGraphics(this%%, p_graphics%%)
   LOCAL l_graphics%%
   l_graphics%% = p_graphics%%
   jv%% = FNjm_draw_1__hO__xGraphics(FNGameCanvasPaintHelper__uget_gameCanvas(this%%), l_graphics%%)

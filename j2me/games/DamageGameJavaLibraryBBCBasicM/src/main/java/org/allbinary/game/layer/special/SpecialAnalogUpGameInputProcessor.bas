@@ -26,7 +26,7 @@ DEF FNSpecialAnalogUpGameInputProcessor__new_1(p_collidableDestroyableDamageable
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNSpecialAnalogUpGameInputProcessor__m_processAnalog_3__pOOI(this%%, p_allbinaryLayerManager%%, p_gameKeyEvent%%, p_yAnalogValue%%)
+DEF FNSpecialAnalogUpGameInputProcessor__m_processAnalog_3__pOOI__xAllBinaryLayerManager_GameKeyEvent_int(this%%, p_allbinaryLayerManager%%, p_gameKeyEvent%%, p_yAnalogValue%%)
   LOCAL l_allbinaryLayerManager%%, l_gameKeyEvent%%, l_yAnalogValue%%
   l_allbinaryLayerManager%% = p_allbinaryLayerManager%%
   l_gameKeyEvent%% = p_gameKeyEvent%%

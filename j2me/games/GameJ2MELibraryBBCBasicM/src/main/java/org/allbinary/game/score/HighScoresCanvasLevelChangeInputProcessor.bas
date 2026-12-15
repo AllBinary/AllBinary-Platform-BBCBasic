@@ -37,7 +37,7 @@ DEF FNHighScoresCanvasLevelChangeInputProcessor__new_1(p_highScoresCanvas%%)
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNHighScoresCanvasLevelChangeInputProcessor__m_updateMeasurement_1__pO(this%%, p_graphics%%)
+DEF FNHighScoresCanvasLevelChangeInputProcessor__m_updateMeasurement_1__pO__xGraphics(this%%, p_graphics%%)
   LOCAL l_graphics%%, l_font%%
   l_graphics%% = p_graphics%%
   l_font%% = FNjm_getFont_0(l_graphics%%)
@@ -59,18 +59,18 @@ DEF FNHighScoresCanvasLevelChangeInputProcessor__m_close_0(this%%)
   = 0
 = 0
 DEF FNHighScoresCanvasLevelChangeInputProcessor__m_update_0(this%%)
-  LOCAL l_list%%, l_size%%, l_index%%, jfirst_N80030%%, l_anyType%%, l_key%%
+  LOCAL l_list%%, l_size%%, l_index%%, jfirst_N85928%%, l_anyType%%, l_key%%
   l_list%% = FNjm_getGameKeyEventList_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   l_size%% = FNjm_size_0(l_list%%)
   IF (jexc%% <> 0) THEN = 0
   l_index%% = 0
-  jfirst_N80030%% = TRUE
+  jfirst_N85928%% = TRUE
   REPEAT
-    IF (NOT jfirst_N80030%%) THEN
+    IF (NOT jfirst_N85928%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N80030%% = FALSE
+    jfirst_N85928%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     l_anyType%% = FNjr_aget(FNjgetf_objectArray(l_list%%), l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -93,7 +93,7 @@ DEF FNHighScoresCanvasLevelChangeInputProcessor__m_update_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNHighScoresCanvasLevelChangeInputProcessor__m_paint_1__pO(this%%, p_graphics%%)
+DEF FNHighScoresCanvasLevelChangeInputProcessor__m_paint_1__pO__xGraphics(this%%, p_graphics%%)
   LOCAL l_graphics%%, l_width%%, l_topScoresWidth%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%
   l_graphics%% = p_graphics%%
   jv%% = FNjm_process_1__hO__xGraphics(FNHighScoresCanvasLevelChangeInputProcessor__uget_myFontProcessor(this%%), l_graphics%%)

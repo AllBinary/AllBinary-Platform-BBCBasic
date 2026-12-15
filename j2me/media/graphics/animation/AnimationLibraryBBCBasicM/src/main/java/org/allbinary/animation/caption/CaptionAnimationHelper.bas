@@ -59,7 +59,7 @@ DEF FNCaptionAnimationHelper__m_tick_0(this%%)
   ENDIF
   = 0
 = 0
-DEF FNCaptionAnimationHelper__m_update_2__pSO(this%%, p_message%%, p_basicColor%%)
+DEF FNCaptionAnimationHelper__m_update_2__pSO__xString_BasicColor(this%%, p_message%%, p_basicColor%%)
   LOCAL l_message%%, l_basicColor%%
   l_message%% = p_message%%
   l_basicColor%% = p_basicColor%%
@@ -72,7 +72,7 @@ DEF FNCaptionAnimationHelper__m_update_2__pSO(this%%, p_message%%, p_basicColor%
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNCaptionAnimationHelper__m_paintXY_3__pOII(this%%, p_graphics%%, p_x%%, p_y%%)
+DEF FNCaptionAnimationHelper__m_paintXY_3__pOII__xGraphics_int_int(this%%, p_graphics%%, p_x%%, p_y%%)
   LOCAL l_graphics%%, l_x%%, l_y%%
   l_graphics%% = p_graphics%%
   l_x%% = p_x%%

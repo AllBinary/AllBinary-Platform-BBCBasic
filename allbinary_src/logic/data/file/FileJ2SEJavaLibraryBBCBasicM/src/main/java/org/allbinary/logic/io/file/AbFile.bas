@@ -170,7 +170,7 @@ DEF FNAbFile__m_list_0(this%%)
   = FNjm_list_0(FNAbFile__uget_file(this%%))
   = 0
 = 0
-DEF FNAbFile__m_listWithFilter_1__pO(this%%, p_filter%%)
+DEF FNAbFile__m_listWithFilter_1__pO__xFilenameFilter(this%%, p_filter%%)
   LOCAL l_filter%%
   l_filter%% = p_filter%%
   = FNjm_list_1__hO__xFilenameFilter(FNAbFile__uget_file(this%%), l_filter%%)
@@ -180,13 +180,13 @@ DEF FNAbFile__m_listFiles_0(this%%)
   = FNjm_listFiles_0(FNAbFile__uget_file(this%%))
   = 0
 = 0
-DEF FNAbFile__m_listFilesFileNameFilter_1__pO(this%%, p_filter%%)
+DEF FNAbFile__m_listFilesFileNameFilter_1__pO__xFilenameFilter(this%%, p_filter%%)
   LOCAL l_filter%%
   l_filter%% = p_filter%%
   = FNjm_listFiles_1__hO__xFilenameFilter(FNAbFile__uget_file(this%%), l_filter%%)
   = 0
 = 0
-DEF FNAbFile__m_listFilesFileFilter_1__pO(this%%, p_filter%%)
+DEF FNAbFile__m_listFilesFileFilter_1__pO__xFileFilter(this%%, p_filter%%)
   LOCAL l_filter%%
   l_filter%% = p_filter%%
   = FNjm_listFiles_1__hO__xFileFilter(FNAbFile__uget_file(this%%), l_filter%%)
@@ -200,10 +200,10 @@ DEF FNAbFile__m_mkdirs_0(this%%)
   = FNjm_mkdirs_0(FNAbFile__uget_file(this%%))
   = 0
 = 0
-DEF FNAbFile__m_renameTo_1__pO(this%%, p_dest%%)
+DEF FNAbFile__m_renameTo_1__pO__xAbFile(this%%, p_dest%%)
   LOCAL l_dest%%
   l_dest%% = p_dest%%
-  = FNjm_renameTo_1__hO(FNAbFile__uget_file(this%%), FNjm_getFile_0(l_dest%%))
+  = FNjm_renameTo_1__hO__xFile(FNAbFile__uget_file(this%%), FNjm_getFile_0(l_dest%%))
   = 0
 = 0
 DEF FNAbFile__m_setLastModified_1__pL(this%%, p_time%%)
@@ -271,13 +271,13 @@ DEF FNAbFile__m_getUsableSpace_0(this%%)
   = FNjm_getUsableSpace_0(FNAbFile__uget_file(this%%))
   = 0
 = 0
-DEF FNAbFile__m_compareTo_1__pO(this%%, p_pathname%%)
+DEF FNAbFile__m_compareTo_1__pO__xFile(this%%, p_pathname%%)
   LOCAL l_pathname%%
   l_pathname%% = p_pathname%%
   = FNjm_compareTo_1__hO__xFile(FNAbFile__uget_file(this%%), l_pathname%%)
   = 0
 = 0
-DEF FNAbFile__m_equals_1__pO(this%%, p_obj%%)
+DEF FNAbFile__m_equals_1__pO__xAny(this%%, p_obj%%)
   LOCAL l_obj%%
   l_obj%% = p_obj%%
   = FNjm_equalsNotstring_2__hOO(FNTsUtil__s_getInstance_0, FNAbFile__uget_file(this%%), l_obj%%)

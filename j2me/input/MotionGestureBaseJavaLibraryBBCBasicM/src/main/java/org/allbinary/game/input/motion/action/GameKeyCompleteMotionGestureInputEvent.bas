@@ -56,11 +56,11 @@ DEF FNGameKeyCompleteMotionGestureInputEvent__m_update_0(this%%)
     jt_0%% = FNGameKeyCompleteMotionGestureInputEvent__uget_inputToGameKeyMapping(this%%)
     jt_2%% = jt_0%%
     jt_1%% = FNjm_getId_0(FNjm_getMotionGestureInput_0(this%%))
-    jv%% = FNjm_setGameKey_1__hU(jt_3%%, FNjm_getInstance_1__hI(jt_2%%, jt_1%%))
+    jv%% = FNjm_setGameKey_1__hU__xGameKey(jt_3%%, FNjm_getInstance_1__hI(jt_2%%, jt_1%%))
     IF (jexc%% <> 0) THEN EXIT REPEAT
     jt_5%% = this%%
     jt_4%% = FNjm_getInstanceForInput_2__hOO(FNGameKeyCompleteMotionGestureInputEvent__uget_gameKeyEventFactory(this%%), this%%, FNjm_getGameKey_0(this%%))
-    jv%% = FNjm_setGameKeyEvent_1__hU(jt_5%%, jt_4%%)
+    jv%% = FNjm_setGameKeyEvent_1__hU__xGameKeyEvent(jt_5%%, jt_4%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     EXIT REPEAT
   UNTIL FALSE
@@ -85,7 +85,7 @@ DEF FNGameKeyCompleteMotionGestureInputEvent__m_update_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNGameKeyCompleteMotionGestureInputEvent__m_setGameKeyEvent_1__pO(this%%, p_gameKeyEvent%%)
+DEF FNGameKeyCompleteMotionGestureInputEvent__m_setGameKeyEvent_1__pO__xGameKeyEvent(this%%, p_gameKeyEvent%%)
   LOCAL l_gameKeyEvent%%
   l_gameKeyEvent%% = p_gameKeyEvent%%
   jv%% = FNGameKeyCompleteMotionGestureInputEvent__uset_gameKeyEvent(this%%, l_gameKeyEvent%%)
@@ -95,7 +95,7 @@ DEF FNGameKeyCompleteMotionGestureInputEvent__m_getGameKeyEvent_0(this%%)
   = FNGameKeyCompleteMotionGestureInputEvent__uget_gameKeyEvent(this%%)
   = 0
 = 0
-DEF FNGameKeyCompleteMotionGestureInputEvent__m_setGameKey_1__pO(this%%, p_gameKey%%)
+DEF FNGameKeyCompleteMotionGestureInputEvent__m_setGameKey_1__pO__xGameKey(this%%, p_gameKey%%)
   LOCAL l_gameKey%%
   l_gameKey%% = p_gameKey%%
   jv%% = FNGameKeyCompleteMotionGestureInputEvent__uset_gameKey(this%%, l_gameKey%%)

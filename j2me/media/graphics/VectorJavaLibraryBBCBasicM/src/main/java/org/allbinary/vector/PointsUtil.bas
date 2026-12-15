@@ -39,8 +39,8 @@ DEF FNPointsUtil__s_getInstance_0
   = FNPointsUtil__sget_instance
   = 0
 = 0
-DEF FNPointsUtil__m_adjustXY_3__pAII(this%%, p_points%%, p_x%%, p_y%%)
-  LOCAL l_points%%, l_x%%, l_y%%, l_size%%, l_newPoints%%, l_index%%, jfirst_N66026%%, l_size2%%, l_index2%%, jfirst_N66152%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%
+DEF FNPointsUtil__m_adjustXY_3__pAII__xintAAA_int_int(this%%, p_points%%, p_x%%, p_y%%)
+  LOCAL l_points%%, l_x%%, l_y%%, l_size%%, l_newPoints%%, l_index%%, jfirst_N65863%%, l_size2%%, l_index2%%, jfirst_N65989%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%
   l_points%% = p_points%%
   l_x%% = p_x%%
   l_y%% = p_y%%
@@ -48,24 +48,24 @@ DEF FNPointsUtil__m_adjustXY_3__pAII(this%%, p_points%%, p_x%%, p_y%%)
   l_newPoints%% = FNjr_newArray3(l_size%%, 0, 0)
   IF (jexc%% <> 0) THEN = 0
   l_index%% = 0
-  jfirst_N66026%% = TRUE
+  jfirst_N65863%% = TRUE
   REPEAT
-    IF (NOT jfirst_N66026%%) THEN
+    IF (NOT jfirst_N65863%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N66026%% = FALSE
+    jfirst_N65863%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     l_size2%% = FNjr_alen(FNjr_aget(l_points%%, l_index%%))
     IF (jexc%% <> 0) THEN EXIT REPEAT
     jv%% = FNjr_aset(l_newPoints%%, l_index%%, FNjr_newArray2(l_size2%%, 2))
     IF (jexc%% <> 0) THEN EXIT REPEAT
     l_index2%% = 0
-    jfirst_N66152%% = TRUE
+    jfirst_N65989%% = TRUE
     REPEAT
-      IF (NOT jfirst_N66152%%) THEN
+      IF (NOT jfirst_N65989%%) THEN
         l_index2%% = FNji((l_index2%% + 1))
       ENDIF
-      jfirst_N66152%% = FALSE
+      jfirst_N65989%% = FALSE
       IF (NOT (l_index2%% < l_size2%%)) THEN EXIT REPEAT
       IF (FNjr_aget(FNjr_aget(FNjr_aget(l_points%%, l_index%%), l_index2%%), 0) <> 1000) THEN
         jt_0%% = FNjr_aget(FNjr_aget(l_newPoints%%, l_index%%), l_index2%%)
@@ -91,27 +91,27 @@ DEF FNPointsUtil__m_adjustXY_3__pAII(this%%, p_points%%, p_x%%, p_y%%)
   = l_newPoints%%
   = 0
 = 0
-DEF FNPointsUtil__m_adjust_2__pAI(this%%, p_points%%, p_both%%)
+DEF FNPointsUtil__m_adjust_2__pAI__xintAA_int(this%%, p_points%%, p_both%%)
   LOCAL l_points%%, l_both%%
   l_points%% = p_points%%
   l_both%% = p_both%%
-  = FNjm_adjust_3__hAII(this%%, l_points%%, l_both%%, l_both%%)
+  = FNjm_adjust_3__hAII__xintAA_int_int(this%%, l_points%%, l_both%%, l_both%%)
   = 0
 = 0
-DEF FNPointsUtil__m_adjust_3__pAII(this%%, p_points%%, p_x%%, p_y%%)
-  LOCAL l_points%%, l_x%%, l_y%%, l_newPoints%%, l_index2%%, jfirst_N67001%%
+DEF FNPointsUtil__m_adjust_3__pAII__xintAA_int_int(this%%, p_points%%, p_x%%, p_y%%)
+  LOCAL l_points%%, l_x%%, l_y%%, l_newPoints%%, l_index2%%, jfirst_N66838%%
   l_points%% = p_points%%
   l_x%% = p_x%%
   l_y%% = p_y%%
   l_newPoints%% = FNjr_newArray2(FNjr_alen(l_points%%), 2)
   IF (jexc%% <> 0) THEN = 0
   l_index2%% = 0
-  jfirst_N67001%% = TRUE
+  jfirst_N66838%% = TRUE
   REPEAT
-    IF (NOT jfirst_N67001%%) THEN
+    IF (NOT jfirst_N66838%%) THEN
       l_index2%% = FNji((l_index2%% + 1))
     ENDIF
-    jfirst_N67001%% = FALSE
+    jfirst_N66838%% = FALSE
     IF (NOT (l_index2%% < FNjr_alen(l_points%%))) THEN EXIT REPEAT
     IF (FNjr_aget(FNjr_aget(l_points%%, l_index2%%), 0) <> 1000) THEN
       jv%% = FNjr_aset(FNjr_aget(l_newPoints%%, l_index2%%), 0, FNji((FNjr_aget(FNjr_aget(l_points%%, l_index2%%), 0) + l_x%%)))

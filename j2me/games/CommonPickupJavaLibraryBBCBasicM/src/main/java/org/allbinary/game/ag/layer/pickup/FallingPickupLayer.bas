@@ -48,7 +48,7 @@ DEF FNFallingPickupLayer__new_1(p_remoteInfo%%)
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNFallingPickupLayer__m_processTick_1__pO(this%%, p_allBinaryLayerManager%%)
+DEF FNFallingPickupLayer__m_processTick_1__pO__xAllBinaryLayerManager(this%%, p_allBinaryLayerManager%%)
   LOCAL l_allBinaryLayerManager%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%
   l_allBinaryLayerManager%% = p_allBinaryLayerManager%%
   jt_3%% = this%%

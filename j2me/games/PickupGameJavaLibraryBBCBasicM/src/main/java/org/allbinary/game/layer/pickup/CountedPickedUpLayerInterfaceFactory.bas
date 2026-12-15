@@ -52,7 +52,7 @@ DEF FNCountedPickedUpLayerInterfaceFactory__new_3(p_pickeUpLayerType%%, p_iconLa
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNCountedPickedUpLayerInterfaceFactory__m_getNextInstance_4__pOIII(this%%, p_hashtable%%, p_x%%, p_y%%, p_z%%)
+DEF FNCountedPickedUpLayerInterfaceFactory__m_getNextInstance_4__pOIII__xABHashtable_int_int_int(this%%, p_hashtable%%, p_x%%, p_y%%, p_z%%)
   LOCAL l_hashtable%%, l_x%%, l_y%%, l_z%%
   l_hashtable%% = p_hashtable%%
   l_x%% = p_x%%

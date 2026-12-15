@@ -54,7 +54,7 @@ DEF FNGameInputMappingCanvas__initFields(this%%)
 = 0
 DEF FNGameInputMappingCanvas__init_4(this%%, p_abeClientInformation%%, p_commandListener%%, p_allBinaryGameLayerManager%%, p_helpPaintable%%)
   LOCAL l_abeClientInformation%%, l_commandListener%%, l_allBinaryGameLayerManager%%, l_helpPaintable%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%
-  LOCAL jt_9%%, jt_10%%, jt_11%%, jt_12%%, jt_13%%, jt_14%%
+  LOCAL jt_9%%, jt_10%%, jt_11%%, jt_12%%, jt_13%%, jt_14%%, jt_15%%, jt_16%%
   l_abeClientInformation%% = p_abeClientInformation%%
   l_commandListener%% = p_commandListener%%
   l_allBinaryGameLayerManager%% = p_allBinaryGameLayerManager%%
@@ -87,9 +87,11 @@ DEF FNGameInputMappingCanvas__init_4(this%%, p_abeClientInformation%%, p_command
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNGameInputMappingCanvas__uset_paintable(this%%, FNProcessPaintable__new_0)
   IF (jexc%% <> 0) THEN = 0
-  jt_14%% = this%%
-  jt_13%% = FNjm_getInstance_2__hUZ(FNColorFillPaintableFactory__s_getInstance_0, FNjm_getBackgroundBasicColor_0(l_allBinaryGameLayerManager%%), 0)
-  jv%% = FNGameInputMappingCanvas__uset_colorFillPaintable(jt_14%%, jt_13%%)
+  jt_16%% = this%%
+  jt_13%% = FNColorFillPaintableFactory__s_getInstance_0
+  jt_15%% = jt_13%%
+  jt_14%% = FNjm_getBackgroundBasicColor_0(l_allBinaryGameLayerManager%%)
+  jv%% = FNGameInputMappingCanvas__uset_colorFillPaintable(jt_16%%, FNjm_getInstance_2__hUZ__xBasicColor_boolean(jt_15%%, jt_14%%, 0))
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
@@ -112,7 +114,7 @@ DEF FNGameInputMappingCanvas__m_close_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNGameInputMappingCanvas__m_initCommands_1__pO(this%%, p_cmdListener%%)
+DEF FNGameInputMappingCanvas__m_initCommands_1__pO__xCommandListener(this%%, p_cmdListener%%)
   LOCAL l_cmdListener%%
   l_cmdListener%% = p_cmdListener%%
   jv%% = FNjm_removeAllCommands_0(this%%)
@@ -165,7 +167,7 @@ DEF FNGameInputMappingCanvas__m_addGameKey_2__pIZ(this%%, p_keyCode%%, p_repeate
   REPEAT
     jt_1%% = FNGameInputMappingCanvas__uget_logUtil(this%%)
     jt_3%% = jt_1%%
-    jt_0%% = FNjm_append_1__hS(FNjm_append_1__hS(FNStringMaker__new_0, FNjr_str(jls_7d91d5aee34885f4%%)), FNInteger__s_toHexString_1__hI(l_keyCode%%))
+    jt_0%% = FNjm_append_1__hU(FNjm_append_1__hS(FNStringMaker__new_0, FNjr_str(jls_7d91d5aee34885f4%%)), FNInteger__s_toHexString_1__hI(l_keyCode%%))
     jt_4%% = FNjm_toString_0(jt_0%%)
     jt_5%% = this%%
     jt_2%% = FNjgetf_ADD_KEY_EVENT(FNGameInputMappingCanvas__uget_gameInputStrings(this%%))
@@ -198,7 +200,7 @@ DEF FNGameInputMappingCanvas__m_addGameKey_2__pIZ(this%%, p_keyCode%%, p_repeate
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNGameInputMappingCanvas__m_processInputMapping_2__pOO(this%%, p_gameKey%%, p_input%%)
+DEF FNGameInputMappingCanvas__m_processInputMapping_2__pOO__xGameKey_Input(this%%, p_gameKey%%, p_input%%)
   LOCAL l_gameKey%%, l_input%%, l_stringBuffer%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%
   l_gameKey%% = p_gameKey%%
   l_input%% = p_input%%
@@ -229,7 +231,7 @@ DEF FNGameInputMappingCanvas__m_processInputMapping_2__pOO(this%%, p_gameKey%%, 
   ENDIF
   = 0
 = 0
-DEF FNGameInputMappingCanvas__m_setSelectedAction_1__pO(this%%, p_gameKey%%)
+DEF FNGameInputMappingCanvas__m_setSelectedAction_1__pO__xGameKey(this%%, p_gameKey%%)
   LOCAL l_gameKey%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%, jt_12%%, jt_13%%
   l_gameKey%% = p_gameKey%%
   jt_3%% = FNGameInputMappingCanvas__uget_logUtil(this%%)
@@ -256,7 +258,7 @@ DEF FNGameInputMappingCanvas__m_setSelectedAction_1__pO(this%%, p_gameKey%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNGameInputMappingCanvas__m_gameActionCrud_2__pOO(this%%, p_gameKey%%, p_input%%)
+DEF FNGameInputMappingCanvas__m_gameActionCrud_2__pOO__xGameKey_Input(this%%, p_gameKey%%, p_input%%)
   LOCAL l_gameKey%%, l_input%%, l_stringBuffer%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, l_list%%, l_isInputAlreadyMappedToSelectedAction%%, jt_7%%, jt_8%%
   LOCAL jt_9%%, jt_10%%, jt_11%%, jt_12%%, jt_13%%, jt_14%%, jt_15%%, jt_16%%, jt_17%%, jt_18%%, jt_19%%, jt_20%%
   l_gameKey%% = p_gameKey%%
@@ -322,7 +324,7 @@ DEF FNGameInputMappingCanvas__m_gameActionCrud_2__pOO(this%%, p_gameKey%%, p_inp
   ENDIF
   = 0
 = 0
-DEF FNGameInputMappingCanvas__m_addNewMapping_2__pOO(this%%, p_gameKey%%, p_input%%)
+DEF FNGameInputMappingCanvas__m_addNewMapping_2__pOO__xGameKey_Input(this%%, p_gameKey%%, p_input%%)
   LOCAL l_gameKey%%, l_input%%, l_METHOD_NAME%%, jt_0%%, jt_1%%, jt_2%%, l_isInputAlreadyMapped%%, jt_3%%, l_stringBuffer%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%
   LOCAL jt_10%%
   l_gameKey%% = p_gameKey%%
@@ -445,7 +447,7 @@ DEF FNGameInputMappingCanvas__m_update_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNGameInputMappingCanvas__m_paint_1__pO(this%%, p_graphics%%)
+DEF FNGameInputMappingCanvas__m_paint_1__pO__xGraphics(this%%, p_graphics%%)
   LOCAL l_graphics%%
   l_graphics%% = p_graphics%%
   jv%% = FNjm_paint_1__hO__xGraphics(FNGameInputMappingCanvas__uget_colorFillPaintable(this%%), l_graphics%%)

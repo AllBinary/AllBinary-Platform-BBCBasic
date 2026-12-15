@@ -34,12 +34,12 @@ DEF FNPointsLayer__new_1(p_points%%)
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNPointsLayer__m_paint_1__pO(this%%, p_graphics%%)
+DEF FNPointsLayer__m_paint_1__pO__xGraphics(this%%, p_graphics%%)
   LOCAL l_graphics%%
   l_graphics%% = p_graphics%%
   = 0
 = 0
-DEF FNPointsLayer__m_visit_1__pO(this%%, p_scoreableInterface%%)
+DEF FNPointsLayer__m_visit_1__pO__xScoreableInterface(this%%, p_scoreableInterface%%)
   LOCAL l_scoreableInterface%%
   l_scoreableInterface%% = p_scoreableInterface%%
   jv%% = FNjm_addPoints_1__hI(l_scoreableInterface%%, FNPointsLayer__uget_points(this%%))

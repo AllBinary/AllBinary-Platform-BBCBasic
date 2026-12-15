@@ -50,11 +50,13 @@ DEF FNBasicCrypt__new_1(p_keyAsString%%)
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNBasicCrypt__m_encrypt_1__pA(this%%, p_array%%)
-  LOCAL l_array%%, jt_0%%, l_e%%
+DEF FNBasicCrypt__m_encrypt_1__pA__xbyteA(this%%, p_array%%)
+  LOCAL l_array%%, jreturn_N66872%%, jt_0%%, l_e%%
   l_array%% = p_array%%
   REPEAT
-    = FNjm_mutilate_1__hA(this%%, l_array%%)
+    jreturn_N66872%% = FNjm_mutilate_1__hA__xbyteA(this%%, l_array%%)
+    IF (jexc%% <> 0) THEN EXIT REPEAT
+    = jreturn_N66872%%
     EXIT REPEAT
   UNTIL FALSE
   jt_0%% = (jexc%% <> 0)
@@ -71,11 +73,13 @@ DEF FNBasicCrypt__m_encrypt_1__pA(this%%, p_array%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNBasicCrypt__m_decrypt_1__pA(this%%, p_array%%)
-  LOCAL l_array%%, jt_0%%, l_e%%
+DEF FNBasicCrypt__m_decrypt_1__pA__xbyteA(this%%, p_array%%)
+  LOCAL l_array%%, jreturn_N67088%%, jt_0%%, l_e%%
   l_array%% = p_array%%
   REPEAT
-    = FNjm_mutilate_1__hA(this%%, l_array%%)
+    jreturn_N67088%% = FNjm_mutilate_1__hA__xbyteA(this%%, l_array%%)
+    IF (jexc%% <> 0) THEN EXIT REPEAT
+    = jreturn_N67088%%
     EXIT REPEAT
   UNTIL FALSE
   jt_0%% = (jexc%% <> 0)
@@ -92,21 +96,21 @@ DEF FNBasicCrypt__m_decrypt_1__pA(this%%, p_array%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNBasicCrypt__m_mutilate_1__pA(this%%, p_array%%)
-  LOCAL l_array%%, l_value%%, l_index%%, jfirst_N67760%%
+DEF FNBasicCrypt__m_mutilate_1__pA__xbyteA(this%%, p_array%%)
+  LOCAL l_array%%, l_value%%, l_index%%, jfirst_N67319%%
   l_array%% = p_array%%
   l_value%% = 0
   l_index%% = 0
-  jfirst_N67760%% = TRUE
+  jfirst_N67319%% = TRUE
   REPEAT
-    IF (NOT jfirst_N67760%%) THEN
+    IF (NOT jfirst_N67319%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N67760%% = FALSE
+    jfirst_N67319%% = FALSE
     IF (NOT (l_index%% < FNjr_alen(FNBasicCrypt__uget_key(this%%)))) THEN EXIT REPEAT
     l_value%% = FNjr_aget(FNBasicCrypt__uget_key(this%%), l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
-    l_array%% = FNjm_xor_2__hAI(FNBasicCrypt__uget_byteUtil(this%%), l_array%%, l_value%%)
+    l_array%% = FNjm_xor_2__hAI__xbyteA_byte(FNBasicCrypt__uget_byteUtil(this%%), l_array%%, l_value%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
   UNTIL FALSE
   IF (jexc%% <> 0) THEN = 0

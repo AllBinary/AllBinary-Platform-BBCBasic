@@ -247,28 +247,28 @@ DEF FNPCKeyFactory__s_getInstance_0
   = FNPCKeyFactory__sget_SINGLETON
   = 0
 = 0
-DEF FNPCKeyFactory__m_isSubmission_1__pO(this%%, p_input%%)
+DEF FNPCKeyFactory__m_isSubmission_1__pO__xInput(this%%, p_input%%)
   LOCAL l_input%%
   l_input%% = p_input%%
   IF (l_input%% = FNPCKeyFactory__uget_ENTER(this%%)) THEN = 1
   = 0
   = 0
 = 0
-DEF FNPCKeyFactory__m_isDelete_1__pO(this%%, p_input%%)
+DEF FNPCKeyFactory__m_isDelete_1__pO__xInput(this%%, p_input%%)
   LOCAL l_input%%
   l_input%% = p_input%%
   IF (l_input%% = FNPCKeyFactory__uget_DEL(this%%)) THEN = 1
   = 0
   = 0
 = 0
-DEF FNPCKeyFactory__m_isBackSpace_1__pO(this%%, p_input%%)
+DEF FNPCKeyFactory__m_isBackSpace_1__pO__xInput(this%%, p_input%%)
   LOCAL l_input%%
   l_input%% = p_input%%
   IF (l_input%% = FNPCKeyFactory__uget_BACK_SPACE(this%%)) THEN = 1
   = 0
   = 0
 = 0
-DEF FNPCKeyFactory__m_isUp_1__pO(this%%, p_input%%)
+DEF FNPCKeyFactory__m_isUp_1__pO__xInput(this%%, p_input%%)
   LOCAL l_input%%, jt_0%%
   l_input%% = p_input%%
   jt_0%% = (l_input%% = FNPCKeyFactory__uget_DPAD_UP(this%%))
@@ -279,7 +279,7 @@ DEF FNPCKeyFactory__m_isUp_1__pO(this%%, p_input%%)
   = 0
   = 0
 = 0
-DEF FNPCKeyFactory__m_isDown_1__pO(this%%, p_input%%)
+DEF FNPCKeyFactory__m_isDown_1__pO__xInput(this%%, p_input%%)
   LOCAL l_input%%, jt_0%%
   l_input%% = p_input%%
   jt_0%% = (l_input%% = FNPCKeyFactory__uget_DPAD_DOWN(this%%))
@@ -290,7 +290,7 @@ DEF FNPCKeyFactory__m_isDown_1__pO(this%%, p_input%%)
   = 0
   = 0
 = 0
-DEF FNPCKeyFactory__m_isLeft_1__pO(this%%, p_input%%)
+DEF FNPCKeyFactory__m_isLeft_1__pO__xInput(this%%, p_input%%)
   LOCAL l_input%%, jt_0%%
   l_input%% = p_input%%
   jt_0%% = (l_input%% = FNPCKeyFactory__uget_DPAD_LEFT(this%%))
@@ -301,7 +301,7 @@ DEF FNPCKeyFactory__m_isLeft_1__pO(this%%, p_input%%)
   = 0
   = 0
 = 0
-DEF FNPCKeyFactory__m_isRight_1__pO(this%%, p_input%%)
+DEF FNPCKeyFactory__m_isRight_1__pO__xInput(this%%, p_input%%)
   LOCAL l_input%%, jt_0%%
   l_input%% = p_input%%
   jt_0%% = (l_input%% = FNPCKeyFactory__uget_DPAD_RIGHT(this%%))
@@ -312,7 +312,7 @@ DEF FNPCKeyFactory__m_isRight_1__pO(this%%, p_input%%)
   = 0
   = 0
 = 0
-DEF FNPCKeyFactory__m_isEnter_1__pO(this%%, p_input%%)
+DEF FNPCKeyFactory__m_isEnter_1__pO__xInput(this%%, p_input%%)
   LOCAL l_input%%
   l_input%% = p_input%%
   IF (l_input%% = FNPCKeyFactory__uget_ENTER(this%%)) THEN = 1

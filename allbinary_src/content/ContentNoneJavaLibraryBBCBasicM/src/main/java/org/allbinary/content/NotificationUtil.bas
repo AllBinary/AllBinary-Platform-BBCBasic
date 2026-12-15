@@ -39,7 +39,7 @@ DEF FNNotificationUtil__s_getInstance_0
   = FNNotificationUtil__sget_SINGLETON
   = 0
 = 0
-DEF FNNotificationUtil__m_notify_3__pOSS(this%%, p_command%%, p_resource%%, p_message%%)
+DEF FNNotificationUtil__m_notify_3__pOSS__xCommand_String_String(this%%, p_command%%, p_resource%%, p_message%%)
   LOCAL l_command%%, l_resource%%, l_message%%
   l_command%% = p_command%%
   l_resource%% = p_resource%%

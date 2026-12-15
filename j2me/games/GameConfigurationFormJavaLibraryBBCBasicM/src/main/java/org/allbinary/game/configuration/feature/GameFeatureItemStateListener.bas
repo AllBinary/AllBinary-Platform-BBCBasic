@@ -69,7 +69,7 @@ DEF FNGameFeatureItemStateListener__s_add_1__pO(p_gameFeature%%)
   ENDIF
   = 0
 = 0
-DEF FNGameFeatureItemStateListener__m_itemStateChanged_1__pO(this%%, p_item%%)
+DEF FNGameFeatureItemStateListener__m_itemStateChanged_1__pO__xLcduiItem(this%%, p_item%%)
   LOCAL l_item%%, l_itemLabel%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, l_gameFeatureUtil%%, jt_6%%, l_e%%, l_commonStrings%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%
   LOCAL jt_12%%
   l_item%% = p_item%%

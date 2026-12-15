@@ -63,7 +63,7 @@ DEF FNGameFeatureChoiceGroups__m_get_0(this%%)
   = FNGameFeatureChoiceGroups__uget_hashtable(this%%)
   = 0
 = 0
-DEF FNGameFeatureChoiceGroups__m_add_2__pSO(this%%, p_name%%, p_list%%)
+DEF FNGameFeatureChoiceGroups__m_add_2__pSO__xString_BasicArrayList(this%%, p_name%%, p_list%%)
   LOCAL l_name%%, l_list%%
   l_name%% = p_name%%
   l_list%% = p_list%%

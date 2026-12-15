@@ -32,7 +32,7 @@ DEF FNStupidTimer__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNStupidTimer__m_visitBool_1__pO(this%%, p_visitorInterface%%)
+DEF FNStupidTimer__m_visitBool_1__pO__xVisitor(this%%, p_visitorInterface%%)
   LOCAL l_visitorInterface%%, l_result%%, l_result2%%
   l_visitorInterface%% = p_visitorInterface%%
   l_result%% = FNjm_visit_1__hU(l_visitorInterface%%, FNjgetf_NULL_OBJECT(FNStupidTimer__uget_nullUtil(this%%)))
@@ -42,7 +42,7 @@ DEF FNStupidTimer__m_visitBool_1__pO(this%%, p_visitorInterface%%)
   = l_result2%%
   = 0
 = 0
-DEF FNStupidTimer__m_visit_2__pOO(this%%, p_visitorInterface%%, p_timeDelayHelper%%)
+DEF FNStupidTimer__m_visit_2__pOO__xVisitor_TimeDelayHelper(this%%, p_visitorInterface%%, p_timeDelayHelper%%)
   LOCAL l_visitorInterface%%, l_timeDelayHelper%%, l_tookTooLong%%, l_WAITING_FOR%%, jt_0%%, jt_1%%, jt_2%%, l_index%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%
   LOCAL jt_10%%, jt_11%%, jt_12%%, jt_13%%, jt_14%%, jt_15%%, jt_16%%, jt_17%%
   l_visitorInterface%% = p_visitorInterface%%

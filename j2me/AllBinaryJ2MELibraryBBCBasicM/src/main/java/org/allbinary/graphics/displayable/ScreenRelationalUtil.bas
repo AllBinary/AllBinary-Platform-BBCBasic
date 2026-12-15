@@ -39,7 +39,7 @@ DEF FNScreenRelationalUtil__s_getInstance_0
   = FNScreenRelationalUtil__sget_instance
   = 0
 = 0
-DEF FNScreenRelationalUtil__m_getScaleImage_1__pO(this%%, p_image%%)
+DEF FNScreenRelationalUtil__m_getScaleImage_1__pO__xImage(this%%, p_image%%)
   LOCAL l_image%%
   l_image%% = p_image%%
   = FNjm_getScaleWH_2__hII(this%%, FNjm_getWidth_0(l_image%%), FNjm_getHeight_0(l_image%%))

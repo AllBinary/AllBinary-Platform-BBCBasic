@@ -40,17 +40,17 @@ DEF FNImageJ2MEScaleUtil__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNImageJ2MEScaleUtil__m_scaleArray_3__pAII(this%%, p_images%%, p_width%%, p_height%%)
-  LOCAL l_images%%, l_width%%, l_height%%, l_scaledImages%%, l_index%%, jfirst_N71433%%
+DEF FNImageJ2MEScaleUtil__m_scaleArray_3__pAII__xImageA_int_int(this%%, p_images%%, p_width%%, p_height%%)
+  LOCAL l_images%%, l_width%%, l_height%%, l_scaledImages%%, l_index%%, jfirst_N69601%%
   l_images%% = p_images%%
   l_width%% = p_width%%
   l_height%% = p_height%%
   l_scaledImages%% = FNjr_newArray(FNjr_alen(l_images%%))
   IF (jexc%% <> 0) THEN = 0
   l_index%% = FNjr_alen(l_images%%)
-  jfirst_N71433%% = TRUE
+  jfirst_N69601%% = TRUE
   REPEAT
-    jfirst_N71433%% = FALSE
+    jfirst_N69601%% = FALSE
     l_index%% = FNji(l_index%% - 1)
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
     jv%% = FNjr_aset(l_scaledImages%%, l_index%%, FNjm_scale_3__hOII(this%%, FNjr_aget(l_images%%, l_index%%), l_width%%, l_height%%))
@@ -60,7 +60,7 @@ DEF FNImageJ2MEScaleUtil__m_scaleArray_3__pAII(this%%, p_images%%, p_width%%, p_
   = l_scaledImages%%
   = 0
 = 0
-DEF FNImageJ2MEScaleUtil__m_scale_3__pOII(this%%, p_image%%, p_width%%, p_height%%)
+DEF FNImageJ2MEScaleUtil__m_scale_3__pOII__xImage_int_int(this%%, p_image%%, p_width%%, p_height%%)
   LOCAL l_image%%, l_width%%, l_height%%, l_scaledImage%%
   l_image%% = p_image%%
   l_width%% = p_width%%

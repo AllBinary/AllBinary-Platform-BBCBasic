@@ -56,7 +56,7 @@ DEF FNCountedLayerInterfaceFactoryPart__new_2(p_total%%, p_countedPickedUpLayerI
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNCountedLayerInterfaceFactoryPart__m_updateMeasurement_1__pO(this%%, p_graphics%%)
+DEF FNCountedLayerInterfaceFactoryPart__m_updateMeasurement_1__pO__xGraphics(this%%, p_graphics%%)
   LOCAL l_graphics%%, l_font%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%
   l_graphics%% = p_graphics%%
   l_font%% = FNjm_getFont_0(l_graphics%%)
@@ -72,7 +72,7 @@ DEF FNCountedLayerInterfaceFactoryPart__m_updateMeasurement_1__pO(this%%, p_grap
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNCountedLayerInterfaceFactoryPart__m_init_2__pIO(this%%, p_total%%, p_countedPickedUpLayerInterfaceFactory%%)
+DEF FNCountedLayerInterfaceFactoryPart__m_init_2__pIO__xint_CountedPickedUpLayerInterfaceFactory(this%%, p_total%%, p_countedPickedUpLayerInterfaceFactory%%)
   LOCAL l_total%%, l_countedPickedUpLayerInterfaceFactory%%
   l_total%% = p_total%%
   l_countedPickedUpLayerInterfaceFactory%% = p_countedPickedUpLayerInterfaceFactory%%
@@ -81,7 +81,7 @@ DEF FNCountedLayerInterfaceFactoryPart__m_init_2__pIO(this%%, p_total%%, p_count
   jv%% = FNCountedLayerInterfaceFactoryPart__uset_total(this%%, l_total%%)
   = 0
 = 0
-DEF FNCountedLayerInterfaceFactoryPart__m_getInstance_4__pOIII(this%%, p_hashtable%%, p_x%%, p_y%%, p_z%%)
+DEF FNCountedLayerInterfaceFactoryPart__m_getInstance_4__pOIII__xABHashtable_int_int_int(this%%, p_hashtable%%, p_x%%, p_y%%, p_z%%)
   LOCAL l_hashtable%%, l_x%%, l_y%%, l_z%%
   l_hashtable%% = p_hashtable%%
   l_x%% = p_x%%
@@ -112,14 +112,14 @@ DEF FNCountedLayerInterfaceFactoryPart__m_setTotal_1__pI(this%%, p_total%%)
   jv%% = FNCountedLayerInterfaceFactoryPart__uset_myFontProcessor(this%%, FNCountedLayerInterfaceFactoryPart__uget_updateMyFontProcessor(this%%))
   = 0
 = 0
-DEF FNCountedLayerInterfaceFactoryPart__m_paint_1__pO(this%%, p_graphics%%)
+DEF FNCountedLayerInterfaceFactoryPart__m_paint_1__pO__xGraphics(this%%, p_graphics%%)
   LOCAL l_graphics%%
   l_graphics%% = p_graphics%%
   jv%% = FNjm_process_1__hO__xGraphics(FNCountedLayerInterfaceFactoryPart__uget_myFontProcessor(this%%), l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNCountedLayerInterfaceFactoryPart__m_paintThreed_1__pO(this%%, p_graphics%%)
+DEF FNCountedLayerInterfaceFactoryPart__m_paintThreed_1__pO__xGraphics(this%%, p_graphics%%)
   LOCAL l_graphics%%
   l_graphics%% = p_graphics%%
   = 0
@@ -128,7 +128,7 @@ DEF FNCountedLayerInterfaceFactoryPart__m_getAnimationInterface_0(this%%)
   = FNCountedLayerInterfaceFactoryPart__uget_animationInterface(this%%)
   = 0
 = 0
-DEF FNCountedLayerInterfaceFactoryPart__m_setAnimationInterface_1__pO(this%%, p_animationInterface%%)
+DEF FNCountedLayerInterfaceFactoryPart__m_setAnimationInterface_1__pO__xAnimation(this%%, p_animationInterface%%)
   LOCAL l_animationInterface%%
   l_animationInterface%% = p_animationInterface%%
   jv%% = FNCountedLayerInterfaceFactoryPart__uset_animationInterface(this%%, l_animationInterface%%)
@@ -152,7 +152,7 @@ DEF FNCountedLayerInterfaceFactoryPart__m_getCountedPickedUpLayerInterfaceFactor
   = FNCountedLayerInterfaceFactoryPart__uget_countedPickedUpLayerInterfaceFactory(this%%)
   = 0
 = 0
-DEF FNCountedLayerInterfaceFactoryPart__m_setCountedPickedUpLayerInterfaceFactory_1__pO(this%%, p_countedPickedUpLayerInterfaceFactory%%)
+DEF FNCountedLayerInterfaceFactoryPart__m_setCountedPickedUpLayerInterfaceFactory_1__pO__xCountedPickedUpLayerInterfaceFactory(this%%, p_countedPickedUpLayerInterfaceFactory%%)
   LOCAL l_countedPickedUpLayerInterfaceFactory%%
   l_countedPickedUpLayerInterfaceFactory%% = p_countedPickedUpLayerInterfaceFactory%%
   jv%% = FNCountedLayerInterfaceFactoryPart__uset_countedPickedUpLayerInterfaceFactory(this%%, l_countedPickedUpLayerInterfaceFactory%%)

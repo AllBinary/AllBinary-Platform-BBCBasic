@@ -67,7 +67,7 @@ DEF FNLogFormatUtil__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNLogFormatUtil__m_get_4__pSSSO(this%%, p_className%%, p_functionName%%, p_specialMessage%%, p_exception%%)
+DEF FNLogFormatUtil__m_get_4__pSSSO__xString_String_String_Any(this%%, p_className%%, p_functionName%%, p_specialMessage%%, p_exception%%)
   LOCAL l_className%%, l_functionName%%, l_specialMessage%%, l_exception%%, l_stringBuffer%%
   l_className%% = p_className%%
   l_functionName%% = p_functionName%%
@@ -75,7 +75,7 @@ DEF FNLogFormatUtil__m_get_4__pSSSO(this%%, p_className%%, p_functionName%%, p_s
   l_exception%% = p_exception%%
   l_stringBuffer%% = FNjm_getF_2__hSS(this%%, l_className%%, l_functionName%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_append_1(l_stringBuffer%%, FNjr_strOf(FNjm_getO_1__hO__xAny(this%%, l_exception%%)))
+  jv%% = FNjm_append_1__hO(l_stringBuffer%%, FNjm_getO_1__hO__xAny(this%%, l_exception%%))
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_append_1__hS(l_stringBuffer%%, FNLogFormatUtil__uget_SPECIAL_MESSAGE(this%%))
   IF (jexc%% <> 0) THEN = 0
@@ -123,7 +123,7 @@ DEF FNLogFormatUtil__m_getF_2__pSS(this%%, p_className%%, p_functionName%%)
   = l_stringBuffer%%
   = 0
 = 0
-DEF FNLogFormatUtil__m_getO_1__pO(this%%, p_exception%%)
+DEF FNLogFormatUtil__m_getO_1__pO__xAny(this%%, p_exception%%)
   LOCAL l_exception%%, l_stringBuffer%%, l_exceptionAsString%%
   l_exception%% = p_exception%%
   IF (l_exception%% <> FNjgetf_NULL_OBJECT(FNLogFormatUtil__uget_nullUtil(this%%))) THEN

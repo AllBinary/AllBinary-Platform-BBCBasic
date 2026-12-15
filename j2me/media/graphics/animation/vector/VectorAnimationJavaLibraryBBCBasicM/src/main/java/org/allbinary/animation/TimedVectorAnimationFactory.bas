@@ -23,7 +23,7 @@ DEF FNTimedVectorAnimationFactory__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNTimedVectorAnimationFactory__m_getInstance_2__pAO(this%%, p_points%%, p_basicColor%%)
+DEF FNTimedVectorAnimationFactory__m_getInstance_2__pAO__xintAAA_BasicColor(this%%, p_points%%, p_basicColor%%)
   LOCAL l_points%%, l_basicColor%%
   l_points%% = p_points%%
   l_basicColor%% = p_basicColor%%

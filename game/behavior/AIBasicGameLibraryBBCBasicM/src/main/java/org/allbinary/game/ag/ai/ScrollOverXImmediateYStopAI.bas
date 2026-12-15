@@ -27,7 +27,7 @@ DEF FNScrollOverXImmediateYStopAI__new_2(p_ownerLayerInterface%%, p_gameInput%%)
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNScrollOverXImmediateYStopAI__m_processAI_1__pO(this%%, p_allBinaryLayerManager%%)
+DEF FNScrollOverXImmediateYStopAI__m_processAI_1__pO__xAllBinaryLayerManager(this%%, p_allBinaryLayerManager%%)
   LOCAL l_allBinaryLayerManager%%, l_ownerLayerInterface%%, l_x%%, l_y%%, l_x2%%, l_y2%%, l_width%%, l_height%%, l_displayInfo%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%
   LOCAL jt_6%%, jt_7%%, jt_8%%, jt_9%%
   l_allBinaryLayerManager%% = p_allBinaryLayerManager%%

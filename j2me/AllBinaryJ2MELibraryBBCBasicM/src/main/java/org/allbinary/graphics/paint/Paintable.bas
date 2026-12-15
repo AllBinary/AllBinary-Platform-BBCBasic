@@ -23,17 +23,17 @@ DEF FNPaintable__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNPaintable__m_setBasicColorP_1__pO(this%%, p_basicColor%%)
+DEF FNPaintable__m_setBasicColorP_1__pO__xBasicColor(this%%, p_basicColor%%)
   LOCAL l_basicColor%%
   l_basicColor%% = p_basicColor%%
   = 0
 = 0
-DEF FNPaintable__m_paint_1__pO(this%%, p_graphics%%)
+DEF FNPaintable__m_paint_1__pO__xGraphics(this%%, p_graphics%%)
   LOCAL l_graphics%%
   l_graphics%% = p_graphics%%
   = 0
 = 0
-DEF FNPaintable__m_paintThreed_1__pO(this%%, p_graphics%%)
+DEF FNPaintable__m_paintThreed_1__pO__xGraphics(this%%, p_graphics%%)
   LOCAL l_graphics%%
   l_graphics%% = p_graphics%%
   = 0

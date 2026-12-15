@@ -104,7 +104,7 @@ DEF FNGameKeyMappingFactory__m_getGameKey_1__pI(this%%, p_key%%)
   = FNjr_aget(FNGameKeyMappingFactory__uget_intKeyToGameKey(this%%), l_key%%)
   = 0
 = 0
-DEF FNGameKeyMappingFactory__m_setGameKey_1__pO(this%%, p_gameKey%%)
+DEF FNGameKeyMappingFactory__m_setGameKey_1__pO__xGameKey(this%%, p_gameKey%%)
   LOCAL l_gameKey%%
   l_gameKey%% = p_gameKey%%
   jv%% = FNjr_aset(FNGameKeyMappingFactory__uget_intKeyToGameKey(this%%), FNjm_getId_0(l_gameKey%%), l_gameKey%%)

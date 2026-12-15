@@ -44,7 +44,7 @@ DEF FNWindowsOperatingSystemFactory__new_0
   = this%%
 = 0
 DEF FNWindowsOperatingSystemFactory__m_getOperatingSystemInstance_0(this%%)
-  LOCAL l_operatingSystems%%, l_osName%%, l_operatingSystemInterface%%, jt_0%%, l_e%%, l_commonStrings%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%
+  LOCAL l_operatingSystems%%, l_osName%%, l_operatingSystemInterface%%, jreturn_N67931%%, jt_0%%, l_e%%, l_commonStrings%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%
   REPEAT
     l_operatingSystems%% = FNOperatingSystems__s_getInstance_0
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -88,7 +88,9 @@ DEF FNWindowsOperatingSystemFactory__m_getOperatingSystemInstance_0(this%%)
         ENDIF
       ENDIF
     ENDIF
-    = l_operatingSystemInterface%%
+    jreturn_N67931%% = l_operatingSystemInterface%%
+    IF (jexc%% <> 0) THEN EXIT REPEAT
+    = jreturn_N67931%%
     EXIT REPEAT
   UNTIL FALSE
   jt_0%% = (jexc%% <> 0)

@@ -24,18 +24,18 @@ DEF FNPrimitiveArrayToString__new_0
   = this%%
 = 0
 DEF FNPrimitiveArrayToString__s_toString_1__pA(p_floats%%)
-  LOCAL l_floats%%, l_stringBuffer%%, l_index%%, jfirst_N66068%%
+  LOCAL l_floats%%, l_stringBuffer%%, l_index%%, jfirst_N65787%%
   jv%% = FNPrimitiveArrayToString__clinit
   l_floats%% = p_floats%%
   l_stringBuffer%% = FNStringMaker__new_0
   IF (jexc%% <> 0) THEN = 0
   l_index%% = 0
-  jfirst_N66068%% = TRUE
+  jfirst_N65787%% = TRUE
   REPEAT
-    IF (NOT jfirst_N66068%%) THEN
+    IF (NOT jfirst_N65787%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N66068%% = FALSE
+    jfirst_N65787%% = FALSE
     IF (NOT (l_index%% < FNjr_alen(l_floats%%))) THEN EXIT REPEAT
     jv%% = FNjm_appendfloat_1__hD(l_stringBuffer%%, FNjr_aget(l_floats%%, l_index%%))
     IF (jexc%% <> 0) THEN EXIT REPEAT

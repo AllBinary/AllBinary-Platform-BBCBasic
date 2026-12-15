@@ -28,7 +28,7 @@ DEF FNOpenGLBitmap__new_1(p_bitmap%%)
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNOpenGLBitmap__m_getPixels_7__pAIIIIII(this%%, p_pixels%%, p_offset%%, p_stride%%, p_x%%, p_y%%, p_width%%, p_height%%)
+DEF FNOpenGLBitmap__m_getPixels_7__pAIIIIII__xintA_int_int_int_int_int_int(this%%, p_pixels%%, p_offset%%, p_stride%%, p_x%%, p_y%%, p_width%%, p_height%%)
   LOCAL l_pixels%%, l_offset%%, l_stride%%, l_x%%, l_y%%, l_width%%, l_height%%
   l_pixels%% = p_pixels%%
   l_offset%% = p_offset%%
@@ -39,7 +39,7 @@ DEF FNOpenGLBitmap__m_getPixels_7__pAIIIIII(this%%, p_pixels%%, p_offset%%, p_st
   l_height%% = p_height%%
   = 0
 = 0
-DEF FNOpenGLBitmap__m_setPixels_7__pAIIIIII(this%%, p_pixels%%, p_offset%%, p_stride%%, p_x%%, p_y%%, p_width%%, p_height%%)
+DEF FNOpenGLBitmap__m_setPixels_7__pAIIIIII__xintA_int_int_int_int_int_int(this%%, p_pixels%%, p_offset%%, p_stride%%, p_x%%, p_y%%, p_width%%, p_height%%)
   LOCAL l_pixels%%, l_offset%%, l_stride%%, l_x%%, l_y%%, l_width%%, l_height%%
   l_pixels%% = p_pixels%%
   l_offset%% = p_offset%%

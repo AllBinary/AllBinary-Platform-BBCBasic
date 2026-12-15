@@ -44,7 +44,7 @@ DEF FNSecondaryThreadPool__new_3(p_poolName%%, p_numThreads%%, p_priority%%)
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNSecondaryThreadPool__m_runTask_1__pO(this%%, p_task%%)
+DEF FNSecondaryThreadPool__m_runTask_1__pO__xRunnable(this%%, p_task%%)
   LOCAL l_task%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%
   l_task%% = p_task%%
   jt_3%% = FNSecondaryThreadPool__uget_logUtil(this%%)
@@ -62,7 +62,7 @@ DEF FNSecondaryThreadPool__m_runTask_1__pO(this%%, p_task%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNSecondaryThreadPool__m_startTask_1__pO(this%%, p_task%%)
+DEF FNSecondaryThreadPool__m_startTask_1__pO__xRunnable(this%%, p_task%%)
   LOCAL l_task%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%
   l_task%% = p_task%%
   jt_3%% = FNSecondaryThreadPool__uget_logUtil(this%%)
@@ -78,7 +78,7 @@ DEF FNSecondaryThreadPool__m_startTask_1__pO(this%%, p_task%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNSecondaryThreadPool__m_completedTask_1__pO(this%%, p_task%%)
+DEF FNSecondaryThreadPool__m_completedTask_1__pO__xRunnable(this%%, p_task%%)
   LOCAL l_task%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%
   l_task%% = p_task%%
   jt_3%% = FNSecondaryThreadPool__uget_logUtil(this%%)

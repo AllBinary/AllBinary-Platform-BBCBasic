@@ -44,12 +44,12 @@ DEF FNRepaintBehavior__s_getInstance_0
   = FNRepaintBehavior__sget_instance
   = 0
 = 0
-DEF FNRepaintBehavior__m_repaint_1__pO(this%%, p_canvas%%)
+DEF FNRepaintBehavior__m_repaint_1__pO__xCanvas(this%%, p_canvas%%)
   LOCAL l_canvas%%
   l_canvas%% = p_canvas%%
   = 0
 = 0
-DEF FNRepaintBehavior__m_onChangeRepaint_1__pO(this%%, p_canvas%%)
+DEF FNRepaintBehavior__m_onChangeRepaint_1__pO__xCanvas(this%%, p_canvas%%)
   LOCAL l_canvas%%, l_features%%, l_openGLFeatureFactory%%, l_thread%%
   l_canvas%% = p_canvas%%
   l_features%% = FNFeatures__s_getInstance_0

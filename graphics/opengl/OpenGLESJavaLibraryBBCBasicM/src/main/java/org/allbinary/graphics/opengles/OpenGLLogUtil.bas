@@ -46,7 +46,7 @@ DEF FNOpenGLLogUtil__s_getInstance_0
   = FNOpenGLLogUtil__sget_instance
   = 0
 = 0
-DEF FNOpenGLLogUtil__m_logError_1__pO(this%%, p_gl%%)
+DEF FNOpenGLLogUtil__m_logError_1__pO__xGL10(this%%, p_gl%%)
   LOCAL l_gl%%, l_error%%, l_stringBuffer%%, l_maxTextureSize%%
   l_gl%% = p_gl%%
   l_error%% = FNjm_glGetError_0(l_gl%%)
@@ -63,7 +63,7 @@ DEF FNOpenGLLogUtil__m_logError_1__pO(this%%, p_gl%%)
       IF (jexc%% <> 0) THEN = 0
       l_maxTextureSize%% = FNjr_newArray(1)
       IF (jexc%% <> 0) THEN = 0
-      jv%% = FNjm_glGetIntegerv_3__hIAI(l_gl%%, FNGL10__sget_GL_MAX_TEXTURE_SIZE, l_maxTextureSize%%, 0)
+      jv%% = FNjm_glGetIntegerv_3__hIAI__xint_intA_int(l_gl%%, FNGL10__sget_GL_MAX_TEXTURE_SIZE, l_maxTextureSize%%, 0)
       IF (jexc%% <> 0) THEN = 0
       jv%% = FNjm_appendint_1__hI(l_stringBuffer%%, FNjr_aget(l_maxTextureSize%%, 0))
       IF (jexc%% <> 0) THEN = 0
@@ -78,7 +78,7 @@ DEF FNOpenGLLogUtil__m_logError_1__pO(this%%, p_gl%%)
   ENDIF
   = 0
 = 0
-DEF FNOpenGLLogUtil__m_logError_2__pOO(this%%, p_gl%%, p_image%%)
+DEF FNOpenGLLogUtil__m_logError_2__pOO__xGL10_Image(this%%, p_gl%%, p_image%%)
   LOCAL l_gl%%, l_image%%, l_error%%, l_stringBuffer%%, l_maxTextureSize%%
   l_gl%% = p_gl%%
   l_image%% = p_image%%
@@ -96,7 +96,7 @@ DEF FNOpenGLLogUtil__m_logError_2__pOO(this%%, p_gl%%, p_image%%)
       IF (jexc%% <> 0) THEN = 0
       l_maxTextureSize%% = FNjr_newArray(1)
       IF (jexc%% <> 0) THEN = 0
-      jv%% = FNjm_glGetIntegerv_3__hIAI(l_gl%%, FNGL10__sget_GL_MAX_TEXTURE_SIZE, l_maxTextureSize%%, 0)
+      jv%% = FNjm_glGetIntegerv_3__hIAI__xint_intA_int(l_gl%%, FNGL10__sget_GL_MAX_TEXTURE_SIZE, l_maxTextureSize%%, 0)
       IF (jexc%% <> 0) THEN = 0
       jv%% = FNjm_appendint_1__hI(l_stringBuffer%%, FNjr_aget(l_maxTextureSize%%, 0))
       IF (jexc%% <> 0) THEN = 0

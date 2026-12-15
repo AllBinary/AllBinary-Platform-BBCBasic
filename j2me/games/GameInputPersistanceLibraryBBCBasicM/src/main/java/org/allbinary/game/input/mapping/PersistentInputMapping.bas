@@ -75,7 +75,7 @@ DEF FNPersistentInputMapping__m_getDefault_0(this%%)
   = FNInputToGameKeyMapping__s_getNullInstance_0
   = 0
 = 0
-DEF FNPersistentInputMapping__m_setDefault_1__pO(this%%, p_abeClientInformation%%)
+DEF FNPersistentInputMapping__m_setDefault_1__pO__xAbeClientInformationInterface(this%%, p_abeClientInformation%%)
   LOCAL l_abeClientInformation%%
   l_abeClientInformation%% = p_abeClientInformation%%
   jv%% = FNjm_removeAll_0(FNjm_getInputMapping_0(this%%))
@@ -86,7 +86,7 @@ DEF FNPersistentInputMapping__m_setDefault_1__pO(this%%, p_abeClientInformation%
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNPersistentInputMapping__m_update_1__pO(this%%, p_abeClientInformation%%)
+DEF FNPersistentInputMapping__m_update_1__pO__xAbeClientInformationInterface(this%%, p_abeClientInformation%%)
   LOCAL l_abeClientInformation%%
   l_abeClientInformation%% = p_abeClientInformation%%
   jv%% = FNjm_deleteAll_1__hO__xAbeClientInformationInterface(FNPersistentInputMapping__uget_inputPersistance(this%%), l_abeClientInformation%%)
@@ -95,7 +95,7 @@ DEF FNPersistentInputMapping__m_update_1__pO(this%%, p_abeClientInformation%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNPersistentInputMapping__m_save_1__pO(this%%, p_abeClientInformation%%)
+DEF FNPersistentInputMapping__m_save_1__pO__xAbeClientInformationInterface(this%%, p_abeClientInformation%%)
   LOCAL l_abeClientInformation%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%
   l_abeClientInformation%% = p_abeClientInformation%%
   jt_0%% = FNPersistentInputMapping__uget_inputPersistance(this%%)
@@ -112,9 +112,9 @@ DEF FNPersistentInputMapping__m_save_1__pO(this%%, p_abeClientInformation%%)
   ENDIF
   = 0
 = 0
-DEF FNPersistentInputMapping__m_init_1__pO(this%%, p_abeClientInformation%%)
+DEF FNPersistentInputMapping__m_init_1__pO__xAbeClientInformationInterface(this%%, p_abeClientInformation%%)
   LOCAL l_abeClientInformation%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, l_e%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, l_list%%, l_totalMappedTo%%, l_size%%, l_hashtable%%
-  LOCAL l_enumeration%%, l_mappedToInput%%, l_gameActionInput%%, l_index%%, jfirst_N72094%%, l_stringBuffer%%, jt_11%%, jt_12%%, jt_13%%, jt_14%%, jt_15%%, jt_16%%
+  LOCAL l_enumeration%%, l_mappedToInput%%, l_gameActionInput%%, l_index%%, jfirst_N70370%%, l_stringBuffer%%, jt_11%%, jt_12%%, jt_13%%, jt_14%%, jt_15%%, jt_16%%
   l_abeClientInformation%% = p_abeClientInformation%%
   jt_0%% = FNPersistentInputMapping__uget_logUtil(this%%)
   jt_3%% = jt_0%%
@@ -160,12 +160,12 @@ DEF FNPersistentInputMapping__m_init_1__pO(this%%, p_abeClientInformation%%)
   l_mappedToInput%% = 0
   l_gameActionInput%% = 0
   l_index%% = 0
-  jfirst_N72094%% = TRUE
+  jfirst_N70370%% = TRUE
   REPEAT
-    IF (NOT jfirst_N72094%%) THEN
+    IF (NOT jfirst_N70370%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N72094%% = FALSE
+    jfirst_N70370%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     l_hashtable%% = FNjr_aget(FNjgetf_objectArray(l_list%%), l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -203,7 +203,7 @@ DEF FNPersistentInputMapping__m_init_1__pO(this%%, p_abeClientInformation%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNPersistentInputMapping__m_setInputMappingEventListenerInterface_1__pO(this%%, p_inputMappingEventListenerInterface%%)
+DEF FNPersistentInputMapping__m_setInputMappingEventListenerInterface_1__pO__xInputMappingEventListenerInterface(this%%, p_inputMappingEventListenerInterface%%)
   LOCAL l_inputMappingEventListenerInterface%%
   l_inputMappingEventListenerInterface%% = p_inputMappingEventListenerInterface%%
   jv%% = FNPersistentInputMapping__uset_inputMappingEventListenerInterface(this%%, l_inputMappingEventListenerInterface%%)
@@ -217,14 +217,14 @@ DEF FNPersistentInputMapping__m_getInputMapping_0(this%%)
   = FNPersistentInputMapping__uget_inputMapping(this%%)
   = 0
 = 0
-DEF FNPersistentInputMapping__m_isDelete_1__pO(this%%, p_input%%)
+DEF FNPersistentInputMapping__m_isDelete_1__pO__xInput(this%%, p_input%%)
   LOCAL l_input%%
   l_input%% = p_input%%
   jv%% = FNjthrow(FNException__new_1(FNjgetf_NOT_IMPLEMENTED(FNPersistentInputMapping__uget_commonStrings(this%%))))
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNPersistentInputMapping__m_isSystemInput_1__pO(this%%, p_input%%)
+DEF FNPersistentInputMapping__m_isSystemInput_1__pO__xInput(this%%, p_input%%)
   LOCAL l_input%%
   l_input%% = p_input%%
   jv%% = FNjthrow(FNException__new_1(FNjgetf_NOT_IMPLEMENTED(FNPersistentInputMapping__uget_commonStrings(this%%))))

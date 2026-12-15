@@ -29,12 +29,12 @@ DEF FNOpenGLESGraphics__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNOpenGLESGraphics__m_updateGL_1__pO(this%%, p_gl%%)
+DEF FNOpenGLESGraphics__m_updateGL_1__pO__xGL(this%%, p_gl%%)
   LOCAL l_gl%%
   l_gl%% = p_gl%%
   = 0
 = 0
-DEF FNOpenGLESGraphics__m_set_1__pO(this%%, p_gl%%)
+DEF FNOpenGLESGraphics__m_set_1__pO__xGL(this%%, p_gl%%)
   LOCAL l_gl%%
   l_gl%% = p_gl%%
   = 0
@@ -55,7 +55,7 @@ DEF FNOpenGLESGraphics__m_getGl10_0(this%%)
   = FNOpenGLESGraphics__uget_gl(this%%)
   = 0
 = 0
-DEF FNOpenGLESGraphics__m_setFontDebug_2__pOO(this%%, p_font%%, p_fontDebug%%)
+DEF FNOpenGLESGraphics__m_setFontDebug_2__pOO__xFont_FontDebugBase(this%%, p_font%%, p_fontDebug%%)
   LOCAL l_font%%, l_fontDebug%%
   l_font%% = p_font%%
   l_fontDebug%% = p_fontDebug%%

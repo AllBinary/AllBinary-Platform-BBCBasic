@@ -28,10 +28,10 @@ DEF FNHighScoresHelper__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNHighScoresHelper__m_setHighScoresArray_1__pA(this%%, p_highScoresArrayP%%)
+DEF FNHighScoresHelper__m_setHighScoresArray_1__pA__xHighScoresA(this%%, p_highScoresArrayP%%)
   LOCAL l_highScoresArrayP%%
   l_highScoresArrayP%% = p_highScoresArrayP%%
-  jv%% = FNHighScoresHelperBase__m_setHighScoresArray_1__hA(this%%, l_highScoresArrayP%%)
+  jv%% = FNHighScoresHelperBase__m_setHighScoresArray_1__hA__xHighScoresA(this%%, l_highScoresArrayP%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_setSize_1__hI(FNHighScoresHelper__uget_circularIndexUtil(this%%), FNjr_alen(FNHighScoresHelper__uget_highScoresArrayP(this%%)))
   IF (jexc%% <> 0) THEN = 0
@@ -65,17 +65,17 @@ DEF FNHighScoresHelper__m_getNextHighScores_0(this%%)
   = 0
 = 0
 DEF FNHighScoresHelper__m_isAnyHighScores_0(this%%)
-  LOCAL l_anyScores%%, l_highScores%%, l_index%%, jfirst_N67266%%
+  LOCAL l_anyScores%%, l_highScores%%, l_index%%, jfirst_N66933%%
   IF (FNjr_alen(FNHighScoresHelper__uget_highScoresArrayP(this%%)) < 1) THEN = 0
   l_anyScores%% = 0
   l_highScores%% = 0
   l_index%% = FNji((FNjr_alen(FNHighScoresHelper__uget_highScoresArrayP(this%%)) - 1))
-  jfirst_N67266%% = TRUE
+  jfirst_N66933%% = TRUE
   REPEAT
-    IF (NOT jfirst_N67266%%) THEN
+    IF (NOT jfirst_N66933%%) THEN
       l_index%% = FNji((l_index%% - 1))
     ENDIF
-    jfirst_N67266%% = FALSE
+    jfirst_N66933%% = FALSE
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
     l_highScores%% = FNjr_aget(FNHighScoresHelper__uget_highScoresArrayP(this%%), l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT

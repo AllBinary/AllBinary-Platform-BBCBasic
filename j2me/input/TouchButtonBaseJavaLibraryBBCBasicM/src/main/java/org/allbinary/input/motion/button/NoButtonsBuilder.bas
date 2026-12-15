@@ -27,7 +27,7 @@ DEF FNNoButtonsBuilder__new_0
   = this%%
 = 0
 DEF FNNoButtonsBuilder__m_getList_0(this%%)
-  LOCAL jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, l_list%%, jt_6%%, l_e%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%, jt_12%%
+  LOCAL jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, l_list%%, jreturn_N66845%%, jt_6%%, l_e%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%, jt_12%%
   REPEAT
     jt_0%% = FNNoButtonsBuilder__uget_logUtil(this%%)
     jt_3%% = jt_0%%
@@ -39,7 +39,9 @@ DEF FNNoButtonsBuilder__m_getList_0(this%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     l_list%% = FNjm_getImmutableInstance_0(FNBasicArrayListUtil__s_getInstance_0)
     IF (jexc%% <> 0) THEN EXIT REPEAT
-    = l_list%%
+    jreturn_N66845%% = l_list%%
+    IF (jexc%% <> 0) THEN EXIT REPEAT
+    = jreturn_N66845%%
     EXIT REPEAT
   UNTIL FALSE
   jt_6%% = (jexc%% <> 0)

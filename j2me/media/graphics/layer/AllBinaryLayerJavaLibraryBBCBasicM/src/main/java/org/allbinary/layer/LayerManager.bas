@@ -48,14 +48,14 @@ DEF FNLayerManager__new_1(p_layerManagerLogging%%)
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNLayerManager__m_contains_1__pO(this%%, p_layerInterface%%)
+DEF FNLayerManager__m_contains_1__pO__xAllBinaryLayer(this%%, p_layerInterface%%)
   LOCAL l_layerInterface%%
   l_layerInterface%% = p_layerInterface%%
   = FNjm_contains_1__hO__xAllBinaryLayer(FNLayerManager__uget_list(this%%), l_layerInterface%%)
   = 0
 = 0
-DEF FNLayerManager__m_update_1__pO(this%%, p_layerInterface%%)
-  LOCAL l_layerInterface%%, l_had%%, l_nextLayerInterface%%, l_size%%, l_index%%, jfirst_N71528%%
+DEF FNLayerManager__m_update_1__pO__xAllBinaryLayer(this%%, p_layerInterface%%)
+  LOCAL l_layerInterface%%, l_had%%, l_nextLayerInterface%%, l_size%%, l_index%%, jfirst_N72700%%
   l_layerInterface%% = p_layerInterface%%
   l_had%% = FNjm_remove_1__hO__xAllBinaryLayer(FNLayerManager__uget_list(this%%), l_layerInterface%%)
   IF (jexc%% <> 0) THEN = 0
@@ -64,12 +64,12 @@ DEF FNLayerManager__m_update_1__pO(this%%, p_layerInterface%%)
     l_size%% = FNjm_size_0(FNLayerManager__uget_list(this%%))
     IF (jexc%% <> 0) THEN = 0
     l_index%% = 0
-    jfirst_N71528%% = TRUE
+    jfirst_N72700%% = TRUE
     REPEAT
-      IF (NOT jfirst_N71528%%) THEN
+      IF (NOT jfirst_N72700%%) THEN
         l_index%% = FNji((l_index%% + 1))
       ENDIF
-      jfirst_N71528%% = FALSE
+      jfirst_N72700%% = FALSE
       IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
       l_nextLayerInterface%% = FNjm_get_1__hI(FNLayerManager__uget_list(this%%), l_index%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -85,19 +85,19 @@ DEF FNLayerManager__m_update_1__pO(this%%, p_layerInterface%%)
   ENDIF
   = 0
 = 0
-DEF FNLayerManager__m_insert_1__pO(this%%, p_layerInterface%%)
-  LOCAL l_layerInterface%%, l_nextLayerInterface%%, l_size%%, l_index%%, jfirst_N71930%%
+DEF FNLayerManager__m_insert_1__pO__xAllBinaryLayer(this%%, p_layerInterface%%)
+  LOCAL l_layerInterface%%, l_nextLayerInterface%%, l_size%%, l_index%%, jfirst_N73102%%
   l_layerInterface%% = p_layerInterface%%
   l_nextLayerInterface%% = 0
   l_size%% = FNjm_size_0(FNLayerManager__uget_list(this%%))
   IF (jexc%% <> 0) THEN = 0
   l_index%% = 0
-  jfirst_N71930%% = TRUE
+  jfirst_N73102%% = TRUE
   REPEAT
-    IF (NOT jfirst_N71930%%) THEN
+    IF (NOT jfirst_N73102%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N71930%% = FALSE
+    jfirst_N73102%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     l_nextLayerInterface%% = FNjm_get_1__hI(FNLayerManager__uget_list(this%%), l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -112,7 +112,7 @@ DEF FNLayerManager__m_insert_1__pO(this%%, p_layerInterface%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNLayerManager__m_append_1__pO(this%%, p_layerInterface%%)
+DEF FNLayerManager__m_append_1__pO__xAllBinaryLayer(this%%, p_layerInterface%%)
   LOCAL l_layerInterface%%
   l_layerInterface%% = p_layerInterface%%
   jv%% = FNjm_append_1__hO__xAllBinaryLayer(FNLayerManager__uget_layerManagerLogging(this%%), l_layerInterface%%)
@@ -121,7 +121,7 @@ DEF FNLayerManager__m_append_1__pO(this%%, p_layerInterface%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNLayerManager__m_appendAt_2__pOI(this%%, p_layerInterface%%, p_index%%)
+DEF FNLayerManager__m_appendAt_2__pOI__xAllBinaryLayer_int(this%%, p_layerInterface%%, p_index%%)
   LOCAL l_layerInterface%%, l_index%%
   l_layerInterface%% = p_layerInterface%%
   l_index%% = p_index%%
@@ -131,7 +131,7 @@ DEF FNLayerManager__m_appendAt_2__pOI(this%%, p_layerInterface%%, p_index%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNLayerManager__m_remove_1__pO(this%%, p_layerInterface%%)
+DEF FNLayerManager__m_remove_1__pO__xAllBinaryLayer(this%%, p_layerInterface%%)
   LOCAL l_layerInterface%%, l_result%%
   l_layerInterface%% = p_layerInterface%%
   jv%% = FNjm_remove_1__hO__xAllBinaryLayer(FNLayerManager__uget_layerManagerLogging(this%%), l_layerInterface%%)
@@ -163,16 +163,16 @@ DEF FNLayerManager__m_cleanup_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNLayerManager__m_paint_3__pOII(this%%, p_g%%, p_x%%, p_y%%)
-  LOCAL l_g%%, l_x%%, l_y%%, l_comp%%, l_index%%, jfirst_N73101%%, jt_0%%
+DEF FNLayerManager__m_paint_3__pOII__xGraphics_int_int(this%%, p_g%%, p_x%%, p_y%%)
+  LOCAL l_g%%, l_x%%, l_y%%, l_comp%%, l_index%%, jfirst_N74273%%, jt_0%%
   l_g%% = p_g%%
   l_x%% = p_x%%
   l_y%% = p_y%%
   l_comp%% = 0
   l_index%% = FNjm_size_0(FNLayerManager__uget_list(this%%))
-  jfirst_N73101%% = TRUE
+  jfirst_N74273%% = TRUE
   REPEAT
-    jfirst_N73101%% = FALSE
+    jfirst_N74273%% = FALSE
     l_index%% = FNji(l_index%% - 1)
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
     l_comp%% = FNjr_aget(FNjgetf_objectArray(FNLayerManager__uget_list(this%%)), l_index%%)

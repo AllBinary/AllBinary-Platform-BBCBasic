@@ -25,18 +25,18 @@ DEF FNStringValidationJSEUtil__new_0
   = this%%
 = 0
 DEF FNStringValidationJSEUtil__s_isBlank_1__pS(p_string%%)
-  LOCAL l_string%%, l_len%%, l_i%%, jfirst_N66168%%, l_c%%
+  LOCAL l_string%%, l_len%%, l_i%%, jfirst_N65663%%, l_c%%
   jv%% = FNStringValidationJSEUtil__clinit
   l_string%% = p_string%%
   l_len%% = FNjm_length_0(l_string%%)
   IF (jexc%% <> 0) THEN = 0
   l_i%% = 0
-  jfirst_N66168%% = TRUE
+  jfirst_N65663%% = TRUE
   REPEAT
-    IF (NOT jfirst_N66168%%) THEN
+    IF (NOT jfirst_N65663%%) THEN
       l_i%% = FNji((l_i%% + 1))
     ENDIF
-    jfirst_N66168%% = FALSE
+    jfirst_N65663%% = FALSE
     IF (NOT (l_i%% < l_len%%)) THEN EXIT REPEAT
     l_c%% = FNjm_charAt_1__hI(l_string%%, l_i%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT

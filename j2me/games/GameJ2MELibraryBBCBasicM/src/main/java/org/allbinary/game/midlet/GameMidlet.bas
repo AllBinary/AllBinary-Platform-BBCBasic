@@ -65,7 +65,7 @@ DEF FNGameMidlet__initFields(this%%)
   = 0
 = 0
 DEF FNGameMidlet__init_1(this%%, p_clientInformationFactory%%)
-  LOCAL l_clientInformationFactory%%, l_progressCanvas%%
+  LOCAL l_clientInformationFactory%%, l_progressCanvas%%, jt_0%%, jt_1%%, jt_2%%
   l_clientInformationFactory%% = p_clientInformationFactory%%
   jv%% = FNProgressMidlet__init_1(this%%, l_clientInformationFactory%%)
   IF (jexc%% <> 0) THEN = 0
@@ -78,7 +78,10 @@ DEF FNGameMidlet__init_1(this%%, p_clientInformationFactory%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_init_1__hO(l_progressCanvas%%, this%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_addListenerInterface_1__hU(FNGameFeatureEventHandler__s_getInstance_0, FNChangedGameFeatureListener__s_getInstance_0)
+  jt_0%% = FNGameFeatureEventHandler__s_getInstance_0
+  jt_2%% = jt_0%%
+  jt_1%% = FNChangedGameFeatureListener__s_getInstance_0
+  jv%% = FNjm_addListenerInterface_1__hU__xChangedGameFeatureListener(jt_2%%, jt_1%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_clear_0(FNGamePersistanceSingleton__s_getInstance_0)
   IF (jexc%% <> 0) THEN = 0
@@ -300,7 +303,7 @@ DEF FNGameMidlet__m_startApp_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNGameMidlet__m_commandAction_2__pOO(this%%, p_command%%, p_displayable%%)
+DEF FNGameMidlet__m_commandAction_2__pOO__xCommand_Displayable(this%%, p_command%%, p_displayable%%)
   LOCAL l_command%%, l_displayable%%, l_displayableAsString%%, l_label%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, l_gameCommandsFactory%%, l_allbinaryGameCanvasRunnableInterface%%
   LOCAL l_gameCanvasRunnableInterface%%, jt_7%%, l_menuListener%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%, jt_12%%, jt_13%%, jt_14%%, jt_15%%, jt_16%%, jt_17%%, jt_18%%, jt_19%%
   LOCAL jt_20%%, jt_21%%, jt_22%%, jt_23%%, jt_24%%, jt_25%%, jt_26%%, jt_27%%, jt_28%%, jt_29%%, jt_30%%, jt_31%%, jt_32%%, l_inApplicationPurchaseFactory%%, l_list%%, l_lockableFeature%%
@@ -680,7 +683,7 @@ DEF FNGameMidlet__m_commandAction_2__pOO(this%%, p_command%%, p_displayable%%)
                                                         IF (l_index%% <> (-1)) THEN
                                                           l_keyValuePersistance%% = FNGamePersistanceSingleton__s_getInstance_0
                                                           IF (jexc%% <> 0) THEN EXIT REPEAT
-                                                          jv%% = FNjm_setStartStateHashtable_1__hU(this%%, FNjm_get_1__hI(l_keyValuePersistance%%, l_index%%))
+                                                          jv%% = FNjm_setStartStateHashtable_1__hU__xABHashtable(this%%, FNjm_get_1__hI(l_keyValuePersistance%%, l_index%%))
                                                           IF (jexc%% <> 0) THEN EXIT REPEAT
                                                           l_menuListener%% = FNjm_getLoadGameForm_0(this%%)
                                                           IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -855,7 +858,7 @@ DEF FNGameMidlet__m_updateFullScreen_0(this%%)
   ENDIF
   = 0
 = 0
-DEF FNGameMidlet__m_onEvent_1__pO(this%%, p_eventObject%%)
+DEF FNGameMidlet__m_onEvent_1__pO__xAllBinaryEventObject(this%%, p_eventObject%%)
   LOCAL l_eventObject%%
   l_eventObject%% = p_eventObject%%
   jv%% = FNForcedLogUtil__s_log_2__hSO(FNjgetf_PERFORMANCE_MESSAGE(FNEventStrings__s_getInstance_0), this%%)
@@ -987,7 +990,7 @@ DEF FNGameMidlet__m_getGameCanvasRunnableInterface_0(this%%)
   = FNGameMidlet__uget_allbinaryGameCanvasRunnableInterface(this%%)
   = 0
 = 0
-DEF FNGameMidlet__m_setGameCanvasRunnableInterface_1__pO(this%%, p_gameCanvasRunnableInterface%%)
+DEF FNGameMidlet__m_setGameCanvasRunnableInterface_1__pO__xGameCanvasRunnableInterface(this%%, p_gameCanvasRunnableInterface%%)
   LOCAL l_gameCanvasRunnableInterface%%
   l_gameCanvasRunnableInterface%% = p_gameCanvasRunnableInterface%%
   jv%% = FNGameMidlet__uset_allbinaryGameCanvasRunnableInterface(this%%, l_gameCanvasRunnableInterface%%)
@@ -1067,7 +1070,7 @@ DEF FNGameMidlet__m_getCurrentStateHashtable_0(this%%)
   = l_hashtable%%
   = 0
 = 0
-DEF FNGameMidlet__m_setLoadGameForm_1__pO(this%%, p_loadGameForm%%)
+DEF FNGameMidlet__m_setLoadGameForm_1__pO__xLoadGameForm(this%%, p_loadGameForm%%)
   LOCAL l_loadGameForm%%
   l_loadGameForm%% = p_loadGameForm%%
   jv%% = FNGameMidlet__uset_loadGameForm(this%%, l_loadGameForm%%)

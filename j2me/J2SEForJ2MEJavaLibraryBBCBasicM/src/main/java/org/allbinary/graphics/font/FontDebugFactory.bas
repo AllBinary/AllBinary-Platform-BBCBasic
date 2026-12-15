@@ -39,7 +39,7 @@ DEF FNFontDebugFactory__s_getInstance_0
   = FNFontDebugFactory__sget_instance
   = 0
 = 0
-DEF FNFontDebugFactory__m_setFont_2__pOO(this%%, p_font%%, p_graphics%%)
+DEF FNFontDebugFactory__m_setFont_2__pOO__xFont_Graphics(this%%, p_font%%, p_graphics%%)
   LOCAL l_font%%, l_graphics%%
   l_font%% = p_font%%
   l_graphics%% = p_graphics%%

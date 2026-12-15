@@ -24,7 +24,7 @@ DEF FNIndexedAnimationToImageArrayUtil__new_0
   = this%%
 = 0
 DEF FNIndexedAnimationToImageArrayUtil__s_getInstance_3__pIIO(p_width%%, p_height%%, p_sequentialAnimationInterface%%)
-  LOCAL l_width%%, l_height%%, l_sequentialAnimationInterface%%, l_size%%, l_imageArray%%, l_index%%, jfirst_N71261%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%
+  LOCAL l_width%%, l_height%%, l_sequentialAnimationInterface%%, l_size%%, l_imageArray%%, l_index%%, jfirst_N69435%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%
   jv%% = FNIndexedAnimationToImageArrayUtil__clinit
   l_width%% = p_width%%
   l_height%% = p_height%%
@@ -34,12 +34,12 @@ DEF FNIndexedAnimationToImageArrayUtil__s_getInstance_3__pIIO(p_width%%, p_heigh
   l_imageArray%% = FNjr_newArray(l_size%%)
   IF (jexc%% <> 0) THEN = 0
   l_index%% = 0
-  jfirst_N71261%% = TRUE
+  jfirst_N69435%% = TRUE
   REPEAT
-    IF (NOT jfirst_N71261%%) THEN
+    IF (NOT jfirst_N69435%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N71261%% = FALSE
+    jfirst_N69435%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     jv%% = FNjm_setFrame_1__hI(l_sequentialAnimationInterface%%, l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT

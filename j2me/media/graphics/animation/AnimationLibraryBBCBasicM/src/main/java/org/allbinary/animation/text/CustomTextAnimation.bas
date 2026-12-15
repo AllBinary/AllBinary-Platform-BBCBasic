@@ -38,7 +38,7 @@ DEF FNCustomTextAnimation__new_3(p_text%%, p_fontSize%%, p_animationBehavior%%)
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNCustomTextAnimation__m_paintXY_3__pOII(this%%, p_graphics%%, p_x%%, p_y%%)
+DEF FNCustomTextAnimation__m_paintXY_3__pOII__xGraphics_int_int(this%%, p_graphics%%, p_x%%, p_y%%)
   LOCAL l_graphics%%, l_x%%, l_y%%, l_existingFont%%
   l_graphics%% = p_graphics%%
   l_x%% = p_x%%
@@ -72,7 +72,7 @@ DEF FNCustomTextAnimation__m_setScale_2__pDD(this%%, p_scaleX%%, p_scaleY%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNCustomTextAnimation__m_setTextWithOnMeasure_2__pSO(this%%, p_text%%, p_textChangeListener%%)
+DEF FNCustomTextAnimation__m_setTextWithOnMeasure_2__pSO__xString_TextChangeListener(this%%, p_text%%, p_textChangeListener%%)
   LOCAL l_text%%, l_textChangeListener%%
   l_text%% = p_text%%
   l_textChangeListener%% = p_textChangeListener%%

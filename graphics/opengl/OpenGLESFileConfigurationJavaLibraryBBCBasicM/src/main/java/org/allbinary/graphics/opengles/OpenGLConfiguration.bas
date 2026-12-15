@@ -224,7 +224,7 @@ DEF FNOpenGLConfiguration__m_read_0(this%%)
   = 0
 = 0
 DEF FNOpenGLConfiguration__m_write_0(this%%)
-  LOCAL l_closeable%%, l_fileInputStreamFactory%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, l_fileOutputStream%%, l_dataOutputStream%%, jt_5%%, l_e%%, jsave_N75197%%
+  LOCAL l_closeable%%, l_fileInputStreamFactory%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, l_fileOutputStream%%, l_dataOutputStream%%, jt_5%%, l_e%%, jsave_N72125%%
   l_closeable%% = FNNullCloseable__sget_NULL_CLOSEABLE
   REPEAT
     jv%% = FNPreLogUtil__s_put_3__hSOS(FNjr_concat(FNjr_str(jls_eb34348b7bac344a%%), FNjm_toString_0(this%%)), this%%, FNjr_str(jls_efb2a684e4afb7d5%%))
@@ -270,12 +270,12 @@ DEF FNOpenGLConfiguration__m_write_0(this%%)
     jv%% = FNjthrow(l_e%%)
     IF (jexc%% <> 0) THEN = 0
   ENDIF
-  jsave_N75197%% = jexc%%
+  jsave_N72125%% = jexc%%
   jexc%% = 0
   jv%% = FNjm_close_1__hO__xCloseable(FNStreamUtil__s_getInstance_0, l_closeable%%)
   IF (jexc%% <> 0) THEN = 0
   IF (jexc%% = 0) THEN
-    jexc%% = jsave_N75197%%
+    jexc%% = jsave_N72125%%
   ENDIF
   IF (jexc%% <> 0) THEN = 0
   = 0
@@ -385,7 +385,7 @@ DEF FNOpenGLConfiguration__m_init_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNOpenGLConfiguration__m_update_2__pOZ(this%%, p_gameFeature%%, p_colorLocked%%)
+DEF FNOpenGLConfiguration__m_update_2__pOZ__xFeature_boolean(this%%, p_gameFeature%%, p_colorLocked%%)
   LOCAL l_gameFeature%%, l_colorLocked%%, l_features%%, l_openGLFeatureFactory%%, l_modified%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%
   l_gameFeature%% = p_gameFeature%%
   l_colorLocked%% = p_colorLocked%%
@@ -499,7 +499,7 @@ DEF FNOpenGLConfiguration__m_isOpenGL_0(this%%)
   = FNOpenGLConfiguration__uget_opengl(this%%)
   = 0
 = 0
-DEF FNOpenGLConfiguration__m_setImageColor_1__pO(this%%, p_imageColor%%)
+DEF FNOpenGLConfiguration__m_setImageColor_1__pO__xOpenGLFeature(this%%, p_imageColor%%)
   LOCAL l_imageColor%%
   l_imageColor%% = p_imageColor%%
   jv%% = FNOpenGLConfiguration__uset_imageColor(this%%, l_imageColor%%)
@@ -509,7 +509,7 @@ DEF FNOpenGLConfiguration__m_getImageColor_0(this%%)
   = FNOpenGLConfiguration__uget_imageColor(this%%)
   = 0
 = 0
-DEF FNOpenGLConfiguration__m_setColor_1__pO(this%%, p_color%%)
+DEF FNOpenGLConfiguration__m_setColor_1__pO__xOpenGLFeature(this%%, p_color%%)
   LOCAL l_color%%
   l_color%% = p_color%%
   jv%% = FNOpenGLConfiguration__uset_color(this%%, l_color%%)
@@ -519,7 +519,7 @@ DEF FNOpenGLConfiguration__m_getColor_0(this%%)
   = FNOpenGLConfiguration__uget_color(this%%)
   = 0
 = 0
-DEF FNOpenGLConfiguration__m_setVersionSelector_1__pO(this%%, p_versionSelector%%)
+DEF FNOpenGLConfiguration__m_setVersionSelector_1__pO__xOpenGLFeature(this%%, p_versionSelector%%)
   LOCAL l_versionSelector%%
   l_versionSelector%% = p_versionSelector%%
   jv%% = FNOpenGLConfiguration__uset_versionSelector(this%%, l_versionSelector%%)
@@ -529,7 +529,7 @@ DEF FNOpenGLConfiguration__m_getVersionSelector_0(this%%)
   = FNOpenGLConfiguration__uget_versionSelector(this%%)
   = 0
 = 0
-DEF FNOpenGLConfiguration__m_setType_1__pO(this%%, p_type%%)
+DEF FNOpenGLConfiguration__m_setType_1__pO__xOpenGLFeature(this%%, p_type%%)
   LOCAL l_type%%
   l_type%% = p_type%%
   jv%% = FNOpenGLConfiguration__uset_type(this%%, l_type%%)

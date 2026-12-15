@@ -71,7 +71,7 @@ DEF FNNullGameCanvasRunnable__m_isGameOver_0(this%%)
   = 0
   = 0
 = 0
-DEF FNNullGameCanvasRunnable__m_initCommands_1__pO(this%%, p_cmdListener%%)
+DEF FNNullGameCanvasRunnable__m_initCommands_1__pO__xCommandListener(this%%, p_cmdListener%%)
   LOCAL l_cmdListener%%
   l_cmdListener%% = p_cmdListener%%
   = 0
@@ -84,7 +84,7 @@ DEF FNNullGameCanvasRunnable__m_getLoadStateHashtable_0(this%%)
   = FNjgetf_NULL_TABLE(FNStdUtil__s_getInstance_0)
   = 0
 = 0
-DEF FNNullGameCanvasRunnable__m_setLoadStateHashtable_1__pO(this%%, p_hashtable%%)
+DEF FNNullGameCanvasRunnable__m_setLoadStateHashtable_1__pO__xABHashtable(this%%, p_hashtable%%)
   LOCAL l_hashtable%%
   l_hashtable%% = p_hashtable%%
   = 0
@@ -93,7 +93,7 @@ DEF FNNullGameCanvasRunnable__m_getType_0(this%%)
   = (-1)
   = 0
 = 0
-DEF FNNullGameCanvasRunnable__m_setGameState_1__pO(this%%, p_gameState%%)
+DEF FNNullGameCanvasRunnable__m_setGameState_1__pO__xGameState(this%%, p_gameState%%)
   LOCAL l_gameState%%
   l_gameState%% = p_gameState%%
   = 0
@@ -102,17 +102,17 @@ DEF FNNullGameCanvasRunnable__m_getGameState_0(this%%)
   = FNjgetf_NO_GAME_STATE(FNNullGameCanvasRunnable__uget_gameStateFactory(this%%))
   = 0
 = 0
-DEF FNNullGameCanvasRunnable__m_itemStateChanged_1__pO(this%%, p_item%%)
+DEF FNNullGameCanvasRunnable__m_itemStateChanged_1__pO__xLcduiItem(this%%, p_item%%)
   LOCAL l_item%%
   l_item%% = p_item%%
   = 0
 = 0
-DEF FNNullGameCanvasRunnable__m_paint_1__pO(this%%, p_graphics%%)
+DEF FNNullGameCanvasRunnable__m_paint_1__pO__xGraphics(this%%, p_graphics%%)
   LOCAL l_graphics%%
   l_graphics%% = p_graphics%%
   = 0
 = 0
-DEF FNNullGameCanvasRunnable__m_paintThreed_1__pO(this%%, p_graphics%%)
+DEF FNNullGameCanvasRunnable__m_paintThreed_1__pO__xGraphics(this%%, p_graphics%%)
   LOCAL l_graphics%%
   l_graphics%% = p_graphics%%
   = 0
@@ -126,7 +126,7 @@ DEF FNNullGameCanvasRunnable__m_setRunning_1__pZ(this%%, p_isRunning%%)
   l_isRunning%% = p_isRunning%%
   = 0
 = 0
-DEF FNNullGameCanvasRunnable__m_setThread_1__pO(this%%, p_thread%%)
+DEF FNNullGameCanvasRunnable__m_setThread_1__pO__xThread(this%%, p_thread%%)
   LOCAL l_thread%%
   l_thread%% = p_thread%%
   = 0

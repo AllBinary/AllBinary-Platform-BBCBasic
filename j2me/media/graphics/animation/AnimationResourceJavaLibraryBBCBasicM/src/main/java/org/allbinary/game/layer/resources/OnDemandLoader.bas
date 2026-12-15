@@ -41,7 +41,7 @@ DEF FNOnDemandLoader__new_3(p_onDemandResourcesFactory%%, p_gameLayerPlacementIn
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNOnDemandLoader__m_init_3__pOIS(this%%, p_imageCache%%, p_level%%, p_loadingString%%)
+DEF FNOnDemandLoader__m_init_3__pOIS__xImageCache_int_String(this%%, p_imageCache%%, p_level%%, p_loadingString%%)
   LOCAL l_imageCache%%, l_level%%, l_loadingString%%, l_resourceLoadingLevelFactory%%, l_layerPlacementInterfaceBasicArrayListFactoryInterface%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%
   LOCAL jt_4%%, jt_5%%, jt_6%%
   l_imageCache%% = p_imageCache%%
@@ -70,20 +70,20 @@ DEF FNOnDemandLoader__m_init_3__pOIS(this%%, p_imageCache%%, p_level%%, p_loadin
   ENDIF
   = 0
 = 0
-DEF FNOnDemandLoader__m_initAll_2__pOS(this%%, p_imageCache%%, p_loadingString%%)
-  LOCAL l_imageCache%%, l_loadingString%%, l_index%%, l_portion%%, l_onDemandResources%%, l_onDemandIndex%%, jfirst_N70819%%, jt_0%%, jt_1%%, jt_2%%
+DEF FNOnDemandLoader__m_initAll_2__pOS__xImageCache_String(this%%, p_imageCache%%, p_loadingString%%)
+  LOCAL l_imageCache%%, l_loadingString%%, l_index%%, l_portion%%, l_onDemandResources%%, l_onDemandIndex%%, jfirst_N69161%%, jt_0%%, jt_1%%, jt_2%%
   l_imageCache%% = p_imageCache%%
   l_loadingString%% = p_loadingString%%
   l_index%% = 0
   l_portion%% = 120
   l_onDemandResources%% = 0
   l_onDemandIndex%% = FNjm_size_0(FNOnDemandLoader__uget_onDemandResourcesFactory(this%%))
-  jfirst_N70819%% = TRUE
+  jfirst_N69161%% = TRUE
   REPEAT
-    jfirst_N70819%% = FALSE
+    jfirst_N69161%% = FALSE
     l_onDemandIndex%% = FNji(l_onDemandIndex%% - 1)
     IF (NOT (l_onDemandIndex%% >= 0)) THEN EXIT REPEAT
-    l_onDemandResources%% = FNjm_removeAt_1(FNOnDemandLoader__uget_onDemandResourcesFactory(this%%), l_onDemandIndex%%)
+    l_onDemandResources%% = FNjm_remove_1__hI(FNOnDemandLoader__uget_onDemandResourcesFactory(this%%), l_onDemandIndex%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     IF (l_onDemandResources%% <> FNOnDemandResources__sget_NULL_ON_DEMAND_RESOURCES) THEN
       jt_1%% = l_onDemandResources%%
@@ -96,9 +96,9 @@ DEF FNOnDemandLoader__m_initAll_2__pOS(this%%, p_imageCache%%, p_loadingString%%
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNOnDemandLoader__m_initLevel_4__pOOIS(this%%, p_layerPlacementInterfaceBasicArrayListFactoryInterface%%, p_imageCache%%, p_level%%, p_loadingString%%)
+DEF FNOnDemandLoader__m_initLevel_4__pOOIS__xLayerPlacementInterfaceBasicArrayListFactoryInterface_ImageCache_int_String(this%%, p_layerPlacementInterfaceBasicArrayListFactoryInterface%%, p_imageCache%%, p_level%%, p_loadingString%%)
   LOCAL l_layerPlacementInterfaceBasicArrayListFactoryInterface%%, l_imageCache%%, l_level%%, l_loadingString%%, l_commonStrings%%, l_portion%%, l_index%%, l_onDemandArray%%
-  LOCAL jt_0%%, jt_1%%, jt_2%%, jt_3%%, l_onDemandResources%%, l_onDemandIndex%%, jfirst_N71443%%, jt_4%%, jt_5%%, jt_6%%
+  LOCAL jt_0%%, jt_1%%, jt_2%%, jt_3%%, l_onDemandResources%%, l_onDemandIndex%%, jfirst_N69785%%, jt_4%%, jt_5%%, jt_6%%
   l_layerPlacementInterfaceBasicArrayListFactoryInterface%% = p_layerPlacementInterfaceBasicArrayListFactoryInterface%%
   l_imageCache%% = p_imageCache%%
   l_level%% = p_level%%
@@ -117,12 +117,12 @@ DEF FNOnDemandLoader__m_initLevel_4__pOOIS(this%%, p_layerPlacementInterfaceBasi
   IF (jexc%% <> 0) THEN = 0
   l_onDemandResources%% = 0
   l_onDemandIndex%% = FNjr_alen(l_onDemandArray%%)
-  jfirst_N71443%% = TRUE
+  jfirst_N69785%% = TRUE
   REPEAT
-    jfirst_N71443%% = FALSE
+    jfirst_N69785%% = FALSE
     l_onDemandIndex%% = FNji(l_onDemandIndex%% - 1)
     IF (NOT (l_onDemandIndex%% >= 0)) THEN EXIT REPEAT
-    l_onDemandResources%% = FNjm_removeAt_1(FNOnDemandLoader__uget_onDemandResourcesFactory(this%%), FNjr_aget(l_onDemandArray%%, l_onDemandIndex%%))
+    l_onDemandResources%% = FNjm_remove_1__hI(FNOnDemandLoader__uget_onDemandResourcesFactory(this%%), FNjr_aget(l_onDemandArray%%, l_onDemandIndex%%))
     IF (jexc%% <> 0) THEN EXIT REPEAT
     IF (l_onDemandResources%% <> FNOnDemandResources__sget_NULL_ON_DEMAND_RESOURCES) THEN
       jt_5%% = l_onDemandResources%%

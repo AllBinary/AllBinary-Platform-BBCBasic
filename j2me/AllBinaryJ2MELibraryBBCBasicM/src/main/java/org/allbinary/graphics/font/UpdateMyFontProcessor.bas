@@ -28,7 +28,7 @@ DEF FNUpdateMyFontProcessor__new_1(p_keyValueDrawCharArray%%)
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNUpdateMyFontProcessor__m_process_1__pO(this%%, p_graphics%%)
+DEF FNUpdateMyFontProcessor__m_process_1__pO__xGraphics(this%%, p_graphics%%)
   LOCAL l_graphics%%
   l_graphics%% = p_graphics%%
   jv%% = FNjm_updateMeasurement_1__hO__xGraphics(FNUpdateMyFontProcessor__uget_updateMeasurementProcessor(this%%), l_graphics%%)

@@ -45,9 +45,10 @@ DEF FNVectorMirrorGenerator__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNVectorMirrorGenerator__m_getInstance_2__pAI(this%%, p_points%%, p_width%%)
-  LOCAL l_points%%, l_width%%, l_pointFactory%%, l_pointBasicArrayList%%, l_nextPoints%%, l_size2%%, l_size%%, l_pointsBasicArrayList%%, l_frame%%, jfirst_N68710%%, l_index%%
-  LOCAL jfirst_N68828%%, jt_0%%, jt_1%%, jfirst_N69097%%, jt_2%%, jt_3%%, l_newPoints%%, jt_4%%, l_e%%, l_commonStrings%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%
+DEF FNVectorMirrorGenerator__m_getInstance_2__pAI__xintAAA_int(this%%, p_points%%, p_width%%)
+  LOCAL l_points%%, l_width%%, l_pointFactory%%, l_pointBasicArrayList%%, l_nextPoints%%, l_size2%%, l_size%%, l_pointsBasicArrayList%%, l_frame%%, jfirst_N67442%%, l_index%%
+  LOCAL jfirst_N67560%%, jt_0%%, jt_1%%, jfirst_N67829%%, jt_2%%, jt_3%%, l_newPoints%%, jreturn_N68064%%, jt_4%%, l_e%%, l_commonStrings%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%
+  LOCAL jt_9%%, jt_10%%
   l_points%% = p_points%%
   l_width%% = p_width%%
   REPEAT
@@ -60,12 +61,12 @@ DEF FNVectorMirrorGenerator__m_getInstance_2__pAI(this%%, p_points%%, p_width%%)
     l_pointsBasicArrayList%% = FNBasicArrayListS__new_1(l_size%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     l_frame%% = 0
-    jfirst_N68710%% = TRUE
+    jfirst_N67442%% = TRUE
     REPEAT
-      IF (NOT jfirst_N68710%%) THEN
+      IF (NOT jfirst_N67442%%) THEN
         l_frame%% = FNji((l_frame%% + 1))
       ENDIF
-      jfirst_N68710%% = FALSE
+      jfirst_N67442%% = FALSE
       IF (NOT (l_frame%% < l_size%%)) THEN EXIT REPEAT
       l_nextPoints%% = FNjr_aget(l_points%%, l_frame%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -73,16 +74,16 @@ DEF FNVectorMirrorGenerator__m_getInstance_2__pAI(this%%, p_points%%, p_width%%)
       l_pointBasicArrayList%% = FNBasicArrayListS__new_1(l_size2%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
       l_index%% = 0
-      jfirst_N68828%% = TRUE
+      jfirst_N67560%% = TRUE
       REPEAT
-        IF (NOT jfirst_N68828%%) THEN
+        IF (NOT jfirst_N67560%%) THEN
           l_index%% = FNji((l_index%% + 1))
         ENDIF
-        jfirst_N68828%% = FALSE
+        jfirst_N67560%% = FALSE
         IF (NOT (l_index%% < l_size2%%)) THEN EXIT REPEAT
         jt_1%% = l_pointBasicArrayList%%
         jt_0%% = FNjm_createXY_2__hUU(l_pointFactory%%, FNjr_aget(FNjr_aget(l_nextPoints%%, l_index%%), 0), FNjr_aget(FNjr_aget(l_nextPoints%%, l_index%%), 1))
-        jv%% = FNjm_add_1__hU(jt_1%%, jt_0%%)
+        jv%% = FNjm_add_1__hU__xGPoint(jt_1%%, jt_0%%)
         IF (jexc%% <> 0) THEN EXIT REPEAT
       UNTIL FALSE
       IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -91,12 +92,12 @@ DEF FNVectorMirrorGenerator__m_getInstance_2__pAI(this%%, p_points%%, p_width%%)
     UNTIL FALSE
     IF (jexc%% <> 0) THEN EXIT REPEAT
     l_index%% = 0
-    jfirst_N69097%% = TRUE
+    jfirst_N67829%% = TRUE
     REPEAT
-      IF (NOT jfirst_N69097%%) THEN
+      IF (NOT jfirst_N67829%%) THEN
         l_index%% = FNji((l_index%% + 1))
       ENDIF
-      jfirst_N69097%% = FALSE
+      jfirst_N67829%% = FALSE
       IF (NOT (l_index%% < FNjr_alen(l_points%%))) THEN EXIT REPEAT
       jt_3%% = l_pointsBasicArrayList%%
       jt_2%% = FNjm_getInstance_2__hOI__xBasicArrayList_int(this%%, FNjr_aget(FNjgetf_objectArray(l_pointsBasicArrayList%%), l_index%%), l_width%%)
@@ -106,7 +107,9 @@ DEF FNVectorMirrorGenerator__m_getInstance_2__pAI(this%%, p_points%%, p_width%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     l_newPoints%% = FNjm_toAnimationArrayFromListOfPointList_1__hO__xBasicArrayList(FNVectorMirrorGenerator__uget_vectorAnimationUtil(this%%), l_pointsBasicArrayList%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
-    = l_newPoints%%
+    jreturn_N68064%% = l_newPoints%%
+    IF (jexc%% <> 0) THEN EXIT REPEAT
+    = jreturn_N68064%%
     EXIT REPEAT
   UNTIL FALSE
   jt_4%% = (jexc%% <> 0)
@@ -131,7 +134,7 @@ DEF FNVectorMirrorGenerator__m_getInstance_2__pAI(this%%, p_points%%, p_width%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNVectorMirrorGenerator__m_getInstance_2__pOI(this%%, p_pointBasicArrayList%%, p_width%%)
+DEF FNVectorMirrorGenerator__m_getInstance_2__pOI__xBasicArrayList_int(this%%, p_pointBasicArrayList%%, p_width%%)
   LOCAL l_pointBasicArrayList%%, l_width%%, l_graphicsPipe%%
   l_pointBasicArrayList%% = p_pointBasicArrayList%%
   l_width%% = p_width%%

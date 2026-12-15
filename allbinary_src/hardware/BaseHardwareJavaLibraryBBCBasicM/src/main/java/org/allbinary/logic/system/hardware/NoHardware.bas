@@ -49,13 +49,13 @@ DEF FNNoHardware__m_toString_0(this%%)
   = FNjr_str(jls_751b97ec88266669%%)
   = 0
 = 0
-DEF FNNoHardware__m_compareTo_1__pO(this%%, p_hardwareInterface%%)
+DEF FNNoHardware__m_compareTo_1__pO__xHardwareInterface(this%%, p_hardwareInterface%%)
   LOCAL l_hardwareInterface%%
   l_hardwareInterface%% = p_hardwareInterface%%
   = 1
   = 0
 = 0
-DEF FNNoHardware__m_difference_1__pO(this%%, p_hardwareInterface%%)
+DEF FNNoHardware__m_difference_1__pO__xHardwareInterface(this%%, p_hardwareInterface%%)
   LOCAL l_hardwareInterface%%
   l_hardwareInterface%% = p_hardwareInterface%%
   = FNjgetf_NULL_TABLE(FNStdUtil__s_getInstance_0)

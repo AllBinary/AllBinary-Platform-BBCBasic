@@ -45,7 +45,7 @@ DEF FNDamageUtil__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNDamageUtil__m_process_2__pOO(this%%, p_damageableInterface%%, p_damageableInterface2%%)
+DEF FNDamageUtil__m_process_2__pOO__xDamageableInterface_DamageableInterface(this%%, p_damageableInterface%%, p_damageableInterface2%%)
   LOCAL l_damageableInterface%%, l_damageableInterface2%%
   l_damageableInterface%% = p_damageableInterface%%
   l_damageableInterface2%% = p_damageableInterface2%%
@@ -53,7 +53,7 @@ DEF FNDamageUtil__m_process_2__pOO(this%%, p_damageableInterface%%, p_damageable
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNDamageUtil__m_debugDamage_2__pOO(this%%, p_collidableInterfaceCompositeInterface1%%, p_collidableInterfaceCompositeInterface%%)
+DEF FNDamageUtil__m_debugDamage_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer(this%%, p_collidableInterfaceCompositeInterface1%%, p_collidableInterfaceCompositeInterface%%)
   LOCAL l_collidableInterfaceCompositeInterface1%%, l_collidableInterfaceCompositeInterface%%, l_collidableDestroyableDamageableLayer%%, l_damage%%, l_stringBuffer%%, jt_0%%
   LOCAL jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%
   l_collidableInterfaceCompositeInterface1%% = p_collidableInterfaceCompositeInterface1%%

@@ -39,19 +39,19 @@ DEF FNPreResourceImageUtil__s_getInstance_0
   = FNPreResourceImageUtil__sget_instance
   = 0
 = 0
-DEF FNPreResourceImageUtil__m_encapsulate_1__pO(this%%, p_image%%)
+DEF FNPreResourceImageUtil__m_encapsulate_1__pO__xImage(this%%, p_image%%)
   LOCAL l_image%%
   l_image%% = p_image%%
   = l_image%%
   = 0
 = 0
-DEF FNPreResourceImageUtil__m_updateGL_2__pOO(this%%, p_gl%%, p_image%%)
+DEF FNPreResourceImageUtil__m_updateGL_2__pOO__xGL_Image(this%%, p_gl%%, p_image%%)
   LOCAL l_gl%%, l_image%%
   l_gl%% = p_gl%%
   l_image%% = p_image%%
   = 0
 = 0
-DEF FNPreResourceImageUtil__m_update_2__pOO(this%%, p_graphics%%, p_image%%)
+DEF FNPreResourceImageUtil__m_update_2__pOO__xGraphics_Image(this%%, p_graphics%%, p_image%%)
   LOCAL l_graphics%%, l_image%%
   l_graphics%% = p_graphics%%
   l_image%% = p_image%%

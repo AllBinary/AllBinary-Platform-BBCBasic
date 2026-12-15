@@ -42,7 +42,7 @@ DEF FNOpenGLESImageExclusionUtil__s_getInstance_0
   = FNOpenGLESImageExclusionUtil__sget_instance
   = 0
 = 0
-DEF FNOpenGLESImageExclusionUtil__m_isCustomScaling_1__pO(this%%, p_image%%)
+DEF FNOpenGLESImageExclusionUtil__m_isCustomScaling_1__pO__xImage(this%%, p_image%%)
   LOCAL l_image%%
   l_image%% = p_image%%
   = 0

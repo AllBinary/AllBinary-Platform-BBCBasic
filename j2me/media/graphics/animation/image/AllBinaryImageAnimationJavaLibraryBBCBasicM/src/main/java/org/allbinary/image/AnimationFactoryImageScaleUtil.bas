@@ -42,7 +42,7 @@ DEF FNAnimationFactoryImageScaleUtil__s_getInstance_0
   = FNAnimationFactoryImageScaleUtil__sget_instance
   = 0
 = 0
-DEF FNAnimationFactoryImageScaleUtil__m_createImage_5__pOIIII(this%%, p_image%%, p_width%%, p_height%%, p_scaleWidth%%, p_scaleHeight%%)
+DEF FNAnimationFactoryImageScaleUtil__m_createImage_5__pOIIII__xImage_int_int_int_int(this%%, p_image%%, p_width%%, p_height%%, p_scaleWidth%%, p_scaleHeight%%)
   LOCAL l_image%%, l_width%%, l_height%%, l_scaleWidth%%, l_scaleHeight%%, l_scaledImage%%, l_scaleX%%, l_scaleY%%, jt_0%%, jt_1%%, jt_2%%, l_scaledWidth%%, l_scaledHeight%%
   l_image%% = p_image%%
   l_width%% = p_width%%
@@ -70,7 +70,7 @@ DEF FNAnimationFactoryImageScaleUtil__m_createImage_5__pOIIII(this%%, p_image%%,
   = l_scaledImage%%
   = 0
 = 0
-DEF FNAnimationFactoryImageScaleUtil__m_processAdjust_1__pO(this%%, p_baseImageAnimationFactory%%)
+DEF FNAnimationFactoryImageScaleUtil__m_processAdjust_1__pO__xBaseImageAnimationFactory(this%%, p_baseImageAnimationFactory%%)
   LOCAL l_baseImageAnimationFactory%%, l_scaleProperties%%, jt_0%%, l_animationFactoryInitializationVisitor%%, jt_1#, jt_2#, jt_3#, l_scaleX%%, jt_4#, jt_5#, jt_6#, l_scaleY%%
   LOCAL jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%, jt_12%%, jt_13%%, jt_14%%, jt_15%%
   l_baseImageAnimationFactory%% = p_baseImageAnimationFactory%%

@@ -51,7 +51,7 @@ DEF FNCollidableCompositeLayer__init_4(this%%, p_name%%, p_layerInfo%%, p_viewPo
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNCollidableCompositeLayer__initFields(this%%)
   IF (l_collidableBaseBehaviorFactory%% <> FNCollidableNeverCollideBehaviorFactory__s_getInstance_0) THEN
-    jv%% = FNjm_setCollidableInferface_1__hU(this%%, FNjm_createBehavior_0(l_collidableBaseBehaviorFactory%%))
+    jv%% = FNjm_setCollidableInferface_1__hU__xCollidableBaseBehavior(this%%, FNjm_createBehavior_0(l_collidableBaseBehaviorFactory%%))
     IF (jexc%% <> 0) THEN = 0
   ENDIF
   = 0
@@ -74,7 +74,7 @@ DEF FNCollidableCompositeLayer__m_getCollidableInferface_0(this%%)
   = FNCollidableCompositeLayer__uget_collidableInferface(this%%)
   = 0
 = 0
-DEF FNCollidableCompositeLayer__m_setCollidableInferface_1__pO(this%%, p_collidableInferface%%)
+DEF FNCollidableCompositeLayer__m_setCollidableInferface_1__pO__xCollidableBaseBehavior(this%%, p_collidableInferface%%)
   LOCAL l_collidableInferface%%
   l_collidableInferface%% = p_collidableInferface%%
   jv%% = FNCollidableCompositeLayer__uset_collidableInferface(this%%, l_collidableInferface%%)
@@ -84,7 +84,7 @@ DEF FNCollidableCompositeLayer__m_implmentsCollidableInterface_0(this%%)
   = 1
   = 0
 = 0
-DEF FNCollidableCompositeLayer__m_toStringAppend_1__pO(this%%, p_stringBuffer%%)
+DEF FNCollidableCompositeLayer__m_toStringAppend_1__pO__xStringMaker(this%%, p_stringBuffer%%)
   LOCAL l_stringBuffer%%, l_commonSeps%%
   l_stringBuffer%% = p_stringBuffer%%
   l_commonSeps%% = FNCommonSeps__s_getInstance_0

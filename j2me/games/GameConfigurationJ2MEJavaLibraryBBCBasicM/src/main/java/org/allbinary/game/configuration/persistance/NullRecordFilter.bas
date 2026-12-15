@@ -34,7 +34,7 @@ DEF FNNullRecordFilter__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNNullRecordFilter__m_matches_1__pA(this%%, p_candidate%%)
+DEF FNNullRecordFilter__m_matches_1__pA__xbyteA(this%%, p_candidate%%)
   LOCAL l_candidate%%
   l_candidate%% = p_candidate%%
   = 1

@@ -34,12 +34,12 @@ DEF FNNullInputMappingEventListener__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNNullInputMappingEventListener__m_onInputMappingEvent_1__pO(this%%, p_inputMappingEvent%%)
+DEF FNNullInputMappingEventListener__m_onInputMappingEvent_1__pO__xInputMappingEvent(this%%, p_inputMappingEvent%%)
   LOCAL l_inputMappingEvent%%
   l_inputMappingEvent%% = p_inputMappingEvent%%
   = 0
 = 0
-DEF FNNullInputMappingEventListener__m_onEvent_1__pO(this%%, p_eventObject%%)
+DEF FNNullInputMappingEventListener__m_onEvent_1__pO__xAllBinaryEventObject(this%%, p_eventObject%%)
   LOCAL l_eventObject%%
   l_eventObject%% = p_eventObject%%
   = 0

@@ -28,7 +28,7 @@ DEF FNSingleAnalogControllerVisitor__new_1(p_playerInputId%%)
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNSingleAnalogControllerVisitor__m_process_2__pOO(this%%, p_allbinaryLayerManager%%, p_analogLocationInputProcessor%%)
+DEF FNSingleAnalogControllerVisitor__m_process_2__pOO__xAllBinaryLayerManager_AnalogLocationInputProcessor(this%%, p_allbinaryLayerManager%%, p_analogLocationInputProcessor%%)
   LOCAL l_allbinaryLayerManager%%, l_analogLocationInputProcessor%%, l_analogLocationInput%%, jt_0%%, jt_1%%, jt_2%%
   l_allbinaryLayerManager%% = p_allbinaryLayerManager%%
   l_analogLocationInputProcessor%% = p_analogLocationInputProcessor%%

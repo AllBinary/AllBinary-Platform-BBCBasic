@@ -60,7 +60,7 @@ DEF FNBasicHud_1__new_4(p_location%%, p_direction%%, p_bufferZone%%, p_basicColo
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNBasicHud_1__m_updateMeasurement_1__pO(this%%, p_graphics%%)
+DEF FNBasicHud_1__m_updateMeasurement_1__pO__xGraphics(this%%, p_graphics%%)
   LOCAL l_graphics%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%, l_e%%, l_commonStrings%%, jt_10%%, jt_11%%, jt_12%%, jt_13%%, jt_14%%
   LOCAL jt_15%%
   l_graphics%% = p_graphics%%
@@ -168,14 +168,14 @@ DEF FNBasicHud_1__m_getHudGraphicsPositionWH_4__pIIII(this%%, p_width%%, p_heigh
   = FNHudGraphicsPosition__new_2(FNjm_getPoint_2__hII(this%%, l_x%%, l_y%%), l_anchor%%)
   = 0
 = 0
-DEF FNBasicHud_1__m_onEvent_1__pO(this%%, p_eventObject%%)
+DEF FNBasicHud_1__m_onEvent_1__pO__xAllBinaryEventObject(this%%, p_eventObject%%)
   LOCAL l_eventObject%%
   l_eventObject%% = p_eventObject%%
   jv%% = FNForcedLogUtil__s_log_2__hSO(FNjgetf_PERFORMANCE_MESSAGE(FNEventStrings__s_getInstance_0), this%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNBasicHud_1__m_onDisplayChangeEvent_1__pO(this%%, p_displayChangeEvent%%)
+DEF FNBasicHud_1__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent(this%%, p_displayChangeEvent%%)
   LOCAL l_displayChangeEvent%%
   l_displayChangeEvent%% = p_displayChangeEvent%%
   jv%% = FNBasicHud_1__uset_myFontProcessor(this%%, FNBasicHud_1__uget_updateMyFontProcessor(this%%))
@@ -228,7 +228,7 @@ DEF FNBasicHud_1__m_setX_1__pI(this%%, p_x%%)
   jv%% = FNBasicHud_1__uset_x(this%%, l_x%%)
   = 0
 = 0
-DEF FNBasicHud_1__m_setBasicColorP_1__pO(this%%, p_basicColor%%)
+DEF FNBasicHud_1__m_setBasicColorP_1__pO__xBasicColor(this%%, p_basicColor%%)
   LOCAL l_basicColor%%
   l_basicColor%% = p_basicColor%%
   jv%% = FNBasicHud_1__uset_basicColor(this%%, l_basicColor%%)
@@ -248,7 +248,7 @@ DEF FNBasicHud_1__m_getY_0(this%%)
   = FNBasicHud_1__uget_y(this%%)
   = 0
 = 0
-DEF FNBasicHud_1__m_paintSSO_4__pOSSI(this%%, p_graphics%%, p_string%%, p_string2%%, p_offset%%)
+DEF FNBasicHud_1__m_paintSSO_4__pOSSI__xGraphics_String_String_int(this%%, p_graphics%%, p_string%%, p_string2%%, p_offset%%)
   LOCAL l_graphics%%, l_string%%, l_string2%%, l_offset%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%
   l_graphics%% = p_graphics%%
   l_string%% = p_string%%
@@ -276,7 +276,7 @@ DEF FNBasicHud_1__m_paintSSO_4__pOSSI(this%%, p_graphics%%, p_string%%, p_string
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNBasicHud_1__m_paintSSOO_5__pOSSII(this%%, p_graphics%%, p_string%%, p_string2%%, p_offset%%, p_offset2%%)
+DEF FNBasicHud_1__m_paintSSOO_5__pOSSII__xGraphics_String_String_int_int(this%%, p_graphics%%, p_string%%, p_string2%%, p_offset%%, p_offset2%%)
   LOCAL l_graphics%%, l_string%%, l_string2%%, l_offset%%, l_offset2%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%
   l_graphics%% = p_graphics%%
   l_string%% = p_string%%
@@ -305,7 +305,7 @@ DEF FNBasicHud_1__m_paintSSOO_5__pOSSII(this%%, p_graphics%%, p_string%%, p_stri
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNBasicHud_1__m_paintDXY_9__pOAIIAIIII(this%%, p_graphics%%, p_charArray%%, p_offset%%, p_len%%, p_charArray2%%, p_offset2%%, p_len2%%, p_xOffset%%, p_xOffset2%%)
+DEF FNBasicHud_1__m_paintDXY_9__pOAIIAIIII__xGraphics_charA_int_int_charA_int_int_int_int(this%%, p_graphics%%, p_charArray%%, p_offset%%, p_len%%, p_charArray2%%, p_offset2%%, p_len2%%, p_xOffset%%, p_xOffset2%%)
   LOCAL l_graphics%%, l_charArray%%, l_offset%%, l_len%%, l_charArray2%%, l_offset2%%, l_len2%%, l_xOffset%%, l_xOffset2%%, l_y%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%
   LOCAL jt_5%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%, jt_12%%, jt_13%%, jt_14%%, jt_15%%
   l_graphics%% = p_graphics%%
@@ -331,7 +331,7 @@ DEF FNBasicHud_1__m_paintDXY_9__pOAIIAIIII(this%%, p_graphics%%, p_charArray%%, 
   jt_6%% = jt_0%%
   jt_7%% = l_y%%
   jt_1%% = FNjm_getAnchor_0(FNBasicHud_1__uget_hudGraphicsPosition(this%%))
-  jv%% = FNjm_drawChars_6__hAIIIII(jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_1%%)
+  jv%% = FNjm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int(jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_1%%)
   IF (jexc%% <> 0) THEN = 0
   jt_10%% = l_graphics%%
   jt_11%% = l_charArray2%%
@@ -341,11 +341,11 @@ DEF FNBasicHud_1__m_paintDXY_9__pOAIIAIIII(this%%, p_graphics%%, p_charArray%%, 
   jt_14%% = jt_8%%
   jt_15%% = l_y%%
   jt_9%% = FNjm_getAnchor_0(FNBasicHud_1__uget_hudGraphicsPosition(this%%))
-  jv%% = FNjm_drawChars_6__hAIIIII(jt_10%%, jt_11%%, jt_12%%, jt_13%%, jt_14%%, jt_15%%, jt_9%%)
+  jv%% = FNjm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int(jt_10%%, jt_11%%, jt_12%%, jt_13%%, jt_14%%, jt_15%%, jt_9%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNBasicHud_1__m_paintDX_8__pOAIIAIII(this%%, p_graphics%%, p_charArray%%, p_offset%%, p_len%%, p_charArray2%%, p_offset2%%, p_len2%%, p_xOffset%%)
+DEF FNBasicHud_1__m_paintDX_8__pOAIIAIII__xGraphics_charA_int_int_charA_int_int_int(this%%, p_graphics%%, p_charArray%%, p_offset%%, p_len%%, p_charArray2%%, p_offset2%%, p_len2%%, p_xOffset%%)
   LOCAL l_graphics%%, l_charArray%%, l_offset%%, l_len%%, l_charArray2%%, l_offset2%%, l_len2%%, l_xOffset%%, l_y%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%
   LOCAL jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%, jt_12%%, jt_13%%, jt_14%%, jt_15%%
   l_graphics%% = p_graphics%%
@@ -370,7 +370,7 @@ DEF FNBasicHud_1__m_paintDX_8__pOAIIAIII(this%%, p_graphics%%, p_charArray%%, p_
   jt_6%% = jt_0%%
   jt_7%% = l_y%%
   jt_1%% = FNjm_getAnchor_0(FNBasicHud_1__uget_hudGraphicsPosition(this%%))
-  jv%% = FNjm_drawChars_6__hAIIIII(jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_1%%)
+  jv%% = FNjm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int(jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_1%%)
   IF (jexc%% <> 0) THEN = 0
   jt_10%% = l_graphics%%
   jt_11%% = l_charArray2%%
@@ -380,11 +380,11 @@ DEF FNBasicHud_1__m_paintDX_8__pOAIIAIII(this%%, p_graphics%%, p_charArray%%, p_
   jt_14%% = jt_8%%
   jt_15%% = l_y%%
   jt_9%% = FNjm_getAnchor_0(FNBasicHud_1__uget_hudGraphicsPosition(this%%))
-  jv%% = FNjm_drawChars_6__hAIIIII(jt_10%%, jt_11%%, jt_12%%, jt_13%%, jt_14%%, jt_15%%, jt_9%%)
+  jv%% = FNjm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int(jt_10%%, jt_11%%, jt_12%%, jt_13%%, jt_14%%, jt_15%%, jt_9%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNBasicHud_1__m_paintOffsetAndLength_4__pOAII(this%%, p_graphics%%, p_charArray%%, p_offset%%, p_len%%)
+DEF FNBasicHud_1__m_paintOffsetAndLength_4__pOAII__xGraphics_charA_int_int(this%%, p_graphics%%, p_charArray%%, p_offset%%, p_len%%)
   LOCAL l_graphics%%, l_charArray%%, l_offset%%, l_len%%, l_y%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%
   l_graphics%% = p_graphics%%
   l_charArray%% = p_charArray%%
@@ -404,11 +404,11 @@ DEF FNBasicHud_1__m_paintOffsetAndLength_4__pOAII(this%%, p_graphics%%, p_charAr
   jt_6%% = jt_0%%
   jt_7%% = l_y%%
   jt_1%% = FNjm_getAnchor_0(FNBasicHud_1__uget_hudGraphicsPosition(this%%))
-  jv%% = FNjm_drawChars_6__hAIIIII(jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_1%%)
+  jv%% = FNjm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int(jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_1%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNBasicHud_1__m_paintString_2__pOS(this%%, p_graphics%%, p_string%%)
+DEF FNBasicHud_1__m_paintString_2__pOS__xGraphics_String(this%%, p_graphics%%, p_string%%)
   LOCAL l_graphics%%, l_string%%, l_y%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%
   l_graphics%% = p_graphics%%
   l_string%% = p_string%%

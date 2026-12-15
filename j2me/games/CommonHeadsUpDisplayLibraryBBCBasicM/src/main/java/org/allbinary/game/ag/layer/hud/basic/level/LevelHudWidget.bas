@@ -50,7 +50,7 @@ DEF FNLevelHudWidget__new_3(p_maxlevel%%, p_location%%, p_direction%%)
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNLevelHudWidget__m_updateMeasurement_1__pO(this%%, p_graphics%%)
+DEF FNLevelHudWidget__m_updateMeasurement_1__pO__xGraphics(this%%, p_graphics%%)
   LOCAL l_graphics%%, l_font%%, jt_0%%, jt_1%%
   l_graphics%% = p_graphics%%
   l_font%% = FNjm_getFont_0(l_graphics%%)
@@ -106,7 +106,7 @@ DEF FNLevelHudWidget__m_isComplete_0(this%%)
   ENDIF
   = 0
 = 0
-DEF FNLevelHudWidget__m_paint_1__pO(this%%, p_graphics%%)
+DEF FNLevelHudWidget__m_paint_1__pO__xGraphics(this%%, p_graphics%%)
   LOCAL l_graphics%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%
   l_graphics%% = p_graphics%%
   jt_5%% = this%%
@@ -124,7 +124,7 @@ DEF FNLevelHudWidget__m_paint_1__pO(this%%, p_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNLevelHudWidget__m_paintThreed_1__pO(this%%, p_graphics%%)
+DEF FNLevelHudWidget__m_paintThreed_1__pO__xGraphics(this%%, p_graphics%%)
   LOCAL l_graphics%%
   l_graphics%% = p_graphics%%
   = 0

@@ -49,49 +49,49 @@ DEF FNPlatformKeyFactory__m_getString_1__pI(this%%, p_keyCode%%)
   = FNPCGameKey__s_getString_1__hI(l_keyCode%%)
   = 0
 = 0
-DEF FNPlatformKeyFactory__m_isSubmission_1__pO(this%%, p_input%%)
+DEF FNPlatformKeyFactory__m_isSubmission_1__pO__xInput(this%%, p_input%%)
   LOCAL l_input%%
   l_input%% = p_input%%
   = FNjm_isSubmission_1__hO__xInput(FNPCKeyFactory__s_getInstance_0, l_input%%)
   = 0
 = 0
-DEF FNPlatformKeyFactory__m_isDelete_1__pO(this%%, p_input%%)
+DEF FNPlatformKeyFactory__m_isDelete_1__pO__xInput(this%%, p_input%%)
   LOCAL l_input%%
   l_input%% = p_input%%
   = FNjm_isDelete_1__hO__xInput(FNPCKeyFactory__s_getInstance_0, l_input%%)
   = 0
 = 0
-DEF FNPlatformKeyFactory__m_isBackSpace_1__pO(this%%, p_input%%)
+DEF FNPlatformKeyFactory__m_isBackSpace_1__pO__xInput(this%%, p_input%%)
   LOCAL l_input%%
   l_input%% = p_input%%
   = FNjm_isBackSpace_1__hO__xInput(FNPCKeyFactory__s_getInstance_0, l_input%%)
   = 0
 = 0
-DEF FNPlatformKeyFactory__m_isUp_1__pO(this%%, p_input%%)
+DEF FNPlatformKeyFactory__m_isUp_1__pO__xInput(this%%, p_input%%)
   LOCAL l_input%%
   l_input%% = p_input%%
   = FNjm_isUp_1__hO__xInput(FNPCKeyFactory__s_getInstance_0, l_input%%)
   = 0
 = 0
-DEF FNPlatformKeyFactory__m_isDown_1__pO(this%%, p_input%%)
+DEF FNPlatformKeyFactory__m_isDown_1__pO__xInput(this%%, p_input%%)
   LOCAL l_input%%
   l_input%% = p_input%%
   = FNjm_isDown_1__hO__xInput(FNPCKeyFactory__s_getInstance_0, l_input%%)
   = 0
 = 0
-DEF FNPlatformKeyFactory__m_isEnter_1__pO(this%%, p_input%%)
+DEF FNPlatformKeyFactory__m_isEnter_1__pO__xInput(this%%, p_input%%)
   LOCAL l_input%%
   l_input%% = p_input%%
   = FNjm_isEnter_1__hO__xInput(FNPCKeyFactory__s_getInstance_0, l_input%%)
   = 0
 = 0
-DEF FNPlatformKeyFactory__m_isLeft_1__pO(this%%, p_input%%)
+DEF FNPlatformKeyFactory__m_isLeft_1__pO__xInput(this%%, p_input%%)
   LOCAL l_input%%
   l_input%% = p_input%%
   = FNjm_isLeft_1__hO__xInput(FNPCKeyFactory__s_getInstance_0, l_input%%)
   = 0
 = 0
-DEF FNPlatformKeyFactory__m_isRight_1__pO(this%%, p_input%%)
+DEF FNPlatformKeyFactory__m_isRight_1__pO__xInput(this%%, p_input%%)
   LOCAL l_input%%
   l_input%% = p_input%%
   = FNjm_isRight_1__hO__xInput(FNPCKeyFactory__s_getInstance_0, l_input%%)

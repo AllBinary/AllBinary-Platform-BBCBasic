@@ -46,7 +46,7 @@ DEF FNWebCommandProcessor__s_getInstance_0
   = FNWebCommandProcessor__sget_instance
   = 0
 = 0
-DEF FNWebCommandProcessor__m_process_3__pOOO(this%%, p_midletCommandListener%%, p_command%%, p_canvas%%)
+DEF FNWebCommandProcessor__m_process_3__pOOO__xCommandListener_Command_Canvas(this%%, p_midletCommandListener%%, p_command%%, p_canvas%%)
   LOCAL l_midletCommandListener%%, l_command%%, l_canvas%%, jt_0%%, jt_1%%, l_e%%, l_commonStrings%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%
   l_midletCommandListener%% = p_midletCommandListener%%
   l_command%% = p_command%%

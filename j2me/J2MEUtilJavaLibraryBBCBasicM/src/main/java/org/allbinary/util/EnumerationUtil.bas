@@ -39,19 +39,19 @@ DEF FNEnumerationUtil__s_getInstance_0
   = FNEnumerationUtil__sget_instance
   = 0
 = 0
-DEF FNEnumerationUtil__m_hasMoreElements_1__pO(this%%, p_enumeration%%)
+DEF FNEnumerationUtil__m_hasMoreElements_1__pO__xEnumeration(this%%, p_enumeration%%)
   LOCAL l_enumeration%%
   l_enumeration%% = p_enumeration%%
   = FNjm_hasMoreElements_0(l_enumeration%%)
   = 0
 = 0
-DEF FNEnumerationUtil__m_nextElement_1__pO(this%%, p_enumeration%%)
+DEF FNEnumerationUtil__m_nextElement_1__pO__xEnumeration(this%%, p_enumeration%%)
   LOCAL l_enumeration%%
   l_enumeration%% = p_enumeration%%
   = FNjm_nextElement_0(l_enumeration%%)
   = 0
 = 0
-DEF FNEnumerationUtil__m_getAsArray_1__pO(this%%, p_enumeration%%)
+DEF FNEnumerationUtil__m_getAsArray_1__pO__xEnumeration(this%%, p_enumeration%%)
   LOCAL l_enumeration%%, l_basicArrayList%%
   l_enumeration%% = p_enumeration%%
   l_basicArrayList%% = FNBasicArrayListD__new_0

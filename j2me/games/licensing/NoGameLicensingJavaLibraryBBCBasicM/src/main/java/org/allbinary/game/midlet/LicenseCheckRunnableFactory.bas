@@ -23,7 +23,7 @@ DEF FNLicenseCheckRunnableFactory__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNLicenseCheckRunnableFactory__m_getInstance_1__pO(this%%, p_specialDemoGameMidlet%%)
+DEF FNLicenseCheckRunnableFactory__m_getInstance_1__pO__xSpecialDemoGameMidlet(this%%, p_specialDemoGameMidlet%%)
   LOCAL l_specialDemoGameMidlet%%
   l_specialDemoGameMidlet%% = p_specialDemoGameMidlet%%
   = FNNullABRunnable__s_getInstance_0

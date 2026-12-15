@@ -45,8 +45,8 @@ DEF FNPartnerIdentifierFileUtil__s_getInstance_0
   = 0
 = 0
 DEF FNPartnerIdentifierFileUtil__m_get_0(this%%)
-  LOCAL l_resourceUtil%%, l_inputStream%%, l_inputStreamReader%%, l_chars%%, l_size%%, l_partnerString%%, jt_0%%, l_e%%, l_commonStrings%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%
-  LOCAL jt_5%%, jt_6%%
+  LOCAL l_resourceUtil%%, l_inputStream%%, l_inputStreamReader%%, l_chars%%, l_size%%, l_partnerString%%, jreturn_N68191%%, jt_0%%, l_e%%, l_commonStrings%%, jt_1%%, jt_2%%
+  LOCAL jt_3%%, jt_4%%, jt_5%%, jt_6%%
   REPEAT
     l_resourceUtil%% = FNResourceUtil__s_getInstance_0
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -56,7 +56,7 @@ DEF FNPartnerIdentifierFileUtil__m_get_0(this%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     l_chars%% = FNjr_newArray(30)
     IF (jexc%% <> 0) THEN EXIT REPEAT
-    l_size%% = FNjm_read_1__hA(l_inputStreamReader%%, l_chars%%)
+    l_size%% = FNjm_read_1__hA__xcharA(l_inputStreamReader%%, l_chars%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     l_partnerString%% = FNjgetf_EMPTY_STRING(FNStringUtil__s_getInstance_0)
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -66,7 +66,9 @@ DEF FNPartnerIdentifierFileUtil__m_get_0(this%%)
     ENDIF
     jv%% = FNjm_close_0(l_inputStreamReader%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
-    = l_partnerString%%
+    jreturn_N68191%% = l_partnerString%%
+    IF (jexc%% <> 0) THEN EXIT REPEAT
+    = jreturn_N68191%%
     EXIT REPEAT
   UNTIL FALSE
   jt_0%% = (jexc%% <> 0)

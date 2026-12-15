@@ -39,7 +39,7 @@ DEF FNJ2SEUtil__s_getInstance_0
   = FNJ2SEUtil__sget_instance
   = 0
 = 0
-DEF FNJ2SEUtil__m_getHashMapAsArray_1__pO(this%%, p_hashMap%%)
+DEF FNJ2SEUtil__m_getHashMapAsArray_1__pO__xHashMap(this%%, p_hashMap%%)
   LOCAL l_hashMap%%, l_objectArray%%
   l_hashMap%% = p_hashMap%%
   l_objectArray%% = FNjm_toArray_0(FNjm_keySet_0(l_hashMap%%))
@@ -47,7 +47,7 @@ DEF FNJ2SEUtil__m_getHashMapAsArray_1__pO(this%%, p_hashMap%%)
   = l_objectArray%%
   = 0
 = 0
-DEF FNJ2SEUtil__m_getMapAsArray_1__pO(this%%, p_map%%)
+DEF FNJ2SEUtil__m_getMapAsArray_1__pO__xMap(this%%, p_map%%)
   LOCAL l_map%%, l_objectArray%%
   l_map%% = p_map%%
   l_objectArray%% = FNjm_toArray_0(FNjm_keySet_0(l_map%%))
@@ -55,7 +55,7 @@ DEF FNJ2SEUtil__m_getMapAsArray_1__pO(this%%, p_map%%)
   = l_objectArray%%
   = 0
 = 0
-DEF FNJ2SEUtil__m_getSetAsArray_1__pO(this%%, p_set%%)
+DEF FNJ2SEUtil__m_getSetAsArray_1__pO__xSet(this%%, p_set%%)
   LOCAL l_set%%, l_objectArray%%
   l_set%% = p_set%%
   l_objectArray%% = FNjm_toArray_0(l_set%%)

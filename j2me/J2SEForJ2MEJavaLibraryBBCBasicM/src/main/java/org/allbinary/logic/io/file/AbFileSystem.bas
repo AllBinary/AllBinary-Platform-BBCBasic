@@ -79,11 +79,11 @@ DEF FNAbFileSystem__m_readAsString_1__pS(this%%, p_fileName%%)
   l_fileName%% = p_fileName%%
   l_bytes%% = FNjr_newArray(1000000)
   IF (jexc%% <> 0) THEN = 0
-  = FNjm_readAsString_2__hSA(this%%, l_fileName%%, l_bytes%%)
+  = FNjm_readAsString_2__hSA__xString_byteA(this%%, l_fileName%%, l_bytes%%)
   = 0
 = 0
-DEF FNAbFileSystem__m_readAsString_2__pSA(this%%, p_fileName%%, p_bytes%%)
-  LOCAL l_fileName%%, l_bytes%%, l_closeable%%, l_idFile%%, l_size%%, jt_0%%, l_e%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jsave_N70581%%
+DEF FNAbFileSystem__m_readAsString_2__pSA__xString_byteA(this%%, p_fileName%%, p_bytes%%)
+  LOCAL l_fileName%%, l_bytes%%, l_closeable%%, l_idFile%%, l_size%%, jreturn_N68642%%, jt_0%%, l_e%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jsave_N68437%%
   l_fileName%% = p_fileName%%
   l_bytes%% = p_bytes%%
   l_closeable%% = FNjgetf_NULL_OBJECT(FNNullUtil__s_getInstance_0)
@@ -92,9 +92,13 @@ DEF FNAbFileSystem__m_readAsString_2__pSA(this%%, p_fileName%%, p_bytes%%)
     l_idFile%% = FNFileInputStream__new_1(l_fileName%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     l_closeable%% = l_idFile%%
-    l_size%% = FNjm_read_1__hA(l_idFile%%, l_bytes%%)
+    l_size%% = FNjm_read_1__hA__xbyteA(l_idFile%%, l_bytes%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
-    IF (l_size%% > 0) THEN = FNjr_newString3(l_bytes%%, 0, l_size%%)
+    IF (l_size%% > 0) THEN
+      jreturn_N68642%% = FNjr_newString3(l_bytes%%, 0, l_size%%)
+      IF (jexc%% <> 0) THEN EXIT REPEAT
+      = jreturn_N68642%%
+    ENDIF
     EXIT REPEAT
   UNTIL FALSE
   jt_0%% = (jexc%% <> 0)
@@ -113,19 +117,19 @@ DEF FNAbFileSystem__m_readAsString_2__pSA(this%%, p_fileName%%, p_bytes%%)
     jv%% = FNjm_put_4__hSOSU(jt_4%%, jt_5%%, jt_6%%, jt_3%%, l_e%%)
     IF (jexc%% <> 0) THEN = 0
   ENDIF
-  jsave_N70581%% = jexc%%
+  jsave_N68437%% = jexc%%
   jexc%% = 0
   jv%% = FNjm_close_1__hO__xAny(this%%, l_closeable%%)
   IF (jexc%% <> 0) THEN = 0
   IF (jexc%% = 0) THEN
-    jexc%% = jsave_N70581%%
+    jexc%% = jsave_N68437%%
   ENDIF
   IF (jexc%% <> 0) THEN = 0
   = FNjgetf_EMPTY_STRING(FNStringUtil__s_getInstance_0)
   = 0
 = 0
-DEF FNAbFileSystem__m_close_1__pO(this%%, p_closeable%%)
-  LOCAL l_closeable%%, l_inputStream%%, jt_0%%, l_e%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%
+DEF FNAbFileSystem__m_close_1__pO__xAny(this%%, p_closeable%%)
+  LOCAL l_closeable%%, l_inputStream%%, jreturn_N69009%%, jt_0%%, l_e%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%
   l_closeable%% = p_closeable%%
   REPEAT
     IF (l_closeable%% <> 0) THEN
@@ -133,7 +137,9 @@ DEF FNAbFileSystem__m_close_1__pO(this%%, p_closeable%%)
       jv%% = FNjm_close_0(l_inputStream%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
     ENDIF
-    = 1
+    jreturn_N69009%% = 1
+    IF (jexc%% <> 0) THEN EXIT REPEAT
+    = jreturn_N69009%%
     EXIT REPEAT
   UNTIL FALSE
   jt_0%% = (jexc%% <> 0)

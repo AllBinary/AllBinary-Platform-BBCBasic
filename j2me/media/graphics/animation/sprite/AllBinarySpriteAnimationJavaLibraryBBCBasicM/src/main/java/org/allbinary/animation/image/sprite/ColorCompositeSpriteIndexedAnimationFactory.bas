@@ -64,7 +64,7 @@ DEF FNColorCompositeSpriteIndexedAnimationFactory__m_getInstance_1__pI(this%%, p
   = FNSpriteIndexedAnimation__new_4(jt_12%%, jt_13%%, jt_14%%, jt_11%%)
   = 0
 = 0
-DEF FNColorCompositeSpriteIndexedAnimationFactory__m_getInstanceAnimation_1__pO(this%%, p_animationInterface%%)
+DEF FNColorCompositeSpriteIndexedAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation(this%%, p_animationInterface%%)
   LOCAL l_animationInterface%%
   l_animationInterface%% = p_animationInterface%%
   = FNjm_getInstance_1__hI(this%%, 0)

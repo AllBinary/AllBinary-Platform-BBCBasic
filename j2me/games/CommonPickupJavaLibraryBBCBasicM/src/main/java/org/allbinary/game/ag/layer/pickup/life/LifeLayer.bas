@@ -31,12 +31,12 @@ DEF FNLifeLayer__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNLifeLayer__m_paint_1__pO(this%%, p_graphics%%)
+DEF FNLifeLayer__m_paint_1__pO__xGraphics(this%%, p_graphics%%)
   LOCAL l_graphics%%
   l_graphics%% = p_graphics%%
   = 0
 = 0
-DEF FNLifeLayer__m_visit_1__pO(this%%, p_lifeInterface%%)
+DEF FNLifeLayer__m_visit_1__pO__xLife(this%%, p_lifeInterface%%)
   LOCAL l_lifeInterface%%
   l_lifeInterface%% = p_lifeInterface%%
   jv%% = FNjm_add_1__hI(l_lifeInterface%%, FNjr_i16(1))

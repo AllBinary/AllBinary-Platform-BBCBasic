@@ -40,13 +40,13 @@ DEF FNGameScrollMenuPaintable__m_setState_1__pI(this%%, p_state%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNGameScrollMenuPaintable__m_onEvent_1__pO(this%%, p_eventObject%%)
+DEF FNGameScrollMenuPaintable__m_onEvent_1__pO__xAllBinaryEventObject(this%%, p_eventObject%%)
   LOCAL l_eventObject%%
   l_eventObject%% = p_eventObject%%
   = 0
 = 0
-DEF FNGameScrollMenuPaintable__m_setColor_1__pO(this%%, p_basicColor%%)
-  LOCAL l_basicColor%%, l_mainGameDemoStatePaintable%%, l_formPaintable%%, l_scrollSelectionForm%%, l_item%%, l_stringComponent%%, l_index%%, jfirst_N74595%%
+DEF FNGameScrollMenuPaintable__m_setColor_1__pO__xBasicColor(this%%, p_basicColor%%)
+  LOCAL l_basicColor%%, l_mainGameDemoStatePaintable%%, l_formPaintable%%, l_scrollSelectionForm%%, l_item%%, l_stringComponent%%, l_index%%, jfirst_N77423%%
   l_basicColor%% = p_basicColor%%
   l_mainGameDemoStatePaintable%% = FNjm_getMainDemoStatePaintable_0(this%%)
   IF (jexc%% <> 0) THEN = 0
@@ -61,12 +61,12 @@ DEF FNGameScrollMenuPaintable__m_setColor_1__pO(this%%, p_basicColor%%)
   l_item%% = 0
   l_stringComponent%% = 0
   l_index%% = FNji((FNjm_size_0(l_scrollSelectionForm%%) - 1))
-  jfirst_N74595%% = TRUE
+  jfirst_N77423%% = TRUE
   REPEAT
-    IF (NOT jfirst_N74595%%) THEN
+    IF (NOT jfirst_N77423%%) THEN
       l_index%% = FNji((l_index%% - 1))
     ENDIF
-    jfirst_N74595%% = FALSE
+    jfirst_N77423%% = FALSE
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
     l_item%% = FNjm_get_1__hI(l_scrollSelectionForm%%, l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT

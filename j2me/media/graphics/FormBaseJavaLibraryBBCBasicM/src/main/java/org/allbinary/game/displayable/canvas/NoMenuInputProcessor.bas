@@ -40,17 +40,17 @@ DEF FNNoMenuInputProcessor__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNNoMenuInputProcessor__m_onDownGameKeyEvent_1__pO(this%%, p_gameKeyEvent%%)
+DEF FNNoMenuInputProcessor__m_onDownGameKeyEvent_1__pO__xGameKeyEvent(this%%, p_gameKeyEvent%%)
   LOCAL l_gameKeyEvent%%
   l_gameKeyEvent%% = p_gameKeyEvent%%
   = 0
 = 0
-DEF FNNoMenuInputProcessor__m_onUpGameKeyEvent_1__pO(this%%, p_gameKeyEvent%%)
+DEF FNNoMenuInputProcessor__m_onUpGameKeyEvent_1__pO__xGameKeyEvent(this%%, p_gameKeyEvent%%)
   LOCAL l_gameKeyEvent%%
   l_gameKeyEvent%% = p_gameKeyEvent%%
   = 0
 = 0
-DEF FNNoMenuInputProcessor__m_onMotionGestureEvent_1__pO(this%%, p_motionGestureEvent%%)
+DEF FNNoMenuInputProcessor__m_onMotionGestureEvent_1__pO__xMotionGestureEvent(this%%, p_motionGestureEvent%%)
   LOCAL l_motionGestureEvent%%
   l_motionGestureEvent%% = p_motionGestureEvent%%
   = 0

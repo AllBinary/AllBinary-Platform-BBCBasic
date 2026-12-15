@@ -30,7 +30,7 @@ DEF FNCommonGameInitialization__new_2(p_resourceInitializationArray%%, p_portion
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNCommonGameInitialization__m_init_3__pOOI(this%%, p_abeClientInformation%%, p_commandListener%%, p_level%%)
+DEF FNCommonGameInitialization__m_init_3__pOOI__xAbeClientInformationInterface_CommandListener_int(this%%, p_abeClientInformation%%, p_commandListener%%, p_level%%)
   LOCAL l_abeClientInformation%%, l_commandListener%%, l_level%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, l_resourceLoadingLevelFactory%%, jt_4%%, l_progressCanvas%%, jt_5%%
   l_abeClientInformation%% = p_abeClientInformation%%
   l_commandListener%% = p_commandListener%%

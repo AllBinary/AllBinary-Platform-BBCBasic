@@ -34,7 +34,7 @@ DEF FNBaseTouchInput__m_getList_0(this%%)
   = 0
 = 0
 DEF FNBaseTouchInput__m_toString_0(this%%)
-  = FNjr_classNameOf(this%%)
+  = FNjm_getName_0(FNjr_classOfObject(this%%))
   = 0
 = 0
 

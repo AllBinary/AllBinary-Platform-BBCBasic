@@ -43,7 +43,7 @@ DEF FNLockedUtil__m_isLocked_0(this%%)
   = 1
   = 0
 = 0
-DEF FNLockedUtil__m_isLockedFeature_1__pO(this%%, p_lockableFeatrue%%)
+DEF FNLockedUtil__m_isLockedFeature_1__pO__xLockableFeature(this%%, p_lockableFeatrue%%)
   LOCAL l_lockableFeatrue%%
   l_lockableFeatrue%% = p_lockableFeatrue%%
   = 1

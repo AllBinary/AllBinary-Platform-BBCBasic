@@ -31,7 +31,7 @@ DEF FNPointsLayerCircularStaticPool__new_2(p_allbinaryLayerFactoryInterface%%, p
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNPointsLayerCircularStaticPool__m_visit_1__pO(this%%, p_sourceLayerInterface%%)
+DEF FNPointsLayerCircularStaticPool__m_visit_1__pO__xAllBinaryLayer(this%%, p_sourceLayerInterface%%)
   LOCAL l_sourceLayerInterface%%, l_pointsLayer%%, l_scoreableInterface%%
   l_sourceLayerInterface%% = p_sourceLayerInterface%%
   l_pointsLayer%% = FNjm_getNextInstance_0(this%%)

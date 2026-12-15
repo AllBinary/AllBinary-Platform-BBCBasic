@@ -29,7 +29,7 @@ DEF FNLastKeyAIVisitor__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNLastKeyAIVisitor__m_visit_1__pO(this%%, p_anyType%%)
+DEF FNLastKeyAIVisitor__m_visit_1__pO__xAny(this%%, p_anyType%%)
   LOCAL l_anyType%%, l_basicAI%%, l_key%%, jt_0%%, l_e%%, l_commonStrings%%
   l_anyType%% = p_anyType%%
   REPEAT

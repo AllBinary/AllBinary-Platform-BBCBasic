@@ -45,7 +45,7 @@ DEF FNNoHighScoresFactory__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNNoHighScoresFactory__m_fetchHighScores_2__pOO(this%%, p_gameInfo%%, p_highScoresResultsListener%%)
+DEF FNNoHighScoresFactory__m_fetchHighScores_2__pOO__xGameInfo_HighScoresResultsListener(this%%, p_gameInfo%%, p_highScoresResultsListener%%)
   LOCAL l_gameInfo%%, l_highScoresResultsListener%%
   l_gameInfo%% = p_gameInfo%%
   l_highScoresResultsListener%% = p_highScoresResultsListener%%

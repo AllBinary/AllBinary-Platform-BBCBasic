@@ -66,7 +66,7 @@ DEF FNRelativeRelationship__m_getTypesAllowedList_0(this%%)
   = FNRelativeRelationship__uget_typesAllowedList(this%%)
   = 0
 = 0
-DEF FNRelativeRelationship__m_setTypesAllowedList_1__pO(this%%, p_typesAllowedList%%)
+DEF FNRelativeRelationship__m_setTypesAllowedList_1__pO__xBasicArrayList(this%%, p_typesAllowedList%%)
   LOCAL l_typesAllowedList%%
   l_typesAllowedList%% = p_typesAllowedList%%
   jv%% = FNRelativeRelationship__uset_typesAllowedList(this%%, l_typesAllowedList%%)

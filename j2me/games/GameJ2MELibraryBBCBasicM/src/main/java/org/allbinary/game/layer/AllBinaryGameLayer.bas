@@ -45,7 +45,7 @@ DEF FNAllBinaryGameLayer__new_3(p_name%%, p_layerInfo%%, p_viewPosition%%)
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNAllBinaryGameLayer__m_set_1__pO(this%%, p_gl%%)
+DEF FNAllBinaryGameLayer__m_set_1__pO__xGL(this%%, p_gl%%)
   LOCAL l_gl%%
   l_gl%% = p_gl%%
   jv%% = FNjthrow(FNException__new_1(FNjgetf_NOT_IMPLEMENTED(FNAllBinaryGameLayer__uget_commonStrings(this%%))))
@@ -59,21 +59,21 @@ DEF FNAllBinaryGameLayer__m_getGameKeyEventList_0(this%%)
   = FNAllBinaryGameLayer__uget_gameKeyEventList(this%%)
   = 0
 = 0
-DEF FNAllBinaryGameLayer__m_processInput_1__pO(this%%, p_allBinaryLayerManager%%)
+DEF FNAllBinaryGameLayer__m_processInput_1__pO__xAllBinaryLayerManager(this%%, p_allBinaryLayerManager%%)
   LOCAL l_allBinaryLayerManager%%
   l_allBinaryLayerManager%% = p_allBinaryLayerManager%%
   jv%% = FNjthrow(FNException__new_1(FNjgetf_NOT_IMPLEMENTED(FNAllBinaryGameLayer__uget_commonStrings(this%%))))
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNAllBinaryGameLayer__m_processTick_1__pO(this%%, p_allBinaryLayerManager%%)
+DEF FNAllBinaryGameLayer__m_processTick_1__pO__xAllBinaryLayerManager(this%%, p_allBinaryLayerManager%%)
   LOCAL l_allBinaryLayerManager%%
   l_allBinaryLayerManager%% = p_allBinaryLayerManager%%
   jv%% = FNjthrow(FNException__new_1(FNjgetf_NOT_IMPLEMENTED(FNAllBinaryGameLayer__uget_commonStrings(this%%))))
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNAllBinaryGameLayer__m_onEvent_1__pO(this%%, p_eventObject%%)
+DEF FNAllBinaryGameLayer__m_onEvent_1__pO__xAllBinaryEventObject(this%%, p_eventObject%%)
   LOCAL l_eventObject%%
   l_eventObject%% = p_eventObject%%
   jv%% = FNForcedLogUtil__s_log_2__hSO(FNjgetf_PERFORMANCE_MESSAGE(FNEventStrings__s_getInstance_0), this%%)
@@ -85,7 +85,7 @@ DEF FNAllBinaryGameLayer__m_onViewPositionChangeEvent_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNAllBinaryGameLayer__m_onChangeEvent_1__pO(this%%, p_layerManagerEvent%%)
+DEF FNAllBinaryGameLayer__m_onChangeEvent_1__pO__xViewPositionEvent(this%%, p_layerManagerEvent%%)
   LOCAL l_layerManagerEvent%%
   l_layerManagerEvent%% = p_layerManagerEvent%%
   IF (FNGameLayerUtil__s_isOnScreen_1__hO(this%%) <> 0) THEN
@@ -97,14 +97,14 @@ DEF FNAllBinaryGameLayer__m_onChangeEvent_1__pO(this%%, p_layerManagerEvent%%)
   ENDIF
   = 0
 = 0
-DEF FNAllBinaryGameLayer__m_paintFirst_1__pO(this%%, p_graphics%%)
+DEF FNAllBinaryGameLayer__m_paintFirst_1__pO__xGraphics(this%%, p_graphics%%)
   LOCAL l_graphics%%
   l_graphics%% = p_graphics%%
   jv%% = FNjm_paint_1__hO__xGraphics(FNAllBinaryGameLayer__uget_paintable(this%%), l_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNAllBinaryGameLayer__m_paintDebug_1__pO(this%%, p_graphics%%)
+DEF FNAllBinaryGameLayer__m_paintDebug_1__pO__xGraphics(this%%, p_graphics%%)
   LOCAL l_graphics%%, l_viewPosition%%, l_viewX%%, l_viewY%%
   l_graphics%% = p_graphics%%
   l_viewPosition%% = FNjm_getViewPosition_0(this%%)

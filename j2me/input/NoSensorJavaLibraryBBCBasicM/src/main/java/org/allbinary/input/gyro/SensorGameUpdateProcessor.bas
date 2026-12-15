@@ -26,7 +26,7 @@ DEF FNSensorGameUpdateProcessor__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNSensorGameUpdateProcessor__m_setInputSensor_1__pO(this%%, p_inputSensor%%)
+DEF FNSensorGameUpdateProcessor__m_setInputSensor_1__pO__xAllBinarySensor(this%%, p_inputSensor%%)
   LOCAL l_inputSensor%%
   l_inputSensor%% = p_inputSensor%%
   jv%% = FNSensorGameUpdateProcessor__uset_inputSensor(this%%, l_inputSensor%%)
@@ -36,12 +36,12 @@ DEF FNSensorGameUpdateProcessor__m_getInputSensor_0(this%%)
   = FNSensorGameUpdateProcessor__uget_inputSensor(this%%)
   = 0
 = 0
-DEF FNSensorGameUpdateProcessor__m_process_1__pO(this%%, p_anyType%%)
+DEF FNSensorGameUpdateProcessor__m_process_1__pO__xAny(this%%, p_anyType%%)
   LOCAL l_anyType%%
   l_anyType%% = p_anyType%%
   = 0
 = 0
-DEF FNSensorGameUpdateProcessor__m_sendNotifications_1__pO(this%%, p_anyType%%)
+DEF FNSensorGameUpdateProcessor__m_sendNotifications_1__pO__xAny(this%%, p_anyType%%)
   LOCAL l_anyType%%
   l_anyType%% = p_anyType%%
   = 0
@@ -55,7 +55,7 @@ DEF FNSensorGameUpdateProcessor__m_isAnySensor_0(this%%)
   = 0
 = 0
 DEF FNSensorGameUpdateProcessor__m_setNoSensors_0(this%%)
-  jv%% = FNjm_setInputSensor_1__hU(this%%, FNNoAllBinarySensor__s_getInstance_0)
+  jv%% = FNjm_setInputSensor_1__hU__xNoAllBinarySensor(this%%, FNNoAllBinarySensor__s_getInstance_0)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

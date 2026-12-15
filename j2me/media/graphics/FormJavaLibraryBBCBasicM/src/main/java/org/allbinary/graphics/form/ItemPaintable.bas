@@ -23,7 +23,7 @@ DEF FNItemPaintable__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNItemPaintable__m_paint_4__pOIII(this%%, p_graphics%%, p_currentIndex%%, p_x%%, p_y%%)
+DEF FNItemPaintable__m_paint_4__pOIII__xGraphics_int_int_int(this%%, p_graphics%%, p_currentIndex%%, p_x%%, p_y%%)
   LOCAL l_graphics%%, l_currentIndex%%, l_x%%, l_y%%
   l_graphics%% = p_graphics%%
   l_currentIndex%% = p_currentIndex%%

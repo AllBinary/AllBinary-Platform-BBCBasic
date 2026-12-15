@@ -42,19 +42,19 @@ DEF FNThreadFactoryUtil__s_getInstance_0
   = FNThreadFactoryUtil__sget_instance
   = 0
 = 0
-DEF FNThreadFactoryUtil__m_getInstanceGameCanvasRunnable_1__pO(this%%, p_runnable%%)
+DEF FNThreadFactoryUtil__m_getInstanceGameCanvasRunnable_1__pO__xGameCanvasRunnableInterface(this%%, p_runnable%%)
   LOCAL l_runnable%%
   l_runnable%% = p_runnable%%
   = FNjm_getInstanceType_2__hOI__xGameCanvasRunnableInterface_int(this%%, l_runnable%%, FNjm_getType_0(l_runnable%%))
   = 0
 = 0
-DEF FNThreadFactoryUtil__m_getInstanceForRunnable_1__pO(this%%, p_runnable%%)
+DEF FNThreadFactoryUtil__m_getInstanceForRunnable_1__pO__xABRunnable(this%%, p_runnable%%)
   LOCAL l_runnable%%
   l_runnable%% = p_runnable%%
   = FNjm_getInstanceType_2__hOI__xABRunnable_int(this%%, l_runnable%%, FNjm_getType_0(l_runnable%%))
   = 0
 = 0
-DEF FNThreadFactoryUtil__m_getInstanceType_2__pOI(this%%, p_runnable%%, p_type%%)
+DEF FNThreadFactoryUtil__m_getInstanceType_2__pOI__xRunnable_int(this%%, p_runnable%%, p_type%%)
   LOCAL l_runnable%%, l_type%%, l_commonStrings%%, jt_0%%, l_demoGameSingleThreadStartRunnable%%, jt_1%%, jt_2%%, jt_3%%, l_primaryThreadPool%%, jt_4%%, jt_5%%, jt_6%%, l_thread%%
   l_runnable%% = p_runnable%%
   l_type%% = p_type%%
@@ -96,7 +96,7 @@ DEF FNThreadFactoryUtil__m_getInstanceType_2__pOI(this%%, p_runnable%%, p_type%%
   = l_thread%%
   = 0
 = 0
-DEF FNThreadFactoryUtil__m_start_1__pO(this%%, p_thread%%)
+DEF FNThreadFactoryUtil__m_start_1__pO__xThread(this%%, p_thread%%)
   LOCAL l_thread%%
   l_thread%% = p_thread%%
   jv%% = FNjm_start_0(l_thread%%)

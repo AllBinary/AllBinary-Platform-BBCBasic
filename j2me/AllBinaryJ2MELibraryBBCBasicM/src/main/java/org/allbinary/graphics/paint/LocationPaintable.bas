@@ -39,7 +39,7 @@ DEF FNLocationPaintable__s_getInstance_0
   = FNLocationPaintable__sget_instance
   = 0
 = 0
-DEF FNLocationPaintable__m_paintXY_3__pOII(this%%, p_graphics%%, p_x%%, p_y%%)
+DEF FNLocationPaintable__m_paintXY_3__pOII__xGraphics_int_int(this%%, p_graphics%%, p_x%%, p_y%%)
   LOCAL l_graphics%%, l_x%%, l_y%%
   l_graphics%% = p_graphics%%
   l_x%% = p_x%%

@@ -57,7 +57,7 @@ DEF FNTestingInputSingleton__new_0
 DEF FNTestingInputSingleton__m_initInputProcessors_0(this%%)
   = 0
 = 0
-DEF FNTestingInputSingleton__m_initInputProcessorsForTestInput_1__pO(this%%, p_aTestInputInterface%%)
+DEF FNTestingInputSingleton__m_initInputProcessorsForTestInput_1__pO__xTestInputInterface(this%%, p_aTestInputInterface%%)
   LOCAL l_aTestInputInterface%%, l_testInputInterface%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%, jt_12%%, jt_13%%
   LOCAL jt_14%%, jt_15%%, jt_16%%, jt_17%%, jt_18%%, jt_19%%, jt_20%%, jt_21%%, jt_22%%, jt_23%%
   l_aTestInputInterface%% = p_aTestInputInterface%%
@@ -103,8 +103,8 @@ DEF FNTestingInputSingleton__m_initInputProcessorsForTestInput_1__pO(this%%, p_a
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNTestingInputSingleton__m_processInputList_2__pOO(this%%, p_allbinaryLayerManager%%, p_list%%)
-  LOCAL l_allbinaryLayerManager%%, l_list%%, l_key%%, l_gameKeyEvent%%, l_size%%, l_index%%, jfirst_N79235%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%
+DEF FNTestingInputSingleton__m_processInputList_2__pOO__xAllBinaryLayerManager_BasicArrayList(this%%, p_allbinaryLayerManager%%, p_list%%)
+  LOCAL l_allbinaryLayerManager%%, l_list%%, l_key%%, l_gameKeyEvent%%, l_size%%, l_index%%, jfirst_N84374%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%
   l_allbinaryLayerManager%% = p_allbinaryLayerManager%%
   l_list%% = p_list%%
   l_key%% = 0
@@ -112,12 +112,12 @@ DEF FNTestingInputSingleton__m_processInputList_2__pOO(this%%, p_allbinaryLayerM
   l_size%% = FNjm_size_0(l_list%%)
   IF (jexc%% <> 0) THEN = 0
   l_index%% = 0
-  jfirst_N79235%% = TRUE
+  jfirst_N84374%% = TRUE
   REPEAT
-    IF (NOT jfirst_N79235%%) THEN
+    IF (NOT jfirst_N84374%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N79235%% = FALSE
+    jfirst_N84374%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     l_gameKeyEvent%% = FNjr_aget(FNjgetf_objectArray(l_list%%), l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -134,7 +134,7 @@ DEF FNTestingInputSingleton__m_processInputList_2__pOO(this%%, p_allbinaryLayerM
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNTestingInputSingleton__m_processInput_1__pO(this%%, p_allbinaryLayerManager%%)
+DEF FNTestingInputSingleton__m_processInput_1__pO__xAllBinaryLayerManager(this%%, p_allbinaryLayerManager%%)
   LOCAL l_allbinaryLayerManager%%
   l_allbinaryLayerManager%% = p_allbinaryLayerManager%%
   jv%% = FNjm_processInputList_2__hOU(this%%, l_allbinaryLayerManager%%, FNjm_getGameKeyEventList_0(this%%))
@@ -143,7 +143,7 @@ DEF FNTestingInputSingleton__m_processInput_1__pO(this%%, p_allbinaryLayerManage
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNTestingInputSingleton__m_paint_1__pO(this%%, p_graphics%%)
+DEF FNTestingInputSingleton__m_paint_1__pO__xGraphics(this%%, p_graphics%%)
   LOCAL l_graphics%%
   l_graphics%% = p_graphics%%
   jv%% = FNjm_paint_1__hO__xGraphics(FNTestingInputSingleton__uget_testInputPaintable(this%%), l_graphics%%)
@@ -174,7 +174,7 @@ DEF FNTestingInputSingleton_1__new_2(p_jouter%%, p_c_testInputInterface%%)
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNTestingInputSingleton_1__m_processEvent_2__pOO(this%%, p_allbinaryLayerManager%%, p_gameKeyEvent%%)
+DEF FNTestingInputSingleton_1__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this%%, p_allbinaryLayerManager%%, p_gameKeyEvent%%)
   LOCAL l_allbinaryLayerManager%%, l_gameKeyEvent%%
   l_allbinaryLayerManager%% = p_allbinaryLayerManager%%
   l_gameKeyEvent%% = p_gameKeyEvent%%
@@ -202,7 +202,7 @@ DEF FNTestingInputSingleton_2__new_2(p_jouter%%, p_c_testInputInterface%%)
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNTestingInputSingleton_2__m_processEvent_2__pOO(this%%, p_allbinaryLayerManager%%, p_gameKeyEvent%%)
+DEF FNTestingInputSingleton_2__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this%%, p_allbinaryLayerManager%%, p_gameKeyEvent%%)
   LOCAL l_allbinaryLayerManager%%, l_gameKeyEvent%%
   l_allbinaryLayerManager%% = p_allbinaryLayerManager%%
   l_gameKeyEvent%% = p_gameKeyEvent%%
@@ -230,7 +230,7 @@ DEF FNTestingInputSingleton_3__new_2(p_jouter%%, p_c_testInputInterface%%)
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNTestingInputSingleton_3__m_processEvent_2__pOO(this%%, p_allbinaryLayerManager%%, p_gameKeyEvent%%)
+DEF FNTestingInputSingleton_3__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this%%, p_allbinaryLayerManager%%, p_gameKeyEvent%%)
   LOCAL l_allbinaryLayerManager%%, l_gameKeyEvent%%
   l_allbinaryLayerManager%% = p_allbinaryLayerManager%%
   l_gameKeyEvent%% = p_gameKeyEvent%%
@@ -258,7 +258,7 @@ DEF FNTestingInputSingleton_4__new_2(p_jouter%%, p_c_testInputInterface%%)
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNTestingInputSingleton_4__m_processEvent_2__pOO(this%%, p_allbinaryLayerManager%%, p_gameKeyEvent%%)
+DEF FNTestingInputSingleton_4__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this%%, p_allbinaryLayerManager%%, p_gameKeyEvent%%)
   LOCAL l_allbinaryLayerManager%%, l_gameKeyEvent%%
   l_allbinaryLayerManager%% = p_allbinaryLayerManager%%
   l_gameKeyEvent%% = p_gameKeyEvent%%
@@ -286,7 +286,7 @@ DEF FNTestingInputSingleton_5__new_2(p_jouter%%, p_c_testInputInterface%%)
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNTestingInputSingleton_5__m_processEvent_2__pOO(this%%, p_allbinaryLayerManager%%, p_gameKeyEvent%%)
+DEF FNTestingInputSingleton_5__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this%%, p_allbinaryLayerManager%%, p_gameKeyEvent%%)
   LOCAL l_allbinaryLayerManager%%, l_gameKeyEvent%%
   l_allbinaryLayerManager%% = p_allbinaryLayerManager%%
   l_gameKeyEvent%% = p_gameKeyEvent%%
@@ -314,7 +314,7 @@ DEF FNTestingInputSingleton_6__new_2(p_jouter%%, p_c_testInputInterface%%)
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNTestingInputSingleton_6__m_processEvent_2__pOO(this%%, p_allbinaryLayerManager%%, p_gameKeyEvent%%)
+DEF FNTestingInputSingleton_6__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this%%, p_allbinaryLayerManager%%, p_gameKeyEvent%%)
   LOCAL l_allbinaryLayerManager%%, l_gameKeyEvent%%
   l_allbinaryLayerManager%% = p_allbinaryLayerManager%%
   l_gameKeyEvent%% = p_gameKeyEvent%%

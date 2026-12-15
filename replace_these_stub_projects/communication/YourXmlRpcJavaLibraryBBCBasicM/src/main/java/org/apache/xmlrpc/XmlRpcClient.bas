@@ -39,14 +39,14 @@ DEF FNXmlRpcClient__m_setBasicAuthentication_2__pSS(this%%, p_user%%, p_password
   l_password%% = p_password%%
   = 0
 = 0
-DEF FNXmlRpcClient__m_execute_2__pSO(this%%, p_method%%, p_params%%)
+DEF FNXmlRpcClient__m_execute_2__pSO__xString_BasicArrayList(this%%, p_method%%, p_params%%)
   LOCAL l_method%%, l_params%%
   l_method%% = p_method%%
   l_params%% = p_params%%
   = FNjgetf_NULL_OBJECT(FNNullUtil__s_getInstance_0)
   = 0
 = 0
-DEF FNXmlRpcClient__m_executeWithCrypt_3__pSOO(this%%, p_method%%, p_params%%, p_cryptInterface%%)
+DEF FNXmlRpcClient__m_executeWithCrypt_3__pSOO__xString_BasicArrayList_CryptInterface(this%%, p_method%%, p_params%%, p_cryptInterface%%)
   LOCAL l_method%%, l_params%%, l_cryptInterface%%
   l_method%% = p_method%%
   l_params%% = p_params%%

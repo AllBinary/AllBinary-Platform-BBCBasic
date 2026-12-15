@@ -43,18 +43,18 @@ DEF FNIndexedBasicArrayListCache__new_0
   = this%%
 = 0
 DEF FNIndexedBasicArrayListCache__m_init_1__pI(this%%, p_size%%)
-  LOCAL l_size%%, l_index%%, jfirst_N67157%%
+  LOCAL l_size%%, l_index%%, jfirst_N66729%%
   l_size%% = p_size%%
   IF (FNIndexedBasicArrayListCache__uget_size(this%%) < l_size%%) THEN
     jv%% = FNjm_ensureCapacity_1__hI(FNIndexedBasicArrayListCache__uget_list(this%%), l_size%%)
     IF (jexc%% <> 0) THEN = 0
     l_index%% = FNji((l_size%% - 1))
-    jfirst_N67157%% = TRUE
+    jfirst_N66729%% = TRUE
     REPEAT
-      IF (NOT jfirst_N67157%%) THEN
+      IF (NOT jfirst_N66729%%) THEN
         l_index%% = FNji((l_index%% - 1))
       ENDIF
-      jfirst_N67157%% = FALSE
+      jfirst_N66729%% = FALSE
       IF (NOT (l_index%% >= FNIndexedBasicArrayListCache__uget_size(this%%))) THEN EXIT REPEAT
       jv%% = FNjm_addDefault_0(this%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -73,21 +73,21 @@ DEF FNIndexedBasicArrayListCache__m_getAt_1__pI(this%%, p_index%%)
 DEF FNIndexedBasicArrayListCache__m_addDefault_0(this%%)
   = 0
 = 0
-DEF FNIndexedBasicArrayListCache__m_addObject_1__pO(this%%, p_anyType%%)
+DEF FNIndexedBasicArrayListCache__m_addObject_1__pO__xAny(this%%, p_anyType%%)
   LOCAL l_anyType%%
   l_anyType%% = p_anyType%%
   jv%% = FNjm_add_1__hO__xAny(FNIndexedBasicArrayListCache__uget_list(this%%), l_anyType%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNIndexedBasicArrayListCache__m_add_1__pO(this%%, p_cacheableInterface%%)
+DEF FNIndexedBasicArrayListCache__m_add_1__pO__xCacheableInterface(this%%, p_cacheableInterface%%)
   LOCAL l_cacheableInterface%%
   l_cacheableInterface%% = p_cacheableInterface%%
   jv%% = FNjm_add_1__hO__xCacheableInterface(FNIndexedBasicArrayListCache__uget_list(this%%), l_cacheableInterface%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNIndexedBasicArrayListCache__m_addArray_1__pA(this%%, p_cacheableInterfaces%%)
+DEF FNIndexedBasicArrayListCache__m_addArray_1__pA__xCacheableInterfaceA(this%%, p_cacheableInterfaces%%)
   LOCAL l_cacheableInterfaces%%
   l_cacheableInterfaces%% = p_cacheableInterfaces%%
   jv%% = FNjthrow(FNException__new_1(FNjr_str(jls_c754f32910217750%%)))

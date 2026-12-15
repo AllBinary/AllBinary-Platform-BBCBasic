@@ -28,7 +28,7 @@ DEF FNDemoCanvasBasicStartInputProcessor__new_2(p_gameKeyEventList%%, p_gameCanv
   = this%%
 = 0
 DEF FNDemoCanvasBasicStartInputProcessor__m_processInputList_0(this%%)
-  LOCAL l_list%%, l_size%%, l_gameKeyEvent%%, l_index%%, jfirst_N76820%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%
+  LOCAL l_list%%, l_size%%, l_gameKeyEvent%%, l_index%%, jfirst_N82994%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%
   LOCAL jt_12%%, jt_13%%
   l_list%% = FNjm_getGameKeyEventList_0(this%%)
   IF (jexc%% <> 0) THEN = 0
@@ -36,12 +36,12 @@ DEF FNDemoCanvasBasicStartInputProcessor__m_processInputList_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   l_gameKeyEvent%% = 0
   l_index%% = 0
-  jfirst_N76820%% = TRUE
+  jfirst_N82994%% = TRUE
   REPEAT
-    IF (NOT jfirst_N76820%%) THEN
+    IF (NOT jfirst_N82994%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N76820%% = FALSE
+    jfirst_N82994%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     l_gameKeyEvent%% = FNjr_aget(FNjgetf_objectArray(l_list%%), l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT

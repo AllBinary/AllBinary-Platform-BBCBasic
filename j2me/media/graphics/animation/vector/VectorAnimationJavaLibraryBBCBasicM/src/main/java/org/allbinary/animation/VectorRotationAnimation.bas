@@ -32,7 +32,7 @@ DEF FNVectorRotationAnimation__new_3(p_currentPoints%%, p_basicColor%%, p_animat
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNVectorRotationAnimation__m_setFrameByDirection_1__pO(this%%, p_direction%%)
+DEF FNVectorRotationAnimation__m_setFrameByDirection_1__pO__xDirection(this%%, p_direction%%)
   LOCAL l_direction%%, l_angle%%
   l_direction%% = p_direction%%
   l_angle%% = FNjm_getFrameAngle_1__hO__xDirection(FNVectorRotationAnimation__uget_directionUtil(this%%), l_direction%%)
@@ -41,7 +41,7 @@ DEF FNVectorRotationAnimation__m_setFrameByDirection_1__pO(this%%, p_direction%%
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNVectorRotationAnimation__m_setFrameToAngle_1__pO(this%%, p_angle%%)
+DEF FNVectorRotationAnimation__m_setFrameToAngle_1__pO__xAngle(this%%, p_angle%%)
   LOCAL l_angle%%
   l_angle%% = p_angle%%
   jv%% = FNjm_adjustFrameToAngle_1__hO__xAngle(this%%, l_angle%%)
@@ -69,7 +69,7 @@ DEF FNVectorRotationAnimation__m_adjustFrame_1__pI(this%%, p_newAngle%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNVectorRotationAnimation__m_adjustFrameToAngle_1__pO(this%%, p_newAngle%%)
+DEF FNVectorRotationAnimation__m_adjustFrameToAngle_1__pO__xAngle(this%%, p_newAngle%%)
   LOCAL l_newAngle%%
   l_newAngle%% = p_newAngle%%
   jv%% = FNjm_adjustFrame_1__hI(this%%, FNjm_getValue_0(l_newAngle%%))

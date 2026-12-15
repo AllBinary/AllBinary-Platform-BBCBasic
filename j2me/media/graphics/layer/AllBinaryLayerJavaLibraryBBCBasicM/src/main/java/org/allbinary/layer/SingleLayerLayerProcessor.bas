@@ -24,7 +24,7 @@ DEF FNSingleLayerLayerProcessor__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNSingleLayerLayerProcessor__m_process_1__pO(this%%, p_allBinaryLayerManager%%)
+DEF FNSingleLayerLayerProcessor__m_process_1__pO__xAllBinaryLayerManager(this%%, p_allBinaryLayerManager%%)
   LOCAL l_allBinaryLayerManager%%, l_layerManager%%
   l_allBinaryLayerManager%% = p_allBinaryLayerManager%%
   l_layerManager%% = FNjm_getLayerManager_0(this%%)

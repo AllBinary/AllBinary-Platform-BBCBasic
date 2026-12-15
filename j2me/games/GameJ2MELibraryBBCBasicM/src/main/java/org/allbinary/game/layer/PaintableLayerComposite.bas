@@ -28,13 +28,13 @@ DEF FNPaintableLayerComposite__new_1(p_paintableArray%%)
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNPaintableLayerComposite__m_paint_1__pO(this%%, p_graphics%%)
-  LOCAL l_graphics%%, l_index%%, jfirst_N67620%%
+DEF FNPaintableLayerComposite__m_paint_1__pO__xGraphics(this%%, p_graphics%%)
+  LOCAL l_graphics%%, l_index%%, jfirst_N66746%%
   l_graphics%% = p_graphics%%
   l_index%% = FNjr_alen(FNPaintableLayerComposite__uget_paintableArray(this%%))
-  jfirst_N67620%% = TRUE
+  jfirst_N66746%% = TRUE
   REPEAT
-    jfirst_N67620%% = FALSE
+    jfirst_N66746%% = FALSE
     l_index%% = FNji(l_index%% - 1)
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
     jv%% = FNjm_paint_1__hO__xGraphics(FNjr_aget(FNPaintableLayerComposite__uget_paintableArray(this%%), l_index%%), l_graphics%%)
@@ -43,14 +43,14 @@ DEF FNPaintableLayerComposite__m_paint_1__pO(this%%, p_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNPaintableLayerComposite__m_paintThreed_1__pO(this%%, p_graphics%%)
-  LOCAL l_graphics%%, l_paintableInterface%%, l_index%%, jfirst_N67830%%
+DEF FNPaintableLayerComposite__m_paintThreed_1__pO__xGraphics(this%%, p_graphics%%)
+  LOCAL l_graphics%%, l_paintableInterface%%, l_index%%, jfirst_N66956%%
   l_graphics%% = p_graphics%%
   l_paintableInterface%% = 0
   l_index%% = FNjr_alen(FNPaintableLayerComposite__uget_paintableArray(this%%))
-  jfirst_N67830%% = TRUE
+  jfirst_N66956%% = TRUE
   REPEAT
-    jfirst_N67830%% = FALSE
+    jfirst_N66956%% = FALSE
     l_index%% = FNji(l_index%% - 1)
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
     l_paintableInterface%% = FNjr_aget(FNPaintableLayerComposite__uget_paintableArray(this%%), l_index%%)

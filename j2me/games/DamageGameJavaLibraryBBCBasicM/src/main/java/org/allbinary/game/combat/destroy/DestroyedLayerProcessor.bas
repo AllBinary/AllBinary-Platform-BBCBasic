@@ -46,8 +46,8 @@ DEF FNDestroyedLayerProcessor__s_getInstance_0
   = FNDestroyedLayerProcessor__sget_DESTROYED_LAYER_PROCESSOR
   = 0
 = 0
-DEF FNDestroyedLayerProcessor__m_process_1__pO(this%%, p_allBinaryLayerManager%%)
-  LOCAL l_allBinaryLayerManager%%, l_list%%, l_size%%, l_destroyedEventHandler%%, l_destroyEventCircularStaticPool%%, l_destroyedEvent%%, l_layerInterface%%, l_index%%, jfirst_N74061%%
+DEF FNDestroyedLayerProcessor__m_process_1__pO__xAllBinaryLayerManager(this%%, p_allBinaryLayerManager%%)
+  LOCAL l_allBinaryLayerManager%%, l_list%%, l_size%%, l_destroyedEventHandler%%, l_destroyEventCircularStaticPool%%, l_destroyedEvent%%, l_layerInterface%%, l_index%%, jfirst_N75432%%
   LOCAL l_layerInterfaceCanBeNull%%, l_commonStrings%%
   l_allBinaryLayerManager%% = p_allBinaryLayerManager%%
   l_list%% = FNjm_getList_0(this%%)
@@ -61,12 +61,12 @@ DEF FNDestroyedLayerProcessor__m_process_1__pO(this%%, p_allBinaryLayerManager%%
   l_destroyedEvent%% = 0
   l_layerInterface%% = 0
   l_index%% = 0
-  jfirst_N74061%% = TRUE
+  jfirst_N75432%% = TRUE
   REPEAT
-    IF (NOT jfirst_N74061%%) THEN
+    IF (NOT jfirst_N75432%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N74061%% = FALSE
+    jfirst_N75432%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     l_layerInterfaceCanBeNull%% = FNjr_aget(FNjgetf_objectArray(l_list%%), l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT

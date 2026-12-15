@@ -51,7 +51,7 @@ DEF FNArtificialIntelligence__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNArtificialIntelligence__m_processAI_1__pO(this%%, p_layerManager%%)
+DEF FNArtificialIntelligence__m_processAI_1__pO__xAllBinaryLayerManager(this%%, p_layerManager%%)
   LOCAL l_layerManager%%
   l_layerManager%% = p_layerManager%%
   = 0

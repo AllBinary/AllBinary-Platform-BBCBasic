@@ -23,7 +23,7 @@ DEF FNDiveAndDirectionalTrackingAICompositeVisitorFactory__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNDiveAndDirectionalTrackingAICompositeVisitorFactory__m_getInstance_1__pO(this%%, p_diveBombAI%%)
+DEF FNDiveAndDirectionalTrackingAICompositeVisitorFactory__m_getInstance_1__pO__xDiveAndDirectionalTrackingAI(this%%, p_diveBombAI%%)
   LOCAL l_diveBombAI%%
   l_diveBombAI%% = p_diveBombAI%%
   = FNVisitor__s_getInstance_0

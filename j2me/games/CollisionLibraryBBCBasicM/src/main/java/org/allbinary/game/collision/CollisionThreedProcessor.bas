@@ -23,7 +23,7 @@ DEF FNCollisionThreedProcessor__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNCollisionThreedProcessor__m_isCollision_2__pOO(this%%, p_myLayer%%, p_myLayer2%%)
+DEF FNCollisionThreedProcessor__m_isCollision_2__pOO__xAllBinaryLayer_AllBinaryLayer(this%%, p_myLayer%%, p_myLayer2%%)
   LOCAL l_myLayer%%, l_myLayer2%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%
   l_myLayer%% = p_myLayer%%
   l_myLayer2%% = p_myLayer2%%

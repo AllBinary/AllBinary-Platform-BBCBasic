@@ -16,7 +16,7 @@ DEF FNVectorAnimation__initFields(this%%)
   = 0
 = 0
 DEF FNVectorAnimation__s_createVectorAnimation_3__pAOO(p_currentPoints2%%, p_basicColor%%, p_animationBehavior%%)
-  LOCAL l_currentPoints2%%, l_basicColor%%, l_animationBehavior%%, l_currentPoints%%, l_size%%, l_index%%, jfirst_N69151%%
+  LOCAL l_currentPoints2%%, l_basicColor%%, l_animationBehavior%%, l_currentPoints%%, l_size%%, l_index%%, jfirst_N68303%%
   jv%% = FNVectorAnimation__clinit
   l_currentPoints2%% = p_currentPoints2%%
   l_basicColor%% = p_basicColor%%
@@ -25,12 +25,12 @@ DEF FNVectorAnimation__s_createVectorAnimation_3__pAOO(p_currentPoints2%%, p_bas
   IF (jexc%% <> 0) THEN = 0
   l_size%% = FNjr_alen(l_currentPoints2%%)
   l_index%% = 0
-  jfirst_N69151%% = TRUE
+  jfirst_N68303%% = TRUE
   REPEAT
-    IF (NOT jfirst_N69151%%) THEN
+    IF (NOT jfirst_N68303%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N69151%% = FALSE
+    jfirst_N68303%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     jv%% = FNjr_aset(FNjr_aget(FNjr_aget(l_currentPoints%%, 0), l_index%%), 0, FNjr_aget(FNjr_aget(l_currentPoints2%%, l_index%%), 0))
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -49,7 +49,7 @@ DEF FNVectorAnimation__init_3(this%%, p_currentPoints%%, p_basicColor%%, p_anima
   jv%% = FNIndexedAnimation__init_1(this%%, l_animationBehavior%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNVectorAnimation__initFields(this%%)
-  jv%% = FNjm_setPoints_1__hA(this%%, l_currentPoints%%)
+  jv%% = FNjm_setPoints_1__hA__xintAAA(this%%, l_currentPoints%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_setBasicColorP_1__hO__xBasicColor(this%%, l_basicColor%%)
   IF (jexc%% <> 0) THEN = 0
@@ -63,7 +63,7 @@ DEF FNVectorAnimation__new_3(p_currentPoints%%, p_basicColor%%, p_animationBehav
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNVectorAnimation__m_setBasicColorP_1__pO(this%%, p_basicColor%%)
+DEF FNVectorAnimation__m_setBasicColorP_1__pO__xBasicColor(this%%, p_basicColor%%)
   LOCAL l_basicColor%%, l_changed%%, jt_0%%
   l_basicColor%% = p_basicColor%%
   l_changed%% = 0
@@ -82,7 +82,7 @@ DEF FNVectorAnimation__m_setBasicColorP_1__pO(this%%, p_basicColor%%)
   ENDIF
   = 0
 = 0
-DEF FNVectorAnimation__m_changeBasicColor_1__pO(this%%, p_basicColor%%)
+DEF FNVectorAnimation__m_changeBasicColor_1__pO__xBasicColor(this%%, p_basicColor%%)
   LOCAL l_basicColor%%, l_changed%%, jt_0%%
   l_basicColor%% = p_basicColor%%
   l_changed%% = 0
@@ -139,7 +139,7 @@ DEF FNVectorAnimation__m_getSize_0(this%%)
   = FNjr_alen(FNVectorAnimation__uget_currentPoints(this%%))
   = 0
 = 0
-DEF FNVectorAnimation__m_setSequence_1__pA(this%%, p_sequence%%)
+DEF FNVectorAnimation__m_setSequence_1__pA__xintA(this%%, p_sequence%%)
   LOCAL l_sequence%%
   l_sequence%% = p_sequence%%
   = 0
@@ -158,7 +158,7 @@ DEF FNVectorAnimation__m_previousFrame_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNVectorAnimation__m_paintVectors_3__pOII(this%%, p_graphics%%, p_x%%, p_y%%)
+DEF FNVectorAnimation__m_paintVectors_3__pOII__xGraphics_int_int(this%%, p_graphics%%, p_x%%, p_y%%)
   LOCAL l_graphics%%, l_x%%, l_y%%, l_nextPointX%%, l_nextPointY%%, l_nextPoint%%, l_point%%, l_currentPointsFrame%%, l_size%%, l_index%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%
   LOCAL jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%, l_e%%, jt_9%%, jt_10%%, jt_11%%, jt_12%%, jt_13%%, jt_14%%
   l_graphics%% = p_graphics%%
@@ -221,7 +221,7 @@ DEF FNVectorAnimation__m_paintVectors_3__pOII(this%%, p_graphics%%, p_x%%, p_y%%
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNVectorAnimation__m_paintXY_3__pOII(this%%, p_graphics%%, p_x%%, p_y%%)
+DEF FNVectorAnimation__m_paintXY_3__pOII__xGraphics_int_int(this%%, p_graphics%%, p_x%%, p_y%%)
   LOCAL l_graphics%%, l_x%%, l_y%%
   l_graphics%% = p_graphics%%
   l_x%% = p_x%%
@@ -249,7 +249,7 @@ DEF FNVectorAnimation__m_getPoints_1__pI(this%%, p_frame%%)
   = FNjr_aget(FNVectorAnimation__uget_currentPoints(this%%), l_frame%%)
   = 0
 = 0
-DEF FNVectorAnimation__m_setPoints_1__pA(this%%, p_currentPoints%%)
+DEF FNVectorAnimation__m_setPoints_1__pA__xintAAA(this%%, p_currentPoints%%)
   LOCAL l_currentPoints%%
   l_currentPoints%% = p_currentPoints%%
   jv%% = FNVectorAnimation__uset_currentPoints(this%%, l_currentPoints%%)

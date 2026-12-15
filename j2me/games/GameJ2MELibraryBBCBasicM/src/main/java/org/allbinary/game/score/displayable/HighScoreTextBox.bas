@@ -93,7 +93,7 @@ DEF FNHighScoreTextBox__new_9(p_highScoresFactoryInterface%%, p_highScoresHelper
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNHighScoreTextBox__m_initCommands_1__pO(this%%, p_cmdListener%%)
+DEF FNHighScoreTextBox__m_initCommands_1__pO__xCommandListener(this%%, p_cmdListener%%)
   LOCAL l_cmdListener%%
   l_cmdListener%% = p_cmdListener%%
   jv%% = FNjm_removeAllCommands_0(this%%)
@@ -148,7 +148,7 @@ DEF FNHighScoreTextBox__m_update_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNHighScoreTextBox__m_paint_1__pO(this%%, p_graphics%%)
+DEF FNHighScoreTextBox__m_paint_1__pO__xGraphics(this%%, p_graphics%%)
   LOCAL l_graphics%%
   l_graphics%% = p_graphics%%
   jv%% = FNCustomTextBox__m_paint_1__hO__xGraphics(this%%, l_graphics%%)

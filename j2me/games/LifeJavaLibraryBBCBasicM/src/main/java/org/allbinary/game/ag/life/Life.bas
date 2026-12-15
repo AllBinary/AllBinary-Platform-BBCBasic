@@ -23,10 +23,12 @@ DEF FNLife__initFields(this%%)
   = 0
 = 0
 DEF FNLife__s_createLife_0
-  LOCAL jt_0%%, l_e%%
+  LOCAL jreturn_N65760%%, jt_0%%, l_e%%
   jv%% = FNLife__clinit
   REPEAT
-    = FNLife__new_2(FNjr_i16(0), FNjr_i16(0))
+    jreturn_N65760%% = FNLife__new_2(FNjr_i16(0), FNjr_i16(0))
+    IF (jexc%% <> 0) THEN EXIT REPEAT
+    = jreturn_N65760%%
     EXIT REPEAT
   UNTIL FALSE
   jt_0%% = (jexc%% <> 0)

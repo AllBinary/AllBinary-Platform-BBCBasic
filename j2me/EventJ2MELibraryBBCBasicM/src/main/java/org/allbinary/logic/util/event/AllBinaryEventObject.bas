@@ -43,7 +43,7 @@ DEF FNAllBinaryEventObject__m_getSource_0(this%%)
   = FNAllBinaryEventObject__uget_source(this%%)
   = 0
 = 0
-DEF FNAllBinaryEventObject__m_setSource_1__pO(this%%, p_source%%)
+DEF FNAllBinaryEventObject__m_setSource_1__pO__xAny(this%%, p_source%%)
   LOCAL l_source%%
   l_source%% = p_source%%
   jv%% = FNAllBinaryEventObject__uset_source(this%%, l_source%%)

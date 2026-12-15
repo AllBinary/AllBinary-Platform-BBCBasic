@@ -87,7 +87,7 @@ DEF FNShaderComposite__new_8(p_requiresOpenGLVersion%%, p_shaderArray%%, p_compo
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNShaderComposite__m_init_1__pO(this%%, p_gl%%)
+DEF FNShaderComposite__m_init_1__pO__xGL10(this%%, p_gl%%)
   LOCAL l_gl%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%
   l_gl%% = p_gl%%
   jt_6%% = this%%

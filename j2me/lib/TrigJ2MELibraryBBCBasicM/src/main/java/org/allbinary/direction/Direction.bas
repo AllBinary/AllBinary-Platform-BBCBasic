@@ -80,7 +80,7 @@ DEF FNDirection__m_toString_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_append_1__hS(l_stringBuffer%%, FNjr_str(jls_ab59a34895edb2ee%%))
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_append_1(l_stringBuffer%%, FNjr_strOf(FNjm_getOtherName_0(this%%)))
+  jv%% = FNjm_append_1__hO(l_stringBuffer%%, FNjm_getOtherName_0(this%%))
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_append_1__hS(l_stringBuffer%%, FNjr_str(jls_fd76f8f0567c8829%%))
   IF (jexc%% <> 0) THEN = 0

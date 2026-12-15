@@ -39,14 +39,14 @@ DEF FNVectorUtil__s_getInstance_0
   = FNVectorUtil__sget_instance
   = 0
 = 0
-DEF FNVectorUtil__m_getSize_1__pO(this%%, p_anyType%%)
+DEF FNVectorUtil__m_getSize_1__pO__xAny(this%%, p_anyType%%)
   LOCAL l_anyType%%, l_vector%%
   l_anyType%% = p_anyType%%
   l_vector%% = l_anyType%%
   = FNjm_size_0(l_vector%%)
   = 0
 = 0
-DEF FNVectorUtil__m_elementAt_2__pOI(this%%, p_anyType%%, p_index%%)
+DEF FNVectorUtil__m_elementAt_2__pOI__xAny_int(this%%, p_anyType%%, p_index%%)
   LOCAL l_anyType%%, l_index%%, l_vector%%
   l_anyType%% = p_anyType%%
   l_index%% = p_index%%

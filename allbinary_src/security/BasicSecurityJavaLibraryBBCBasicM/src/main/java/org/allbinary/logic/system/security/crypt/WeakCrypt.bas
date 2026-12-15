@@ -97,12 +97,14 @@ DEF FNWeakCrypt__new_1(p_key%%)
   = this%%
 = 0
 DEF FNWeakCrypt__m_encrypt_1__pS(this%%, p_value%%)
-  LOCAL l_value%%, l_crypted%%, jt_0%%, l_e%%
+  LOCAL l_value%%, l_crypted%%, jreturn_N67172%%, jt_0%%, l_e%%
   l_value%% = p_value%%
   REPEAT
-    l_crypted%% = FNjm_encrypt_1__hU(FNWeakCrypt__uget_abCrypt(this%%), FNjm_getByteArray_1__hS(FNWeakCrypt__uget_tsUtil(this%%), l_value%%))
+    l_crypted%% = FNjm_encrypt_1__hU__xbyteA(FNWeakCrypt__uget_abCrypt(this%%), FNjm_getByteArray_1__hS(FNWeakCrypt__uget_tsUtil(this%%), l_value%%))
     IF (jexc%% <> 0) THEN EXIT REPEAT
-    = FNDatabaseEncoder__s_encode_1__hA(l_crypted%%)
+    jreturn_N67172%% = FNDatabaseEncoder__s_encode_1__hA__xbyteA(l_crypted%%)
+    IF (jexc%% <> 0) THEN EXIT REPEAT
+    = jreturn_N67172%%
     EXIT REPEAT
   UNTIL FALSE
   jt_0%% = (jexc%% <> 0)
@@ -120,12 +122,14 @@ DEF FNWeakCrypt__m_encrypt_1__pS(this%%, p_value%%)
   = 0
 = 0
 DEF FNWeakCrypt__m_decrypt_1__pS(this%%, p_value%%)
-  LOCAL l_value%%, l_decrypted%%, jt_0%%, l_e%%
+  LOCAL l_value%%, l_decrypted%%, jreturn_N67465%%, jt_0%%, l_e%%
   l_value%% = p_value%%
   REPEAT
-    l_decrypted%% = FNjm_decrypt_1__hU(FNWeakCrypt__uget_abCrypt(this%%), FNDatabaseEncoder__s_decode_1__hS(l_value%%))
+    l_decrypted%% = FNjm_decrypt_1__hU__xbyteA(FNWeakCrypt__uget_abCrypt(this%%), FNDatabaseEncoder__s_decode_1__hS(l_value%%))
     IF (jexc%% <> 0) THEN EXIT REPEAT
-    = FNjr_newString1(l_decrypted%%)
+    jreturn_N67465%% = FNjr_newString1(l_decrypted%%)
+    IF (jexc%% <> 0) THEN EXIT REPEAT
+    = jreturn_N67465%%
     EXIT REPEAT
   UNTIL FALSE
   jt_0%% = (jexc%% <> 0)

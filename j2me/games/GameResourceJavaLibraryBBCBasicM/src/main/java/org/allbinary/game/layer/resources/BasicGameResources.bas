@@ -42,7 +42,7 @@ DEF FNBasicGameResources__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNBasicGameResources__m_init_2__pSA(this%%, p_ROOT%%, p_SIZE%%)
+DEF FNBasicGameResources__m_init_2__pSA__xString_StringA(this%%, p_ROOT%%, p_SIZE%%)
   LOCAL l_ROOT%%, l_SIZE%%, l_scale%%, jt_0%%, jt_1%%, jt_2%%, l_e%%, l_commonStrings%%
   l_ROOT%% = p_ROOT%%
   l_SIZE%% = p_SIZE%%

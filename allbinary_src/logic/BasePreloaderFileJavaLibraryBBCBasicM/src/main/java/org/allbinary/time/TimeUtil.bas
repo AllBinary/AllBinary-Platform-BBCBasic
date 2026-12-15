@@ -50,7 +50,7 @@ DEF FNTimeUtil__s_getInstance_0
   = FNTimeUtil__sget_instance
   = 0
 = 0
-DEF FNTimeUtil__m_setCalendar_5__pOSSSS(this%%, p_calendar%%, p_yearString%%, p_monthString%%, p_dayString%%, p_hourString%%)
+DEF FNTimeUtil__m_setCalendar_5__pOSSSS__xCalendar_String_String_String_String(this%%, p_calendar%%, p_yearString%%, p_monthString%%, p_dayString%%, p_hourString%%)
   LOCAL l_calendar%%, l_yearString%%, l_monthString%%, l_dayString%%, l_hourString%%, l_year%%, l_month%%, l_day%%, l_hour%%
   l_calendar%% = p_calendar%%
   l_yearString%% = p_yearString%%
@@ -69,7 +69,7 @@ DEF FNTimeUtil__m_setCalendar_5__pOSSSS(this%%, p_calendar%%, p_yearString%%, p_
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNTimeUtil__m_setCalendarWithTime_7__pOSSSSSS(this%%, p_calendar%%, p_yearString%%, p_monthString%%, p_dayString%%, p_hourString%%, p_minuteString%%, p_secondString%%)
+DEF FNTimeUtil__m_setCalendarWithTime_7__pOSSSSSS__xCalendar_String_String_String_String_String_String(this%%, p_calendar%%, p_yearString%%, p_monthString%%, p_dayString%%, p_hourString%%, p_minuteString%%, p_secondString%%)
   LOCAL l_calendar%%, l_yearString%%, l_monthString%%, l_dayString%%, l_hourString%%, l_minuteString%%, l_secondString%%, l_year%%, l_month%%, l_day%%, l_hour%%, l_minute%%
   LOCAL l_second%%
   l_calendar%% = p_calendar%%
@@ -95,7 +95,7 @@ DEF FNTimeUtil__m_setCalendarWithTime_7__pOSSSSSS(this%%, p_calendar%%, p_yearSt
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNTimeUtil__m_setExpirationCalendar_7__pOSSSSSS(this%%, p_calendar%%, p_yearsString%%, p_monthsString%%, p_daysString%%, p_hoursString%%, p_minutesString%%, p_secondsString%%)
+DEF FNTimeUtil__m_setExpirationCalendar_7__pOSSSSSS__xCalendar_String_String_String_String_String_String(this%%, p_calendar%%, p_yearsString%%, p_monthsString%%, p_daysString%%, p_hoursString%%, p_minutesString%%, p_secondsString%%)
   LOCAL l_calendar%%, l_yearsString%%, l_monthsString%%, l_daysString%%, l_hoursString%%, l_minutesString%%, l_secondsString%%, l_year%%, l_month%%, l_day%%, l_hour%%, l_minute%%
   LOCAL l_second%%
   l_calendar%% = p_calendar%%
@@ -105,17 +105,17 @@ DEF FNTimeUtil__m_setExpirationCalendar_7__pOSSSSSS(this%%, p_calendar%%, p_year
   l_hoursString%% = p_hoursString%%
   l_minutesString%% = p_minutesString%%
   l_secondsString%% = p_secondsString%%
-  l_year%% = FNji((FNjm_get_1__hI(l_calendar%%, FNCalendar__sget_YEAR) + FNjm_intValue_0(FNInteger__new_1(l_yearsString%%))))
+  l_year%% = FNjladd(FNjm_get_1__hU(l_calendar%%, FNCalendar__sget_YEAR), FNjm_intValue_0(FNInteger__new_1(l_yearsString%%)))
   IF (jexc%% <> 0) THEN = 0
-  l_month%% = FNji((FNjm_get_1__hI(l_calendar%%, FNCalendar__sget_MONTH) + FNjm_intValue_0(FNInteger__new_1(l_monthsString%%))))
+  l_month%% = FNjladd(FNjm_get_1__hU(l_calendar%%, FNCalendar__sget_MONTH), FNjm_intValue_0(FNInteger__new_1(l_monthsString%%)))
   IF (jexc%% <> 0) THEN = 0
-  l_day%% = FNji((FNjm_get_1__hI(l_calendar%%, FNCalendar__sget_DAY_OF_MONTH) + FNjm_intValue_0(FNInteger__new_1(l_daysString%%))))
+  l_day%% = FNjladd(FNjm_get_1__hU(l_calendar%%, FNCalendar__sget_DAY_OF_MONTH), FNjm_intValue_0(FNInteger__new_1(l_daysString%%)))
   IF (jexc%% <> 0) THEN = 0
-  l_hour%% = FNji((FNjm_get_1__hI(l_calendar%%, FNCalendar__sget_HOUR) + FNjm_intValue_0(FNInteger__new_1(l_hoursString%%))))
+  l_hour%% = FNjladd(FNjm_get_1__hU(l_calendar%%, FNCalendar__sget_HOUR), FNjm_intValue_0(FNInteger__new_1(l_hoursString%%)))
   IF (jexc%% <> 0) THEN = 0
-  l_minute%% = FNji((FNjm_get_1__hI(l_calendar%%, FNCalendar__sget_MINUTE) + FNjm_intValue_0(FNInteger__new_1(l_minutesString%%))))
+  l_minute%% = FNjladd(FNjm_get_1__hU(l_calendar%%, FNCalendar__sget_MINUTE), FNjm_intValue_0(FNInteger__new_1(l_minutesString%%)))
   IF (jexc%% <> 0) THEN = 0
-  l_second%% = FNji((FNjm_get_1__hI(l_calendar%%, FNCalendar__sget_SECOND) + FNjm_intValue_0(FNInteger__new_1(l_secondsString%%))))
+  l_second%% = FNjladd(FNjm_get_1__hU(l_calendar%%, FNCalendar__sget_SECOND), FNjm_intValue_0(FNInteger__new_1(l_secondsString%%)))
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_set_6__hIIIIII(l_calendar%%, l_year%%, l_month%%, l_day%%, l_hour%%, l_minute%%, l_second%%)
   IF (jexc%% <> 0) THEN = 0

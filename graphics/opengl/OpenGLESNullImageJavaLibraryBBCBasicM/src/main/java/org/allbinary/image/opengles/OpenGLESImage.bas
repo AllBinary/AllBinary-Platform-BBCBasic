@@ -79,20 +79,20 @@ DEF FNOpenGLESImage__new_3(p_image%%, p_bitmapFactory%%, p_textureFactory%%)
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNOpenGLESImage__m_set_1__pO(this%%, p_gl%%)
+DEF FNOpenGLESImage__m_set_1__pO__xGL(this%%, p_gl%%)
   LOCAL l_gl%%
   l_gl%% = p_gl%%
   jv%% = FNjthrow(FNException__new_1(FNjgetf_NOT_IMPLEMENTED(FNOpenGLESImage__uget_commonStrings(this%%))))
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNOpenGLESImage__m_initTexture_1__pO(this%%, p_gl%%)
+DEF FNOpenGLESImage__m_initTexture_1__pO__xGL10(this%%, p_gl%%)
   LOCAL l_gl%%
   l_gl%% = p_gl%%
   = 0
   = 0
 = 0
-DEF FNOpenGLESImage__m_drawRegion_9__pOIDDDDIII(this%%, p_gl%%, p_viewHeight%%, p_x_src%%, p_y_src%%, p_width%%, p_height%%, p_x%%, p_y%%, p_z%%)
+DEF FNOpenGLESImage__m_drawRegion_9__pOIDDDDIII__xGL10_int_float_float_float_float_int_int_int(this%%, p_gl%%, p_viewHeight%%, p_x_src%%, p_y_src%%, p_width%%, p_height%%, p_x%%, p_y%%, p_z%%)
   LOCAL l_gl%%, l_viewHeight%%, l_x_src%%, l_y_src%%, l_width%%, l_height%%, l_x%%, l_y%%, l_z%%
   l_gl%% = p_gl%%
   l_viewHeight%% = p_viewHeight%%
@@ -105,7 +105,7 @@ DEF FNOpenGLESImage__m_drawRegion_9__pOIDDDDIII(this%%, p_gl%%, p_viewHeight%%, 
   l_z%% = p_z%%
   = 0
 = 0
-DEF FNOpenGLESImage__m_draw_4__pOIII(this%%, p_gl%%, p_x%%, p_y%%, p_z%%)
+DEF FNOpenGLESImage__m_draw_4__pOIII__xGL10_int_int_int(this%%, p_gl%%, p_x%%, p_y%%, p_z%%)
   LOCAL l_gl%%, l_x%%, l_y%%, l_z%%
   l_gl%% = p_gl%%
   l_x%% = p_x%%

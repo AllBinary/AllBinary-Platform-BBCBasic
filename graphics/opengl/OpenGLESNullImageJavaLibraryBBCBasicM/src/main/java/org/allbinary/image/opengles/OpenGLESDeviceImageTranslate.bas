@@ -32,7 +32,7 @@ DEF FNOpenGLESDeviceImageTranslate__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNOpenGLESDeviceImageTranslate__m_translate_4__pOODD(this%%, p_gl%%, p_openGLESImage%%, p_x%%, p_y%%)
+DEF FNOpenGLESDeviceImageTranslate__m_translate_4__pOODD__xGL10_OpenGLESImage_float_float(this%%, p_gl%%, p_openGLESImage%%, p_x%%, p_y%%)
   LOCAL l_gl%%, l_openGLESImage%%, l_x%%, l_y%%, jt_0#, jt_1#, jt_2#, jt_3#, jt_4#, jt_5#, jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%
   l_gl%% = p_gl%%
   l_openGLESImage%% = p_openGLESImage%%
@@ -54,7 +54,7 @@ DEF FNOpenGLESDeviceImageTranslate__m_translate_4__pOODD(this%%, p_gl%%, p_openG
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNOpenGLESDeviceImageTranslate__m_translate2_2__pOO(this%%, p_gl%%, p_openGLESImage%%)
+DEF FNOpenGLESDeviceImageTranslate__m_translate2_2__pOO__xGL10_OpenGLESImage(this%%, p_gl%%, p_openGLESImage%%)
   LOCAL l_gl%%, l_openGLESImage%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%
   l_gl%% = p_gl%%
   l_openGLESImage%% = p_openGLESImage%%

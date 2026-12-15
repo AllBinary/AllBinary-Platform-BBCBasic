@@ -69,19 +69,19 @@ DEF FNThreadPool__new_3(p_poolName%%, p_numThreads%%, p_priority%%)
   = this%%
 = 0
 DEF FNThreadPool__m_init_0(this%%)
-  LOCAL l_pooledThread%%, l_i%%, jfirst_N70721%%
+  LOCAL l_pooledThread%%, l_i%%, jfirst_N68003%%
   IF ((((FNThreadPool__uget_isAlive(this%%) <> 0) = 0) AND 1) <> 0) THEN
     jv%% = FNThreadPool__uset_isAlive(this%%, 1)
     jv%% = FNThreadPool__uset_taskQueue(this%%, FNBasicArrayListD__new_0)
     IF (jexc%% <> 0) THEN = 0
     l_pooledThread%% = 0
     l_i%% = 0
-    jfirst_N70721%% = TRUE
+    jfirst_N68003%% = TRUE
     REPEAT
-      IF (NOT jfirst_N70721%%) THEN
+      IF (NOT jfirst_N68003%%) THEN
         l_i%% = FNji((l_i%% + 1))
       ENDIF
-      jfirst_N70721%% = FALSE
+      jfirst_N68003%% = FALSE
       IF (NOT (l_i%% < FNThreadPool__uget_numThreads(this%%))) THEN EXIT REPEAT
       l_pooledThread%% = FNPooledThread__new_1(this%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -99,8 +99,8 @@ DEF FNThreadPool__m_runAPriorityTask_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNThreadPool__m_runTaskWithPriority_1__pO(this%%, p_task%%)
-  LOCAL l_task%%, l_size%%, l_runnable%%, l_lowerPriorityRunnable%%, l_index%%, jfirst_N71167%%
+DEF FNThreadPool__m_runTaskWithPriority_1__pO__xPriorityRunnable(this%%, p_task%%)
+  LOCAL l_task%%, l_size%%, l_runnable%%, l_lowerPriorityRunnable%%, l_index%%, jfirst_N68449%%
   l_task%% = p_task%%
   IF ((((FNThreadPool__uget_isAlive(this%%) <> 0) = 0) AND 1) <> 0) THEN
     jv%% = FNjm_init_0(this%%)
@@ -112,12 +112,12 @@ DEF FNThreadPool__m_runTaskWithPriority_1__pO(this%%, p_task%%)
     l_runnable%% = 0
     l_lowerPriorityRunnable%% = FNjgetf_NULL_PRIORITY_RUNNABLE(FNThreadPool__uget_threadObjectUtil(this%%))
     l_index%% = 0
-    jfirst_N71167%% = TRUE
+    jfirst_N68449%% = TRUE
     REPEAT
-      IF (NOT jfirst_N71167%%) THEN
+      IF (NOT jfirst_N68449%%) THEN
         l_index%% = FNji((l_index%% + 1))
       ENDIF
-      jfirst_N71167%% = FALSE
+      jfirst_N68449%% = FALSE
       IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
       l_runnable%% = FNjm_get_1__hI(FNThreadPool__uget_taskQueue(this%%), l_index%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -141,7 +141,7 @@ DEF FNThreadPool__m_runTaskWithPriority_1__pO(this%%, p_task%%)
   ENDIF
   = 0
 = 0
-DEF FNThreadPool__m_runTask_1__pO(this%%, p_task%%)
+DEF FNThreadPool__m_runTask_1__pO__xRunnable(this%%, p_task%%)
   LOCAL l_task%%
   l_task%% = p_task%%
   IF ((((FNThreadPool__uget_isAlive(this%%) <> 0) = 0) AND 1) <> 0) THEN
@@ -210,12 +210,12 @@ DEF FNThreadPool__m_threadStopped_0(this%%)
   ENDIF
   = 0
 = 0
-DEF FNThreadPool__m_startTask_1__pO(this%%, p_task%%)
+DEF FNThreadPool__m_startTask_1__pO__xRunnable(this%%, p_task%%)
   LOCAL l_task%%
   l_task%% = p_task%%
   = 0
 = 0
-DEF FNThreadPool__m_completedTask_1__pO(this%%, p_task%%)
+DEF FNThreadPool__m_completedTask_1__pO__xRunnable(this%%, p_task%%)
   LOCAL l_task%%
   l_task%% = p_task%%
   = 0

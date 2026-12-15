@@ -24,7 +24,7 @@ DEF FNWeaponLayerCircularPool__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNWeaponLayerCircularPool__m_getInstanceWeaponLayer_8__pOIIIIIOO(this%%, p_sourceLayerInterface%%, p_x%%, p_y%%, p_z%%, p_angle%%, p_otherAngle%%, p_weaponProperties%%, p_scoreable%%)
+DEF FNWeaponLayerCircularPool__m_getInstanceWeaponLayer_8__pOIIIIIOO__xAllBinaryLayer_int_int_int_int_int_WeaponProperties_ScoreableInterface(this%%, p_sourceLayerInterface%%, p_x%%, p_y%%, p_z%%, p_angle%%, p_otherAngle%%, p_weaponProperties%%, p_scoreable%%)
   LOCAL l_sourceLayerInterface%%, l_x%%, l_y%%, l_z%%, l_angle%%, l_otherAngle%%, l_weaponProperties%%, l_scoreable%%, l_weaponLayer%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%
   LOCAL jt_5%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%
   l_sourceLayerInterface%% = p_sourceLayerInterface%%

@@ -218,7 +218,7 @@ DEF FNAllBinarySpriteRotationAnimationFactory__m_getInstance_1__pI(this%%, p_ins
   ENDIF
   = 0
 = 0
-DEF FNAllBinarySpriteRotationAnimationFactory__m_getInstanceAnimation_1__pO(this%%, p_animationInterface%%)
+DEF FNAllBinarySpriteRotationAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation(this%%, p_animationInterface%%)
   LOCAL l_animationInterface%%
   l_animationInterface%% = p_animationInterface%%
   = FNjm_getInstance_1__hI(this%%, 0)

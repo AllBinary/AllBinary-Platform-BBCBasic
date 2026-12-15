@@ -40,7 +40,7 @@ DEF FNPickupLayerCircularStaticPool__s_getInstance_0
   = FNPickupLayerCircularStaticPool__sget_SINGLETON
   = 0
 = 0
-DEF FNPickupLayerCircularStaticPool__m_getInstanceXYZ_4__pOIII(this%%, p_pickedUpLayerInterfaceFactoryInterface%%, p_x%%, p_y%%, p_z%%)
+DEF FNPickupLayerCircularStaticPool__m_getInstanceXYZ_4__pOIII__xPickedUpLayerInterfaceFactoryInterface_int_int_int(this%%, p_pickedUpLayerInterfaceFactoryInterface%%, p_x%%, p_y%%, p_z%%)
   LOCAL l_pickedUpLayerInterfaceFactoryInterface%%, l_x%%, l_y%%, l_z%%, l_pickupLayer%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%
   l_pickedUpLayerInterfaceFactoryInterface%% = p_pickedUpLayerInterfaceFactoryInterface%%
   l_x%% = p_x%%
@@ -54,7 +54,7 @@ DEF FNPickupLayerCircularStaticPool__m_getInstanceXYZ_4__pOIII(this%%, p_pickedU
   jt_0%% = l_pickedUpLayerInterfaceFactoryInterface%%
   jt_3%% = jt_0%%
   jt_1%% = FNjm_getAnimationInterface_0(l_pickedUpLayerInterfaceFactoryInterface%%)
-  jv%% = FNjm_init_2__hOU(jt_2%%, jt_3%%, jt_1%%)
+  jv%% = FNjm_init_2__hOU__xPickedUpLayerInterfaceFactoryInterface_Animation(jt_2%%, jt_3%%, jt_1%%)
   IF (jexc%% <> 0) THEN = 0
   = l_pickupLayer%%
   = 0

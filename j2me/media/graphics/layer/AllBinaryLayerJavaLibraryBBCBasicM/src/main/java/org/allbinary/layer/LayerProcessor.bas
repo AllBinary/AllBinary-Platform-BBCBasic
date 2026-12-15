@@ -30,7 +30,7 @@ DEF FNLayerProcessor__new_1(p_layerManager%%)
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNLayerProcessor__m_processAt_3__pOOI(this%%, p_allBinaryLayerManager%%, p_layerInterface%%, p_index%%)
+DEF FNLayerProcessor__m_processAt_3__pOOI__xAllBinaryLayerManager_AllBinaryLayer_int(this%%, p_allBinaryLayerManager%%, p_layerInterface%%, p_index%%)
   LOCAL l_allBinaryLayerManager%%, l_layerInterface%%, l_index%%
   l_allBinaryLayerManager%% = p_allBinaryLayerManager%%
   l_layerInterface%% = p_layerInterface%%
@@ -39,7 +39,7 @@ DEF FNLayerProcessor__m_processAt_3__pOOI(this%%, p_allBinaryLayerManager%%, p_l
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNLayerProcessor__m_isProcessorLayer_1__pO(this%%, p_layerInterface%%)
+DEF FNLayerProcessor__m_isProcessorLayer_1__pO__xAllBinaryLayer(this%%, p_layerInterface%%)
   LOCAL l_layerInterface%%
   l_layerInterface%% = p_layerInterface%%
   jv%% = FNjthrow(FNException__new_1(FNjgetf_NOT_IMPLEMENTED(FNLayerProcessor__uget_commonStrings(this%%))))
@@ -50,20 +50,20 @@ DEF FNLayerProcessor__m_getLayerManager_0(this%%)
   = FNLayerProcessor__uget_layerManager(this%%)
   = 0
 = 0
-DEF FNLayerProcessor__m_process_1__pO(this%%, p_allBinaryLayerManager%%)
-  LOCAL l_allBinaryLayerManager%%, l_layerManager%%, l_size%%, l_index%%, jfirst_N69940%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%
+DEF FNLayerProcessor__m_process_1__pO__xAllBinaryLayerManager(this%%, p_allBinaryLayerManager%%)
+  LOCAL l_allBinaryLayerManager%%, l_layerManager%%, l_size%%, l_index%%, jfirst_N71867%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%
   l_allBinaryLayerManager%% = p_allBinaryLayerManager%%
   l_layerManager%% = FNjm_getLayerManager_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   l_size%% = FNjm_getSize_0(l_layerManager%%)
   IF (jexc%% <> 0) THEN = 0
   l_index%% = 0
-  jfirst_N69940%% = TRUE
+  jfirst_N71867%% = TRUE
   REPEAT
-    IF (NOT jfirst_N69940%%) THEN
+    IF (NOT jfirst_N71867%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N69940%% = FALSE
+    jfirst_N71867%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     jt_2%% = this%%
     jt_0%% = l_allBinaryLayerManager%%

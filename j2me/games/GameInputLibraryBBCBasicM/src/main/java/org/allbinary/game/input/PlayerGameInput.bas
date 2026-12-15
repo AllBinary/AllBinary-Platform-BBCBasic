@@ -32,7 +32,7 @@ DEF FNPlayerGameInput__new_3(p_gameKeyEventList%%, p_removalGameKeyEventList%%, 
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNPlayerGameInput__m_onPressGameKeyEvent_1__pO(this%%, p_gameKeyEvent%%)
+DEF FNPlayerGameInput__m_onPressGameKeyEvent_1__pO__xGameKeyEvent(this%%, p_gameKeyEvent%%)
   LOCAL l_gameKeyEvent%%
   l_gameKeyEvent%% = p_gameKeyEvent%%
   jv%% = FNjm_add_1__hO__xGameKeyEvent(this%%, l_gameKeyEvent%%)
@@ -41,14 +41,14 @@ DEF FNPlayerGameInput__m_onPressGameKeyEvent_1__pO(this%%, p_gameKeyEvent%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNPlayerGameInput__m_onDownGameKeyEvent_1__pO(this%%, p_gameKeyEvent%%)
+DEF FNPlayerGameInput__m_onDownGameKeyEvent_1__pO__xGameKeyEvent(this%%, p_gameKeyEvent%%)
   LOCAL l_gameKeyEvent%%
   l_gameKeyEvent%% = p_gameKeyEvent%%
   jv%% = FNjm_add_1__hO__xGameKeyEvent(this%%, l_gameKeyEvent%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNPlayerGameInput__m_onDownKeyEvent_1__pO(this%%, p_gameKeyEvent%%)
+DEF FNPlayerGameInput__m_onDownKeyEvent_1__pO__xGameKeyEvent(this%%, p_gameKeyEvent%%)
   LOCAL l_gameKeyEvent%%
   l_gameKeyEvent%% = p_gameKeyEvent%%
   jv%% = FNjm_add_1__hO__xGameKeyEvent(this%%, l_gameKeyEvent%%)
@@ -57,7 +57,7 @@ DEF FNPlayerGameInput__m_onDownKeyEvent_1__pO(this%%, p_gameKeyEvent%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNPlayerGameInput__m_onDownKey_1__pO(this%%, p_gameKeyEvent%%)
+DEF FNPlayerGameInput__m_onDownKey_1__pO__xInteger(this%%, p_gameKeyEvent%%)
   LOCAL l_gameKeyEvent%%, jt_0%%
   l_gameKeyEvent%% = p_gameKeyEvent%%
   jt_0%% = FNjm_append_1__hS(FNjm_append_1__hS(FNStringMaker__new_0, FNjgetf_START_LABEL(FNCommonLabels__s_getInstance_0)), FNjm_toString_0(l_gameKeyEvent%%))
@@ -65,19 +65,19 @@ DEF FNPlayerGameInput__m_onDownKey_1__pO(this%%, p_gameKeyEvent%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNPlayerGameInput__m_onUpGameKeyEvent_1__pO(this%%, p_gameKeyEvent%%)
+DEF FNPlayerGameInput__m_onUpGameKeyEvent_1__pO__xGameKeyEvent(this%%, p_gameKeyEvent%%)
   LOCAL l_gameKeyEvent%%
   l_gameKeyEvent%% = p_gameKeyEvent%%
   jv%% = FNjm_addForRemoval_1__hO__xGameKeyEvent(this%%, l_gameKeyEvent%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNPlayerGameInput__m_onUpKeyEvent_1__pO(this%%, p_gameKeyEvent%%)
+DEF FNPlayerGameInput__m_onUpKeyEvent_1__pO__xInteger(this%%, p_gameKeyEvent%%)
   LOCAL l_gameKeyEvent%%
   l_gameKeyEvent%% = p_gameKeyEvent%%
   = 0
 = 0
-DEF FNPlayerGameInput__m_onEvent_1__pO(this%%, p_eventObject%%)
+DEF FNPlayerGameInput__m_onEvent_1__pO__xAllBinaryEventObject(this%%, p_eventObject%%)
   LOCAL l_eventObject%%
   l_eventObject%% = p_eventObject%%
   jv%% = FNForcedLogUtil__s_log_2__hSO(FNjgetf_PERFORMANCE_MESSAGE(FNEventStrings__s_getInstance_0), this%%)

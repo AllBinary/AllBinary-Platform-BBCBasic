@@ -58,7 +58,7 @@ DEF FNDropLayerFactory__m_getRandomInstance_0(this%%)
   = FNjm_getRandom_1__hO(FNDropLayerFactory__uget_basicArrayListUtil(this%%), FNDropLayerFactory__uget_list(this%%))
   = 0
 = 0
-DEF FNDropLayerFactory__m_add_1__pO(this%%, p_layerInterfaceFactoryInterface%%)
+DEF FNDropLayerFactory__m_add_1__pO__xPickedUpLayerInterfaceFactoryInterface(this%%, p_layerInterfaceFactoryInterface%%)
   LOCAL l_layerInterfaceFactoryInterface%%
   l_layerInterfaceFactoryInterface%% = p_layerInterfaceFactoryInterface%%
   jv%% = FNjm_add_1__hO__xPickedUpLayerInterfaceFactoryInterface(FNDropLayerFactory__uget_list(this%%), l_layerInterfaceFactoryInterface%%)

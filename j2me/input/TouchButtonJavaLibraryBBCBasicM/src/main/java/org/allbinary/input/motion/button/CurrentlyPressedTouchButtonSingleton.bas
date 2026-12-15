@@ -53,7 +53,7 @@ DEF FNCurrentlyPressedTouchButtonSingleton__m_removeAt_1__pI(this%%, p_index%%)
   = FNjm_removeAt_1__hI(FNCurrentlyPressedTouchButtonSingleton__uget_list(this%%), l_index%%)
   = 0
 = 0
-DEF FNCurrentlyPressedTouchButtonSingleton__m_remove_1__pO(this%%, p_touchButtonInput%%)
+DEF FNCurrentlyPressedTouchButtonSingleton__m_remove_1__pO__xTouchButtonInput(this%%, p_touchButtonInput%%)
   LOCAL l_touchButtonInput%%
   l_touchButtonInput%% = p_touchButtonInput%%
   = FNjm_remove_1__hO__xTouchButtonInput(FNCurrentlyPressedTouchButtonSingleton__uget_list(this%%), l_touchButtonInput%%)
@@ -65,13 +65,13 @@ DEF FNCurrentlyPressedTouchButtonSingleton__m_get_1__pI(this%%, p_index%%)
   = FNjr_aget(FNjgetf_objectArray(FNCurrentlyPressedTouchButtonSingleton__uget_list(this%%)), l_index%%)
   = 0
 = 0
-DEF FNCurrentlyPressedTouchButtonSingleton__m_contains_1__pO(this%%, p_touchButtonInput%%)
+DEF FNCurrentlyPressedTouchButtonSingleton__m_contains_1__pO__xTouchButtonInput(this%%, p_touchButtonInput%%)
   LOCAL l_touchButtonInput%%
   l_touchButtonInput%% = p_touchButtonInput%%
   = FNjm_contains_1__hO__xTouchButtonInput(FNCurrentlyPressedTouchButtonSingleton__uget_list(this%%), l_touchButtonInput%%)
   = 0
 = 0
-DEF FNCurrentlyPressedTouchButtonSingleton__m_add_1__pO(this%%, p_touchButtonInput%%)
+DEF FNCurrentlyPressedTouchButtonSingleton__m_add_1__pO__xTouchButtonInput(this%%, p_touchButtonInput%%)
   LOCAL l_touchButtonInput%%
   l_touchButtonInput%% = p_touchButtonInput%%
   jv%% = FNjm_add_1__hO__xTouchButtonInput(FNCurrentlyPressedTouchButtonSingleton__uget_list(this%%), l_touchButtonInput%%)

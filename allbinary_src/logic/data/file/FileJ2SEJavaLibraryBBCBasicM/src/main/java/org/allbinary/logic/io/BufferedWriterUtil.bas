@@ -104,7 +104,7 @@ DEF FNBufferedWriterUtil__m_overwrite_2__pSS(this%%, p_path%%, p_data%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNBufferedWriterUtil__m_overwrite_2__pOS(this%%, p_abFile%%, p_data%%)
+DEF FNBufferedWriterUtil__m_overwrite_2__pOS__xAbFile_String(this%%, p_abFile%%, p_data%%)
   LOCAL l_abFile%%, l_data%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, l_name%%, l_abFileDirectory%%, l_stringBuilder%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%
   LOCAL jt_12%%, jt_13%%, jt_14%%, l_result%%, jt_15%%, jt_16%%, jt_17%%, jt_18%%, jt_19%%, jt_20%%
   l_abFile%% = p_abFile%%
@@ -158,7 +158,7 @@ DEF FNBufferedWriterUtil__m_overwrite_2__pOS(this%%, p_abFile%%, p_data%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNBufferedWriterUtil__m_write_2__pOS(this%%, p_abFile%%, p_data%%)
+DEF FNBufferedWriterUtil__m_write_2__pOS__xAbFile_String(this%%, p_abFile%%, p_data%%)
   LOCAL l_abFile%%, l_data%%, l_fileOut%%
   l_abFile%% = p_abFile%%
   l_data%% = p_data%%

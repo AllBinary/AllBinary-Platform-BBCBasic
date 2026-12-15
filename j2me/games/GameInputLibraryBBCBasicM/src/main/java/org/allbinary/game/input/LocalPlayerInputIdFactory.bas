@@ -37,17 +37,17 @@ DEF FNLocalPlayerInputIdFactory__initFields(this%%)
   = 0
 = 0
 DEF FNLocalPlayerInputIdFactory__init_0(this%%)
-  LOCAL l_index%%, jfirst_N67697%%
+  LOCAL l_index%%, jfirst_N66741%%
   jv%% = FNObject__init_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNLocalPlayerInputIdFactory__initFields(this%%)
   l_index%% = FNji((FNjr_alen(FNLocalPlayerInputIdFactory__uget_deviceIdToplayerId(this%%)) - 1))
-  jfirst_N67697%% = TRUE
+  jfirst_N66741%% = TRUE
   REPEAT
-    IF (NOT jfirst_N67697%%) THEN
+    IF (NOT jfirst_N66741%%) THEN
       l_index%% = FNji((l_index%% - 1))
     ENDIF
-    jfirst_N67697%% = FALSE
+    jfirst_N66741%% = FALSE
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
     jv%% = FNjr_aset(FNLocalPlayerInputIdFactory__uget_deviceIdToplayerId(this%%), l_index%%, (-1))
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -75,7 +75,7 @@ DEF FNLocalPlayerInputIdFactory__m_getDeviceId_1__pI(this%%, p_playerInputId%%)
   = 0
 = 0
 DEF FNLocalPlayerInputIdFactory__m_getPlayerForDevice_1__pI(this%%, p_deviceId%%)
-  LOCAL l_deviceId%%, l_index%%, l_playerInputId%%, jfirst_N68032%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%, jt_12%%
+  LOCAL l_deviceId%%, l_index%%, l_playerInputId%%, jfirst_N67076%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%, jt_12%%
   LOCAL jt_13%%, jt_14%%, jt_15%%, jt_16%%, jt_17%%, jt_18%%, jt_19%%, jt_20%%
   l_deviceId%% = p_deviceId%%
   l_index%% = 0
@@ -85,12 +85,12 @@ DEF FNLocalPlayerInputIdFactory__m_getPlayerForDevice_1__pI(this%%, p_deviceId%%
     IF (l_playerInputId%% <> (-1)) THEN = l_playerInputId%%
   ELSE
     l_index%% = FNji((FNLocalPlayerInputIdFactory__uget_totalDevicesMapped(this%%) - 1))
-    jfirst_N68032%% = TRUE
+    jfirst_N67076%% = TRUE
     REPEAT
-      IF (NOT jfirst_N68032%%) THEN
+      IF (NOT jfirst_N67076%%) THEN
         l_index%% = FNji((l_index%% - 1))
       ENDIF
-      jfirst_N68032%% = FALSE
+      jfirst_N67076%% = FALSE
       IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
       IF (FNjr_aget(FNLocalPlayerInputIdFactory__uget_playerIdToDeviceId(this%%), l_index%%) = l_deviceId%%) THEN = l_index%%
     UNTIL FALSE
@@ -136,15 +136,15 @@ DEF FNLocalPlayerInputIdFactory__m_getPlayerForDevice_1__pI(this%%, p_deviceId%%
   = 0
 = 0
 DEF FNLocalPlayerInputIdFactory__m_getTotalDevicesInPlay_0(this%%)
-  LOCAL l_total%%, l_index%%, jfirst_N68841%%
+  LOCAL l_total%%, l_index%%, jfirst_N67885%%
   l_total%% = 0
   l_index%% = FNji((FNLocalPlayerInputIdFactory__uget_totalDevicesMapped(this%%) - 1))
-  jfirst_N68841%% = TRUE
+  jfirst_N67885%% = TRUE
   REPEAT
-    IF (NOT jfirst_N68841%%) THEN
+    IF (NOT jfirst_N67885%%) THEN
       l_index%% = FNji((l_index%% - 1))
     ENDIF
-    jfirst_N68841%% = FALSE
+    jfirst_N67885%% = FALSE
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
     IF (FNjr_aget(FNLocalPlayerInputIdFactory__uget_playersInPlay(this%%), l_index%%) = 1) THEN
       l_total%% = FNji((l_total%% + 1))

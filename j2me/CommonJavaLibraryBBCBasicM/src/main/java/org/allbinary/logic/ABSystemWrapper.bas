@@ -39,7 +39,7 @@ DEF FNABSystemWrapper__s_getInstance_0
   = FNABSystemWrapper__sget_instance
   = 0
 = 0
-DEF FNABSystemWrapper__m_arraycopy_5__pOIOII(this%%, p_src%%, p_srcPos%%, p_dest%%, p_destPos%%, p_length%%)
+DEF FNABSystemWrapper__m_arraycopy_5__pOIOII__xAny_int_Any_int_int(this%%, p_src%%, p_srcPos%%, p_dest%%, p_destPos%%, p_length%%)
   LOCAL l_src%%, l_srcPos%%, l_dest%%, l_destPos%%, l_length%%
   l_src%% = p_src%%
   l_srcPos%% = p_srcPos%%

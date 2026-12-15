@@ -26,7 +26,7 @@ DEF FNSpecialFireGameInputInterfaceProcessor__new_1(p_collidableDestroyableDamag
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNSpecialFireGameInputInterfaceProcessor__m_processEvent_2__pOO(this%%, p_allbinaryLayerManager%%, p_gameKeyEvent%%)
+DEF FNSpecialFireGameInputInterfaceProcessor__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this%%, p_allbinaryLayerManager%%, p_gameKeyEvent%%)
   LOCAL l_allbinaryLayerManager%%, l_gameKeyEvent%%, jt_0%%, jt_1%%, jt_2%%
   l_allbinaryLayerManager%% = p_allbinaryLayerManager%%
   l_gameKeyEvent%% = p_gameKeyEvent%%

@@ -39,7 +39,7 @@ DEF FNColorFillPaintableFactory__s_getInstance_0
   = FNColorFillPaintableFactory__sget_instance
   = 0
 = 0
-DEF FNColorFillPaintableFactory__m_getInstance_2__pOZ(this%%, p_basicColor%%, p_forThreedCanvas%%)
+DEF FNColorFillPaintableFactory__m_getInstance_2__pOZ__xBasicColor_boolean(this%%, p_basicColor%%, p_forThreedCanvas%%)
   LOCAL l_basicColor%%, l_forThreedCanvas%%, l_operatingSystem%%
   l_basicColor%% = p_basicColor%%
   l_forThreedCanvas%% = p_forThreedCanvas%%

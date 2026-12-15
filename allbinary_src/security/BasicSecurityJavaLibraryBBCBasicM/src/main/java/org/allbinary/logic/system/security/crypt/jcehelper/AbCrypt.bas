@@ -56,7 +56,7 @@ DEF FNAbCrypt__m_init_1__pS(this%%, p_keyAsString%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     l_key%% = FNjm_getByteArray_1__hS(FNAbCrypt__uget_tsUtil(this%%), l_keyAsString%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
-    l_keySpec%% = FNjm_getInstance_2__hSA(FNKeySpecFactory__s_getInstance_0, FNAbCrypt__uget_algorithm(this%%), l_key%%)
+    l_keySpec%% = FNjm_getInstance_2__hSA__xString_byteA(FNKeySpecFactory__s_getInstance_0, FNAbCrypt__uget_algorithm(this%%), l_key%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     l_keyFactory%% = FNSecretKeyFactory__s_getInstance_1__hS(FNAbCrypt__uget_algorithm(this%%))
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -81,11 +81,13 @@ DEF FNAbCrypt__m_init_1__pS(this%%, p_keyAsString%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNAbCrypt__m_encrypt_1__pA(this%%, p_array%%)
-  LOCAL l_array%%, jt_0%%, l_e%%
+DEF FNAbCrypt__m_encrypt_1__pA__xbyteA(this%%, p_array%%)
+  LOCAL l_array%%, jreturn_N67657%%, jt_0%%, l_e%%
   l_array%% = p_array%%
   REPEAT
-    = FNjm_encrypt_1__hA(FNAbCrypt__uget_secretComposite(this%%), l_array%%)
+    jreturn_N67657%% = FNjm_encrypt_1__hA__xbyteA(FNAbCrypt__uget_secretComposite(this%%), l_array%%)
+    IF (jexc%% <> 0) THEN EXIT REPEAT
+    = jreturn_N67657%%
     EXIT REPEAT
   UNTIL FALSE
   jt_0%% = (jexc%% <> 0)
@@ -102,11 +104,13 @@ DEF FNAbCrypt__m_encrypt_1__pA(this%%, p_array%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNAbCrypt__m_decrypt_1__pA(this%%, p_array%%)
-  LOCAL l_array%%, jt_0%%, l_e%%
+DEF FNAbCrypt__m_decrypt_1__pA__xbyteA(this%%, p_array%%)
+  LOCAL l_array%%, jreturn_N67881%%, jt_0%%, l_e%%
   l_array%% = p_array%%
   REPEAT
-    = FNjm_decrypt_1__hA(FNAbCrypt__uget_secretComposite(this%%), l_array%%)
+    jreturn_N67881%% = FNjm_decrypt_1__hA__xbyteA(FNAbCrypt__uget_secretComposite(this%%), l_array%%)
+    IF (jexc%% <> 0) THEN EXIT REPEAT
+    = jreturn_N67881%%
     EXIT REPEAT
   UNTIL FALSE
   jt_0%% = (jexc%% <> 0)

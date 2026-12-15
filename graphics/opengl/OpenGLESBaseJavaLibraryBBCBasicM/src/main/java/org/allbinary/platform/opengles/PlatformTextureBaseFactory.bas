@@ -37,7 +37,7 @@ DEF FNPlatformTextureBaseFactory__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNPlatformTextureBaseFactory__m_load_6__pOIIOIZ(this%%, p_gl%%, p_target%%, p_level%%, p_image%%, p_border%%, p_flip%%)
+DEF FNPlatformTextureBaseFactory__m_load_6__pOIIOIZ__xGL10_int_int_Image_int_boolean(this%%, p_gl%%, p_target%%, p_level%%, p_image%%, p_border%%, p_flip%%)
   LOCAL l_gl%%, l_target%%, l_level%%, l_image%%, l_border%%, l_flip%%
   l_gl%% = p_gl%%
   l_target%% = p_target%%

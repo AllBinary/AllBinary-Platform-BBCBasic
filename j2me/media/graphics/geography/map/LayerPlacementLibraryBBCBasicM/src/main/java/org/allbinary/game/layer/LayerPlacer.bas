@@ -32,19 +32,19 @@ DEF FNLayerPlacer__new_2(p_layerInterfaceVisitor%%, p_dimension%%)
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNLayerPlacer__m_processList_1__pO(this%%, p_list%%)
-  LOCAL l_list%%, l_size%%, l_layerPlacementInterface%%, l_index%%, jfirst_N70066%%
+DEF FNLayerPlacer__m_processList_1__pO__xBasicArrayList(this%%, p_list%%)
+  LOCAL l_list%%, l_size%%, l_layerPlacementInterface%%, l_index%%, jfirst_N71334%%
   l_list%% = p_list%%
   l_size%% = FNjm_size_0(l_list%%)
   IF (jexc%% <> 0) THEN = 0
   l_layerPlacementInterface%% = 0
   l_index%% = 0
-  jfirst_N70066%% = TRUE
+  jfirst_N71334%% = TRUE
   REPEAT
-    IF (NOT jfirst_N70066%%) THEN
+    IF (NOT jfirst_N71334%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N70066%% = FALSE
+    jfirst_N71334%% = FALSE
     IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
     l_layerPlacementInterface%% = FNjr_aget(FNjgetf_objectArray(l_list%%), l_index%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -54,7 +54,7 @@ DEF FNLayerPlacer__m_processList_1__pO(this%%, p_list%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNLayerPlacer__m_process_1__pO(this%%, p_layerPlacementInterface%%)
+DEF FNLayerPlacer__m_process_1__pO__xLayerPlacementInterface(this%%, p_layerPlacementInterface%%)
   LOCAL l_layerPlacementInterface%%, l_relativePoint%%, l_layerInterfaceFactory%%, l_hashtable%%, l_enumeration%%, l_point%%, l_layerHashtable%%, l_x%%, l_y%%, l_z%%, l_layerInterface%%
   l_layerPlacementInterface%% = p_layerPlacementInterface%%
   l_relativePoint%% = FNjm_getPoint_1__hO__xLayerPlacementInterface(this%%, l_layerPlacementInterface%%)
@@ -90,7 +90,7 @@ DEF FNLayerPlacer__m_process_1__pO(this%%, p_layerPlacementInterface%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNLayerPlacer__m_getPoint_1__pO(this%%, p_layerPlacementInterface%%)
+DEF FNLayerPlacer__m_getPoint_1__pO__xLayerPlacementInterface(this%%, p_layerPlacementInterface%%)
   LOCAL l_layerPlacementInterface%%, l_pointFactory%%, l_layerPlacementType%%, l_width%%, l_height%%, l_x%%, l_y%%
   l_layerPlacementInterface%% = p_layerPlacementInterface%%
   l_pointFactory%% = FNPointFactory__s_getInstance_0

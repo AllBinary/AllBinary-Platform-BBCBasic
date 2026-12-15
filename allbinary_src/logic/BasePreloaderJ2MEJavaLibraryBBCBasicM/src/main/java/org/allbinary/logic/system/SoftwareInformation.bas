@@ -61,7 +61,7 @@ DEF FNSoftwareInformation__m_toString_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNjm_append_1__hS(l_stringBuffer%%, l_VERSION%%)
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_append_1(l_stringBuffer%%, FNjr_strOf(FNjm_getVersion_0(this%%)))
+  jv%% = FNjm_append_1__hO(l_stringBuffer%%, FNjm_getVersion_0(this%%))
   IF (jexc%% <> 0) THEN = 0
   = FNjm_toString_0(l_stringBuffer%%)
   = 0

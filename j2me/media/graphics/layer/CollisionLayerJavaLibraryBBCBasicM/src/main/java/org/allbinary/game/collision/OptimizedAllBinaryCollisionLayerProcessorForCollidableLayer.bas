@@ -24,9 +24,9 @@ DEF FNOptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNOptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_processAt_3__pOOI(this%%, p_allBinaryLayerManager%%, p_layerInterface%%, p_startIndex%%)
+DEF FNOptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_processAt_3__pOOI__xAllBinaryLayerManager_AllBinaryLayer_int(this%%, p_allBinaryLayerManager%%, p_layerInterface%%, p_startIndex%%)
   LOCAL l_allBinaryLayerManager%%, l_layerInterface%%, l_startIndex%%, l_collidableInterfaceCompositeInterface%%, l_collidableBase%%, l_layerManager%%, l_size%%, l_collidableInterfaceCompositeInterface2%%
-  LOCAL l_collidableBase2%%, l_index%%, jfirst_N70584%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%, jt_12%%
+  LOCAL l_collidableBase2%%, l_index%%, jfirst_N72467%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%, jt_12%%
   l_allBinaryLayerManager%% = p_allBinaryLayerManager%%
   l_layerInterface%% = p_layerInterface%%
   l_startIndex%% = p_startIndex%%
@@ -41,12 +41,12 @@ DEF FNOptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_processAt_3
     l_collidableInterfaceCompositeInterface2%% = 0
     l_collidableBase2%% = 0
     l_index%% = FNji((l_startIndex%% + 1))
-    jfirst_N70584%% = TRUE
+    jfirst_N72467%% = TRUE
     REPEAT
-      IF (NOT jfirst_N70584%%) THEN
+      IF (NOT jfirst_N72467%%) THEN
         l_index%% = FNji((l_index%% + 1))
       ENDIF
-      jfirst_N70584%% = FALSE
+      jfirst_N72467%% = FALSE
       IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
       l_collidableInterfaceCompositeInterface2%% = FNjm_getLayerAt_1__hI(l_layerManager%%, l_index%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -79,7 +79,7 @@ DEF FNOptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_processAt_3
   ENDIF
   = 0
 = 0
-DEF FNOptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_isProcessorLayer_1__pO(this%%, p_layerInterface%%)
+DEF FNOptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_isProcessorLayer_1__pO__xAllBinaryLayer(this%%, p_layerInterface%%)
   LOCAL l_layerInterface%%
   l_layerInterface%% = p_layerInterface%%
   IF (FNjm_implmentsCollidableInterface_0(l_layerInterface%%) <> 0) THEN

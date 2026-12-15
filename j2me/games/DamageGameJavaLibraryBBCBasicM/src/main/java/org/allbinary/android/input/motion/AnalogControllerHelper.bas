@@ -38,7 +38,7 @@ DEF FNAnalogControllerHelper__new_1(p_reduceTimeFactor%%)
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNAnalogControllerHelper__m_right_2__pOI(this%%, p_collidableDestroyableDamageableLayer%%, p_xAnalogValue%%)
+DEF FNAnalogControllerHelper__m_right_2__pOI__xCollidableDestroyableDamageableLayer_int(this%%, p_collidableDestroyableDamageableLayer%%, p_xAnalogValue%%)
   LOCAL l_collidableDestroyableDamageableLayer%%, l_xAnalogValue%%, jt_0%%, jt_1%%, jt_2%%
   l_collidableDestroyableDamageableLayer%% = p_collidableDestroyableDamageableLayer%%
   l_xAnalogValue%% = p_xAnalogValue%%
@@ -52,7 +52,7 @@ DEF FNAnalogControllerHelper__m_right_2__pOI(this%%, p_collidableDestroyableDama
   ENDIF
   = 0
 = 0
-DEF FNAnalogControllerHelper__m_left_2__pOI(this%%, p_collidableDestroyableDamageableLayer%%, p_xAnalogValue%%)
+DEF FNAnalogControllerHelper__m_left_2__pOI__xCollidableDestroyableDamageableLayer_int(this%%, p_collidableDestroyableDamageableLayer%%, p_xAnalogValue%%)
   LOCAL l_collidableDestroyableDamageableLayer%%, l_xAnalogValue%%, jt_0%%, jt_1%%, jt_2%%
   l_collidableDestroyableDamageableLayer%% = p_collidableDestroyableDamageableLayer%%
   l_xAnalogValue%% = p_xAnalogValue%%
@@ -66,7 +66,7 @@ DEF FNAnalogControllerHelper__m_left_2__pOI(this%%, p_collidableDestroyableDamag
   ENDIF
   = 0
 = 0
-DEF FNAnalogControllerHelper__m_up_2__pOI(this%%, p_collidableDestroyableDamageableLayer%%, p_xAnalogValue%%)
+DEF FNAnalogControllerHelper__m_up_2__pOI__xCollidableDestroyableDamageableLayer_int(this%%, p_collidableDestroyableDamageableLayer%%, p_xAnalogValue%%)
   LOCAL l_collidableDestroyableDamageableLayer%%, l_xAnalogValue%%, jt_0%%, jt_1%%, jt_2%%
   l_collidableDestroyableDamageableLayer%% = p_collidableDestroyableDamageableLayer%%
   l_xAnalogValue%% = p_xAnalogValue%%
@@ -80,7 +80,7 @@ DEF FNAnalogControllerHelper__m_up_2__pOI(this%%, p_collidableDestroyableDamagea
   ENDIF
   = 0
 = 0
-DEF FNAnalogControllerHelper__m_down_2__pOI(this%%, p_collidableDestroyableDamageableLayer%%, p_xAnalogValue%%)
+DEF FNAnalogControllerHelper__m_down_2__pOI__xCollidableDestroyableDamageableLayer_int(this%%, p_collidableDestroyableDamageableLayer%%, p_xAnalogValue%%)
   LOCAL l_collidableDestroyableDamageableLayer%%, l_xAnalogValue%%, jt_0%%, jt_1%%, jt_2%%
   l_collidableDestroyableDamageableLayer%% = p_collidableDestroyableDamageableLayer%%
   l_xAnalogValue%% = p_xAnalogValue%%

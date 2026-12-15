@@ -36,7 +36,7 @@ DEF FNSounds__new_1(p_soundsFactoryInterface%%)
 = 0
 DEF FNSounds__m_init_0(this%%)
   LOCAL jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, l_commonLabels%%, l_progressCanvas%%, l_soundInterfaceArray%%, l_smallIntegerSingletonFactory%%, l_indexInteger%%
-  LOCAL l_indexString%%, l_stringBuffer%%, l_i%%, jfirst_N82586%%, l_soundInterface%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%, jt_12%%, jt_13%%
+  LOCAL l_indexString%%, l_stringBuffer%%, l_i%%, jfirst_N84822%%, l_soundInterface%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%, jt_12%%, jt_13%%
   jt_0%% = FNSounds__uget_logUtil(this%%)
   jt_3%% = jt_0%%
   jt_1%% = FNjgetf_START(FNSounds__uget_commonStrings(this%%))
@@ -60,12 +60,12 @@ DEF FNSounds__m_init_0(this%%)
   l_stringBuffer%% = FNStringMaker__new_0
   IF (jexc%% <> 0) THEN = 0
   l_i%% = 0
-  jfirst_N82586%% = TRUE
+  jfirst_N84822%% = TRUE
   REPEAT
-    IF (NOT jfirst_N82586%%) THEN
+    IF (NOT jfirst_N84822%%) THEN
       l_i%% = FNji((l_i%% + 1))
     ENDIF
-    jfirst_N82586%% = FALSE
+    jfirst_N84822%% = FALSE
     IF (NOT (l_i%% < FNjr_alen(l_soundInterfaceArray%%))) THEN EXIT REPEAT
     l_soundInterface%% = FNjr_aget(l_soundInterfaceArray%%, l_i%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -82,7 +82,7 @@ DEF FNSounds__m_init_0(this%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
       jv%% = FNjm_append_1__hS(l_stringBuffer%%, FNjgetf_SOUND(FNSounds__uget_soundStrings(this%%)))
       IF (jexc%% <> 0) THEN EXIT REPEAT
-      jv%% = FNjm_append_1__hS(l_stringBuffer%%, FNjr_classNameOf(l_soundInterface%%))
+      jv%% = FNjm_append_1__hS(l_stringBuffer%%, FNjm_getName_0(FNjr_classOfObject(l_soundInterface%%)))
       IF (jexc%% <> 0) THEN EXIT REPEAT
       jv%% = FNjm_putF_3__hSOS(FNSounds__uget_logUtil(this%%), FNjm_toString_0(l_stringBuffer%%), this%%, FNjgetf_INIT(FNSounds__uget_commonStrings(this%%)))
       IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -108,7 +108,7 @@ DEF FNSounds__m_init_0(this%%)
   = 0
 = 0
 DEF FNSounds__m_stopAll_0(this%%)
-  LOCAL jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, l_soundInterfaceArray%%, l_progressCanvas%%, l_player%%, l_index%%, jfirst_N83543%%
+  LOCAL jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, l_soundInterfaceArray%%, l_progressCanvas%%, l_player%%, l_index%%, jfirst_N85779%%
   jt_0%% = FNSounds__uget_logUtil(this%%)
   jt_3%% = jt_0%%
   jt_1%% = FNjgetf_START(FNSounds__uget_commonStrings(this%%))
@@ -123,12 +123,12 @@ DEF FNSounds__m_stopAll_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   l_player%% = 0
   l_index%% = 0
-  jfirst_N83543%% = TRUE
+  jfirst_N85779%% = TRUE
   REPEAT
-    IF (NOT jfirst_N83543%%) THEN
+    IF (NOT jfirst_N85779%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N83543%% = FALSE
+    jfirst_N85779%% = FALSE
     IF (NOT (l_index%% < FNjr_alen(l_soundInterfaceArray%%))) THEN EXIT REPEAT
     IF (FNjr_aget(l_soundInterfaceArray%%, l_index%%) <> 0) THEN
       l_player%% = FNjm_getPlayerP_0(FNjr_aget(l_soundInterfaceArray%%, l_index%%))
@@ -145,7 +145,7 @@ DEF FNSounds__m_stopAll_0(this%%)
   = 0
 = 0
 DEF FNSounds__m_closeAll_0(this%%)
-  LOCAL jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, l_soundInterfaceArray%%, l_progressCanvas%%, l_player%%, l_index%%, jfirst_N84048%%
+  LOCAL jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, l_soundInterfaceArray%%, l_progressCanvas%%, l_player%%, l_index%%, jfirst_N86284%%
   jt_0%% = FNSounds__uget_logUtil(this%%)
   jt_3%% = jt_0%%
   jt_1%% = FNjgetf_START(FNSounds__uget_commonStrings(this%%))
@@ -160,12 +160,12 @@ DEF FNSounds__m_closeAll_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   l_player%% = 0
   l_index%% = 0
-  jfirst_N84048%% = TRUE
+  jfirst_N86284%% = TRUE
   REPEAT
-    IF (NOT jfirst_N84048%%) THEN
+    IF (NOT jfirst_N86284%%) THEN
       l_index%% = FNji((l_index%% + 1))
     ENDIF
-    jfirst_N84048%% = FALSE
+    jfirst_N86284%% = FALSE
     IF (NOT (l_index%% < FNjr_alen(l_soundInterfaceArray%%))) THEN EXIT REPEAT
     IF (FNjr_aget(l_soundInterfaceArray%%, l_index%%) <> 0) THEN
       l_player%% = FNjm_getPlayerP_0(FNjr_aget(l_soundInterfaceArray%%, l_index%%))

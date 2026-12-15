@@ -68,14 +68,14 @@ DEF FNCommandFormInputProcessor__m_processInput_1__pI(this%%, p_key%%)
     jt_2%% = (l_key%% = FNCanvas__sget_DOWN)
   ENDIF
   IF jt_2%% THEN
-    jv%% = FNjm_add_1__hU(FNPrimaryPlayerQueueFactory__s_getInstance_0, FNSelectSound__s_getInstance_0)
+    jv%% = FNjm_add_1__hU__xSound(FNPrimaryPlayerQueueFactory__s_getInstance_0, FNSelectSound__s_getInstance_0)
     IF (jexc%% <> 0) THEN = 0
     jv%% = FNjm_processInputKey_1__hI(FNCommandFormInputProcessor__uget_form(this%%), l_key%%)
     IF (jexc%% <> 0) THEN = 0
     = 1
   ELSE
     IF (l_key%% = FNCanvas__sget_FIRE) THEN
-      jv%% = FNjm_add_1__hU(FNPrimaryPlayerQueueFactory__s_getInstance_0, FNSelectSound__s_getInstance_0)
+      jv%% = FNjm_add_1__hU__xSound(FNPrimaryPlayerQueueFactory__s_getInstance_0, FNSelectSound__s_getInstance_0)
       IF (jexc%% <> 0) THEN = 0
       = FNjm_processCommand_0(this%%)
     ENDIF
@@ -123,7 +123,8 @@ DEF FNCommandFormInputProcessor__m_processCommand_0(this%%)
   = 0
 = 0
 DEF FNCommandFormInputProcessor__m_processInputList_0(this%%)
-  LOCAL l_motionInputsIndex%%, l_list%%, l_size%%, l_key%%, l_gameKeyEvent%%, l_index%%, jfirst_N83635%%, jt_0%%, l_e%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%
+  LOCAL l_motionInputsIndex%%, l_list%%, l_size%%, l_key%%, l_gameKeyEvent%%, l_index%%, jfirst_N89174%%, jreturn_N89512%%, jreturn_N89492%%, jt_0%%, l_e%%, jt_1%%, jt_2%%
+  LOCAL jt_3%%, jt_4%%, jt_5%%, jt_6%%
   REPEAT
     l_motionInputsIndex%% = FNjm_processMotionInputs_0(this%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -134,12 +135,12 @@ DEF FNCommandFormInputProcessor__m_processInputList_0(this%%)
     l_key%% = 0
     l_gameKeyEvent%% = 0
     l_index%% = 0
-    jfirst_N83635%% = TRUE
+    jfirst_N89174%% = TRUE
     REPEAT
-      IF (NOT jfirst_N83635%%) THEN
+      IF (NOT jfirst_N89174%%) THEN
         l_index%% = FNji((l_index%% + 1))
       ENDIF
-      jfirst_N83635%% = FALSE
+      jfirst_N89174%% = FALSE
       IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
       l_gameKeyEvent%% = FNjr_aget(FNjgetf_objectArray(l_list%%), l_index%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -153,9 +154,13 @@ DEF FNCommandFormInputProcessor__m_processInputList_0(this%%)
     jv%% = FNjm_clear_0(this%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     IF ((l_size%% > 0) OR (l_motionInputsIndex%% >= 0)) THEN
-      = 1
+      jreturn_N89512%% = 1
+      IF (jexc%% <> 0) THEN EXIT REPEAT
+      = jreturn_N89512%%
     ELSE
-      = (-1)
+      jreturn_N89492%% = (-1)
+      IF (jexc%% <> 0) THEN EXIT REPEAT
+      = jreturn_N89492%%
     ENDIF
     EXIT REPEAT
   UNTIL FALSE
@@ -194,7 +199,7 @@ DEF FNCommandFormInputProcessor__m_processMotionInputs_0(this%%)
   = l_lastIndex%%
   = 0
 = 0
-DEF FNCommandFormInputProcessor__m_processMotionInput_1__pO(this%%, p_motionGestureEvent%%)
+DEF FNCommandFormInputProcessor__m_processMotionInput_1__pO__xMotionGestureEvent(this%%, p_motionGestureEvent%%)
   LOCAL l_motionGestureEvent%%, l_touchMotionGestureFactory%%, l_motionGestureInput%%, l_point%%, l_index%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%
   l_motionGestureEvent%% = p_motionGestureEvent%%
   l_touchMotionGestureFactory%% = FNTouchMotionGestureFactory__s_getInstance_0
@@ -208,7 +213,7 @@ DEF FNCommandFormInputProcessor__m_processMotionInput_1__pO(this%%, p_motionGest
       l_index%% = FNjm_getSelectedIndexForPoint_1__hO__xGPoint(FNCommandFormInputProcessor__uget_form(this%%), l_point%%)
       IF (jexc%% <> 0) THEN = 0
       IF (l_index%% <> (-1)) THEN
-        jv%% = FNjm_add_1__hU(FNPrimaryPlayerQueueFactory__s_getInstance_0, FNSelectSound__s_getInstance_0)
+        jv%% = FNjm_add_1__hU__xSound(FNPrimaryPlayerQueueFactory__s_getInstance_0, FNSelectSound__s_getInstance_0)
         IF (jexc%% <> 0) THEN = 0
         IF (l_index%% = FNjm_getSelectedIndex_0(FNCommandFormInputProcessor__uget_form(this%%))) THEN
           IF (FNjm_isTimeTNT_0(FNCommandFormInputProcessor__uget_clickTimeHelper(this%%)) <> 0) THEN

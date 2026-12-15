@@ -24,7 +24,7 @@ DEF FNTickableLayerProcessor__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNTickableLayerProcessor__m_processAt_3__pOOI(this%%, p_allBinaryLayerManager%%, p_layerInterface%%, p_index%%)
+DEF FNTickableLayerProcessor__m_processAt_3__pOOI__xAllBinaryLayerManager_AllBinaryLayer_int(this%%, p_allBinaryLayerManager%%, p_layerInterface%%, p_index%%)
   LOCAL l_allBinaryLayerManager%%, l_layerInterface%%, l_index%%, l_tickableInterface%%
   l_allBinaryLayerManager%% = p_allBinaryLayerManager%%
   l_layerInterface%% = p_layerInterface%%
@@ -34,7 +34,7 @@ DEF FNTickableLayerProcessor__m_processAt_3__pOOI(this%%, p_allBinaryLayerManage
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNTickableLayerProcessor__m_isProcessorLayer_1__pO(this%%, p_layerInterface%%)
+DEF FNTickableLayerProcessor__m_isProcessorLayer_1__pO__xAllBinaryLayer(this%%, p_layerInterface%%)
   LOCAL l_layerInterface%%
   l_layerInterface%% = p_layerInterface%%
   IF (FNjm_implmentsTickableInterface_0(l_layerInterface%%) <> 0) THEN

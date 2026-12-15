@@ -44,7 +44,7 @@ DEF FNThreadUtil__s_getInstance_0
   = FNThreadUtil__sget_instance
   = 0
 = 0
-DEF FNThreadUtil__m_isRunning_1__pO(this%%, p_thread%%)
+DEF FNThreadUtil__m_isRunning_1__pO__xThread(this%%, p_thread%%)
   LOCAL l_thread%%, jt_0%%
   l_thread%% = p_thread%%
   jt_0%% = (l_thread%% <> 0)
@@ -58,7 +58,7 @@ DEF FNThreadUtil__m_isRunning_1__pO(this%%, p_thread%%)
   ENDIF
   = 0
 = 0
-DEF FNThreadUtil__m_join_1__pO(this%%, p_thread%%)
+DEF FNThreadUtil__m_join_1__pO__xThread(this%%, p_thread%%)
   LOCAL l_thread%%
   l_thread%% = p_thread%%
   IF (FNjm_isRunning_1__hO__xThread(FNThreadUtil__s_getInstance_0, l_thread%%) <> 0) THEN

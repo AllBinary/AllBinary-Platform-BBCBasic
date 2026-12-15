@@ -84,7 +84,7 @@ DEF FNOpenGLESGL11VBOImage__m_initVertices_0(this%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNOpenGLESGL11VBOImage__m_set_1__pO(this%%, p_gl%%)
+DEF FNOpenGLESGL11VBOImage__m_set_1__pO__xGL(this%%, p_gl%%)
   LOCAL l_gl%%, l_gl10%%
   l_gl%% = p_gl%%
   l_gl10%% = l_gl%%
@@ -98,7 +98,7 @@ DEF FNOpenGLESGL11VBOImage__m_set_1__pO(this%%, p_gl%%)
   ENDIF
   = 0
 = 0
-DEF FNOpenGLESGL11VBOImage__m_drawRegion_9__pOIDDDDIII(this%%, p_gl%%, p_viewHeight%%, p_x_src%%, p_y_src%%, p_width%%, p_height%%, p_x%%, p_y%%, p_z%%)
+DEF FNOpenGLESGL11VBOImage__m_drawRegion_9__pOIDDDDIII__xGL10_int_float_float_float_float_int_int_int(this%%, p_gl%%, p_viewHeight%%, p_x_src%%, p_y_src%%, p_width%%, p_height%%, p_x%%, p_y%%, p_z%%)
   LOCAL l_gl%%, l_viewHeight%%, l_x_src%%, l_y_src%%, l_width%%, l_height%%, l_x%%, l_y%%, l_z%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%
   LOCAL jt_10%%, jt_11%%, jt_12%%, jt_13%%, jt_14%%, jt_15%%, jt_16%%, jt_17%%, jt_18%%, jt_19%%, jt_20%%, jt_21%%, jt_22%%, jt_23%%, jt_24%%, jt_25%%, jt_26%%, jt_27%%, jt_28%%
   LOCAL jt_29%%, jt_30%%, jt_31%%, jt_32%%, jt_33%%, jt_34%%, jt_35%%
@@ -205,7 +205,7 @@ DEF FNOpenGLESGL11VBOImage__m_drawRegion_9__pOIDDDDIII(this%%, p_gl%%, p_viewHei
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNOpenGLESGL11VBOImage__m_draw_4__pOIII(this%%, p_gl%%, p_x%%, p_y%%, p_z%%)
+DEF FNOpenGLESGL11VBOImage__m_draw_4__pOIII__xGL10_int_int_int(this%%, p_gl%%, p_x%%, p_y%%, p_z%%)
   LOCAL l_gl%%, l_x%%, l_y%%, l_z%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%, jt_12%%, jt_13%%, jt_14%%
   l_gl%% = p_gl%%
   l_x%% = p_x%%

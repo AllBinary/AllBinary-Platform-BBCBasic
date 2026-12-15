@@ -51,13 +51,13 @@ DEF FNTsUtil__m_intBitsToFloat_1__pI(this%%, p_bits%%)
   = FNFloat__s_intBitsToFloat_1__hI(l_bits%%)
   = 0
 = 0
-DEF FNTsUtil__m_hashCode_1__pO(this%%, p_anyType%%)
+DEF FNTsUtil__m_hashCode_1__pO__xAny(this%%, p_anyType%%)
   LOCAL l_anyType%%
   l_anyType%% = p_anyType%%
   = FNjm_hashCode_0(l_anyType%%)
   = 0
 = 0
-DEF FNTsUtil__m_waitFor_2__pOL(this%%, p_any%%, p_timeoutMillis%%)
+DEF FNTsUtil__m_waitFor_2__pOL__xAny_long(this%%, p_any%%, p_timeoutMillis%%)
   LOCAL l_any%%, l_timeoutMillis%%, l_anyType%%
   l_any%% = p_any%%
   l_timeoutMillis%% = p_timeoutMillis%%
@@ -66,7 +66,7 @@ DEF FNTsUtil__m_waitFor_2__pOL(this%%, p_any%%, p_timeoutMillis%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNTsUtil__m_getRecord_2__pOI(this%%, p_anyType%%, p_recordId%%)
+DEF FNTsUtil__m_getRecord_2__pOI__xAny_int(this%%, p_anyType%%, p_recordId%%)
   LOCAL l_anyType%%, l_recordId%%, l_recordStore%%, l_data%%, jt_0%%
   l_anyType%% = p_anyType%%
   l_recordId%% = p_recordId%%
@@ -74,7 +74,7 @@ DEF FNTsUtil__m_getRecord_2__pOI(this%%, p_anyType%%, p_recordId%%)
   l_data%% = 0
   l_data%% = FNjr_newArray(FNjm_getRecordSize_1__hI(l_recordStore%%, l_recordId%%))
   IF (jexc%% <> 0) THEN = 0
-  jv%% = FNjm_getRecord_3__hIAI(l_recordStore%%, l_recordId%%, l_data%%, 0)
+  jv%% = FNjm_getRecord_3__hIAI__xint_byteA_int(l_recordStore%%, l_recordId%%, l_data%%, 0)
   IF (jexc%% <> 0) THEN = 0
   IF (FNjr_alen(l_data%%) < 1) THEN
     jt_0%% = FNjgetf_NULL_BYTE_ARRAY(FNNullUtil__s_getInstance_0)
@@ -98,17 +98,17 @@ DEF FNTsUtil__m_equalIgnoreCase_2__pSS(this%%, p_a%%, p_b%%)
   = FNjm_equalsIgnoreCase_1__hS(l_a%%, l_b%%)
   = 0
 = 0
-DEF FNTsUtil__m_equalsNotstring_2__pOO(this%%, p_anyType%%, p_object2%%)
+DEF FNTsUtil__m_equalsNotstring_2__pOO__xAny_Any(this%%, p_anyType%%, p_object2%%)
   LOCAL l_anyType%%, l_object2%%
   l_anyType%% = p_anyType%%
   l_object2%% = p_object2%%
   = FNjm_equals_1__hO__xAny(l_anyType%%, l_object2%%)
   = 0
 = 0
-DEF FNTsUtil__m_getClassClassLoader_1__pO(this%%, p_anyType%%)
+DEF FNTsUtil__m_getClassClassLoader_1__pO__xAny(this%%, p_anyType%%)
   LOCAL l_anyType%%
   l_anyType%% = p_anyType%%
-  = FNjm_getClassLoader_0(FNjr_classNameOf(l_anyType%%))
+  = FNjm_getClassLoader_0(FNjr_classOfObject(l_anyType%%))
   = 0
 = 0
 DEF FNTsUtil__m_toNumberFromChar_1__pC(this%%, p_value%%)
@@ -129,7 +129,7 @@ DEF FNTsUtil__m_getByteArray_1__pS(this%%, p_string%%)
   = FNjm_getBytes_0(l_string%%)
   = 0
 = 0
-DEF FNTsUtil__m_isItemListener_1__pO(this%%, p_owner%%)
+DEF FNTsUtil__m_isItemListener_1__pO__xDisplayable(this%%, p_owner%%)
   LOCAL l_owner%%
   l_owner%% = p_owner%%
   IF FNjisa(FNjclass(l_owner%%), jcid_Form%%) THEN

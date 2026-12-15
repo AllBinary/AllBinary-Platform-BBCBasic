@@ -70,7 +70,7 @@ DEF FNTweenedImageAnimation__m_getSize_0(this%%)
   = FNTweenedImageAnimation__uget_totalFrames(this%%)
   = 0
 = 0
-DEF FNTweenedImageAnimation__m_setSequence_1__pA(this%%, p_sequence%%)
+DEF FNTweenedImageAnimation__m_setSequence_1__pA__xintA(this%%, p_sequence%%)
   LOCAL l_sequence%%
   l_sequence%% = p_sequence%%
   = 0
@@ -79,7 +79,7 @@ DEF FNTweenedImageAnimation__m_getSequence_0(this%%)
   = FNPrimitiveIntUtil__s_getArrayInstance_0
   = 0
 = 0
-DEF FNTweenedImageAnimation__m_paintXY_3__pOII(this%%, p_graphics%%, p_x%%, p_y%%)
+DEF FNTweenedImageAnimation__m_paintXY_3__pOII__xGraphics_int_int(this%%, p_graphics%%, p_x%%, p_y%%)
   LOCAL l_graphics%%, l_x%%, l_y%%, l_frame%%, l_currentX%%, l_currentY%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%
   l_graphics%% = p_graphics%%
   l_x%% = p_x%%

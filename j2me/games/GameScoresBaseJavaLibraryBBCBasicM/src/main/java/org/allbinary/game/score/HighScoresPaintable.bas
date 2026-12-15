@@ -35,7 +35,7 @@ DEF FNHighScoresPaintable__new_0
   IF (jexc%% <> 0) THEN = 0
   = this%%
 = 0
-DEF FNHighScoresPaintable__m_updateMeasurement_1__pO(this%%, p_graphics%%)
+DEF FNHighScoresPaintable__m_updateMeasurement_1__pO__xGraphics(this%%, p_graphics%%)
   LOCAL l_graphics%%, l_font%%
   l_graphics%% = p_graphics%%
   l_font%% = FNjm_getFont_0(l_graphics%%)
@@ -46,7 +46,7 @@ DEF FNHighScoresPaintable__m_updateMeasurement_1__pO(this%%, p_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNHighScoresPaintable__m_onEvent_1__pO(this%%, p_eventObject%%)
+DEF FNHighScoresPaintable__m_onEvent_1__pO__xAllBinaryEventObject(this%%, p_eventObject%%)
   LOCAL l_eventObject%%, l_colorChangeEvent%%
   l_eventObject%% = p_eventObject%%
   l_colorChangeEvent%% = l_eventObject%%
@@ -54,7 +54,7 @@ DEF FNHighScoresPaintable__m_onEvent_1__pO(this%%, p_eventObject%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNHighScoresPaintable__m_paint_1__pO(this%%, p_graphics%%)
+DEF FNHighScoresPaintable__m_paint_1__pO__xGraphics(this%%, p_graphics%%)
   LOCAL l_graphics%%, l_width%%, l_height%%, l_heading%%, l_topScoresWidth%%, l_charHeight%%, jt_0%%, jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%
   LOCAL jt_10%%, jt_11%%, l_columnTwoHeading%%, l_columnTwoHeadingWidth%%, jt_12%%, jt_13%%, jt_14%%, jt_15%%, jt_16%%, jt_17%%, jt_18%%, l_index%%, l_largestSecondColumnWidth%%
   LOCAL l_list%%, l_size%%, l_vectorIndex%%, l_highScore%%, l_nextScoreWidth%%, jt_19%%, jt_20%%, jt_21%%, jt_22%%, jt_23%%, jt_24%%, jt_25%%, jt_26%%, jt_27%%, jt_28%%, jt_29%%
@@ -149,7 +149,7 @@ DEF FNHighScoresPaintable__m_paint_1__pO(this%%, p_graphics%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNHighScoresPaintable__m_setBasicColorP_1__pO(this%%, p_basicColor%%)
+DEF FNHighScoresPaintable__m_setBasicColorP_1__pO__xBasicColor(this%%, p_basicColor%%)
   LOCAL l_basicColor%%
   l_basicColor%% = p_basicColor%%
   jv%% = FNHighScoresPaintable__uset_basicColor(this%%, l_basicColor%%)
@@ -159,7 +159,7 @@ DEF FNHighScoresPaintable__m_getBasicColorP_0(this%%)
   = FNHighScoresPaintable__uget_basicColor(this%%)
   = 0
 = 0
-DEF FNHighScoresPaintable__m_setHighScores_1__pO(this%%, p_highScores%%)
+DEF FNHighScoresPaintable__m_setHighScores_1__pO__xHighScores(this%%, p_highScores%%)
   LOCAL l_highScores%%
   l_highScores%% = p_highScores%%
   jv%% = FNHighScoresPaintable__uset_highScores(this%%, l_highScores%%)
