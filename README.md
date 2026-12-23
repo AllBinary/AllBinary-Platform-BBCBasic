@@ -26,3 +26,9 @@ Travis Berthelot travisberthelot@allbinary.com
 ## Instructions
 
 Use the instructions from https://github.com/AllBinary/AllBinary-Platform
+
+<!-- polyglot-cards -->
+## Language Honors
+
+<a href="https://github.com/AllBinary/LanguageCreators/blob/main/SophieWilson_BBCBASIC.png"><img src="https://raw.githubusercontent.com/AllBinary/LanguageCreators/main/SophieWilson_BBCBASIC.png" width="400" alt="Sophie Wilson — BBC BASIC"></a>
+<!-- /polyglot-cards -->
