@@ -2,10 +2,21 @@ REM jpackage org.allbinary.graphics.form
 REM jclass CommandCurrentSelectionForm extends ScrollCurrentSelectionForm implements UpdateMyFontInterface
 REM jfield CommandCurrentSelectionForm selectedAnimationArray unSelectedAnimationArray
 REM jglobal o_CommandCurrentSelectionForm__sinit%% 0
+REM jglobal o_CommandCurrentSelectionForm__sv_BUTTON_GAP%% 0
+DEF FNCommandCurrentSelectionForm__sget_BUTTON_GAP
+  jv%% = FNCommandCurrentSelectionForm__clinit
+  = o_CommandCurrentSelectionForm__sv_BUTTON_GAP%%
+= 0
+DEF FNCommandCurrentSelectionForm__sset_BUTTON_GAP(v%%)
+  jv%% = FNCommandCurrentSelectionForm__clinit
+  o_CommandCurrentSelectionForm__sv_BUTTON_GAP%% = v%%
+  = v%%
+= 0
 DEF FNCommandCurrentSelectionForm__clinit
   IF (o_CommandCurrentSelectionForm__sinit%% <> 0) THEN = 0
   o_CommandCurrentSelectionForm__sinit%% = 1
   jv%% = FNScrollCurrentSelectionForm__clinit
+  o_CommandCurrentSelectionForm__sv_BUTTON_GAP%% = 3
   = 0
 = 0
 DEF FNCommandCurrentSelectionForm__initFields(this%%)
@@ -13,6 +24,36 @@ DEF FNCommandCurrentSelectionForm__initFields(this%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNCommandCurrentSelectionForm__uset_unSelectedAnimationArray(this%%, FNjr_newArray(16))
   IF (jexc%% <> 0) THEN = 0
+  = 0
+= 0
+DEF FNCommandCurrentSelectionForm__m_centeredLeft_1__pI(this%%, p_width%%)
+  LOCAL l_width%%
+  l_width%% = p_width%%
+  = FNjidiv(FNji((FNjm_getMaxX_0(FNCommandCurrentSelectionForm__uget_rectangle(this%%)) - l_width%%)), 2)
+  = 0
+= 0
+DEF FNCommandCurrentSelectionForm__m_getXVerticalForm_4__pIOII__xint_ABCustomItem_int_int(this%%, p_index%%, p_item%%, p_dx%%, p_dy%%)
+  LOCAL l_index%%, l_item%%, l_dx%%, l_dy%%, jt_0%%, l_buttonWidth%%, jt_1%%, jt_2%%, jt_3%%
+  l_index%% = p_index%%
+  l_item%% = p_item%%
+  l_dx%% = p_dx%%
+  l_dy%% = p_dy%%
+  jt_0%% = (FNji((FNjm_getMinimumWidth_0(l_item%%) + FNCommandCurrentSelectionForm__uget_border(this%%))) - FNCommandCurrentSelectionForm__sget_BUTTON_GAP)
+  l_buttonWidth%% = FNji(jt_0%%)
+  IF (jexc%% <> 0) THEN = 0
+  jt_1%% = FNji((FNji((FNjm_centeredLeft_1__hI(this%%, l_buttonWidth%%) - l_dx%%)) + FNCommandCurrentSelectionForm__uget_halfBorder(this%%)))
+  jt_3%% = jt_1%%
+  jt_2%% = FNCommandCurrentSelectionForm__sget_BUTTON_GAP
+  = FNji((jt_3%% + jt_2%%))
+  = 0
+= 0
+DEF FNCommandCurrentSelectionForm__m_getSelectedIndexForPointVerticalDx_4__pIOII__xint_ABCustomItem_int_int(this%%, p_index%%, p_item%%, p_dx%%, p_dy%%)
+  LOCAL l_index%%, l_item%%, l_dx%%, l_dy%%
+  l_index%% = p_index%%
+  l_item%% = p_item%%
+  l_dx%% = p_dx%%
+  l_dy%% = p_dy%%
+  = FNjm_centeredLeft_1__hU(this%%, FNji((FNjm_getMinimumWidth_0(l_item%%) + FNCommandCurrentSelectionForm__uget_border(this%%))))
   = 0
 = 0
 DEF FNCommandCurrentSelectionForm__init_6(this%%, p_title%%, p_items%%, p_border%%, p_moveForSmallScreen%%, p_backgroundBasicColor%%, p_foregroundBasicColor%%)
@@ -71,13 +112,13 @@ DEF FNCommandCurrentSelectionForm__m_updateMeasurement_1__pO__xGraphics(this%%, 
   = 0
 = 0
 DEF FNCommandCurrentSelectionForm__m_initAnimations_0(this%%)
-  LOCAL l_nullAnimation%%, l_index%%, jfirst_N78154%%, jfirst_N78268%%
+  LOCAL l_nullAnimation%%, l_index%%, jfirst_N78812%%, jfirst_N78926%%
   l_nullAnimation%% = FNjm_getInstance_1__hI(FNNullAnimationFactory__s_getFactoryInstance_0, 0)
   IF (jexc%% <> 0) THEN = 0
   l_index%% = FNjr_alen(FNCommandCurrentSelectionForm__uget_selectedAnimationArray(this%%))
-  jfirst_N78154%% = TRUE
+  jfirst_N78812%% = TRUE
   REPEAT
-    jfirst_N78154%% = FALSE
+    jfirst_N78812%% = FALSE
     l_index%% = FNji(l_index%% - 1)
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
     jv%% = FNjr_aset(FNCommandCurrentSelectionForm__uget_selectedAnimationArray(this%%), l_index%%, l_nullAnimation%%)
@@ -85,9 +126,9 @@ DEF FNCommandCurrentSelectionForm__m_initAnimations_0(this%%)
   UNTIL FALSE
   IF (jexc%% <> 0) THEN = 0
   l_index%% = FNjr_alen(FNCommandCurrentSelectionForm__uget_unSelectedAnimationArray(this%%))
-  jfirst_N78268%% = TRUE
+  jfirst_N78926%% = TRUE
   REPEAT
-    jfirst_N78268%% = FALSE
+    jfirst_N78926%% = FALSE
     l_index%% = FNji(l_index%% - 1)
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
     jv%% = FNjr_aset(FNCommandCurrentSelectionForm__uget_unSelectedAnimationArray(this%%), l_index%%, l_nullAnimation%%)
@@ -97,12 +138,12 @@ DEF FNCommandCurrentSelectionForm__m_initAnimations_0(this%%)
   = 0
 = 0
 DEF FNCommandCurrentSelectionForm__m_addAll_1__pA__xABCustomItemA(this%%, p_items%%)
-  LOCAL l_items%%, l_index%%, jfirst_N78407%%
+  LOCAL l_items%%, l_index%%, jfirst_N79065%%
   l_items%% = p_items%%
   l_index%% = FNjr_alen(l_items%%)
-  jfirst_N78407%% = TRUE
+  jfirst_N79065%% = TRUE
   REPEAT
-    jfirst_N78407%% = FALSE
+    jfirst_N79065%% = FALSE
     l_index%% = FNji(l_index%% - 1)
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
     jv%% = FNjm_addAt_2__hIO(this%%, l_index%%, FNjr_aget(l_items%%, l_index%%))
@@ -124,7 +165,7 @@ DEF FNCommandCurrentSelectionForm__m_addAt_2__pIO__xint_ABCustomItem(this%%, p_i
   IF (jexc%% <> 0) THEN = 0
   l_height%% = FNjm_getMinimumHeight_0(l_item%%)
   IF (jexc%% <> 0) THEN = 0
-  l_adjustedBorder%% = 3
+  l_adjustedBorder%% = FNCommandCurrentSelectionForm__sget_BUTTON_GAP
   l_offset%% = FNji((0 - FNji((FNCommandCurrentSelectionForm__uget_halfBorder(this%%) + l_adjustedBorder%%))))
   l_rectWidth%% = FNji((FNji((l_width%% + FNCommandCurrentSelectionForm__uget_border(this%%))) - l_adjustedBorder%%))
   l_rectHeight%% = FNji((FNji((l_height%% + FNCommandCurrentSelectionForm__uget_border(this%%))) - l_adjustedBorder%%))
@@ -170,13 +211,13 @@ DEF FNCommandCurrentSelectionForm__m_addAt_2__pIO__xint_ABCustomItem(this%%, p_i
   = 0
 = 0
 DEF FNCommandCurrentSelectionForm__m_updateAll_2__pOA__xGraphics_ABCustomItemA(this%%, p_graphics%%, p_items%%)
-  LOCAL l_graphics%%, l_items%%, l_index%%, jfirst_N79592%%
+  LOCAL l_graphics%%, l_items%%, l_index%%, jfirst_N80262%%
   l_graphics%% = p_graphics%%
   l_items%% = p_items%%
   l_index%% = FNjr_alen(l_items%%)
-  jfirst_N79592%% = TRUE
+  jfirst_N80262%% = TRUE
   REPEAT
-    jfirst_N79592%% = FALSE
+    jfirst_N80262%% = FALSE
     l_index%% = FNji(l_index%% - 1)
     IF (NOT (l_index%% >= 0)) THEN EXIT REPEAT
     jv%% = FNjm_preMeasurement_1__hO__xGraphics(FNjr_aget(l_items%%, l_index%%), l_graphics%%)
@@ -200,7 +241,7 @@ DEF FNCommandCurrentSelectionForm__m_updateAt_2__pIO__xint_ABCustomItem(this%%, 
   IF (jexc%% <> 0) THEN = 0
   l_height%% = FNjm_getMinimumHeight_0(l_item%%)
   IF (jexc%% <> 0) THEN = 0
-  l_adjustedBorder%% = 3
+  l_adjustedBorder%% = FNCommandCurrentSelectionForm__sget_BUTTON_GAP
   l_offset%% = FNji((0 - FNji((FNCommandCurrentSelectionForm__uget_halfBorder(this%%) + l_adjustedBorder%%))))
   l_rectWidth%% = FNji((FNji((l_width%% + FNCommandCurrentSelectionForm__uget_border(this%%))) - l_adjustedBorder%%))
   l_rectHeight%% = FNji((FNji((l_height%% + FNCommandCurrentSelectionForm__uget_border(this%%))) - l_adjustedBorder%%))

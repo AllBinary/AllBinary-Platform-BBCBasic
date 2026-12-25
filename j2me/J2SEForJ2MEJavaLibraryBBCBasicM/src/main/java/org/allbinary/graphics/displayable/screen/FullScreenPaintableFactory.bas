@@ -20,7 +20,7 @@ DEF FNFullScreenPaintableFactory__clinit
   = 0
 = 0
 DEF FNFullScreenPaintableFactory__initFields(this%%)
-  jv%% = FNFullScreenPaintableFactory__uset_paintable(this%%, FNNullPaintable__s_getInstance_0)
+  jv%% = FNFullScreenPaintableFactory__uset_paintable(this%%, FNFullScreenPaintable__s_getInstance_0)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0

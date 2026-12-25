@@ -76,6 +76,10 @@ DEF FNAllBinaryMidlet__m_setDisplay_1__pO__xDisplayable(this%%, p_newDisplay%%)
   IF (l_newDisplay%% <> FNNullCanvas__sget_NULL_CANVAS) THEN
     l_title%% = FNjm_getTitle_0(l_newDisplay%%)
     IF (jexc%% <> 0) THEN = 0
+    IF (l_title%% = 0) THEN
+      l_title%% = FNjgetf_EMPTY_STRING(FNStringUtil__s_getInstance_0)
+      IF (jexc%% <> 0) THEN = 0
+    ENDIF
     jt_4%% = FNAllBinaryMidlet__uget_logUtil(this%%)
     jt_0%% = FNjm_append_1__hS(FNjm_append_1__hS(FNStringMaker__new_0, FNAllBinaryMidlet__uget_SETTING_(this%%)), l_title%%)
     jt_2%% = jt_0%%

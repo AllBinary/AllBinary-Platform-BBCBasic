@@ -96,10 +96,10 @@ DEF FNOpenGLCapabilities__m_isInitialized_0(this%%)
 DEF FNOpenGLCapabilities__m_requireInitialization_0(this%%)
   = 0
 = 0
-DEF FNOpenGLCapabilities__m_initCapabilities_1__pO(this%%, p_gl%%)
-  LOCAL l_gl%%, l_METHOD_NAME%%, l_features%%, l_openGLFeatureFactory%%, l_openGLImageSpecificFactory%%, l_stringBuffer%%, l_GL_SHADING_LANGUAGE_VERSION%%, jt_0%%, l_startIndex%%
-  LOCAL jt_1%%, jt_2%%, jt_3%%, jt_4%%, jt_5%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%, l_e%%, l_commonStrings%%, jt_10%%, jt_11%%, jt_12%%, jt_13%%, jt_14%%, jt_15%%, jt_16%%, l_stringUtil%%
-  LOCAL l_maxTextureSizeArray%%, jt_17%%
+DEF FNOpenGLCapabilities__m_initCapabilities_1__pO__xGL10(this%%, p_gl%%)
+  LOCAL l_gl%%, l_METHOD_NAME%%, l_features%%, l_openGLFeatureFactory%%, l_openGLImageSpecificFactory%%, l_stringBuffer%%, l_GL_SHADING_LANGUAGE_VERSION%%, jt_0%%, jt_1%%
+  LOCAL jt_2%%, l_fixedES%%, jt_3%%, jt_4%%, jt_5%%, l_startIndex%%, jt_6%%, jt_7%%, jt_8%%, jt_9%%, jt_10%%, jt_11%%, jt_12%%, jt_13%%, jt_14%%, l_e%%, l_commonStrings%%
+  LOCAL jt_15%%, jt_16%%, jt_17%%, jt_18%%, jt_19%%, jt_20%%, jt_21%%, l_stringUtil%%, l_maxTextureSizeArray%%, jt_22%%
   l_gl%% = p_gl%%
   l_METHOD_NAME%% = FNjr_str(jls_7dfba30ff7a805c1%%)
   REPEAT
@@ -114,41 +114,61 @@ DEF FNOpenGLCapabilities__m_initCapabilities_1__pO(this%%, p_gl%%)
     jv%% = FNOpenGLCapabilities__uset_glVersionString(this%%, FNjm_glGetString_1__hI(l_gl%%, FNGL10__sget_GL_VERSION))
     IF (jexc%% <> 0) THEN EXIT REPEAT
     l_GL_SHADING_LANGUAGE_VERSION%% = 35724
-    jv%% = FNOpenGLCapabilities__uset_glShaderVersionString(this%%, FNjm_glGetString_1__hI(l_gl%%, l_GL_SHADING_LANGUAGE_VERSION%%))
+    jt_2%% = (FNOpenGLCapabilities__uget_glVersionString(this%%) <> 0)
+    IF jt_2%% THEN
+      jt_0%% = (FNjm_startsWith_1__hS(FNOpenGLCapabilities__uget_glVersionString(this%%), FNjr_str(jls_e46cdbc6a13ba540%%)) <> 0)
+      IF NOT jt_0%% THEN
+        jt_0%% = (FNjm_startsWith_1__hS(FNOpenGLCapabilities__uget_glVersionString(this%%), FNjr_str(jls_fd52ca6cf759c88c%%)) <> 0)
+      ENDIF
+      jt_1%% = jt_0%%
+      IF NOT jt_1%% THEN
+        jt_1%% = (FNjm_startsWith_1__hS(FNOpenGLCapabilities__uget_glVersionString(this%%), FNjr_str(jls_513eab06add22c9e%%)) <> 0)
+      ENDIF
+      jt_2%% = jt_1%%
+    ENDIF
+    l_fixedES%% = (jt_2%% AND 1)
+    IF (jexc%% <> 0) THEN EXIT REPEAT
+    jt_4%% = this%%
+    IF (l_fixedES%% <> 0) THEN
+      jt_3%% = 0
+    ELSE
+      jt_3%% = FNjm_glGetString_1__hI(l_gl%%, l_GL_SHADING_LANGUAGE_VERSION%%)
+    ENDIF
+    jv%% = FNOpenGLCapabilities__uset_glShaderVersionString(jt_4%%, jt_3%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     IF (FNOpenGLCapabilities__uget_glShaderVersionString(this%%) = 0) THEN
       jv%% = FNOpenGLCapabilities__uset_glShaderVersionString(this%%, FNjgetf_EMPTY_STRING(FNOpenGLCapabilities__uget_stringUtil(this%%)))
     ENDIF
     REPEAT
-      jt_0%% = (FNOpenGLCapabilities__uget_glShaderVersionString(this%%) <> 0)
-      IF jt_0%% THEN
-        jt_0%% = (FNString__m_indexOfChar_1(FNOpenGLCapabilities__uget_glShaderVersionString(this%%), 46) >= 0)
+      jt_5%% = (FNOpenGLCapabilities__uget_glShaderVersionString(this%%) <> 0)
+      IF jt_5%% THEN
+        jt_5%% = (FNString__m_indexOfChar_1(FNOpenGLCapabilities__uget_glShaderVersionString(this%%), 46) >= 0)
       ENDIF
-      IF jt_0%% THEN
+      IF jt_5%% THEN
         l_startIndex%% = FNString__m_lastIndexOfChar_1(FNOpenGLCapabilities__uget_glShaderVersionString(this%%), 32)
         IF (jexc%% <> 0) THEN EXIT REPEAT
         IF (l_startIndex%% >= 0) THEN
-          jt_2%% = this%%
-          jt_1%% = FNjm_substring_1__hI(FNOpenGLCapabilities__uget_glShaderVersionString(this%%), FNji((l_startIndex%% + 1)))
-          jv%% = FNOpenGLCapabilities__uset_glShaderVersionString(jt_2%%, jt_1%%)
+          jt_7%% = this%%
+          jt_6%% = FNjm_substring_1__hI(FNOpenGLCapabilities__uget_glShaderVersionString(this%%), FNji((l_startIndex%% + 1)))
+          jv%% = FNOpenGLCapabilities__uset_glShaderVersionString(jt_7%%, jt_6%%)
           IF (jexc%% <> 0) THEN EXIT REPEAT
         ENDIF
-        jt_8%% = this%%
-        jt_3%% = FNOpenGLCapabilities__uget_glShaderVersionString(this%%)
-        jt_6%% = jt_3%%
-        jt_4%% = FNjgetf_PERIOD(FNCommonSeps__s_getInstance_0)
-        jt_7%% = jt_4%%
-        jt_5%% = FNjgetf_EMPTY_STRING(FNStringUtil__s_getInstance_0)
-        jv%% = FNOpenGLCapabilities__uset_shaderVersion(jt_8%%, FNInteger__s_parseInt_1__hS(FNjm_replace_2__hSS(jt_6%%, jt_7%%, jt_5%%)))
+        jt_13%% = this%%
+        jt_8%% = FNOpenGLCapabilities__uget_glShaderVersionString(this%%)
+        jt_11%% = jt_8%%
+        jt_9%% = FNjgetf_PERIOD(FNCommonSeps__s_getInstance_0)
+        jt_12%% = jt_9%%
+        jt_10%% = FNjgetf_EMPTY_STRING(FNStringUtil__s_getInstance_0)
+        jv%% = FNOpenGLCapabilities__uset_shaderVersion(jt_13%%, FNInteger__s_parseInt_1__hS(FNjm_replace_2__hSS(jt_11%%, jt_12%%, jt_10%%)))
         IF (jexc%% <> 0) THEN EXIT REPEAT
       ENDIF
       EXIT REPEAT
     UNTIL FALSE
-    jt_9%% = (jexc%% <> 0)
-    IF jt_9%% THEN
-      jt_9%% = FNjr_catch(jcid_Exception%%)
+    jt_14%% = (jexc%% <> 0)
+    IF jt_14%% THEN
+      jt_14%% = FNjr_catch(jcid_Exception%%)
     ENDIF
-    IF jt_9%% THEN
+    IF jt_14%% THEN
       l_e%% = jexc%%
       jexc%% = 0
       l_commonStrings%% = FNCommonStrings__s_getInstance_0
@@ -194,7 +214,23 @@ DEF FNOpenGLCapabilities__m_initCapabilities_1__pO(this%%, p_gl%%)
         IF (FNjm_indexOf_1__hS(FNOpenGLCapabilities__uget_glVersionString(this%%), FNjr_str(jls_40d0fdf6805052b3%%)) >= 0) THEN
           jv%% = FNOpenGLCapabilities__uset_glVersion(this%%, FNOpenGLCapabilities__uget_VERSION_1_1(this%%))
         ELSE
-          jv%% = FNOpenGLCapabilities__uset_glVersion(this%%, FNOpenGLCapabilities__uget_VERSION_UNK(this%%))
+          IF (FNjm_startsWith_1__hS(FNOpenGLCapabilities__uget_glVersionString(this%%), FNjr_str(jls_77be9435cb4daf36%%)) <> 0) THEN
+            jv%% = FNOpenGLCapabilities__uset_glVersion(this%%, FNOpenGLCapabilities__uget_VERSION_2_0(this%%))
+          ELSE
+            IF (FNjm_startsWith_1__hS(FNOpenGLCapabilities__uget_glVersionString(this%%), FNjr_str(jls_fb30af6ba7e58ded%%)) <> 0) THEN
+              jv%% = FNOpenGLCapabilities__uset_glVersion(this%%, FNOpenGLCapabilities__uget_VERSION_3_0(this%%))
+            ELSE
+              IF (FNjm_startsWith_1__hS(FNOpenGLCapabilities__uget_glVersionString(this%%), FNjr_str(jls_5f4251cae7b9a1ac%%)) <> 0) THEN
+                jv%% = FNOpenGLCapabilities__uset_glVersion(this%%, FNOpenGLCapabilities__uget_VERSION_3_1(this%%))
+              ELSE
+                IF (FNjm_startsWith_1__hS(FNOpenGLCapabilities__uget_glVersionString(this%%), FNjr_str(jls_1db36e4e58e91821%%)) <> 0) THEN
+                  jv%% = FNOpenGLCapabilities__uset_glVersion(this%%, FNOpenGLCapabilities__uget_VERSION_3_2(this%%))
+                ELSE
+                  jv%% = FNOpenGLCapabilities__uset_glVersion(this%%, FNOpenGLCapabilities__uget_VERSION_UNK(this%%))
+                ENDIF
+              ENDIF
+            ENDIF
+          ENDIF
         ENDIF
       ENDIF
     ENDIF
@@ -212,19 +248,19 @@ DEF FNOpenGLCapabilities__m_initCapabilities_1__pO(this%%, p_gl%%)
       jv%% = FNOpenGLCapabilities__uset_glExtensions(this%%, FNjgetf_EMPTY_STRING(FNOpenGLCapabilities__uget_stringUtil(this%%)))
     ENDIF
     IF (FNOpenGLCapabilities__uget_possiblyAccelerated(this%%) <> 0) THEN
-      jt_10%% = FNjm_append_1__hS(FNStringMaker__new_0, FNjr_str(jls_7478a5f7e9d71dd7%%))
-      jt_12%% = jt_10%%
-      jt_11%% = ((FNOpenGLCapabilities__uget_glInstanceVersion(this%%) = FNOpenGLCapabilities__uget_VERSION_1_1(this%%)) AND 1)
-      jt_13%% = FNjm_append_1__hS(FNjm_appendboolean_1__hZ(jt_12%%, jt_11%%), FNjr_str(jls_7d010443693eec25%%))
-      jt_15%% = jt_13%%
-      jt_14%% = FNjm_isExtension_1__hU(this%%, FNjgetf_OPENGL_VERTEX_BUFFER_OBJECT(l_openGLFeatureFactory%%))
-      jv%% = FNPreLogUtil__s_put_3__hSOS(FNjm_toString_0(FNjm_appendboolean_1__hZ(jt_15%%, jt_14%%)), this%%, l_METHOD_NAME%%)
+      jt_15%% = FNjm_append_1__hS(FNStringMaker__new_0, FNjr_str(jls_7478a5f7e9d71dd7%%))
+      jt_17%% = jt_15%%
+      jt_16%% = ((FNOpenGLCapabilities__uget_glInstanceVersion(this%%) = FNOpenGLCapabilities__uget_VERSION_1_1(this%%)) AND 1)
+      jt_18%% = FNjm_append_1__hS(FNjm_appendboolean_1__hZ(jt_17%%, jt_16%%), FNjr_str(jls_7d010443693eec25%%))
+      jt_20%% = jt_18%%
+      jt_19%% = FNjm_isExtension_1__hU(this%%, FNjgetf_OPENGL_VERTEX_BUFFER_OBJECT(l_openGLFeatureFactory%%))
+      jv%% = FNPreLogUtil__s_put_3__hSOS(FNjm_toString_0(FNjm_appendboolean_1__hZ(jt_20%%, jt_19%%)), this%%, l_METHOD_NAME%%)
       IF (jexc%% <> 0) THEN EXIT REPEAT
-      jt_16%% = (FNOpenGLCapabilities__uget_glInstanceVersion(this%%) = FNOpenGLCapabilities__uget_VERSION_1_1(this%%))
-      IF NOT jt_16%% THEN
-        jt_16%% = (FNjm_isExtension_1__hU(this%%, FNjgetf_OPENGL_VERTEX_BUFFER_OBJECT(l_openGLFeatureFactory%%)) <> 0)
+      jt_21%% = (FNOpenGLCapabilities__uget_glInstanceVersion(this%%) = FNOpenGLCapabilities__uget_VERSION_1_1(this%%))
+      IF NOT jt_21%% THEN
+        jt_21%% = (FNjm_isExtension_1__hU(this%%, FNjgetf_OPENGL_VERTEX_BUFFER_OBJECT(l_openGLFeatureFactory%%)) <> 0)
       ENDIF
-      IF jt_16%% THEN
+      IF jt_21%% THEN
         IF (FNAndroidUtil__s_isAndroid_0 <> 0) THEN
           jv%% = FNPreLogUtil__s_put_3__hSOS(FNjr_str(jls_b96bbf2cede611d4%%), this%%, l_METHOD_NAME%%)
           IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -264,18 +300,18 @@ DEF FNOpenGLCapabilities__m_initCapabilities_1__pO(this%%, p_gl%%)
     ENDIF
     l_maxTextureSizeArray%% = FNjr_newArray(1)
     IF (jexc%% <> 0) THEN EXIT REPEAT
-    jv%% = FNjm_glGetIntegerv_3__hIAI(l_gl%%, FNGL10__sget_GL_MAX_TEXTURE_SIZE, l_maxTextureSizeArray%%, 0)
+    jv%% = FNjm_glGetIntegerv_3__hIAI__xint_intA_int(l_gl%%, FNGL10__sget_GL_MAX_TEXTURE_SIZE, l_maxTextureSizeArray%%, 0)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     jv%% = FNOpenGLCapabilities__uset_maxTextureSize(this%%, FNjr_aget(l_maxTextureSizeArray%%, 0))
     IF (jexc%% <> 0) THEN EXIT REPEAT
     jv%% = FNOpenGLCapabilities__uset_initialized(this%%, 1)
     EXIT REPEAT
   UNTIL FALSE
-  jt_17%% = (jexc%% <> 0)
-  IF jt_17%% THEN
-    jt_17%% = FNjr_catch(jcid_Exception%%)
+  jt_22%% = (jexc%% <> 0)
+  IF jt_22%% THEN
+    jt_22%% = FNjr_catch(jcid_Exception%%)
   ENDIF
-  IF jt_17%% THEN
+  IF jt_22%% THEN
     l_e%% = jexc%%
     jexc%% = 0
     l_commonStrings%% = FNCommonStrings__s_getInstance_0
@@ -286,7 +322,7 @@ DEF FNOpenGLCapabilities__m_initCapabilities_1__pO(this%%, p_gl%%)
   IF (jexc%% <> 0) THEN = 0
   = 0
 = 0
-DEF FNOpenGLCapabilities__m_isExtension_1__pO(this%%, p_gameFeature%%)
+DEF FNOpenGLCapabilities__m_isExtension_1__pO__xOpenGLFeature(this%%, p_gameFeature%%)
   LOCAL l_gameFeature%%, l_index%%
   l_gameFeature%% = p_gameFeature%%
   l_index%% = FNjm_indexOf_1__hS(FNOpenGLCapabilities__uget_glExtensions(this%%), FNjm_getName_0(l_gameFeature%%))
@@ -360,7 +396,7 @@ DEF FNOpenGLCapabilities__m_isTextureSizeValid_1__pI(this%%, p_widthAndHeight%%)
   = 0
 = 0
 DEF FNOpenGLCapabilities__m_toString_0(this%%)
-  LOCAL l_commonSeps%%, l_stringBuffer%%, l_tokenizer%%, l_list%%, l_size%%, l_index%%, jfirst_N80327%%, jt_0%%, jt_1%%, jt_2%%, l_e%%, l_commonStrings%%
+  LOCAL l_commonSeps%%, l_stringBuffer%%, l_tokenizer%%, l_list%%, l_size%%, l_index%%, jfirst_N77966%%, jt_0%%, jt_1%%, jt_2%%, l_e%%, l_commonStrings%%
   l_commonSeps%% = FNCommonSeps__s_getInstance_0
   IF (jexc%% <> 0) THEN = 0
   l_stringBuffer%% = FNStringMaker__new_0
@@ -411,12 +447,12 @@ DEF FNOpenGLCapabilities__m_toString_0(this%%)
     l_size%% = FNjm_size_0(l_list%%)
     IF (jexc%% <> 0) THEN EXIT REPEAT
     l_index%% = 0
-    jfirst_N80327%% = TRUE
+    jfirst_N77966%% = TRUE
     REPEAT
-      IF (NOT jfirst_N80327%%) THEN
+      IF (NOT jfirst_N77966%%) THEN
         l_index%% = FNji((l_index%% + 1))
       ENDIF
-      jfirst_N80327%% = FALSE
+      jfirst_N77966%% = FALSE
       IF (NOT (l_index%% < l_size%%)) THEN EXIT REPEAT
       jv%% = FNjm_append_1__hS(l_stringBuffer%%, FNjgetf_NEW_LINE(l_commonSeps%%))
       IF (jexc%% <> 0) THEN EXIT REPEAT
@@ -444,20 +480,24 @@ DEF FNOpenGLCapabilities__m_toString_0(this%%)
   = FNjm_toString_0(l_stringBuffer%%)
   = 0
 = 0
+REM jstr jls_1db36e4e58e91821 "OpenGL ES 3.2"
 REM jstr jls_3eac68ac7312d1c4 "VBO implementation was detected, but disabled for now"
 REM jstr jls_40d0fdf6805052b3 " 1.1"
 REM jstr jls_4117059db66402b2 " was not available"
 REM jstr jls_488df53765636748 "pixelflinger"
 REM jstr jls_4ace502d8f52d8dd "GL_EXT_gpu_shader4"
 REM jstr jls_4afadba848dd3fda "Probably for "
+REM jstr jls_513eab06add22c9e "OpenGL ES 1."
 REM jstr jls_55c82b601deae028 "3.0"
 REM jstr jls_5806b2f68e8bfeb4 "Probably Not for "
 REM jstr jls_5a3a3b2e0b77fb69 "GL_ARB_shading_language_100"
 REM jstr jls_5b068a95442c7d55 "3.1"
+REM jstr jls_5f4251cae7b9a1ac "OpenGL ES 3.1"
 REM jstr jls_6c35e0f75bc02b90 " Is Accelerated: "
 REM jstr jls_7239569d64c8522b " GL_SHADING_LANGUAGE_VERSION: "
 REM jstr jls_7478a5f7e9d71dd7 "VBO:?"
 REM jstr jls_777d45bbbcdf50d4 "1.1"
+REM jstr jls_77be9435cb4daf36 "OpenGL ES 2.0"
 REM jstr jls_7d010443693eec25 "||"
 REM jstr jls_7dfba30ff7a805c1 "initGLCapabilities"
 REM jstr jls_82f5ff3fde141d54 " VBO Support: "
@@ -473,6 +513,9 @@ REM jstr jls_d1bd83a33f1a841a "2.0"
 REM jstr jls_d58a4cfaebf57f80 "OpenGL is on but "
 REM jstr jls_d6104af2d6a23fc7 " is not on"
 REM jstr jls_de23ce8e646892d3 "GL_VERSION: "
+REM jstr jls_e46cdbc6a13ba540 "OpenGL ES-CM 1."
 REM jstr jls_e4c2e8edac362aca "1.0"
+REM jstr jls_fb30af6ba7e58ded "OpenGL ES 3.0"
 REM jstr jls_fd1f8ca572bba2d9 " Max Texture Size: "
+REM jstr jls_fd52ca6cf759c88c "OpenGL ES-CL 1."
 

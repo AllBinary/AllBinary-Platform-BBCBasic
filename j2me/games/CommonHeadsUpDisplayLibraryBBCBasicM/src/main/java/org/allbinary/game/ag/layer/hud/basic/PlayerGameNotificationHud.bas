@@ -176,6 +176,7 @@ DEF FNPlayerGameNotificationHud__m_setAndRemove_0(this%%)
   jv%% = FNPlayerGameNotificationHud__uset_string(jt_1%%, jt_0%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNPlayerGameNotificationHud__uset_processor(this%%, FNPlayerGameNotificationHud__uget_setAndRemoveProcessor(this%%))
+  jv%% = FNPlayerGameNotificationHud__uset_myFontProcessor(this%%, FNPlayerGameNotificationHud__uget_updateMyFontProcessor(this%%))
   = 0
 = 0
 DEF FNPlayerGameNotificationHud__m_setAndRemoveProcess_0(this%%)
@@ -211,6 +212,7 @@ DEF FNPlayerGameNotificationHud__m_setNextUnremoveable_0(this%%)
   jv%% = FNPlayerGameNotificationHud__uset_string(jt_1%%, jt_0%%)
   IF (jexc%% <> 0) THEN = 0
   jv%% = FNPlayerGameNotificationHud__uset_processor(this%%, FNPlayerGameNotificationHud__uget_nextUnremoveableProcessor(this%%))
+  jv%% = FNPlayerGameNotificationHud__uset_myFontProcessor(this%%, FNPlayerGameNotificationHud__uget_updateMyFontProcessor(this%%))
   = 0
 = 0
 DEF FNPlayerGameNotificationHud__m_setNextUnremoveableProcess_0(this%%)
